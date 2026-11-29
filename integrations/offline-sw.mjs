@@ -299,7 +299,7 @@ function extractAssets(html) {
 function normalizePath(value) {
   if (!value) return null;
   try {
-    if (value.startsWith('https://www.l-w.sryze.cc/')) {
+    if (value.startsWith('https://lw.jalen.ccwu.cc/')) {
       return new URL(value).pathname;
     }
   } catch {

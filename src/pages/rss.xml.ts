@@ -7,7 +7,7 @@ export async function GET(context: APIContext) {
   return rss({
     title: 'lw',
     description: 'Stay hungry, stay foolish.',
-    site: context.site ?? 'https://www.l-w.sryze.cc',
+    site: context.site ?? 'https://lw.jalen.ccwu.cc',
     items: posts.map((post) => ({
       title: post.data.title,
       pubDate: post.data.date,

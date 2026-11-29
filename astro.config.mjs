@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { offlineServiceWorker } from './integrations/offline-sw.mjs';
 
-const site = 'https://www.l-w.sryze.cc';
+const site = 'https://lw.jalen.ccwu.cc';
 
 export default defineConfig({
   site,
