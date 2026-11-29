@@ -1,6 +1,6 @@
 # lw 的网站
 
-这是我的个人博客。文章是 Markdown，用 [Astro](https://astro.build) 生成静态网页，再由 GitHub Actions 发布到 GitHub Pages。线上地址是 [www.l-w.sryze.cc](https://www.l-w.sryze.cc)。
+这是我的个人博客。文章是 Markdown，用 [Astro](https://astro.build) 生成静态网页，再由 GitHub Actions 发布到 GitHub Pages。线上地址是 [lw.jalen.ccwu.cc](https://lw.jalen.ccwu.cc)。
 
 ## 用编辑器写文章（推荐）
 
@@ -83,7 +83,7 @@ npm run dev
 
 如果先合并、Source 还是 “Deploy from a branch”，Pages 会把仓库根目录直接发出去。根目录里已经没有原来的 `index.html`，首页会暂时打不开。这时把 Source 改成 GitHub Actions，再在 Actions 里重跑 “Deploy to GitHub Pages” 即可。
 
-自定义域名继续用 `www.l-w.sryze.cc`，不要删掉。`public/CNAME` 会在每次发布时一起带上。
+自定义域名继续用 `lw.jalen.ccwu.cc`，不要删掉。`public/CNAME` 会在每次发布时一起带上。
 
 ## 每日简报
 
