@@ -1,24 +1,54 @@
 {
-  "updated": "2026-11-28 23:48 UTC",
+  "updated": "2026-11-29 07:44 UTC",
   "categories": {
     "投资": [
       {
-        "date": "2026-11-28",
-        "tag": "MarketWatch",
-        "title": "“我一直是一名全职妈妈”：我今年 50 岁，患有慢性病。我丈夫失业了。他应该搜查他的 401(k) 吗？",
-        "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
-        "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-        "source": "MarketWatch",
+        "date": "2026-11-29",
+        "tag": "Financial Times",
+        "title": "人工智能颠覆促使美国律师事务所推迟私募股权交易",
+        "summary": "Investors seek assurance that firms will adapt to the technology with new billing practices",
+        "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Financial Times",
+        "title": "欧盟权衡大流行时代债务展期以确保预算协议",
+        "summary": "Brussels looks at delaying repayments of debt taken on as part of the EU’s landmark Covid-19 recovery fund",
+        "url": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Financial Times",
+        "title": "回到大型科技公司还不错的时候",
+        "summary": "Adriano Olivetti saw a ‘technological republic’ as a means of social emancipation — not a tool to mine and monetise data",
+        "url": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Financial Times",
+        "title": "俄罗斯对乌克兰钢铁厂的袭击引发了对“僵尸城市”的担忧",
+        "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
+        "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-11-28",
-        "tag": "MarketWatch",
-        "title": "我害怕市场崩溃。我应该将 100 万美元退休储蓄中的 40 万美元存入年金吗？",
-        "summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
-        "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-        "source": "MarketWatch",
+        "tag": "Seeking Alpha",
+        "title": "微软、Apple Pay 和 FAA：11 月最糟糕科技日回顾",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677064-microsoft-apple-pay-and-faa-a-recap-of-novembers-worst-tech-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
@@ -29,16 +59,6 @@
         "summary": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
         "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
         "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Financial Times",
-        "title": "内塔尼亚胡提议艾森科特在大联盟竞选中首次担任总理",
-        "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
-        "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
@@ -74,51 +94,11 @@
       },
       {
         "date": "2026-11-28",
-        "tag": "MarketWatch",
-        "title": "我丈夫花了 8 万美元买了一艘船，却说我计划花 10 万美元建造一个陶艺工作室是不负责任的。谁是对的？",
-        "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-        "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "MarketWatch",
-        "title": "一名 66 岁的护士仅存了 500 美元，即将退休。谁该受责备？",
-        "summary": "“Retirement is a financial status, not an age.”",
-        "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
         "tag": "Seeking Alpha",
         "title": "Aschenbrenner 的态势感知第三季度净亏损 65%",
         "summary": "",
         "url": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Seeking Alpha",
-        "title": "房地产股因大盘乐观而上涨",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Financial Times",
-        "title": "俄罗斯亿万富翁秘密持有 Tether 股份",
-        "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
-        "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
@@ -134,26 +114,6 @@
       },
       {
         "date": "2026-11-28",
-        "tag": "Financial Times",
-        "title": "以色列罢工导致加沙无国界医生组织两名工作人员死亡",
-        "summary": "Medical charity calls for accountability as Israeli military claims men were involved in Hamas",
-        "url": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Financial Times",
-        "title": "伊朗两次袭击同一船只以阻止霍尔木兹海峡的交通",
-        "summary": "At least six vessels have been victims of ‘double tapping’ in the past two months",
-        "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
         "tag": "The Block",
         "title": "比特币复苏需要 USDT 供应增长：CryptoQuant、K33 权衡人工智能对比特币的威胁等",
         "summary": "In today's newsletter, CryptoQuant says bitcoin price recovery needs USDT supply growth; K33 assesses AI's growing threat to Bitcoin security; and more.",
@@ -161,9 +121,89 @@
         "source": "The Block",
         "region": "en",
         "category": "投资"
+      },
+      {
+        "date": "2026-11-27",
+        "tag": "CNBC Markets",
+        "title": "莱斯曼：英伟达的鞭打测试了凯文·沃什（Kevin Warsh）解读市场信号的努力",
+        "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
+        "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+        "source": "CNBC Markets",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-27",
+        "tag": "CNBC Markets",
+        "title": "标准普尔 500 指数正处于调整之中。熊市和衰退并不总是随之而来",
+        "summary": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
+        "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+        "source": "CNBC Markets",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-26",
+        "tag": "CNBC Markets",
+        "title": "半导体芯片是新的石油。这就是为什么",
+        "summary": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
+        "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+        "source": "CNBC Markets",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-26",
+        "tag": "CNBC Markets",
+        "title": "买家要小心吗？英伟达的波动暴露了单股 ETF 的风险",
+        "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
+        "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+        "source": "CNBC Markets",
+        "region": "en",
+        "category": "投资"
       }
     ],
     "科研": [
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "保留独立带阻和反射交叉偏振转换功能并减少反向散射的频率选择性超表面",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-80096-x",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "纳米SiO2处理再生骨料对聚氨酯混合料界面附着力及路用性能的影响",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-82478-7",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "使用灰狼优化器优化 Inconel 718 葵花籽油基 MQL 辅助加工车削参数",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-81721-5",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "磁性 CDW 1T-TaS2 单层石墨烯中邻近诱导的自旋轨道扭矩",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41699-026-00750-w",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
       {
         "date": "2026-11-28",
         "tag": "ScienceDaily 材料",
@@ -255,46 +295,6 @@
         "category": "科研"
       },
       {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "多尺度下基于熵权改进MOPSO的纤维混凝土配合比多目标综合优化",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-78636-6",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "宫颈癌药物 QSPR 建模的光谱能量描述符：基于度数和距离的拓扑指数的比较研究",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-75201-z",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "以粉碎的 CD/DVD 电子垃圾为部分细骨料的可持续混凝土的机械性能、耐久性能和微观结构特征",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-81306-2",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "三种商用皱纹纸的比较研究：树脂浸渍复合材料结构特性与介电性能之间的关系",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-65264-3",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
         "date": "2026-11-27",
         "tag": "ScienceDaily 材料",
         "title": "科学家将世界上最难回收的塑料之一转化为高性能润滑油",
@@ -327,21 +327,41 @@
     ],
     "web3": [
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "tag": "PANews",
-        "title": "Whale Alert：915 BTC从未知钱包转入Coinbase",
-        "summary": "PANews 11月29日消息，据Whale Alert监测，915 BTC（约5433.68万美元）从一未知钱包转入Coinbase。",
-        "url": "https://www.panewslab.com/zh/articles/01a22483-a66f-77fd-84b5-2dbbc7744ba9",
+        "title": "分析师：过去30天，交易所BTC净流出量达到1.7万枚",
+        "summary": "PANews 11月29日消息，CryptoQuant 分析师 Axel Adler Jr. 发文称，过去 30 天，交易所净流出总量达到 1.7 万枚 BTC。在 2022 年末熊市底部时，有 32.2 万枚 BTC 从交易所流出。",
+        "url": "https://www.panewslab.com/zh/articles/01a22636-3490-7491-8e84-e250db6a1dcb",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "tag": "PANews",
-        "title": "Arbitrum：USDG供应量两月内增超5倍，达7600万美元新高",
-        "summary": "PANews 11月29日消息，据Arbitrum在X平台发文称，Arbitrum One上的USDG供应量在不到两个月内增长超5倍，达到7600万美元以上的新高。Arbitrum表示，增长由GMX、Morpho、Fluid、Uniswap和Aerodrome推动，Paxos、ArbitrumDAO等也参与其中。",
-        "url": "https://www.panewslab.com/zh/articles/01a22396-9662-72a4-bee6-9eaaf9b1af56",
+        "title": "数据：矿工持有的BTC数量降至约119万枚，创2009年10月以来新低",
+        "summary": "PANews 11月29日消息，据 Digital Asset 援引 CryptoQuant 数据报道，截至 11 月 28 日，矿工持有的 BTC 数量降至 1,190,112 枚，较一周前减少 180 枚，创 2009 年 10 月以来最低水平。另据 mempool space 数据，比特币全网算力 7 日移动平均值降至约 1,027.69 EH/s，较一周前减少约 5 EH/s，降幅约 0.48%。",
+        "url": "https://www.panewslab.com/zh/articles/01a22625-472c-7555-9b78-24bbbe40bac1",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "PANews",
+        "title": "Fluid：DEX Smart Collateral池已恢复兑换功能",
+        "summary": "PANews 11月29日消息，DeFi 协议 luid 发文表示，Fluid DEX 中所有 Smart Collat​​eral 资金池的 Swap 功能现已恢复。Smart Debt 资金池目前仍处于暂停状态，后续将重新开放。Fluid 协议的其他各项功能，包括存入、借出、提款、还款及清算均可正常使用。 此前消息，Fluid在最新安全审查后暂停DEX代币兑换功能，以进行安全维护。",
+        "url": "https://www.panewslab.com/zh/articles/01a2260d-cf77-77ce-afa3-1b0af3038ef8",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "PANews",
+        "title": "HTX DAO 携手慈善大使路遥在曼谷开展公益慈善活动",
+        "summary": "PANews 11月29日消息，据官方消息，HTX DAO 携手慈善大使路遥及 Salaaman、Simangel、Envo、TurboFlow，在泰国曼谷开展「BBW 为爱徒步」公益活动，为当地孤儿送去关爱与温暖，以实际行动传递公益力量。 此次活动旨在凝聚更多社会爱心力量，呼吁更多人关注儿童成长与公益事业。HTX DAO 表示，未来将持续探索 Web3 与公益慈善的融合，积极践行社会责任，让善意跨越地域与行业边界，传递更多温暖与希望。",
+        "url": "https://www.panewslab.com/zh/articles/01a2260c-bfcb-75de-aad7-5384fe11fa67",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -384,26 +404,6 @@
         "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
         "source": "CoinDesk",
         "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "PANews",
-        "title": "马斯克单日财富增加397亿美元，达到8590亿美元",
-        "summary": "PANews 11月28日消息，据智通财经报道，受特斯拉和SpaceX股价周五上涨影响，马斯克的净资产单日增长397亿美元，达到8590亿美元，稳居榜单首位。美股周五缩短交易日中，特斯拉收盘报400美元，涨幅5.22%。纳斯达克大盘反弹，SpaceX收盘报133.59美元，涨幅4.83%。马斯克持有的SpaceX股份估值6367亿美元，特斯拉股份估值1653亿美元。马斯克财富单日增幅4.8%，这是自11月23日以来他最大的单日账面财富涨幅。在周五行情之前，他就已经位居该榜单榜首。过去一年，他的估算财富增加4120亿美元，涨幅92.1%。",
-        "url": "https://www.panewslab.com/zh/articles/01a222dd-f6de-75ce-aff0-dde16ca41bee",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "PANews",
-        "title": "过去24小时全网合约爆仓1.81亿美元，主爆多单",
-        "summary": "PANews 11月28日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓1.81亿美元，其中多单爆仓1.20亿美元，空单爆仓6176.80万美元。BTC爆仓总金额5967.32万美元，ETH爆仓总金额3748.10万美元。最大单笔爆仓单发生在Binance-BTCUSDT，价值1179.98万美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a222c7-0e8a-70c7-8d40-59bfa02e9c92",
-        "source": "PANews",
-        "region": "cn",
         "category": "web3"
       },
       {
@@ -489,42 +489,132 @@
     ],
     "科技": [
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "tag": "IT之家",
-        "title": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...",
-        "summary": "“IT早报”时间，大家好，现在是 2026 年 11 月 29 日星期日，今天的重要科技资讯有： 1. 实测电视开机仍有广告引热议：小米客服称可向其申请关闭，消息称海信商场展示机已无广告 11 月 27 日，国家广播电视总局第 17 号令与第 18 号令正式施行，有线电视与 IPTV 广告禁令正式生效。据大风新闻 28 日报道，记者走访商场，实测 10 个品牌的电视机，仅小米电视仍存在开机广告。小米客服对此表示，小米电视属于互联网电视（OTT），用户只能向客服申请关闭开机广告，申请提交后，会在 24 小时内协助关闭。>> 查看详情 2. 仅今年第三季度，SK 海力士员工人均绩效奖金预估可达 2.3 亿韩元 截至 9 月底，人均累计计提金额达到 5.02 亿韩元（现汇率约合 249.2 万元人民币）。如果全年营业利润符合证券机构的预测，人均奖金有望达到 7.85 亿韩元（现汇率约合 389.8 万元人民币）。>> 查看详情 3. 小米武汉科技园开园：雷军现身，与嘉宾一起喝小米粥 11 月 28 日，小米武汉科技园举行开园活动，小米创办人、董事长兼 CEO 雷军现身活动现场，和嘉宾一起举杯共饮小米粥。>> 查看详情 4. 《黑神话：悟空》制作人冯骥发 8000 字长文谈“后 AI 时代”：如果有一天没有任何工作需要人了，人该怎么办？ 11 月 27 日，游戏科学创始人、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文，全文约 8000 字。他主张，当 AI 取代绝大多数人类劳动、抹平人与人在生产端的个体差异之后，社会不能再只以生产端的贡献去衡量人的价值。人不是生产的手段，人只能是生产的目的。每一个人都同样生而高贵，AI 创造的基础物质丰裕，理应通过全民分红，平等地惠及每一个人。>> 查看详情 5. 全球最大“人造太阳”第 7 个真空室模块吊装就位，安装进度超四分之三 这个千吨级模块需要在两侧已安装构件的夹缝中下降，理论间隙仅 50mm，实际安全余量可能缩至 20-30mm。团队通过三维虚拟装配和实时跟踪，历时 5.3 个月完成迄今最短工期安装。>> 查看详情 6. 消息称华为 Mate 90 系列手机实时激活销量已破 100 万 博主称 Mate 90 系列是今年下半年唯二达成百万激活的国产旗舰机。>> 查看详情 7. 全新实景视图特斯拉 FSD v15 不再独有，小米汽车世界模型 2.0 实时渲染能力公开 11 月 27 日，小米汽车正式发布 Xiaomi Auto World Model 2.0（小米汽车世界模型 2.0）。小米汽车官方还放出了世界模型 2.0 在 SR 路面感知系统渲染方面的效果（视频从上到下依次为 SR 路面感知系统、小米汽车世界模型 2.0 和车载前视摄像头实拍。中间的车外视角由小米汽车世界模型 2.0 基于测试车采集的数据生成）。>> 查看详情 8. 两小时内狂写 3.2GB：继 AMD、英伟达之后，雷蛇音频软件也被反馈异常 SSD 写入 科技媒体 Wccftech 11 月 27 日发布博文，报道称继 AMD、英伟达之后，雷蛇（Razer）音频软件（Audio Utility）也存在 SSD 固态硬盘异常写入问题。>> 查看详情 9. 华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评 首款为 AI 而生的鸿蒙手机 —— 华为星芒 OSTA O1 Pro 已于 11 月 20 日下午正式发布，叠加国补后 4999 元起。针对近日关于星芒 OSTA O1 Pro 开售 3 天首销激活销量约 4700 台的爆料，刘赫回应：“呵呵，不予置评。”>> 查看详情 10. 荣耀 X90 Pro Max 手机三证齐全，消息称下个月发布 据爆料，荣耀 X90 Pro Max 已三证齐全，支持 90W 快充，额定电池容量高达 13300mAh，并支持 N79 频段。新机预计下个月发布，续航表现值得期待。>> 查看详情 11. 消息称 苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 长期关注国内手机市场份额的数码博主 @RD观测 28 日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台。>> 查看详情 12. 雷军回应初代小米用户催更 18 标准版：非常感动，仿佛回到了 15 年前小米手机刚刚发布 小米创始人、董事长兼 CEO 雷军 11 月 26 日前往微博公司参观学习。据微博数码消息，雷军到访新浪微博总部时，遇到了小米 1 老用户现场催更小米 18。雷军 28 日发文回应了此次“催更”事件，称那一瞬间，真的非常感动，仿佛回到了 15 年前小米手机刚刚发布。>> 查看详情 13. 歼-35A 飞抵珠海将首次以真机形式进馆展出，12 月 7 日航展开幕 28 日上午，歼-35A 飞抵珠海，它将在第十六届中国国际航空航天博览会上，首次以真机形式亮相 1 号馆，面向全球观众近距离静态展示。>> 查看详情 14. 魏建军回应“长城汽车销量从第一掉到第九”：内卷、资本裹挟、财务造假是主因 长城汽车董事长魏建军在 2026 广州车展公开回应销量排名下滑问题，称主因是行业内卷、资本裹挟及同行财务造假，并表示不追求走量，聚焦单车价值，目前长城平均单车售价约 18 万元。>> 查看详情 15. 华为 HarmonyOS 7 系统 AI 快捷栏逐步放量，8GB 内存手机、折叠屏、平板均在支持范围内 AI 快捷栏是 HarmonyOS 7.0 及以上版本在桌面底部区域新增的系统级 AI 入口，支持使用系统快捷 AI 能力。目前，华为官方已公开新功能详情信息。根据规划，8GB 及以上内存的手机、折叠屏、平板均在支持范围内，按机型分批推送。>> 查看详情 16. 一汽丰田 2027 款普拉多上市：限时焕新价 40.98~55.98 万元 2027 款普拉多共推出 5 款车型，本次升级涉及内饰质感、外观设计、越野配置及拖挂拓展能力，全能 TX 版回归经典圆形大灯设计。>> 查看详情 今天就先聊到这里，IT早报，咱们明天见。",
-        "url": "https://www.ithome.com/1/034/036.htm",
+        "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
+        "summary": "IT之家 11 月 29 日消息，谷歌 DeepMind 负责人科雷 · 卡武库奥卢（Koray Kavukcuoglu）在接受英国《金融时报》专访时表示，DeepMind 近期模型能力跃升与发布节奏加快， 得益于递归式自我改进技术 （IT之家注：即允许 AI 系统自我升级的技术）的进展。他同时强调，为防范人工智能失控风险， 谷歌不会完全放弃人类监督 。 “人工智能可能是我们这个时代最重要的技术…… 谷歌正在全力推进，”卡武库奥卢以此驳斥了外界关于谷歌已放弃赶超竞争对手的猜测。“公司的重心始终在于技术前沿，这一点我们从未动摇。” 在具体产品方面，卡武库奥卢表示最令他鼓舞的是中端模型 Neon —— 该模型在价格与性能之间找到了“最佳平衡点”。自本月早些时候发布以来，Neon 在谷歌旗下 Antigravity 编程工具及面向消费者的 Gemini 应用中， 均创下了单日使用量新高 。 不过，他拒绝透露具体的用户规模或市场份额数据：“现在下结论还为时过早，但初步市场反馈非常强劲。用户总会迅速转投更好用的产品。”",
+        "url": "https://www.ithome.com/1/034/132.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "tag": "IT之家",
-        "title": "创历史新高！我国新疆油田天然气日产量首次突破 1700 万立方米",
-        "summary": "IT之家 11 月 29 日消息，据央视新闻今天（29 日）早间报道，我国西部千万吨级大油田 —— 新疆油田天然气日产量首次突破 1700 万立方米，创下 投产以来历史最高水平 。 新疆油田地处准噶尔盆地，是国家重要油气生产基地。今年以来，多个区块一批新井陆续投入生产，同时深挖老井产气潜力。 根据中国石油新疆油田勘探事业部天山天然气项目经理部经理杜宗和介绍，通过钻井提速攻关，平均钻井周期 从 400 多天缩短到 210 天左右 ，呼图壁构造带已初步实现 150 天内完钻，超高压、压裂、试气、投产多项指标创造新纪录。 IT之家了解到，新疆油田主要的增产区域集中在天山北麓。此处天然气埋藏条件十分复杂。气藏大多处在 地下 7000 米以下 ，地层压力大，是国内 开发难度较高 的区域。 科研和施工团队持续开展技术攻关，破解地层识别、储层改造、超高压气井试采等一系列难题，同时配套建设天然气处理站、液化天然气工厂等地面设施，保障一批超深层气井尽快投产。 杜宗和表示，团队在准噶尔盆地天山北麓钻探的超深气井 平均井深超过 7000 米 ，其中新疆油田最深钻井深度达 9000 米以上。 历经 70 年勘探开发，新疆油田累计 向国家供应天然气 1121 亿立方米 。今年冬季供暖以来，由新疆油田管理的国内规模最大的呼图壁储气库开启第十四个采气周期， 日外输气量稳定在 2000 万立方米以上 ，全力保障西部地区群众供暖和工业生产用气。",
-        "url": "https://www.ithome.com/1/034/035.htm",
+        "title": "Waymo 召回近 4500 辆 Robotaxi 自动驾驶车辆，高速运营遭加州官方叫停",
+        "summary": "IT之家 11 月 29 日消息，据路透社 11 月 24 日报道，Waymo 在美国召回近 4500 辆自动驾驶车辆，涉 11 起驶入封闭高速车道事件。 Waymo 在提交给美国国家公路交通安全管理局（NHTSA）的文件中表示，10 月 1 日以来共发生 11 起无人驾驶出租车驶入封闭高速公路车道的事件，其中 3 起发生在 11 月 9 日， 涉事车辆驶入以锥桶标记为施工封闭的高速车道。 而在此前 3 天的 11 月 6 日，Waymo 刚“更新获批运营范围，以减少车辆接触封闭高速车道的情况”。Waymo 称，上述事件未造成碰撞或人员受伤，相关补救措施仍在开发中。此次召回涉及搭载第五代和第六代自动驾驶系统的车辆。 据 NHTSA 公布的召回信息，Waymo 同期还发起另一项软件召回，涉及 4488 辆 搭载第五、第六代自动驾驶系统的汽车，原因是车辆在响应执法人员交通指挥手势并首次停车后，可能无法继续保持静止。 据IT之家 11 月 18 日报道，加州官方已于 11 月 11 日禁止 Waymo 在该州高速公路开展自动驾驶测试与载客服务，认为其运营对公共安全构成“迫在眉睫的威胁”，并列出伯灵格姆附近 3 辆 Waymo 驶入受限制施工区域等违规事件。禁令生效后，Waymo 暂停了全美范围的高速公路服务，城市普通道路的网约车服务仍在继续。",
+        "url": "https://www.ithome.com/1/034/131.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "tag": "IT之家",
-        "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
-        "summary": "IT之家 11 月 29 日消息，特斯拉正打算收购一家生产人形机器人相关设备的德国企业。据德国《商报》（Handelsblatt）报道，特斯拉已要求德国联邦卡特尔局批准其收购 Emag，后者是一家位于斯图加特附近萨拉赫（Salach）的机床制造商。反垄断机构在周五列出了这笔交易，但没有提供更多细节。 Emag 生产的是用于批量制造金属零部件的机床和生产系统，其中就包括人形机器人所用的驱动系统。 特斯拉近期新设立了一家公司，名为 Tesla Machining Technologies Management SE。这家公司的负责人包括特斯拉德国的销售经理、一名美国机器人工程师，以及柏林超级工厂（Giga Berlin）的人力资源负责人。据报道，其营业地址就设在 Emag 位于萨拉赫的总部。 随着机床行业整体放缓，Emag 一直处境艰难，据报道其此前就在寻找投资者。该公司最近宣布了裁员计划，其中萨拉赫总部约 300 人。 这笔交易会让特斯拉对自己量产 Optimus 所需的机器拥有更多掌控。特斯拉上个月已在弗里蒙特（Fremont）启动 Optimus 生产，用的是此前 Model S 和 Model X 生产线占用的厂房。特斯拉在弗里蒙特的目标是年产 100 万台机器人，而正在筹建中的规模更大的得州超级工厂（Giga Texas）产线，目标最高可达 1000 万台。 德国已经是该计划的一部分。特斯拉有数十条 Optimus 子生产线是在德国制造并完成测试，之后再运往弗里蒙特。 IT之家注意到，马斯克近期还表示，特斯拉很可能把 Optimus 租给客户使用，而不是直接出售。他也一再强调，“Optimus 将是有史以来规模最大的产品”。 这笔 Emag 交易仍需德国反垄断监管机构批准，更多细节预计会在未来几周内浮出水面。",
-        "url": "https://www.ithome.com/1/034/034.htm",
+        "title": "Netflix《刺客信条》真人剧集导演承诺：作品将忠于游戏原作世界观",
+        "summary": "IT之家 11 月 29 日消息，Netflix 即将推出的《刺客信条》真人剧集将延续游戏系列的世界观。执导该剧多集的斯特凡 · 施瓦茨近日接受 GamesRadar+ 采访，介绍了剧集的制作情况，并承诺作品将忠于游戏原作。 Netflix 此前透露，剧集虽然以《刺客信条》的世界为背景， 但不会直接改编某一部游戏，而是讲述一个全新的故事 。 施瓦茨对此表示：“这部剧与《刺客信条》的世界观有着非常紧密的联系，始终没有脱离系列原有的设定。我认为，我们呈现的是一个很有意思的版本：场面宏大，还有大量在屋顶上奔跑的场景。” 剧集于 2026 年 11 月杀青，拍摄期间曾在实地取景。谈到罗马的拍摄经历，施瓦茨笑着说：“是的，那里的天气很热，拍摄体验也很棒。我们还在保加利亚拍了一部分。我现在还在进行后期剪辑。” 据IT之家了解，故事发生在公元 64 年。Netflix 暂时没有透露这部真人剧集的具体剧情，只表示将讲述一个以罗马帝国腹地为背景的原创故事。 演员阵容方面，曾主演《Furious》的洛拉 · 佩蒂克鲁将与托比 · 华莱士、扎卡里 · 哈特和劳拉 · 马库斯共同出演。劳米 · 拉佩斯、拉姆齐 · 贝迪亚和肖恩 · 哈里斯也将以常驻演员身份加盟。",
+        "url": "https://www.ithome.com/1/034/129.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "tag": "IT之家",
-        "title": "突破性能限制，玩家在越狱 PS5 Pro 上解锁《GTA 6》4K+120fps 游戏体验",
-        "summary": "IT之家 11 月 29 日消息，PS5 越狱玩家正充分利用解密后的 R 星游戏文件，制作出能够突破 30fps 限制的《GTA 6》性能 mod。北京时间今天（29 日）凌晨，自制程序开发者 Sword 则展示了新的成果：游戏画面可以 达到 4K 分辨率和 120fps 。 Sword 此前曾在 PS2 模拟器 PS5SX2 上试验帧生成技术。这次社交媒体流传的视频据称录自 PS5 Pro，而且与其他演示不同，画面输出 并未经过 PC 采集卡增强 。 演示中的帧率无法一直保持在 120fps，绝大多数时候却都能够超过 100fps。只有进入车流密集的繁忙城区后，游戏性能才会下降。 监控数据显示，CPU 频率大体正常，偶尔会出现峰值，GPU 温度也在合理范围内，不过功耗偏高。据外媒 NotebookCheck 报道，波兰维修技术人员 Modyfikator89 认为，高功耗可能也是维修请求激增的原因之一。 这段视频中的帧率之所以能大幅提升，得益于 帧率解锁 mod、PSSR 2 和 Lossless Scaling 的共同作用 。其中，主机独占的 超分辨率技术 可以将较低的原生分辨率提升至 4K，减轻 GPU 负担；Lossless Scaling 则通过帧生成技术插入额外画面帧，很可能将 60fps 翻倍至 120fps。 越狱后的 PS5 获得了更高性能，也要付出代价。IT之家获悉，Sword 称，游戏操作整体感觉流畅，但额外增加的延迟 可能让车辆更难操控 。观看视频的玩家还怀疑，画面细节明显有所缩水，部分视觉特效似乎也不见了。 尽管存在这些不足，越狱 mod 仍给玩家提供了更大的设置调整空间。不少 PS5 Pro 版《GTA 6》玩家对此感到遗憾，因为游戏发售时并没有提供 40fps 模式。R 星认为，目前的画面配置所呈现出的雷奥奈达州，正是开发者设想中的模样。尽管如此，仍有部分玩家愿意牺牲画面清晰度，换取更高的帧率。",
-        "url": "https://www.ithome.com/1/034/033.htm",
+        "title": "江波龙：公司企业级存储产品已导入头部互联网企业供应链体系",
+        "summary": "IT之家 11 月 29 日消息，江波龙前天在深交所互动易平台透露，公司企业级存储产品已导入头部互联网企业的供应链体系中， 客户涵盖运营商、互联网企业、服务器厂商等 。 江波龙还表示，公司存储产品已广泛应用于端侧 AI 设备，并与多家知名智能终端企业达成长期合作。 IT之家注：江波龙是一家主营半导体存储应用产品的研发、设计、封装测试、生产制造与销售的股份有限公司。覆盖嵌入式存储、固态硬盘、移动存储及内存条四大产品线，旗下拥有 FORESEE 与 Lexar（雷克沙）品牌。",
+        "url": "https://www.ithome.com/1/034/128.htm",
         "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "钛媒体",
+        "title": "当车企疯狂造大车，零跑却在小车上寻找增量",
+        "summary": "从家庭用车到个性化消费，零跑试图通过Lafa5打开精品车市场。",
+        "url": "https://www.tmtpost.com/8221679.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "量子位",
+        "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+        "summary": "",
+        "url": "https://www.qbitai.com/2026/11/513695.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "钛媒体",
+        "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
+        "summary": "直至2026年4月底启动IPO辅导前半年，逸祥科技才首次引入外部融资，投资方为黑蚁资本与铭耀资本。",
+        "url": "https://www.tmtpost.com/8219944.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "钛媒体",
+        "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
+        "summary": "“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”",
+        "url": "https://www.tmtpost.com/8221620.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "钛媒体",
+        "title": "2026中美创投：狂热与冷酷",
+        "summary": "钱到底流向了哪里，押在了什么人身上，押在了什么事上，而它们终将面对怎样的退出环境。",
+        "url": "https://www.tmtpost.com/8221624.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "量子位",
+        "title": "机器人也有“三折叠”了！明年量产进家庭",
+        "summary": "",
+        "url": "https://www.qbitai.com/2026/11/513654.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "量子位",
+        "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+        "summary": "让安全训练持续获得新的挑战与反馈",
+        "url": "https://www.qbitai.com/2026/11/513642.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "量子位",
+        "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+        "summary": "怕是要被Claude给搅黄了",
+        "url": "https://www.qbitai.com/2026/11/513627.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "极客公园",
+        "title": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
+        "summary": "消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD 观测 发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台。 作为参考，苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国行定价 15,999 元起。该机型首销期（首销日 + 后三天）销量接近 20 万台。 另外，市场调查机构集邦咨询（TrendForce）在 10 月 28 日发布博文，预估 2026 年苹果首款折叠 iPhone Duo 出货量约为 500 万部，上市第一年即占据全球折叠手机出货量约 24.8% 市场份额。集邦咨询估计，2026 年全球折叠手机出货量将微幅成长 0.5%。（来源：IT 之家） 特斯拉或收购德国机床制造商 EMAG，用以制造 Optimus 精密部件 据悉，特斯拉计划收购德国机床制造商 EMAG，以将其纳入其人形机器人 Optimus 的供应链之中。 EMAG 是一家德国机床制造商，其专长于生产高精度执行器部件生产设备，特别是谐波减速器中的柔轮和波发生器，以及行星齿轮，这些部件赋予机器人关节扭矩和精度。 EMAG 的机床能够将齿轮公差控制在 ISO 1328 4 级标准，跳动小于 5 微米，并且能够在大批量生产中保持这种精度。对于目标年产百万台机器人的特斯拉而言，这种制造能力并非可有可无，而是必不可缺。 德国法院文件显示，特斯拉已在德国注册了一家名为 Tesla Machining Technologies Management SE 的新法人实体，注册资本为 12 万欧元，其注册办公地址正是 EMAG 总部所在地。 据当地媒体称，EMAG 在本月早些时候召开了内部员工会议，向员工通报了相关情况。如果交易最终达成，约有 220 名 EMAG 员工可能直接转入特斯拉。（来源：财联社） 马斯克确认特斯拉 FSD v15 新功能一两周内到来：屏幕上点一下，车自己开过去 11 月 29 日消息，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 上回复 FSD v15 用户称，「在屏幕上的实景视图（Reality View）里点一个位置、让车开过去」的能力，会在未来一两周内通过一个小版本更新推出。 「点到即走」（point-to-drive）有可能把同样程度的控制权交给 FSD。有用户提出这个功能是否也会包含更精细的车位选择时，马斯克只回了一句「yeah」。在实景视图里点一个位置，就可能直接指定想要的那个车位，而不用再交给 FSD 去判断。 该功能应该也能支持完成一些更细碎的动作，比如在车位里往前多挪一点，或者在得来速（drive-through）队伍里一点点往前蹭。 特斯拉同时还在做实景视图的更低延迟和其他修复，而 FSD v15 预计会在下个月随「假日更新」进行大范围推送。按一到两周的时间表算，点到即走可能差不多同时到来。特斯拉此前也表示正在让车主可以用 Grok 控制 FSD，这是外界希望能在假日更新里看到的另一个功能。（来源：IT 之家） 美国多个学区禁用谷歌 AI 功能，并考虑彻底弃用谷歌产品 据美联社报道，美国多个学区正在采取措施屏蔽谷歌的人工智能功能，并且正在考虑彻底弃用谷歌产品，除非该公司为他们提供一个永久规避 AI 功能的变通方案。 作为一项重大举措，洛杉矶学校官员已经在学校配发的设备上静默禁用了谷歌搜索中被称为 AI 概览 (AI Overview) 的 AI 生成摘要。此前谷歌曾表示，不会将其搜索产品与教育版 AI 工具进行拆分。 除了使用最广泛的学生笔记本电脑——低成本的 Chromebook 之外，Google Docs 和 Classroom 等谷歌教育应用套件也已成为师生日常课业、家庭作业以及沟通中不可或缺的一部分。 但对 AI 影响学习效果的担忧，已引发学校与谷歌之间的正面交锋。今年 8 月，谷歌表示已为许多使用其学习管理系统 Google Classroom 的 K-12 学生开启了 Gemini 聊天机器人。 几周后，纽约市和洛杉矶的学校禁止了生成式 AI。在纽约，该禁令适用于所有小学和初中学生；而在洛杉矶，所有 K-12 学生均被禁止在学校设备上使用 AI。（来源：IT 之家） 「iPod 之父」法德尔：OpenAI 曾邀乔纳森 · 艾夫打造实体 AI 设备，因为苹果永远不会提供数据 当地时间 26 日，据《财富》杂志报道，托尼 · 法德尔透露，萨姆 · 奥尔特曼曾邀请苹果前设计主管乔纳森 · 艾夫为 OpenAI 打造一款实体设备，原因是 OpenAI 无法从运行其 AI 服务的 iPhone 中取得所需数据。 法德尔曾与艾夫在苹果共事，因被誉为「iPod 之父」以及参与创造 iPhone 而广为人知。他创办了 Build Collective，此前还创立过 Nest Labs。 法德尔认为，OpenAI 之所以执意开发独立硬件，是因为它需要获取现实物理世界的信息，而苹果出于隐私保护考虑，不愿向其开放 iPhone 中的这些数据。 据悉，OpenAI 未来还希望把 ChatGPT 背后的部分计算任务从自家的云服务器转移到用户设备上。 法德尔进一步解释了 OpenAI 可能采取的方案：「他们也希望把计算任务转移到终端侧，但苹果并没有向他们开放这些资源。因此，他们打算推出一款配套设备，本质上就是一部去掉屏幕、保留各种传感器的精简版智能手机。设备通过 Wi-Fi 或蓝牙连接，再经由你的手机把数据传回网络，交由云端运行的 AI 智能体处理，也可以交给手机应用中的 AI 智能体。」 至于这款设备究竟会做成什么样子，法德尔猜测：「你可能听说过，他们打算做手机、吊坠、笔，甚至扬声器，因为他们真正想要的就是获取情境信息。」（来源：IT 之家） 《黑神话：悟空》制作人冯骥：若 AI 取代大部分劳动，应全民分红 11 月 28 日，游戏科学创始人、《黑神话：悟空》制作人冯骥发表约 8000 字长文《后 AI 时代最重要的问题》。冯骥从游戏行业切入，指出 AI 大幅降低游戏制作门槛，担忧依赖原创内容谋生的腰部创作者生存空间被快速压缩，全行业 AI 普及后普通人靠劳动分享经济增长的机会也将不断减少。 他提出，在坚持按劳分配为主体的前提下，可从 AI 替代人工创造的超额社会财富中提取公共红利，按人头平均分配，保障人成为生产的目的而非手段，让个体获得不必向他人证明自己「有用」的自由。（来源：快科技） Google 搜索首页改版：搜索按钮将成历史，AI 对话成核心 Google 搜索产品副总裁罗比·斯坦近日确认，Google 将移除首页上沿用近三十年的「Google 搜索」按钮。这一变化意味着，用户今后在 Google 首页搜索时，将不再看到这个标志性的点击按钮。相关调整已从桌面端首页开始向全球用户推送。 斯坦表示，取消搜索按钮是为了适应用户使用搜索方式的变化。Google 注意到，越来越多用户会连续提出多个问题，并回到此前的搜索中继续探索同一话题，而不是把每次搜索都当作一次独立查询。新首页因此更强调连续性和对话感，试图让搜索体验更接近与人工智能聊天机器人交流。 这项改动更多是界面层面的象征性转变，背后则是 Google 搜索从传统关键词检索向 AI 驱动对话式体验的持续转型。（来源：cnBeta） 马斯克又拿 SpaceX 画饼，市值达全球经济的 100 万倍：把人类送多个星球 11 月 28 日，马斯克在社交平台发文称，若 SpaceX 达成两大目标：让人类成为多星球物种、利用仅占太阳能量百万分之一的能源，公司价值就可达到当前全球经济规模的约 100 万倍。结合国际货币基金组织 2026 年 10 月发布的《世界经济展望》中 2026 年全球名义 GDP 约 128 万亿美元的预测计算，对应 SpaceX 目标估值约为 128 百亿亿美元，是该公司 11 月 25 日约 1.7 万亿美元市值的约 7500 万倍。 马斯克承认该目标难度极高但存在实现路径，建议股东继续持有公司股份。目前美国联邦通信委员会已批准 SpaceX 部署最多 100 万颗用于轨道太阳能 AI 数据中心的卫星，该计划仍面临多重挑战，距离大规模落地尚远。（来源：快科技） 盖茨警告：开放权重 AI 或引发网络攻击浪潮，呼吁美国政府决定是否放行 微软联合创始人比尔·盖茨近日就人工智能的安全风险发出严厉警告。他在接受《金融时报》采访时表示，开放权重 AI 模型正变得越来越强大，可能导致针对银行、医院和电网的网络攻击「急剧增加」，因为攻击者可以移除模型中的监控和安全防护措施。盖茨认为，修复这些关键服务背后存在漏洞的软件大约需要五年时间，而美国政府应当决定是否允许开放权重模型继续存在。 盖茨指出，医院、电网和银行都依赖一套非常复杂的软件系统。如果红队使用最新的 AI 工具，尤其是那些移除了所有监控和安全防护的开源模型，他们就能成功攻击这些系统。他说，即便非常勤奋并把这件事列为最高优先级，替换这些关键软件也需要「大约五年的工作量」。 相比网络攻击，生物攻击更让盖茨感到恐惧。他认为，一次生物攻击可能「比新冠疫情严重得多」，而且这类攻击没有商业模式，因此更难预测。盖茨说：「有很多我们需要做的事情，但我们并没有在做。」（来源：cnBeta） 宝马也要有自己的「迈巴赫」了，宝马 ALPINA 首车明年登场 11 月 28 日消息，在 2026 广州车展期间，宝马公布旗下高端豪华汽车品牌 BMW ALPINA 的最新产品规划，正式确认其中文名称为「宝马阿尔宾纳」。 该品牌后续将由宝马集团工厂直接生产，首款车型将于 2027 年登场，其首款量产车以全新宝马 7 系为设计灵感，定位填补宝马与劳斯莱斯之间的市场空白，未来将与奔驰迈巴赫 S 级直接竞争，国内售价预计迈入百万级市场，部分高端版本甚至可能突破 200 万元。 该品牌不追求极限赛道性能，更侧重高速巡航表现、长途驾乘舒适性与豪华体验，不再仅作为宝马车型的高端改装产品存在。（来源：快科技） 联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元 11 月 28 日消息，联想来酷外骨骼机器人行者 ONE 今日正式开售，售价 6999 元。 这款产品是一款面向老人出行、户外徒步、上下楼锻炼场景的穿戴式助行设备，采用 1.8kg 镁合金机身，帮助缓解下肢行走负担。 动力方面，来酷行者 ONE 采用双髋独立驱动设计，单边输出 19N·m、双边合计 38N·m 峰值扭矩，峰值功率达 900W，助行效率 ≥45%，可在爬楼、户外登山等场景下降低体能消耗。 机身结构上，产品前后活动角度 ≥170°、侧向活动角度 ≥20°，反向阻尼 <1N·m；采用人体工学 3 点舒适承托设计帮助分散局部压力，3 点扣锁 15 秒即可利落穿脱。 来酷行者 ONE 标配 2×3000mAh 可拆卸双电池，双电池下续航可达 8 小时，单电池 3 档助力下约 3 小时；支持快拆更换无需脱下整机，配备 Type-C 接口可使用充电宝随时补能；防护等级为 IP54，可应对日常防尘防溅水。（来源：IT 之家） 《GTA 6》首周狂卖 5300 万份！收入突破 47 亿美元：PS5 贡献超 4000 万份 11 月 19 日，《GTA 6》正式发售，首发登陆 PS5 和 Xbox Series X|S 平台。据市场分析机构 Alinea Analytics 估算，该游戏开售首周全球销量约 5300 万份，销售总收入约 47 亿美元，其中 PS5 平台销量占比 75.7% 约 4010 万份，Xbox Series X|S 合计售出约 1300 万份，占比 24.3%。 该作媒体口碑表现突出，Metacritic、OpenCritic 均分均达 99 分，多家知名游戏媒体给出满分评价。但截至 11 月 24 日，其 Metacritic 玩家评分约为 5.7 分，与媒体高分形成明显反差，部分玩家对任务设计、游戏节奏等提出批评。（来源：快科技）",
+        "url": "http://www.geekpark.net/news/374627",
+        "source": "极客公园",
         "region": "cn",
         "category": "科技"
       },
@@ -554,96 +644,6 @@
         "title": "OpenAI 的新反诉指控苹果“非法向供应商施压”",
         "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
         "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Solidot",
-        "title": "图书作者指控英伟达做种盗版电子书",
-        "summary": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来自影子图书馆。英伟达此举是为了从 PDF 文件中提取 token 去构建差异化模型，它还将 PDF 提取功能整合进 NeMo 管线让客户能利用其 PDF 内容。作为交换，Adobe 承诺在其部分产品中使用英伟达的大模型。诉状指控英伟达不仅自行分发了盗版书籍，还协助他人实施侵权行为，它既直接侵权还协助侵权。",
-        "url": "https://www.solidot.org/story?sid=86020",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "爱范儿",
-        "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
-        "summary": "猛将也懂兵法，可当帅才。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Solidot",
-        "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
-        "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几乎不可能在合理的时间内解决。如果一种算法能在多项式时间内解决这些问题，情况将会彻底改变，互联网所依赖的安全基础可能随之动摇。最坏的情况将是 P = NP 被证明。",
-        "url": "https://www.solidot.org/story?sid=86019",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "爱范儿",
-        "title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
-        "summary": "纯电很猛，但纯电不是全部，更不是长城的全部。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "量子位",
-        "title": "200亿美元…史上最贵AI自媒体",
-        "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-        "url": "https://www.qbitai.com/2026/11/513577.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "量子位",
-        "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-        "summary": "这两天转投Gemini的有福了！",
-        "url": "https://www.qbitai.com/2026/11/513555.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "爱范儿",
-        "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
-        "summary": "李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "量子位",
-        "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-        "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-        "url": "https://www.qbitai.com/2026/11/513535.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "TechCrunch AI",
-        "title": "Sakana AI 首席执行官表示，其本土模型不仅仅关乎日本国家安全",
-        "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
         "source": "TechCrunch AI",
         "region": "en",
         "category": "科技"
