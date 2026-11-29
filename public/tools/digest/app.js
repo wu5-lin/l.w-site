@@ -107,8 +107,9 @@ function dateAttrs(d) {
       var url = safeUrl(it.url);
       var rel = (url === "#") ? "" : ' target="_blank" rel="noopener"';
       var isNew = it.date === todayStr;
+      var cardCls = it.summary ? "dcard" : "dcard dcard-compact";
       html +=
-        '<article class="dcard">' +
+        '<article class="' + cardCls + '">' +
           '<div class="dcard-top">' +
             '<span class="tag ' + catClass + '">' + esc(it.source) + '</span>' +
             (rLabel ? '<span class="region-badge ' + rClass + '">' + rLabel + '</span>' : '') +
@@ -229,6 +230,16 @@ function dateAttrs(d) {
   }
 
   var y = $("year"); if (y) y.textContent = new Date().getFullYear();
+
+  var toTop = $("toTop");
+  if (toTop) {
+    window.addEventListener("scroll", function () {
+      toTop.hidden = window.scrollY < 420;
+    }, { passive: true });
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
 
   load();
 })();

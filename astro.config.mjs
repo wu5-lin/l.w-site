@@ -19,6 +19,7 @@ export default defineConfig({
         if (path.startsWith('/ai-particle-size-analyzer')) return false;
         if (path === '/digest' || path === '/digest/') return false;
         if (path.startsWith('/research-charts')) return false;
+        if (path.includes('怎么删公众号文章啊') || path.includes('%E6%80%8E%E4%B9%88')) return false;
         if (path === '/feed.xml' || path === '/feed.xml/') return false;
         return true;
       },
@@ -28,5 +29,6 @@ export default defineConfig({
     '/ai-particle-size-analyzer': '/tools/particle/',
     '/digest': '/tools/digest/',
     '/research-charts': '/tools/',
+    '/blog/怎么删公众号文章啊': '/blog/2026-11-20-wechat-articles/',
   },
 });
