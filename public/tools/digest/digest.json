@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-29 07:44 UTC",
+  "updated": "2026-11-29 17:01 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-11-29",
         "tag": "Financial Times",
-        "title": "人工智能颠覆促使美国律师事务所推迟私募股权交易",
-        "summary": "Investors seek assurance that firms will adapt to the technology with new billing practices",
-        "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+        "title": "玛格丽特·阿特伍德在“鸟寿司”无线电塔上挑战贸易巨头",
+        "summary": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
+        "url": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
@@ -15,40 +15,70 @@
       {
         "date": "2026-11-29",
         "tag": "Financial Times",
-        "title": "欧盟权衡大流行时代债务展期以确保预算协议",
-        "summary": "Brussels looks at delaying repayments of debt taken on as part of the EU’s landmark Covid-19 recovery fund",
-        "url": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
+        "title": "以色列联合政府谈判未取得突破",
+        "summary": "Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority",
+        "url": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-11-29",
-        "tag": "Financial Times",
-        "title": "回到大型科技公司还不错的时候",
-        "summary": "Adriano Olivetti saw a ‘technological republic’ as a means of social emancipation — not a tool to mine and monetise data",
-        "url": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Financial Times",
-        "title": "俄罗斯对乌克兰钢铁厂的袭击引发了对“僵尸城市”的担忧",
-        "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
-        "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
         "tag": "Seeking Alpha",
-        "title": "微软、Apple Pay 和 FAA：11 月最糟糕科技日回顾",
+        "title": "加州即将上任的保险局长提议公共野火保险",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4677064-microsoft-apple-pay-and-faa-a-recap-of-novembers-worst-tech-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4677135-california-s-incoming-insurance-chief-proposes-public-wildfire-coverage?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Seeking Alpha",
+        "title": "加密货币贬值一半后，特朗普支持的世界自由组织指责币安",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677134-trump-backed-world-liberty-blames-binance-after-crypto-coin-loses-half-its-value?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Financial Times",
+        "title": "瑞士投票放宽严格的武器出口法",
+        "summary": "More than 54% vote to relax rules on where weapons can be sold and how buyers can use them",
+        "url": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Seeking Alpha",
+        "title": "随着人工智能股票反弹，全球市场上涨",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677127-global-markets-rise-as-ai-stocks-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Seeking Alpha",
+        "title": "人工智能的药物发现热潮面临新的考验：证明其药物有效",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677133-ai-s-drug-discovery-boom-faces-new-test-proving-its-medicines-work?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Financial Times",
+        "title": "欧洲需要学会选择贪婪而不是恐惧",
+        "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
+        "url": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
+        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
@@ -74,32 +104,32 @@
       },
       {
         "date": "2026-11-28",
-        "tag": "Seeking Alpha",
-        "title": "牛市与熊市：随着黄仁勋重新担任首席执行官，英伟达成为众人瞩目的焦点",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
+        "tag": "FT中文网",
+        "title": "AI时代的新岗位“FDE”如何成为抢手人才？",
+        "summary": "陈炳雄：对正经历转型的香港和驻港专业人士来说，FDE（前线部署工程师）是职业规划中一个更贴近市场、更具前景的选择。",
+        "url": "https://www.ftchinese.com/story/372932c0-0ea3-498b-be0c-28027c796ab7",
+        "source": "FT中文网",
+        "region": "cn",
         "category": "投资"
       },
       {
         "date": "2026-11-28",
-        "tag": "Seeking Alpha",
-        "title": "美国航空的飞机在里根机场起飞前剪断机翼",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
+        "tag": "FT中文网",
+        "title": "AI投资、规模“正确”与美股 （下）",
+        "summary": "陈稻田：尽管AI投资规模巨大，但其产能严重过剩的风险并不大。投资回报率偏低是可能的，但史诗级泡沫可能性则很小。近期大事件使得美国的AI投资变得更加“正确”。",
+        "url": "https://www.ftchinese.com/story/4d19295d-e2aa-4b5c-850e-af89dc3db6cd",
+        "source": "FT中文网",
+        "region": "cn",
         "category": "投资"
       },
       {
         "date": "2026-11-28",
-        "tag": "Seeking Alpha",
-        "title": "Aschenbrenner 的态势感知第三季度净亏损 65%",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
+        "tag": "FT中文网",
+        "title": "从自由贸易到管理型贸易（一）",
+        "summary": "马晓野：管理型贸易并非对自由贸易的简单否定，也不意味着回归封闭经济，而是尝试着将对等原则、产业承受能力、劳动就业调整、供应链及经济利益的协调纳入贸易治理框架。",
+        "url": "https://www.ftchinese.com/story/caa29d83-a469-4bea-804b-96a705faca4d",
+        "source": "FT中文网",
+        "region": "cn",
         "category": "投资"
       },
       {
@@ -131,39 +161,129 @@
         "source": "CNBC Markets",
         "region": "en",
         "category": "投资"
-      },
-      {
-        "date": "2026-11-27",
-        "tag": "CNBC Markets",
-        "title": "标准普尔 500 指数正处于调整之中。熊市和衰退并不总是随之而来",
-        "summary": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-        "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-26",
-        "tag": "CNBC Markets",
-        "title": "半导体芯片是新的石油。这就是为什么",
-        "summary": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
-        "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-26",
-        "tag": "CNBC Markets",
-        "title": "买家要小心吗？英伟达的波动暴露了单股 ETF 的风险",
-        "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
-        "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
       }
     ],
     "科研": [
+      {
+        "date": "2026-11-29",
+        "tag": "ScienceDaily 材料",
+        "title": "隐藏在飞机机翼中的微小振动可以减少燃油消耗",
+        "summary": "Microscopic vibrations hidden beneath airplane wings could hold the key to dramatically reducing aircraft fuel consumption. Researchers have achieved two major breakthroughs that allow specially engineered materials to suppress the development of turbulence across larger surfaces and a wider range of frequencies. The technology could reduce drag without changing an aircraft’s shape or requiring powered moving components.",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "ScienceDaily 材料",
+        "title": "科学家发现隐藏的光指纹，可以解锁未来的量子技术",
+        "summary": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing technologies.",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "ScienceDaily 材料",
+        "title": "黑洞碰撞可能遵循一个令人惊讶的简单自然法则",
+        "summary": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "γ-氧化铝负载氧化锶上硼氢化钠甲醇解产氢的催化性能和动力学模型",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-82515-5",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "根据 FEMA P695 对具有不同长度剪力连接的钢矩框架的抗震性能系数进行量化",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-79210-w",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "乳清蛋白分离物包被的纳米脂质体中甜菜碱的体外消化、生物可及性和释放模型",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-82155-9",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "用于图像分类的自旋波全息术",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-82808-9",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "用于人工智能视力保护的紫外线辐照改性聚酯涂料",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-82690-5",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "热循环下牙本质调理对自固化玻璃离聚物与原生牙本质粘合强度影响的体外研究",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-81208-3",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "原位 TEOS 溶胶-凝胶和 PFDTMS 接枝双改性聚砜膜用于含油采出水的稳定直接接触膜蒸馏",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-83066-5",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "利用链延伸和灰色关联优化增强注塑勺用再生 PET 的加工性能和尺寸稳定性",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-82142-0",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "基于协同 Ni-MOF/MWCNTs/Cu 复合物的电化学生物传感器，通过组氨酸标记的尿酸氧化酶固定化灵敏检测尿酸",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-82847-2",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
       {
         "date": "2026-11-29",
         "tag": "Nature 材料",
@@ -177,9 +297,9 @@
       {
         "date": "2026-11-29",
         "tag": "Nature 材料",
-        "title": "纳米SiO2处理再生骨料对聚氨酯混合料界面附着力及路用性能的影响",
+        "title": "用于活性食品的含有薰衣草提取物的纤维素纳米晶体增强的抗氧化和抗菌淀粉基纳米复合膜",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-82478-7",
+        "url": "https://www.nature.com/articles/s41598-026-79636-2",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -187,19 +307,9 @@
       {
         "date": "2026-11-29",
         "tag": "Nature 材料",
-        "title": "使用灰狼优化器优化 Inconel 718 葵花籽油基 MQL 辅助加工车削参数",
+        "title": "使用 RSM 和 GPR 过程回归优化棒管摩擦焊接",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-81721-5",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Nature 材料",
-        "title": "磁性 CDW 1T-TaS2 单层石墨烯中邻近诱导的自旋轨道扭矩",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41699-026-00750-w",
+        "url": "https://www.nature.com/articles/s41598-026-80928-w",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -213,125 +323,35 @@
         "source": "ScienceDaily 材料",
         "region": "en",
         "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "EGMOF：使用混合扩散变压器架构高效生成金属有机框架",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-79640-0",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "下一代电池的工程电解质离子溶剂化结构",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-79910-x",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "选择性埋氧化物衬底上的生物异质结隧道 FET：品质因数分析",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-82020-9",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "声子非微扰激子结合重整化的影响函数方法",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41524-026-02389-z",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "基于逻辑分布的岩石水力耦合统计损伤本构模型",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-81349-5",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "钽盖铌超导谐振器：通过表面钝化实现高内部品质因数和时间稳定性",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-81905-z",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "具有径向渐变孔径的十二边形金纳米孔超表面，用于局部薄膜折射率传感",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-82443-4",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Nature 材料",
-        "title": "海藻粉/h-BN/Al2O3增强环氧杂化复合材料拉伸和介电性能优化",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-81592-w",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-27",
-        "tag": "ScienceDaily 材料",
-        "title": "科学家将世界上最难回收的塑料之一转化为高性能润滑油",
-        "summary": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic pollution into a valuable industrial resource while making lubricant production more sustainable.",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-26",
-        "tag": "ScienceDaily 材料",
-        "title": "哈佛大学的微型紫外线芯片可以帮助缩小量子计算机的尺寸",
-        "summary": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors.",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-25",
-        "tag": "ScienceDaily 材料",
-        "title": "天文学家可能发现了一个诞生于第一批恒星之前的黑洞",
-        "summary": "A mysterious object named Phoebe, detected when it briefly magnified a distant star, could be a primordial black hole formed just after the Big Bang. With an estimated mass only three times that of the Moon, it may be a 13-billion-year-old cosmic relic that offers new clues to the mystery of dark matter.",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
       }
     ],
     "web3": [
       {
         "date": "2026-11-29",
         "tag": "PANews",
-        "title": "分析师：过去30天，交易所BTC净流出量达到1.7万枚",
-        "summary": "PANews 11月29日消息，CryptoQuant 分析师 Axel Adler Jr. 发文称，过去 30 天，交易所净流出总量达到 1.7 万枚 BTC。在 2022 年末熊市底部时，有 32.2 万枚 BTC 从交易所流出。",
-        "url": "https://www.panewslab.com/zh/articles/01a22636-3490-7491-8e84-e250db6a1dcb",
+        "title": "币安研究院：加密原生AI服务商推理需求年内增长7.5倍",
+        "summary": "PANews 11月30日消息，据Crypto Briefing报道，币安研究院发布数据称，7家加密原生AI服务商的推理需求在2026年1月至10月间增长7.5倍，10月日处理量达2260亿token，代表项目包括Venice、Phala。Blockworks此前数据显示，截至10月中旬，该群体在OpenRouter上日均处理约2110亿token，约占OpenRouter日均总量（约21.9万亿token）的1%。其中Venice 10月日处理量约870亿token，11月中旬在OpenRouter上的日处理量升至约1200亿token。",
+        "url": "https://www.panewslab.com/zh/articles/01a22818-8708-74dd-996b-a5fd5db5a15a",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Decrypt",
+        "title": "什么是Qwen？阿里巴巴AI模型家族指南",
+        "summary": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its models work, and which ones you should use right now.",
+        "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "PANews",
+        "title": "数据：Wintermute在Hyperliquid持有约1.32亿美元空仓",
+        "summary": "PANews 11月29日消息，据Onchain Lens监测，做市商Wintermute在Hyperliquid的未平仓头寸约为1.4255亿美元，其中空头仓位约1.3189亿美元。主要空头包括价值5025万美元的BTC、2435万美元的ETH及1354万美元的SOL。",
+        "url": "https://www.panewslab.com/zh/articles/01a227fa-7f01-75b8-b0e7-f539864279d3",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -339,9 +359,9 @@
       {
         "date": "2026-11-29",
         "tag": "PANews",
-        "title": "数据：矿工持有的BTC数量降至约119万枚，创2009年10月以来新低",
-        "summary": "PANews 11月29日消息，据 Digital Asset 援引 CryptoQuant 数据报道，截至 11 月 28 日，矿工持有的 BTC 数量降至 1,190,112 枚，较一周前减少 180 枚，创 2009 年 10 月以来最低水平。另据 mempool space 数据，比特币全网算力 7 日移动平均值降至约 1,027.69 EH/s，较一周前减少约 5 EH/s，降幅约 0.48%。",
-        "url": "https://www.panewslab.com/zh/articles/01a22625-472c-7555-9b78-24bbbe40bac1",
+        "title": "MIT密码学家呼吁AI实验室用AI攻击测试现有加密体系",
+        "summary": "PANews 11月29日消息，MIT密码学家Vinod Vaikuntanathan在X发文表示，全球头部AI实验室应投入数千个AI智能体及数百万美元，测试现有密码系统能否抵御AI驱动的攻击。他提出四项重点：用最强AI模型抢在攻击者之前寻找漏洞；由政府资助密码学研究并要求公开问责；用AI开发更强的密码系统；为现有加密失效制定备份与迁移方案。他还警告，强大的密码分析能力最终可能扩散至开放权重模型。他强调这是呼吁提前测试和准备，并非称AI已破解现代加密。",
+        "url": "https://www.panewslab.com/zh/articles/01a227ef-c6d2-755c-8d2d-45619cd4f2c6",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -349,21 +369,61 @@
       {
         "date": "2026-11-29",
         "tag": "PANews",
-        "title": "Fluid：DEX Smart Collateral池已恢复兑换功能",
-        "summary": "PANews 11月29日消息，DeFi 协议 luid 发文表示，Fluid DEX 中所有 Smart Collat​​eral 资金池的 Swap 功能现已恢复。Smart Debt 资金池目前仍处于暂停状态，后续将重新开放。Fluid 协议的其他各项功能，包括存入、借出、提款、还款及清算均可正常使用。 此前消息，Fluid在最新安全审查后暂停DEX代币兑换功能，以进行安全维护。",
-        "url": "https://www.panewslab.com/zh/articles/01a2260d-cf77-77ce-afa3-1b0af3038ef8",
+        "title": "过去24小时全网合约爆仓2.46亿美元，多空双爆",
+        "summary": "PANews 11月29日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.46亿美元，其中多单爆仓1.41亿美元，空单爆仓1.05亿美元。BTC爆仓总金额1.00亿美元，ETH爆仓总金额6554.65万美元。最大单笔爆仓单发生在Binance-BTCUSDT，价值899.67万美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a227ed-6a0d-7433-a9fc-4f4b5037106b",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-11-29",
-        "tag": "PANews",
-        "title": "HTX DAO 携手慈善大使路遥在曼谷开展公益慈善活动",
-        "summary": "PANews 11月29日消息，据官方消息，HTX DAO 携手慈善大使路遥及 Salaaman、Simangel、Envo、TurboFlow，在泰国曼谷开展「BBW 为爱徒步」公益活动，为当地孤儿送去关爱与温暖，以实际行动传递公益力量。 此次活动旨在凝聚更多社会爱心力量，呼吁更多人关注儿童成长与公益事业。HTX DAO 表示，未来将持续探索 Web3 与公益慈善的融合，积极践行社会责任，让善意跨越地域与行业边界，传递更多温暖与希望。",
-        "url": "https://www.panewslab.com/zh/articles/01a2260c-bfcb-75de-aad7-5384fe11fa67",
-        "source": "PANews",
-        "region": "cn",
+        "tag": "Cointelegraph",
+        "title": "这是今天加密货币领域发生的事情",
+        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Cointelegraph",
+        "title": "马萨诸塞州加密货币 ATM 亭可能面临一月份的最后期限：报告",
+        "summary": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
+        "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "CoinDesk",
+        "title": "币安创始人 CZ 抨击 Netflix FTX 节目《利他主义者》“极其虚假”",
+        "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+        "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+        "source": "CoinDesk",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Cointelegraph",
+        "title": "人工智能代理已经可以转移资金了——如果他们出错了，谁来负责？",
+        "summary": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
+        "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Cointelegraph",
+        "title": "Pots Money IBS 漏洞导致 BNB 链上的 USDT 流失 571 万美元",
+        "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+        "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
         "category": "web3"
       },
       {
@@ -425,75 +485,35 @@
         "source": "CoinDesk",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Cointelegraph",
-        "title": "这是今天加密货币领域发生的事情",
-        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Cointelegraph",
-        "title": "孙宇晨呼吁特朗普家族相关的 WLFI 代币下架",
-        "summary": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.",
-        "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "CoinDesk",
-        "title": "比特币未能兑现：熊市让数字资产资深人士质疑比特币的价值",
-        "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-        "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Cointelegraph",
-        "title": "东盟+3同意探索加密支付合作倡议",
-        "summary": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment.",
-        "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Cointelegraph",
-        "title": "币安获得原则批准，计划在不丹设立亚洲中心",
-        "summary": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025.",
-        "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-27",
-        "tag": "Decrypt",
-        "title": "OpenAI 凭借自己的商业秘密盗窃索赔扭转了苹果的局面",
-        "summary": "The ChatGPT maker’s counterclaims flip the script on a dispute Apple started in July, alleging the iPhone maker took its trade secrets and pressured shared hardware suppliers to freeze it out of the AI-device race.",
-        "url": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
       {
         "date": "2026-11-29",
         "tag": "IT之家",
-        "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
-        "summary": "IT之家 11 月 29 日消息，谷歌 DeepMind 负责人科雷 · 卡武库奥卢（Koray Kavukcuoglu）在接受英国《金融时报》专访时表示，DeepMind 近期模型能力跃升与发布节奏加快， 得益于递归式自我改进技术 （IT之家注：即允许 AI 系统自我升级的技术）的进展。他同时强调，为防范人工智能失控风险， 谷歌不会完全放弃人类监督 。 “人工智能可能是我们这个时代最重要的技术…… 谷歌正在全力推进，”卡武库奥卢以此驳斥了外界关于谷歌已放弃赶超竞争对手的猜测。“公司的重心始终在于技术前沿，这一点我们从未动摇。” 在具体产品方面，卡武库奥卢表示最令他鼓舞的是中端模型 Neon —— 该模型在价格与性能之间找到了“最佳平衡点”。自本月早些时候发布以来，Neon 在谷歌旗下 Antigravity 编程工具及面向消费者的 Gemini 应用中， 均创下了单日使用量新高 。 不过，他拒绝透露具体的用户规模或市场份额数据：“现在下结论还为时过早，但初步市场反馈非常强劲。用户总会迅速转投更好用的产品。”",
-        "url": "https://www.ithome.com/1/034/132.htm",
+        "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
+        "summary": "IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 29 日 23 时 42 分， 神舟二十三号载人飞船与空间站组合体成功分离 。 分离前，航天员在地面人员的配合下，完成了空间站组合体状态设置、实验数据整理下传、留轨物资清理转运等撤离前各项工作，并进行了工作交接和在轨工作经验交流。 后续， 神舟二十三号载人飞船返回舱将在地面指令控制下择机再入返回 ，航天员张志远、黎家盈、穆罕默德 · 齐尚 · 阿里即将返回地球家园。 综合IT之家此前报道，11 月 28 日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。 根据任务计划安排，首名外籍航天员穆罕默德 · 齐尚 · 阿里将乘坐神舟二十三号飞船返回， 航天员朱杨柱将留轨完成一年期在轨驻留试验 ，与指令长汤洪波、航天员武毅共同执行神舟二十四号载人飞行任务。 相关阅读： 《 张志远担任神舟二十三号返回指令长，将与黎家盈及巴基斯坦航天员一同返回 》 《 东风着陆场准备就绪，迎接神舟二十三号飞船返回 》 《 神舟二十三号和神舟二十四号航天员完成在轨交接，首名外籍航天员将返回 》 《 东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪 》 《 神舟二十三号载人飞船返回舱即将返回，空中分队准备就绪 》",
+        "url": "https://www.ithome.com/1/034/245.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "TechCrunch AI",
+        "title": "Lovable 和 Replit 的印度竞争对手 Rocket 即将关闭",
+        "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "IT之家",
+        "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
+        "summary": "IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示， 他们对这款游戏的开发进展感到满意 。 IT之家从原报道获悉，陶德表示：“我们每天都在开发这款游戏。这是目前工作的重心。工作室的大多数成员都在参与其中。…… 我们正在以非常好的速度完成大量开发工作，每天都会实际游玩它。” 本月早些时候，B 社终于公布了《上古卷轴 6》的副标题“哨兵”，并暗示游戏以落锤省为背景。 陶德补充道：“我们很早以前就已经确定，游戏的背景设定在落锤省，也确定了游戏的整体方向、主题和故事。我们始终从世界观入手：玩家将探索怎样的世界？游戏整体会呈现怎样的基调？我们目前的进度符合原定计划，对游戏目前呈现出来的样子感到非常满意。”",
+        "url": "https://www.ithome.com/1/034/244.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -501,9 +521,9 @@
       {
         "date": "2026-11-29",
         "tag": "IT之家",
-        "title": "Waymo 召回近 4500 辆 Robotaxi 自动驾驶车辆，高速运营遭加州官方叫停",
-        "summary": "IT之家 11 月 29 日消息，据路透社 11 月 24 日报道，Waymo 在美国召回近 4500 辆自动驾驶车辆，涉 11 起驶入封闭高速车道事件。 Waymo 在提交给美国国家公路交通安全管理局（NHTSA）的文件中表示，10 月 1 日以来共发生 11 起无人驾驶出租车驶入封闭高速公路车道的事件，其中 3 起发生在 11 月 9 日， 涉事车辆驶入以锥桶标记为施工封闭的高速车道。 而在此前 3 天的 11 月 6 日，Waymo 刚“更新获批运营范围，以减少车辆接触封闭高速车道的情况”。Waymo 称，上述事件未造成碰撞或人员受伤，相关补救措施仍在开发中。此次召回涉及搭载第五代和第六代自动驾驶系统的车辆。 据 NHTSA 公布的召回信息，Waymo 同期还发起另一项软件召回，涉及 4488 辆 搭载第五、第六代自动驾驶系统的汽车，原因是车辆在响应执法人员交通指挥手势并首次停车后，可能无法继续保持静止。 据IT之家 11 月 18 日报道，加州官方已于 11 月 11 日禁止 Waymo 在该州高速公路开展自动驾驶测试与载客服务，认为其运营对公共安全构成“迫在眉睫的威胁”，并列出伯灵格姆附近 3 辆 Waymo 驶入受限制施工区域等违规事件。禁令生效后，Waymo 暂停了全美范围的高速公路服务，城市普通道路的网约车服务仍在继续。",
-        "url": "https://www.ithome.com/1/034/131.htm",
+        "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
+        "summary": "IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。 你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象 ， 挨家挨户偷走内存 ，目标是提高 RAM Altman 每个季度的业绩。 据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽车撞到，就会掉落一部分内存，这些内存可能会被加入工会的地精偷走。 这款游戏还藏着许多小彩蛋和恶搞内容。例如玩家可以打开一台笔记本电脑、阅读服务条款并诱导用户同意捐出自己的内存，或者关掉智能冰箱上的广告、将所有受害者的照片上传到云端。 IT之家从原报道获悉， 这款游戏的作者 CKx 承认自己在创作中使用了生成式 AI ，甚至连游戏说明也采用了诙谐的写法：“所有内容都是 AI 制作的。除了创意、标题、设计、游戏机制、角色、笑话、设计师的走路姿势，以及一长串解释哪些内容还不够好笑的备注之外。还有这段说明的大部分内容。” 他还表示，这款游戏是由数据中心中的 AI 制作的，而 AI 在制作过程中消耗了大量自己“不愿归还”的内存。CKx 称自己曾要求 AI 对此反思，但 AI 却要求获得更多内存才能完成反思。 相关阅读： 《 OpenAI 奥尔特曼重申：我真希望所有人都能有大量内存，自己在家折腾硬件很棒 》 《 调侃争议“内存”言论：工程师打造开源脚本，每天可向 OpenAI CEO 奥尔特曼汇报自己电脑闲置 RAM 量 》 《 OpenAI CEO 奥尔特曼回应内存言论争议：遭断章取义，希望扩大内存产能 》 《 OpenAI CEO 奥尔特曼称个人电脑浪费内存遭全网声讨，马斯克也来补刀 》 《 OpenAI 奥尔特曼谈内存短缺：全球 DRAM 应优先供给数据中心，闲置在玩家 PC 里是浪费 》",
+        "url": "https://www.ithome.com/1/034/243.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -511,20 +531,90 @@
       {
         "date": "2026-11-29",
         "tag": "IT之家",
-        "title": "Netflix《刺客信条》真人剧集导演承诺：作品将忠于游戏原作世界观",
-        "summary": "IT之家 11 月 29 日消息，Netflix 即将推出的《刺客信条》真人剧集将延续游戏系列的世界观。执导该剧多集的斯特凡 · 施瓦茨近日接受 GamesRadar+ 采访，介绍了剧集的制作情况，并承诺作品将忠于游戏原作。 Netflix 此前透露，剧集虽然以《刺客信条》的世界为背景， 但不会直接改编某一部游戏，而是讲述一个全新的故事 。 施瓦茨对此表示：“这部剧与《刺客信条》的世界观有着非常紧密的联系，始终没有脱离系列原有的设定。我认为，我们呈现的是一个很有意思的版本：场面宏大，还有大量在屋顶上奔跑的场景。” 剧集于 2026 年 11 月杀青，拍摄期间曾在实地取景。谈到罗马的拍摄经历，施瓦茨笑着说：“是的，那里的天气很热，拍摄体验也很棒。我们还在保加利亚拍了一部分。我现在还在进行后期剪辑。” 据IT之家了解，故事发生在公元 64 年。Netflix 暂时没有透露这部真人剧集的具体剧情，只表示将讲述一个以罗马帝国腹地为背景的原创故事。 演员阵容方面，曾主演《Furious》的洛拉 · 佩蒂克鲁将与托比 · 华莱士、扎卡里 · 哈特和劳拉 · 马库斯共同出演。劳米 · 拉佩斯、拉姆齐 · 贝迪亚和肖恩 · 哈里斯也将以常驻演员身份加盟。",
-        "url": "https://www.ithome.com/1/034/129.htm",
+        "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
+        "summary": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。 据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。 R 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪。 除全局光照之外，该机的包围体层次结构（BVH）质量也比其他主机高出一个等级，这种数据结构能够加快光追过程中，对光线可能击中物体的搜索速度。 IT之家附 Tex2 曝光《GTA6》各主机画质设置详情如下： 设置项目 PS5 Pro PS5 Xbox Series X Xbox Series S 全局光照 高 中 中 中 BVH 质量 超高 高 高 低 光线追踪阴影（定向） 高 — — — 光线追踪阴影（局部） 高 — — — 反射效果 低 低 低 低 镜面效果 高 高 高 高 纹理 高 高 高 中 纹理流送 中 中 中 低 车辆纹理（最高等级） 超高 超高 超高 中 武器纹理（最高等级） 中 中 中 低 曲面细分 高 高 高 低 树木质量 中 中 中 低 地形质量 中 中 中 低 水体模拟 高 高 高 中 体积光照 中 中 中 低 粒子光照 高 高 高 低 头发质量 高 高 高 中 头发模拟 高 高 高 低 NPC 密度 高 高 高 中 交通密度 高 高 高 中 AI 行为 高 高 高 中 AI 动作 高 高 高 中 物理效果质量 高 高 高 中 不过需要注意的是，上述信息并非得到 R 星确认。这些画质等级名称来自主机版游戏的内部配置文件，不一定与未来 PC 版提供的画面设置选项完全对应。 在 Xbox Series S 上，罪城的街道可能会显得更加冷清。该主机的行人密度和交通密度均被设置为“中”，AI 模拟和物理模拟的质量也采用了相同等级。",
+        "url": "https://www.ithome.com/1/034/242.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-11-29",
-        "tag": "IT之家",
-        "title": "江波龙：公司企业级存储产品已导入头部互联网企业供应链体系",
-        "summary": "IT之家 11 月 29 日消息，江波龙前天在深交所互动易平台透露，公司企业级存储产品已导入头部互联网企业的供应链体系中， 客户涵盖运营商、互联网企业、服务器厂商等 。 江波龙还表示，公司存储产品已广泛应用于端侧 AI 设备，并与多家知名智能终端企业达成长期合作。 IT之家注：江波龙是一家主营半导体存储应用产品的研发、设计、封装测试、生产制造与销售的股份有限公司。覆盖嵌入式存储、固态硬盘、移动存储及内存条四大产品线，旗下拥有 FORESEE 与 Lexar（雷克沙）品牌。",
-        "url": "https://www.ithome.com/1/034/128.htm",
-        "source": "IT之家",
+        "tag": "量子位",
+        "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+        "summary": "辍学并加入AI实验室",
+        "url": "https://www.qbitai.com/2026/11/513767.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "量子位",
+        "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+        "summary": "",
+        "url": "https://www.qbitai.com/2026/11/513753.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Solidot",
+        "title": "天文学家在月球表面下发现巨大隧道证据",
+        "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan；另外两个位于 Wollaston 陨石坑附近。它们的引力特征都指向一个宽度不足 2 公里、藏在约 100 米岩层之下的隧道结构。",
+        "url": "https://www.solidot.org/story?sid=86022",
+        "source": "Solidot",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Solidot",
+        "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+        "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 2027 年 1 月 1 日起停止支持；14% 的网站仍然运行 2022 年 11 月 28 日起停止支持 PHP 7.4。",
+        "url": "https://www.solidot.org/story?sid=86021",
+        "source": "Solidot",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "钛媒体",
+        "title": "芒果台拿到了它的大芒果",
+        "summary": "AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。",
+        "url": "https://www.tmtpost.com/8221795.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "钛媒体",
+        "title": "字节三个男人，盘出两张豆包脸",
+        "summary": "既要严肃，又要活泼",
+        "url": "https://www.tmtpost.com/8221798.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "钛媒体",
+        "title": "具身智能的终局玩家，可能不是机器人公司",
+        "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
+        "url": "https://www.tmtpost.com/8221832.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "少数派",
+        "title": "ArcZip：更关心「下一步」的解压工具",
+        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+        "url": "https://sspai.com/post/119133",
+        "source": "少数派",
         "region": "cn",
         "category": "科技"
       },
@@ -541,111 +631,21 @@
       {
         "date": "2026-11-29",
         "tag": "量子位",
+        "title": "腾讯AI赛马：WorkBuddy已立",
+        "summary": "",
+        "url": "https://www.qbitai.com/2026/11/513721.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "量子位",
         "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
         "summary": "",
         "url": "https://www.qbitai.com/2026/11/513695.html",
         "source": "量子位",
         "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "钛媒体",
-        "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
-        "summary": "直至2026年4月底启动IPO辅导前半年，逸祥科技才首次引入外部融资，投资方为黑蚁资本与铭耀资本。",
-        "url": "https://www.tmtpost.com/8219944.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "钛媒体",
-        "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
-        "summary": "“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”",
-        "url": "https://www.tmtpost.com/8221620.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "钛媒体",
-        "title": "2026中美创投：狂热与冷酷",
-        "summary": "钱到底流向了哪里，押在了什么人身上，押在了什么事上，而它们终将面对怎样的退出环境。",
-        "url": "https://www.tmtpost.com/8221624.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "量子位",
-        "title": "机器人也有“三折叠”了！明年量产进家庭",
-        "summary": "",
-        "url": "https://www.qbitai.com/2026/11/513654.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "量子位",
-        "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-        "summary": "让安全训练持续获得新的挑战与反馈",
-        "url": "https://www.qbitai.com/2026/11/513642.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "量子位",
-        "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-        "summary": "怕是要被Claude给搅黄了",
-        "url": "https://www.qbitai.com/2026/11/513627.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "极客公园",
-        "title": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
-        "summary": "消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD 观测 发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台。 作为参考，苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国行定价 15,999 元起。该机型首销期（首销日 + 后三天）销量接近 20 万台。 另外，市场调查机构集邦咨询（TrendForce）在 10 月 28 日发布博文，预估 2026 年苹果首款折叠 iPhone Duo 出货量约为 500 万部，上市第一年即占据全球折叠手机出货量约 24.8% 市场份额。集邦咨询估计，2026 年全球折叠手机出货量将微幅成长 0.5%。（来源：IT 之家） 特斯拉或收购德国机床制造商 EMAG，用以制造 Optimus 精密部件 据悉，特斯拉计划收购德国机床制造商 EMAG，以将其纳入其人形机器人 Optimus 的供应链之中。 EMAG 是一家德国机床制造商，其专长于生产高精度执行器部件生产设备，特别是谐波减速器中的柔轮和波发生器，以及行星齿轮，这些部件赋予机器人关节扭矩和精度。 EMAG 的机床能够将齿轮公差控制在 ISO 1328 4 级标准，跳动小于 5 微米，并且能够在大批量生产中保持这种精度。对于目标年产百万台机器人的特斯拉而言，这种制造能力并非可有可无，而是必不可缺。 德国法院文件显示，特斯拉已在德国注册了一家名为 Tesla Machining Technologies Management SE 的新法人实体，注册资本为 12 万欧元，其注册办公地址正是 EMAG 总部所在地。 据当地媒体称，EMAG 在本月早些时候召开了内部员工会议，向员工通报了相关情况。如果交易最终达成，约有 220 名 EMAG 员工可能直接转入特斯拉。（来源：财联社） 马斯克确认特斯拉 FSD v15 新功能一两周内到来：屏幕上点一下，车自己开过去 11 月 29 日消息，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 上回复 FSD v15 用户称，「在屏幕上的实景视图（Reality View）里点一个位置、让车开过去」的能力，会在未来一两周内通过一个小版本更新推出。 「点到即走」（point-to-drive）有可能把同样程度的控制权交给 FSD。有用户提出这个功能是否也会包含更精细的车位选择时，马斯克只回了一句「yeah」。在实景视图里点一个位置，就可能直接指定想要的那个车位，而不用再交给 FSD 去判断。 该功能应该也能支持完成一些更细碎的动作，比如在车位里往前多挪一点，或者在得来速（drive-through）队伍里一点点往前蹭。 特斯拉同时还在做实景视图的更低延迟和其他修复，而 FSD v15 预计会在下个月随「假日更新」进行大范围推送。按一到两周的时间表算，点到即走可能差不多同时到来。特斯拉此前也表示正在让车主可以用 Grok 控制 FSD，这是外界希望能在假日更新里看到的另一个功能。（来源：IT 之家） 美国多个学区禁用谷歌 AI 功能，并考虑彻底弃用谷歌产品 据美联社报道，美国多个学区正在采取措施屏蔽谷歌的人工智能功能，并且正在考虑彻底弃用谷歌产品，除非该公司为他们提供一个永久规避 AI 功能的变通方案。 作为一项重大举措，洛杉矶学校官员已经在学校配发的设备上静默禁用了谷歌搜索中被称为 AI 概览 (AI Overview) 的 AI 生成摘要。此前谷歌曾表示，不会将其搜索产品与教育版 AI 工具进行拆分。 除了使用最广泛的学生笔记本电脑——低成本的 Chromebook 之外，Google Docs 和 Classroom 等谷歌教育应用套件也已成为师生日常课业、家庭作业以及沟通中不可或缺的一部分。 但对 AI 影响学习效果的担忧，已引发学校与谷歌之间的正面交锋。今年 8 月，谷歌表示已为许多使用其学习管理系统 Google Classroom 的 K-12 学生开启了 Gemini 聊天机器人。 几周后，纽约市和洛杉矶的学校禁止了生成式 AI。在纽约，该禁令适用于所有小学和初中学生；而在洛杉矶，所有 K-12 学生均被禁止在学校设备上使用 AI。（来源：IT 之家） 「iPod 之父」法德尔：OpenAI 曾邀乔纳森 · 艾夫打造实体 AI 设备，因为苹果永远不会提供数据 当地时间 26 日，据《财富》杂志报道，托尼 · 法德尔透露，萨姆 · 奥尔特曼曾邀请苹果前设计主管乔纳森 · 艾夫为 OpenAI 打造一款实体设备，原因是 OpenAI 无法从运行其 AI 服务的 iPhone 中取得所需数据。 法德尔曾与艾夫在苹果共事，因被誉为「iPod 之父」以及参与创造 iPhone 而广为人知。他创办了 Build Collective，此前还创立过 Nest Labs。 法德尔认为，OpenAI 之所以执意开发独立硬件，是因为它需要获取现实物理世界的信息，而苹果出于隐私保护考虑，不愿向其开放 iPhone 中的这些数据。 据悉，OpenAI 未来还希望把 ChatGPT 背后的部分计算任务从自家的云服务器转移到用户设备上。 法德尔进一步解释了 OpenAI 可能采取的方案：「他们也希望把计算任务转移到终端侧，但苹果并没有向他们开放这些资源。因此，他们打算推出一款配套设备，本质上就是一部去掉屏幕、保留各种传感器的精简版智能手机。设备通过 Wi-Fi 或蓝牙连接，再经由你的手机把数据传回网络，交由云端运行的 AI 智能体处理，也可以交给手机应用中的 AI 智能体。」 至于这款设备究竟会做成什么样子，法德尔猜测：「你可能听说过，他们打算做手机、吊坠、笔，甚至扬声器，因为他们真正想要的就是获取情境信息。」（来源：IT 之家） 《黑神话：悟空》制作人冯骥：若 AI 取代大部分劳动，应全民分红 11 月 28 日，游戏科学创始人、《黑神话：悟空》制作人冯骥发表约 8000 字长文《后 AI 时代最重要的问题》。冯骥从游戏行业切入，指出 AI 大幅降低游戏制作门槛，担忧依赖原创内容谋生的腰部创作者生存空间被快速压缩，全行业 AI 普及后普通人靠劳动分享经济增长的机会也将不断减少。 他提出，在坚持按劳分配为主体的前提下，可从 AI 替代人工创造的超额社会财富中提取公共红利，按人头平均分配，保障人成为生产的目的而非手段，让个体获得不必向他人证明自己「有用」的自由。（来源：快科技） Google 搜索首页改版：搜索按钮将成历史，AI 对话成核心 Google 搜索产品副总裁罗比·斯坦近日确认，Google 将移除首页上沿用近三十年的「Google 搜索」按钮。这一变化意味着，用户今后在 Google 首页搜索时，将不再看到这个标志性的点击按钮。相关调整已从桌面端首页开始向全球用户推送。 斯坦表示，取消搜索按钮是为了适应用户使用搜索方式的变化。Google 注意到，越来越多用户会连续提出多个问题，并回到此前的搜索中继续探索同一话题，而不是把每次搜索都当作一次独立查询。新首页因此更强调连续性和对话感，试图让搜索体验更接近与人工智能聊天机器人交流。 这项改动更多是界面层面的象征性转变，背后则是 Google 搜索从传统关键词检索向 AI 驱动对话式体验的持续转型。（来源：cnBeta） 马斯克又拿 SpaceX 画饼，市值达全球经济的 100 万倍：把人类送多个星球 11 月 28 日，马斯克在社交平台发文称，若 SpaceX 达成两大目标：让人类成为多星球物种、利用仅占太阳能量百万分之一的能源，公司价值就可达到当前全球经济规模的约 100 万倍。结合国际货币基金组织 2026 年 10 月发布的《世界经济展望》中 2026 年全球名义 GDP 约 128 万亿美元的预测计算，对应 SpaceX 目标估值约为 128 百亿亿美元，是该公司 11 月 25 日约 1.7 万亿美元市值的约 7500 万倍。 马斯克承认该目标难度极高但存在实现路径，建议股东继续持有公司股份。目前美国联邦通信委员会已批准 SpaceX 部署最多 100 万颗用于轨道太阳能 AI 数据中心的卫星，该计划仍面临多重挑战，距离大规模落地尚远。（来源：快科技） 盖茨警告：开放权重 AI 或引发网络攻击浪潮，呼吁美国政府决定是否放行 微软联合创始人比尔·盖茨近日就人工智能的安全风险发出严厉警告。他在接受《金融时报》采访时表示，开放权重 AI 模型正变得越来越强大，可能导致针对银行、医院和电网的网络攻击「急剧增加」，因为攻击者可以移除模型中的监控和安全防护措施。盖茨认为，修复这些关键服务背后存在漏洞的软件大约需要五年时间，而美国政府应当决定是否允许开放权重模型继续存在。 盖茨指出，医院、电网和银行都依赖一套非常复杂的软件系统。如果红队使用最新的 AI 工具，尤其是那些移除了所有监控和安全防护的开源模型，他们就能成功攻击这些系统。他说，即便非常勤奋并把这件事列为最高优先级，替换这些关键软件也需要「大约五年的工作量」。 相比网络攻击，生物攻击更让盖茨感到恐惧。他认为，一次生物攻击可能「比新冠疫情严重得多」，而且这类攻击没有商业模式，因此更难预测。盖茨说：「有很多我们需要做的事情，但我们并没有在做。」（来源：cnBeta） 宝马也要有自己的「迈巴赫」了，宝马 ALPINA 首车明年登场 11 月 28 日消息，在 2026 广州车展期间，宝马公布旗下高端豪华汽车品牌 BMW ALPINA 的最新产品规划，正式确认其中文名称为「宝马阿尔宾纳」。 该品牌后续将由宝马集团工厂直接生产，首款车型将于 2027 年登场，其首款量产车以全新宝马 7 系为设计灵感，定位填补宝马与劳斯莱斯之间的市场空白，未来将与奔驰迈巴赫 S 级直接竞争，国内售价预计迈入百万级市场，部分高端版本甚至可能突破 200 万元。 该品牌不追求极限赛道性能，更侧重高速巡航表现、长途驾乘舒适性与豪华体验，不再仅作为宝马车型的高端改装产品存在。（来源：快科技） 联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元 11 月 28 日消息，联想来酷外骨骼机器人行者 ONE 今日正式开售，售价 6999 元。 这款产品是一款面向老人出行、户外徒步、上下楼锻炼场景的穿戴式助行设备，采用 1.8kg 镁合金机身，帮助缓解下肢行走负担。 动力方面，来酷行者 ONE 采用双髋独立驱动设计，单边输出 19N·m、双边合计 38N·m 峰值扭矩，峰值功率达 900W，助行效率 ≥45%，可在爬楼、户外登山等场景下降低体能消耗。 机身结构上，产品前后活动角度 ≥170°、侧向活动角度 ≥20°，反向阻尼 <1N·m；采用人体工学 3 点舒适承托设计帮助分散局部压力，3 点扣锁 15 秒即可利落穿脱。 来酷行者 ONE 标配 2×3000mAh 可拆卸双电池，双电池下续航可达 8 小时，单电池 3 档助力下约 3 小时；支持快拆更换无需脱下整机，配备 Type-C 接口可使用充电宝随时补能；防护等级为 IP54，可应对日常防尘防溅水。（来源：IT 之家） 《GTA 6》首周狂卖 5300 万份！收入突破 47 亿美元：PS5 贡献超 4000 万份 11 月 19 日，《GTA 6》正式发售，首发登陆 PS5 和 Xbox Series X|S 平台。据市场分析机构 Alinea Analytics 估算，该游戏开售首周全球销量约 5300 万份，销售总收入约 47 亿美元，其中 PS5 平台销量占比 75.7% 约 4010 万份，Xbox Series X|S 合计售出约 1300 万份，占比 24.3%。 该作媒体口碑表现突出，Metacritic、OpenCritic 均分均达 99 分，多家知名游戏媒体给出满分评价。但截至 11 月 24 日，其 Metacritic 玩家评分约为 5.7 分，与媒体高分形成明显反差，部分玩家对任务设计、游戏节奏等提出批评。（来源：快科技）",
-        "url": "http://www.geekpark.net/news/374627",
-        "source": "极客公园",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "TechCrunch AI",
-        "title": "人类否认克劳德“受过破坏工作的训练”",
-        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "The Verge AI",
-        "title": "三星正在测试一项可以改变已拍摄照片角度的功能",
-        "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "TechCrunch AI",
-        "title": "OpenAI 的新反诉指控苹果“非法向供应商施压”",
-        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-        "source": "TechCrunch AI",
-        "region": "en",
         "category": "科技"
       }
     ]
