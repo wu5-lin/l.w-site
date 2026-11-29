@@ -44,6 +44,14 @@ export const themeBootSource = `(function () {
       paint(next);
     });
   }
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+    var active = document.activeElement;
+    if (active && (/INPUT|TEXTAREA|SELECT/.test(active.tagName) || active.isContentEditable)) return;
+    if (document.getElementById('q') || document.getElementById('site-search-input')) return;
+    e.preventDefault();
+    location.href = '/search/';
+  });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bind);
   else bind();
 })();
