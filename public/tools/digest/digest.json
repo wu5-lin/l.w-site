@@ -1,13 +1,23 @@
 {
-  "updated": "2026-11-30 11:04 UTC",
+  "updated": "2026-11-30 11:55 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-11-30",
+        "tag": "MarketWatch",
+        "title": "牛市的下一阶段即将开始。根据摩根士丹利的迈克·威尔逊（Mike Wilson）的观点，以下是值得买入的资产。",
+        "summary": "A team at the investment bank recommends increasing exposure to quality cyclical stocks and selectively buying beneficiaries of artificial-intelligence capital expenditure.",
+        "url": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-30",
         "tag": "Seeking Alpha",
-        "title": "KKR以39%的溢价竞购日本的CoCo壱番屋",
+        "title": "11 月热门金融股：Fiserv、Rocket Companies、Flywire",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4677217-kkr-bids-for-japans-coco-ichibanya-at-39-premium?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4677229-top-financial-stocks-in-november-fiserv-rocket-companies-flywire?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -15,9 +25,9 @@
       {
         "date": "2026-11-30",
         "tag": "Seeking Alpha",
-        "title": "露露乐蒙创始人因“泰国新娘”言论面临抵制呼吁",
+        "title": "Shopify报告称，黑色星期五的GMV（商品交易总额）增长超过20%",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4677209-lululemon-founder-faces-boycott-calls-over-thai-brides-remark?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4677231-shopify-reports-black-friday-gmv-was-up-more-than-20?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -25,9 +35,9 @@
       {
         "date": "2026-11-30",
         "tag": "Seeking Alpha",
-        "title": "挪威主权财富基金将反对马斯克的特斯拉薪酬方案",
+        "title": "据报道，随着Advance接近27亿美元的收购交易，Lindblad股价上涨20%",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4677204-norways-wealth-fund-to-oppose-musks-tesla-pay-package?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4677222-lindblad-jumps-20-as-advance-nears-27b-takeover-deal---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -35,10 +45,30 @@
       {
         "date": "2026-11-30",
         "tag": "Seeking Alpha",
-        "title": "Ambitions Enterprise Management，GAAP 每股收益为 -0.04 美元，收入为 585 万美元",
+        "title": "GEO Group将通过加速股票回购（ASR）计划回购5亿美元的普通股",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4677216-ambitions-enterprise-management-gaap-eps-of-004-revenue-of-585m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4677228-geo-group-to-buy-back-500m-in-common-stock-via-asr?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Financial Times",
+        "title": "英伟达的黄仁勋前往华盛顿，将面临棘手问题",
+        "summary": "Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining company’s advanced AI chips",
+        "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Financial Times",
+        "title": "随着桑切斯落败，西班牙极右翼有机会执政",
+        "summary": "Outgoing premier quits as Socialist leader after populist Vox and conservative People’s Party secure parliamentary majority in election",
+        "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
@@ -94,41 +124,11 @@
       },
       {
         "date": "2026-11-30",
-        "tag": "Financial Times",
-        "title": "巴基斯坦根据防务协定向沙特阿拉伯派遣首批部队",
-        "summary": "Deployment comes as Yemen-based Houthi militants step up missile and drone attacks",
-        "url": "https://www.ft.com/content/71c53886-fd98-4818-9fea-ca4e912d42ba?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-30",
         "tag": "The Block",
         "title": "LayerZero正在开发基于哈希的证明器，以添加第二条后量子路径",
         "summary": "This work aims to provide the Zero network with a second path to post-quantum proving under a different set of cryptographic assumptions.",
         "url": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
         "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Financial Times",
-        "title": "市场威胁要迫使政策制定者和公司采取行动",
-        "summary": "The just ‘hold it together’ approach risks a disorderly reset in 2027",
-        "url": "https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "MarketWatch",
-        "title": "大多数美国人认为他们的财务状况明年会好转。以下是实现这一目标的方法。",
-        "summary": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
-        "url": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
-        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
@@ -329,9 +329,9 @@
       {
         "date": "2026-11-30",
         "tag": "PANews",
-        "title": "量子纠错公司Riverlane完成1.4亿美元D轮融资，估值超12亿美元",
-        "summary": "PANews 11月30日消息，据Tech Funding News报道，英国剑桥量子纠错（QEC）公司Riverlane完成1.4亿美元D轮融资，估值超12亿美元。本轮由Planet First Partners领投，英伟达、AMD Ventures、Rigetti Computing、富达国际、英国铁路养老金管理机构Railpen等参投。Riverlane曾于2024年8月完成7500万美元C轮融资，累计融资超2.5亿美元。新资金将用于其Deltaflow硬件和Deltakit软件平台的研发与部署，并用于拓展美国和亚太市场。",
-        "url": "https://www.panewslab.com/zh/articles/01a22c1b-0709-75ed-bc61-a941f5cf632a",
+        "title": "Fusionist：审计预计12月1日前完成，将部署新版BEP-20 ACE合约",
+        "summary": "PANews 11月30日消息，Fusionist发文公布安全事件后续恢复进展称，相关审计预计将于12月1日前完成，审计结束后将部署新版BEP-20 ACE合约。此外，Fusionist称已加强服务器安全防护，并改进监控及预警机制，以便更早发现潜在问题，目前恢复工作正按计划推进。",
+        "url": "https://www.panewslab.com/zh/articles/01a22c4e-9084-73e8-960a-be8bd44198db",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -339,9 +339,9 @@
       {
         "date": "2026-11-30",
         "tag": "PANews",
-        "title": "Helius CEO：新成立的密码学事件审查小组21名成员中有4人与Zcash相关",
-        "summary": "PANews 11月30日消息，Helius CEO mert发帖称，新成立的密码学事件审查小组（Cryptography Incident Review Group，CIRG）公布了21名密码学家成员，其中4人是Zcash的创始科学家或贡献者。伊藤穰一（Joi Ito）此前发帖介绍了该小组，称CIRG由多位知名密码学家组成，负责审查并帮助应对密码分析领域的新进展，包括就如何披露算法被攻破等问题提供建议，近期将就密码学领域的最新进展发表声明。",
-        "url": "https://www.panewslab.com/zh/articles/01a22c18-f823-7546-ad96-9c64a57235a1",
+        "title": "币安钱包上线 RWA 理财专区，集成多类机构级代币化资产收益产品",
+        "summary": "PANews 11月30日消息，据币安公告，币安钱包在 DeFi 板块上线 RWA 理财专区，集成多个第三方协议的机构级代币化现实世界资产（RWA）收益产品，包括代币化再保险、债券、投资基金、私募股权及机构借贷策略。用户可以查看底层资产、收益来源、费用、预期年化收益率（APY）及赎回规则，并在钱包内直接申购和管理持仓。币安钱包还将推出 RWA 理财季活动，联合 Bitwise、Ember、Plume、Unitas 提供总计 100 万美元等值奖励。公告称，币安钱包不发行、不担保相关产品，投资本金不受保障。",
+        "url": "https://www.panewslab.com/zh/articles/01a22c4c-4394-77d1-9d8f-15bc73badd61",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -349,9 +349,9 @@
       {
         "date": "2026-11-30",
         "tag": "PANews",
-        "title": "QCP：比特币连续8周收跌，11月跌幅或达23%",
-        "summary": "PANews 11月30日消息，据QCP Capital发布的市场简报，BTC已连续8周收跌，11月跌幅或达23%，为2018年以来表现最差的11月。下周美联储公布利率决议前，市场维持防御态势：前端隐含波动率仍处高位，市场几乎完全计入12月加息25个基点，看跌期权偏度保持坚挺。QCP指出，BTC 30日已实现波动率约为55%，与2019年2月水平接近；当年该指标于3月底压缩至约25%，BTC随后在4月突破上行。目前恐惧与贪婪指数约为9，BTC正在测试7月低点，假期期间流动性偏弱可能放大波动，QCP对判断底部持谨慎态度。",
-        "url": "https://www.panewslab.com/zh/articles/01a22c06-6d0c-7138-8f31-603bfdc46607",
+        "title": "7年前以约8000美元买入BTC的巨鲸转出117 BTC，疑似获利了结",
+        "summary": "PANews 11月30日消息，据Onchain Lens监测，一巨鲸地址（1JaLc…pf5Q）将117.19枚BTC（约700万美元）转入Galaxy Digital、Wintermute、Cumberland、Kraken和Bitstamp，可能准备出售。该地址约7年前以每枚约7970美元的价格买入这批BTC，目前潜在盈利约606万美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a22c42-8ca7-7690-ad90-0bfb5c74b326",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -359,11 +359,41 @@
       {
         "date": "2026-11-30",
         "tag": "PANews",
-        "title": "欧易上线哔哩哔哩、理想汽车等股票永续合约",
-        "summary": "PANews 11月30日消息，据欧易官方公告，平台已上线以USDT为保证金的ILMN、DIS、BILI和LI股票永续合约，分别对应Illumina、迪士尼、哔哩哔哩和理想汽车。相关合约支持全天候交易，资金费率每8小时结算一次。",
-        "url": "https://www.panewslab.com/zh/articles/01a22c02-a798-77e5-940c-f9d178e9b52d",
+        "title": "香港证监会提醒投资者提防无牌虚拟资产交易平台Ju.com（聚币）",
+        "summary": "PANews 11月30日消息，香港证监会（SFC）官方微信公众号发文称，提醒投资者提防无牌虚拟资产交易平台Ju.com（中文名称或为“聚币”）。证监会可疑虚拟资产交易平台警示名单显示，该实体自称在 ju.com 经营虚拟资产交易平台，涉嫌从事无牌活动，有投资者反映提取资产困难。Ju.com于2026年1月26日被列入该名单，相关记录于11月11日更新。证监会提示，未持牌平台不受其监管，若平台停运、倒闭或遭黑客攻击，投资者可能损失全部资产。",
+        "url": "https://www.panewslab.com/zh/articles/01a22c40-3450-73f9-b582-5b7deae08773",
         "source": "PANews",
         "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Decrypt",
+        "title": "皇家联合军种防卫研究所：落后的政府有成为加密货币犯罪“威胁的一部分”的风险",
+        "summary": "A RUSI paper warns that drug dealers, sanctions evaders and spies increasingly rely on the same crypto infrastructure to move money.",
+        "url": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "CoinDesk",
+        "title": "随着股市反弹，比特币预计将在11月下跌，期权交易员转向看跌期权",
+        "summary": "Bitcoin (BTC) started the week lower, and is on course for its worst month since June 2022 with the price stuck in a range as stocks rebound.",
+        "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+        "source": "CoinDesk",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Cointelegraph",
+        "title": "2025 年和 2026 年，YZi Labs 在机器人领域的投资超过了加密货币领域。",
+        "summary": "The former Binance Labs deployed a total of $905 million across 134 investments in 2025 and 2026, including $242 million for robotics.",
+        "url": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
         "category": "web3"
       },
       {
@@ -418,16 +448,6 @@
       },
       {
         "date": "2026-11-30",
-        "tag": "Cointelegraph",
-        "title": "这是今天加密货币领域发生的事情",
-        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-30",
         "tag": "CoinDesk",
         "title": "Ripple的借贷系统获得了足够的投票，将利息支付引入XRP账本",
         "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
@@ -442,16 +462,6 @@
         "title": "随着人工智能板块的反弹提振亚洲股市，比特币跌至 59,000 美元",
         "summary": "Bitcoin gave up most of an early climb to $60,500, while one analyst said the daily chart still shows lower highs and pointed to $58,000 as support.",
         "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "CoinDesk",
-        "title": "拉脱维亚金融情报机构称，俄罗斯的加密货币转向表明，随着逃避网络的发展，制裁正在发挥作用",
-        "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
-        "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
         "source": "CoinDesk",
         "region": "en",
         "category": "web3"
@@ -475,25 +485,65 @@
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Decrypt",
-        "title": "人工智能的使用量飙升，但支出却停滞不前。这就是它的意思",
-        "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
-        "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
       {
         "date": "2026-11-30",
         "tag": "IT之家",
-        "title": "7999 元：联想 ThinkBook 14 AI 办公本开启预约，酷睿 7 350 处理器",
-        "summary": "IT之家 11 月 30 日消息，联想 ThinkBook 14 AI 办公本现已在京东上架， 售价 7999 元 。新品采用英特尔 Wildcat Lake 平台，拥有 16GB 内存。 据介绍，这款笔记本搭载英特尔酷睿 7 350 处理器，拥有 6 核 6 线程，最大睿频 4.8GHz，最高性能释放 30W。配备 14 英寸 16:10 IPS 面板，分辨率为 2.5K，搭配 120Hz 刷新率、100% sRGB 色域和 500nits 亮度。 同时，该笔记本内置 65Wh 电池，支持 USB-C 充电。拥有 2 个 USB-C 3.2 Gen 2x2、1 个 HDMI 2.1、2 个 USB-A、1 个 1GbE 等接口，并具备 SD 读卡器，搭载 16GB DDR5 内存，可选 1TB PCIe 4.0 固态硬盘。 此外，该笔记本采用轻薄设计，重量 1.37kg，最薄处仅 16.4mm，支持 180° 开合，A 面采用 5L52 丝绸铝设计。 IT之家附该产品主要参数如下： 目前该产品已在京东上架并开启预约，定价 7999 元。 京东 联想 ThinkBook 14 AI 办公本 7999 元 直达链接",
-        "url": "https://www.ithome.com/1/034/661.htm",
+        "title": "DeepSeek 招聘新岗位，加码 AI 智能体开发",
+        "summary": "IT之家 11 月 30 日消息，DeepSeek 官网招聘信息显示，该公司正在为办公 Agent 和 Computer Use Agent 团队招聘实习 / 全职员工，工作地点位于浙江杭州或北京。 IT之家查询 DeepSeek 官网获悉，该岗位的工作职责包括识别 Agent 能力短板、构建多维度评测体系，以及建设高质量数据等。 通用要求方面， 两个岗位均要求应聘者拥有主流 Agent 产品的深度使用经验 ，对模型产出有清晰的判断标准与内在追求，对“好”有明确的界定能力。 同时，这些岗位要求应聘者理解模型训练与优化的基本原理、 精通 Prompt Engineering （提示词工程）和 Vibe Coding（氛围编程） ，对 AI Agent 领域有真实的热情，持续关注前沿进展。 细分要求方面，办公 Agent 岗位需要对工作任务中的知识创造、信息表达与设计美学有深入理解和独到追求，或在专业工作产出、创意内容等方向拥有深度实践经验。 Computer Use Agent 岗位将负责 CUA 的模型能力优化，定义 CUA 的评估标准和典型场景。应聘者需深度使用过 CUA 产品，对某类场景的常用软件或工作流有深入了解和使用经验。或是曾经参与 Computer Use / Browser Use Agent 的测评。",
+        "url": "https://www.ithome.com/1/034/703.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "IT之家",
+        "title": "大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元",
+        "summary": "IT之家 11 月 30 日消息，大众集团与埃森哲（Accenture）11 月 30 日宣布达成协议，将德国工程服务公司 IAV 转型为 AI 驱动的工程服务与解决方案提供商。 根据协议，埃森哲将收购 IAV 70% 多数股权并主导这家合资公司，大众集团保留 30% 少数股权。IAV 成立于 1983 年，总部位于柏林， 为汽车行业及系统供应商提供工程开发服务 ，大众汽车股份公司目前是其最大股东。 新公司将把 IAV 四十余年的产品工程经验，与埃森哲在 AI 和数据、软件定义产品（SDP）及软件定义汽车（SDV）开发方面的能力、全球交付体系结合，借助埃森哲的客户网络扩大 IAV 的客户群。 大众集团称，IAV 面向的汽车、航空航天、工业设备、能源与国防领域的 SDP 开发与工程转型市场， 2026 年规模约为 698 亿美元 （IT之家注：现汇率约合 4,651.4 亿元人民币） ，预计到 2030 年以年均 11.0% 的速度增至 1,058 亿美元 （现汇率约合 7,050.41 亿元人民币） 。 交易完成后，大众集团仍将是 IAV 的锚定客户。官方称，这笔交易属于大众集团未来规划的一部分，即把投资组合进一步集中于汽车核心业务，同时保持对关键工程与开发能力的战略获取。 埃森哲全球汽车与出行业务负责人 Jürgen Reers 表示，AI 和软件如今定义着任何复杂的工业产品，制造商必须快速重塑自身才能在这一市场中胜出；借助 IAV，双方正在打造一家欧洲工程领域的领军企业。 大众集团负责研发的扩展执行委员会成员 Werner Tietz 表示，新的股权结构让 IAV 获得更大独立性，并打开了汽车行业之外的更多机会；大众集团将继续受益于 IAV 的能力，而埃森哲的加入将加快这一增长阶段。 除汽车业务外，IAV 还将在埃森哲 支持下向航空航天、工业设备、能源和国防 等领域扩展工程能力，并计划开发一个把 AI 贯穿嵌入式系统与 SDP 工程的平台，以提升工程效率。交易仍需满足常规交割条件并取得监管批准。",
+        "url": "https://www.ithome.com/1/034/702.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "IT之家",
+        "title": "R 星为《GTA6》游戏推送 01.003.000 更新，修复大量 Bug",
+        "summary": "IT之家 11 月 30 日消息，RockstarGames 现已为《GTA6》游戏推送 01.003.000 更新，PS5 版体积 1.178GB，XBOX Series X|S 版约 2.6GB。 本次更新修复了大量 Bug ，涉及玩家行为、搭档行为、NPC AI、商店与服装系统，以及警方和通缉系统等。同时修复多个可能导致支线任务和主线任务无法继续推进的问题。 IT之家附本次更新详情如下： 主要修复内容 修复了所有章节中大量阻碍游戏进度的问题。 修复了可能导致支线任务进度卡住或无法继续推进的问题。 修复了多个导致主线任务无法触发的问题。 优化了游戏重启机制。此前，名为「Catering Truck」的任务可能出现重复触发的情况，导致玩家无法完成任务。现在重启游戏即可解决这一问题。 修复了第三章中，玩家完成「Missing Tourists」任务后无法切换角色的问题。 修复了「It's a Date」任务标记从地图上消失的问题。 修复了杰森有时会丢失装有露西亚衣服的袋子的问题。 修复了多个与天气有关的问题，包括天气变化进度卡住或天气快速切换的情况。 修复了第二章中游戏内时间停止推进的问题。 修复了多个导致玩家被困在黑屏界面的问题。 修复了大量可能导致游戏崩溃的问题。 修复了多个游戏音频丢失或音画不同步的问题。 修复了多个导致「无法自动保存」警告错误出现的问题。 修复了 Xbox Series X|S 主机从暂停状态恢复游戏后帧率显示异常的问题。 修复了玩家使用游戏内手机后被困在第一人称视角的问题。 修复了多个游戏内 GPS 问题，包括语音导航过早播报即将到来的转弯、显示错误目的地，以及小地图上不显示导航路线等。 修复了部分终极版内容未能在游戏内商店和商业场所正常显示的问题。 修复了游戏商店菜单中的多个栏目显示异常的问题。 修复了启用「降低载具损伤」设置后，车辆仍会出现不合理损坏的问题。 修复了元交账户余额无法获得利息的问题。 修复了多处碰撞检测和地图边界问题。 玩家行为修复 修复了多个导致玩家被传送到地图其他位置的问题。 修复了玩家身体持续出汗、无法恢复正常状态的问题。 修复了玩家暂时失去角色控制权的问题。 修复了玩家模型陷入地面或悬浮在空中的问题。 修复了玩家被困在各种商店、车库和电梯内的问题。 修复了玩家在 Pay 'n' Spray 汽车改装店内时被强制赶下车的问题。 修复了玩家远距离射击时，攻击无法造成伤害的问题。 修复了玩家引爆染料包后，无法拾取藏匿袋的问题。 修复了多种动画问题，包括肢体异常移动、手臂穿模，以及使用武器、参与战斗或双手持物进行活动时出现的动画异常。 修复了玩家执行某些动作时，角色动画出现扭曲或抖动的问题。 修复了多个武器模型消失或悬浮在空中的问题。 修复了多个手持物品卡在玩家手上、与玩家或其他物品发生穿模，以及物品模型消失的问题。 修复了多个导致玩家无法装备或使用特定武器，以及在某些情况下无法使用武器的问题。 修复了玩家无法在任务中使用自定义武器的问题。 修复了多个玩家处于掩体状态时投掷物轨迹异常的问题。 修复了多个飞刀投掷行为异常的问题。 修复了多个可能导致玩家或搭档角色模型消失的问题。 修复了玩家无法拿出手机的问题。 修复了多个游戏内手机摄像头动画问题，包括手机穿入玩家身体、从行走切换至蹲伏后查看手机时出现动画跳变，以及无法收起手机等。 修复了多个游戏镜头问题，包括镜头转动异常、穿过墙壁或玩家模型，以及镜头与玩家角色脱离等。 修复了徒手近战战斗中双人协同处决无法正常触发的问题。 搭档行为修复 修复了多个角色搭档之间传递武器时出现的问题。 修复了多个武器切换动画无法播放或播放速度过快的问题。 修复了搭档偶尔在游戏过程中或角色切换后突然传送的问题。 修复了角色切换时出现错误强制切换的问题。 修复了玩家在切换角色时死亡的问题。 修复了角色切换功能被阻止的问题。 修复了多个搭档行为异常的问题，包括行走时被卡住、驾驶车辆时发生崩溃、对话内容错误、动画重复播放、在商店内行动异常、无法进入战斗，以及遭到攻击时不寻找掩体等。 环境人群及 NPC 行为修复 修复了 NPC 原地站立、始终无法移动的问题。 修复了环境中的 NPC 在玩家面前突然刷新的问题。 修复了多个 NPC 无法正确回应玩家行为的问题。 修复了 NPC 在发生抢劫事件时没有作出反应的问题。 修复了乘坐皮划艇的 NPC 以极高速度逃离的问题。 修复了手无寸铁的环境 NPC 错误播放掏出武器动画的问题。 修复了多个 NPC 生死状态显示错误的问题，包括本应存活的 NPC 显示为死亡，以及本应死亡的 NPC 仍然存活。 修复了环境 NPC、敌人、任务友方 NPC 和同伴的多个寻路异常问题。 修复了敌方直升机不进行攻击的问题。 修复了吹口哨无法吸引敌人的问题。 修复了多个任务友方 NPC 的问题，包括攻击玩家、被卡住时传送到玩家身边、穿过地面，以及受到惊吓或玩家获得通缉等级后逃跑等。 修复了多个环境 NPC 与玩家或周围场景发生穿模的问题。 修复了酒吧或夜店无法进入或内部没有 NPC 的问题。 修复了起重机行为异常的问题。 修复了多个敌人动画异常的问题，包括动作不自然以及突然切换至其他姿势。 修复了受到威胁或攻击的 NPC 突然恢复站立姿势的问题。 修复了失去意识的 NPC 与船只发生穿模并掉落的问题。 修复了动物原地站立、无法移动的问题。 修复了鱼类漂浮在水面上方，或在玩家面前突然消失的问题。 警方行为及通缉系统修复 修复了警方行为和对话异常的问题。 修复了多个导致通缉等级系统无法正常运行的问题，包括玩家被错误标记为通缉状态、通缉等级错误升降或完全不发生变化，以及周围没有目击者时玩家仍然被通缉等情况。 修复了打开扣押停车场后警报没有响起的问题。 修复了警报系统和监控摄像头的破坏机制无法正常运作的问题。 商店及服装系统修复 修复了多个导致商店店员无法出现的问题。 修复了商店遭到抢劫后关闭时间过长或完全不关闭的问题。 修复了 Pay 'n' Spray 汽车改装店无法使用的问题。 修复了玩家无法购买某些特定武器的问题。 修复了部分商店商品价格显示错误的问题。 修复了多个已拥有的服装从衣柜中消失的问题。 修复了部分临时服装在玩家身上停留时间超出预期的问题。 游戏玩法修复 修复了特技跳跃计数异常的问题，该问题可能导致玩家完成全部特技跳跃后仍无法解锁对应奖励。 修复了多个进度菜单条目显示错误或无法正常更新的问题。 修复了多个游戏内活动的问题，包括射击场靶子重复出现、台球和迷你高尔夫活动中的瞄准行为异常，以及玩家在钓鱼时从船上掉落等。 修复了游戏内 JoySystem 游戏机所提供的多款游戏中的多个问题。 修复了玩家穿戴水肺潜水装备后仍然会耗尽氧气的问题。 修复了玩家在某项任务中拥有无限僵立停的问题。 画面及视觉效果修复 修复了多个纹理显示问题。 修复了预览武器时出现的画面异常问题。 修复了多个反射效果显示错误或异常的问题。 修复了多个遮挡效果异常的问题。 修复了多个抗锯齿效果异常的问题。 修复了多个阴影显示异常的问题，包括画面损坏、像素化、闪烁或突然跳变等。 修复了多个画面异常问题，包括玩家和 NPC 周围出现残影、块状瑕疵或锯齿状异常图像等。 修复了多个充气物体出现异常泄气效果的问题。 修复了多个专注模式下的画面显示问题。 修复了多个使用双筒望远镜和武器瞄准具时的画面问题。 修复了多个场景加载问题，这些问题会导致光照效果突然出现。 修复了多个草地和水面加载异常、突然出现的问题。 修复了 HDR 显示异常导致方向性音频提示图标无法正常变化的问题。 修复了威胁指示器出现画面异常的问题。 修复了道路纹理模糊的问题。 修复了使用 AI 爽窥应用时画面短暂闪烁的问题。 修复了多个载具细节等级异常的问题，包括载具模型细节过低以及不同细节等级模型切换时出现明显跳变的问题。 载具物理效果及行为修复 修复了多个载具突然出现或彼此穿模的问题。 修复了载具重量异常的问题。 修复了多个载具在玩家面前突然消失的问题。 修复了多个载具穿过地面的问题。 修复了环境交通中的车辆保险杠过于容易脱落的问题。 修复了环境交通中的拖车行为异常的问题。 修复了多个环境交通行为异常的问题，包括车辆行驶速度不正确等。 修复了多个车载机枪移动异常的问题。 修复了飞机坠毁后行为异常的问题。 用户界面及显示修复 修复了角色切换后，部分操作提示无法显示的问题。 修复了地图上所有任务标记被移除的问题。 修复了区域用户界面显示异常的问题。 修复了热水浴缸场景中无法显示「坐下」提示的问题。 修复了游戏内手机的所有应用均显示为「不可用」的问题。 修复了使用游戏内手机的相机应用时，照片图库错误显示已满的问题。",
+        "url": "https://www.ithome.com/1/034/701.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "钛媒体",
+        "title": "明阳智能终止德华芯片收购，十个月跨界航天并购终折戟",
+        "summary": "监管问询悬顶、主业巨亏承压，关联题材炒作终回归基本面。",
+        "url": "https://www.tmtpost.com/8223106.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "钛媒体",
+        "title": "慧博云通走出20cm两连板，“蛇吞象”式并购切入华为算力遭问询",
+        "summary": "慧博云通拟购宝德计算，整机收入确认受问询。",
+        "url": "https://www.tmtpost.com/8223389.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "IT之家",
+        "title": "博主多次使用贬损意味称谓代指小鹏汽车，公开致歉",
+        "summary": "IT之家 11 月 30 日消息，今日下午，博主“HouYin 才会赢”公开发布致歉信，称“本人此前在该微博账号发布的部分微博及评论内容，向广东小鹏汽车科技集团有限公司郑重道歉。” 致歉信称，其在过往多条微博中使用 带有贬损意味的称谓指代小鹏汽车 ，这种表述属于不恰当的侮辱性表述，并非理性客观的行业讨论，也超出正常产品评论的合理边界，客观上对小鹏汽车的品牌形象造成了不良影响。 信中同时更正并道歉称，此前关于小鹏汽车公司的部分陈述存在不实。例如在 2025 年 3 月发布的微博中，关于小鹏汽车“专利技术最少”、小鹏 X9 中保研（C-IASI）碰撞测评成绩以及“抄袭特斯拉”等说法， 均没有事实依据 。 该用户在信中承诺，经过本次纠纷已认识到：在网络公共空间发言时，应当履行审慎核实义务；今后不再发表攻击小鹏汽车的言论，不再使用侮辱贬损性言辞，不再发布未经核实、与客观事实不符的信息。 IT之家附道歉信截图：",
+        "url": "https://www.ithome.com/1/034/698.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -505,36 +555,6 @@
         "summary": "韩国交易所发布公告称，交易所上市信息公示系统本月 27 日前后被植入恶意代码，导致该所登记保存的部分个人信息泄露。此次泄露的信息包括姓名、公司电话号码，共涉及 138 人。韩国交易所得知情况后，立即切断相关访问途径，并对系统漏洞进行检查，同时通过电子邮件等方式逐一通知受害人员。上市信息公示系统是上市公司录入并提交重大经营事项（如财报、增资、并购等）的专用渠道，这些信息在正式向市场公开前会先经由此系统处理。该系统存储着上市公司信息披露负责人的账户信息。此次被植入恶意代码被视为交易所安全管理存在漏洞的证据。韩国交易所称已从源头上排除了损害波及交易及结算系统的可能性，理由是这些系统之间有严格的物理隔离。",
         "url": "https://www.solidot.org/story?sid=86029",
         "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "IT之家",
-        "title": "三星在美国停止 Galaxy Z 折叠屏手机免费更换内屏保护膜活动，将收费 39 美元",
-        "summary": "IT之家 11 月 30 日消息，据 sammobile 报道，长期以来，三星一直为 Galaxy Z Flip 和 Galaxy Z Fold 系列折叠屏手机提供一次免费的内屏保护膜更换服务。 这项福利曾让三星折叠屏在维护成本上比 iPhone Duo 更具优势。不过，这项福利即将取消。 三星已发布公告，宣布停止在美国为 Galaxy Z 系列手机提供限享一次的免费折叠屏保护膜更换服务。 自 2026 年 12 月 1 日起，该公司将在美国的三星零售店或授权售后服务商处 收取 39 美元 （IT之家注：现汇率约合 259.9 元人民币） （不含税）的更换费用。 据悉，这项政策变更适用于美国所有 Galaxy Z 系列设备用户，与购机时间无关。目前暂不清楚三星是否会将该政策调整推广至其他国家和地区。",
-        "url": "https://www.ithome.com/1/034/660.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "IT之家",
-        "title": "理想 AI 眼镜 Livis 11 月 OTA 升级：新增自适应音量、录音标记功能",
-        "summary": "IT之家 11 月 30 日消息，理想官方今天宣布，理想 AI 眼镜 Livis 11 月 OTA 升级如约而至，本次更新主要带来自适应音量、录音标记功能等新功能。 据官方介绍，更新固件需要将理想同学 App 升至 2.10.0，然后将眼镜固件升至 2.4.35，即可开始体验新功能。 IT之家附本次更新详情如下： 新增「自适应音量」： 眼镜音量可随环境自动调节， 少一次手动调节，多一分顺耳便捷。 新增「录音标记功能」： 录音中长按打点并自动生成摘要， 单击拍照即可关联录音节点， 方便回听时直达重点。",
-        "url": "https://www.ithome.com/1/034/659.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "IT之家",
-        "title": "华硕 ROG 夜魔 98 HE 键盘 V2X 磁轴配置上市，2348.55 元",
-        "summary": "IT之家 11 月 30 日消息，华硕 (ASUS) 玩家国度 (ROG) 旗下键盘夜魔 98 HE (Azoth 96 HE) 迎来换装 ROG HFX V2X 磁轴的新版本。这一配置到手价 2,348.55 元， 较搭载 ROG HFX V2 的原版贵上约 50 元 。 ROG HFX V2X 磁轴结合“火山口”轴芯设计和 X 型稳定器结构，带来无晃动的稳定击键表现；内嵌更大尺寸的磁体。其总行程 3.5mm，初始压力 30gf、总压力 45gf，触发点调节精度 0.01mm。 京东 华硕 ROG 夜魔 98 HE 键盘 V2X 白色 2348.55 元 直达链接 京东 华硕 ROG 夜魔 98 HE 键盘 V2X 黑色 2348.55 元 直达链接 ROG 夜魔 98 HE 采用较一般 98/96 配列更为紧凑的设计，配备 1.47\" 全彩 OLED 触摸屏、三向控制旋钮、专用侧键；内部结合 Gasket 固定、6 层阻尼减震；搭配双色注塑 PBT 键帽；支持三模连接，USB-C 和 2.4GHz 下支持 8kHz 回报率。",
-        "url": "https://www.ithome.com/1/034/657.htm",
-        "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
@@ -554,26 +574,6 @@
         "title": "买份炸鸡结果号没了，谷歌封号“乌龙”引马斯克怒批",
         "summary": "谷歌刚支棱一点，好感瞬间就败光了。",
         "url": "https://www.tmtpost.com/8223066.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "钛媒体",
-        "title": "用一次非劣效试验，GSK重塑IL-5赛道竞争门槛",
-        "summary": "沉寂十年的IL-5赛道，终于在最近一年迎来连续突破。",
-        "url": "https://www.tmtpost.com/8223101.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "钛媒体",
-        "title": "《流浪地球2》背后的机器人公司IPO ，90 后博士干出全球第一",
-        "summary": "优艾智合通过港交所聆讯。",
-        "url": "https://www.tmtpost.com/8222972.html",
         "source": "钛媒体",
         "region": "cn",
         "category": "科技"
