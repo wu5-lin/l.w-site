@@ -3,6 +3,7 @@
   "use strict";
 
   var CDNS = [
+    "https://registry.npmmirror.com/@techstark/opencv-js/4.11.0-release.1/files/dist/opencv.js",
     "https://cdn.jsdelivr.net/npm/@techstark/opencv-js@4.11.0-release.1/dist/opencv.js",
     "https://unpkg.com/@techstark/opencv-js@4.11.0-release.1/dist/opencv.js"
   ];
@@ -94,7 +95,7 @@
       }
       loadScript(index + 1);
     }
-    loadTimer = setTimeout(nextFallback, 25000);
+    loadTimer = setTimeout(nextFallback, 12000);
     s.addEventListener("load", function () {
       if (done) return;
       done = true;

@@ -153,7 +153,7 @@
     <a href="https://passport.neea.cn" target="_blank" rel="noopener">打开 ETEST 注册</a>
     <a href="https://ncre-bm.neea.edu.cn" target="_blank" rel="noopener">打开报名入口</a>
     <a href="https://ncre.neea.edu.cn" target="_blank" rel="noopener">NCRE 官网</a>
-    <a href="报名与考试日程.ics" download>导入手机日历（.ics）</a>
+    <a href="schedule.ics" download>导入手机日历（.ics）</a>
   </div>
   <div class="prep-note"><b>时间校准：</b>往年 3 月批次部分省份窗口约在 <b>12 月下旬至 1 月初</b>；2027 年 3 月公告尚未发布，倒计时按 12 月下旬预计，最终以本省教育考试院公告为准。日历文件含 5 个提醒节点，日期同样为预计值，导入后请按官方公告调整。</div>
   <details>
@@ -171,32 +171,32 @@
 
 <h2>五个工具，按顺序用</h2>
 <div class="grid">
-  <a class="card" href="计算机三级网络技术备考手册.html">
+  <a class="card" href="guide.html">
     <span class="tag t-blue">作战地图</span>
     <h3>① 备考手册</h3>
     <p>考试信息、报名清单、卷面结构与拿分拆解、逐月计划、十章高频考点、资料清单。备考期全程对照使用。</p>
   </a>
-  <a class="card" href="三级网络技术刷题库.html">
+  <a class="card" href="quiz.html">
     <span class="tag t-green">主战场</span>
     <h3>② 刷题库（含模考）</h3>
     <p>选择题 106 + 真题 60 + 填空特训 115 + 应用题 36 + 背卡 80。<b>全真模考</b>：120 分钟计时（40 单选 + 20 填空 + 5 应用）、自动判分、薄弱章节诊断、每日打卡、考场命令纸打印。</p>
   </a>
-  <a class="card" href="三级网络技术扩展真题库.html">
+  <a class="card" href="ext.html">
     <span class="tag t-amber">题量担当</span>
     <h3>③ 扩展真题库 1666 题</h3>
     <p><b>1471 道选择题</b>（1348 道可练，123 道依赖原图已自动排除）+ <b>195 道综合题与应用题原题</b>（12 道含原图、132 道缺图已标注，全部含详解，不判分）。题量扩充 8 倍，按章节专项或随机刷。</p>
   </a>
-  <a class="card" href="计算机三级网络技术通关技巧.html">
+  <a class="card" href="tips.html">
     <span class="tag t-teal">技巧汇总</span>
     <h3>④ 通关技巧</h3>
     <p>网上的高分经验帖提炼：综合题四大题型解法模板、刷题软件对比、30 天计划、考场技巧与易混点速查。</p>
   </a>
-  <a class="card" href="三级网络技术刷题库.html#exam">
+  <a class="card" href="quiz.html#exam">
     <span class="tag t-amber">考前必做</span>
     <h3>⑤ 全真模考</h3>
     <p>刷完一遍题库后开始模考。建议每两周一次，把「待消灭错题」和「未掌握卡片」两个数字都压到 0。</p>
   </a>
-  <a class="card" href="子网计算练习.html">
+  <a class="card" href="subnet.html">
     <span class="tag t-blue">大题专项</span>
     <h3>⑥ IP 子网与路由聚合练习器</h3>
     <p>无限随机出题练子网划分、CIDR 路由聚合与二进制对齐计算，附带自由计算器，专攻综合题与应用题。</p>
@@ -354,8 +354,8 @@
   if (dueAll > 0) {
     $("dash-sub").textContent = "主库到期 " + dueMain + " 题 · 扩展库到期 " + dueExt + " 题，建议优先清掉到期复习。";
     $("dash-act").innerHTML = dueMain > 0
-      ? '<a href="三级网络技术刷题库.html">去主库复习 →</a>'
-      : '<a href="三级网络技术扩展真题库.html">去扩展库复习 →</a>';
+      ? '<a href="quiz.html">去主库复习 →</a>'
+      : '<a href="ext.html">去扩展库复习 →</a>';
   } else if (qDone + eDone > 0) {
     var wrongAll = (qState.wrong ? qState.wrong.length : 0) + (eState.wrong ? eState.wrong.length : 0);
     $("dash-sub").textContent = "当前错题本待消灭：" + wrongAll + " 题 · 今日无到期复习。";
