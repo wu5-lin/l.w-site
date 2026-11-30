@@ -1,7 +1,147 @@
 {
-  "updated": "2026-11-29 17:01 UTC",
+  "updated": "2026-11-30 00:33 UTC",
   "categories": {
     "投资": [
+      {
+        "date": "2026-11-30",
+        "tag": "Financial Times",
+        "title": "西班牙右倾为欧洲选举超级周期定调",
+        "summary": "Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU",
+        "url": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Financial Times",
+        "title": "西班牙首相桑切斯落败，极右翼赢得加入政府的机会",
+        "summary": "Conservative People’s Party and populist Vox secure parliamentary majority in election that ends eight years of Socialist rule",
+        "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Seeking Alpha",
+        "title": "以下是周一开盘前的主要财报",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677139-here-are-the-major-earnings-before-the-open-monday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Seeking Alpha",
+        "title": "Rubrik 2027 年第三季度收益预览",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677020-rubrik-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Seeking Alpha",
+        "title": "Pyxis Tankers 第三季度收益预览",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677021-pyxis-tankers-q3-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Seeking Alpha",
+        "title": "泰晤士水务公司债权人提议政府对 13B 美元的救援投标进行监督",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677147-thames-water-creditors-propose-government-oversight-in-13b-rescue-bid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "The Block",
+        "title": "过去两年，CZ 支持的 YZi Labs 向机器人初创公司提供的资金多于加密货币公司",
+        "summary": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.",
+        "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Financial Times",
+        "title": "英国官方咨询公司与假冒C4供应商合作",
+        "summary": "FT investigation found the UK continued to buy explosives after testing detected no RDX, the key chemical ingredient in C4",
+        "url": "https://www.ft.com/content/6169cbc6-654f-42d5-b5a8-df132586abda?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "The Block",
+        "title": "领先的密码学研究人员成立了揭露密码破解的小组",
+        "summary": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab.",
+        "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "MarketWatch",
+        "title": "我已经结婚 58 年了。这是“我们的”钱，而不是“他的”和“她的”。为什么这么多夫妇将财务分开？",
+        "summary": "“My wife stopped working outside the home in 1970.”",
+        "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "MarketWatch",
+        "title": "我讨厌 Jensen Huang 回到 Nvidia，但我喜欢它为我的 401(k) 所做的一切。我是伪君子吗？",
+        "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+        "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "MarketWatch",
+        "title": "我已经 70 多岁了，购买了一辆新的 BMW X1。我应该把我唯一的儿子放在头衔上吗？",
+        "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
+        "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "FT中文网",
+        "title": "黄仁勋不需要接班人",
+        "summary": "陆媛：为世界上最聪明的人找到接班人，这在某种程度上有点妄自尊大。好公司和企业领袖是竞争出来的，不是培养出来的，而且这种命题是市场的噪音。",
+        "url": "https://www.ftchinese.com/story/31ce4643-a269-4b44-a6d3-b53463d3a0bc",
+        "source": "FT中文网",
+        "region": "cn",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "FT中文网",
+        "title": "全球AI资产的重定价时刻",
+        "summary": "周俊：AI的长期前景与当前金融体系为其承担的风险，是两个需要区分评估的问题。本轮调整的实质，是市场定价锚由叙事向现金流的回归。",
+        "url": "https://www.ftchinese.com/story/56cbcd8a-1f32-41d2-bfa4-6a78cf31e63a",
+        "source": "FT中文网",
+        "region": "cn",
+        "category": "投资"
+      },
       {
         "date": "2026-11-29",
         "tag": "Financial Times",
@@ -14,151 +154,11 @@
       },
       {
         "date": "2026-11-29",
-        "tag": "Financial Times",
-        "title": "以色列联合政府谈判未取得突破",
-        "summary": "Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority",
-        "url": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Seeking Alpha",
-        "title": "加州即将上任的保险局长提议公共野火保险",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677135-california-s-incoming-insurance-chief-proposes-public-wildfire-coverage?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Seeking Alpha",
-        "title": "加密货币贬值一半后，特朗普支持的世界自由组织指责币安",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677134-trump-backed-world-liberty-blames-binance-after-crypto-coin-loses-half-its-value?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Financial Times",
-        "title": "瑞士投票放宽严格的武器出口法",
-        "summary": "More than 54% vote to relax rules on where weapons can be sold and how buyers can use them",
-        "url": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Seeking Alpha",
-        "title": "随着人工智能股票反弹，全球市场上涨",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677127-global-markets-rise-as-ai-stocks-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Seeking Alpha",
-        "title": "人工智能的药物发现热潮面临新的考验：证明其药物有效",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677133-ai-s-drug-discovery-boom-faces-new-test-proving-its-medicines-work?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Financial Times",
-        "title": "欧洲需要学会选择贪婪而不是恐惧",
-        "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
-        "url": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "The Block",
-        "title": "俄罗斯风险投资家被曝是 Tether 数十亿美元的股东：FT",
-        "summary": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
-        "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "The Block",
-        "title": "由于特朗普支持的项目支持其首席技术官共同创立的协议贷款，WLFI 跌至历史新低",
-        "summary": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged.",
-        "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "FT中文网",
-        "title": "AI时代的新岗位“FDE”如何成为抢手人才？",
-        "summary": "陈炳雄：对正经历转型的香港和驻港专业人士来说，FDE（前线部署工程师）是职业规划中一个更贴近市场、更具前景的选择。",
-        "url": "https://www.ftchinese.com/story/372932c0-0ea3-498b-be0c-28027c796ab7",
-        "source": "FT中文网",
-        "region": "cn",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "FT中文网",
-        "title": "AI投资、规模“正确”与美股 （下）",
-        "summary": "陈稻田：尽管AI投资规模巨大，但其产能严重过剩的风险并不大。投资回报率偏低是可能的，但史诗级泡沫可能性则很小。近期大事件使得美国的AI投资变得更加“正确”。",
-        "url": "https://www.ftchinese.com/story/4d19295d-e2aa-4b5c-850e-af89dc3db6cd",
-        "source": "FT中文网",
-        "region": "cn",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "FT中文网",
-        "title": "从自由贸易到管理型贸易（一）",
-        "summary": "马晓野：管理型贸易并非对自由贸易的简单否定，也不意味着回归封闭经济，而是尝试着将对等原则、产业承受能力、劳动就业调整、供应链及经济利益的协调纳入贸易治理框架。",
-        "url": "https://www.ftchinese.com/story/caa29d83-a469-4bea-804b-96a705faca4d",
-        "source": "FT中文网",
-        "region": "cn",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "The Block",
-        "title": "CZ 表示 Netflix 的《利他主义者》“基本上是诽谤”，他正在与律师交谈",
-        "summary": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
-        "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "The Block",
-        "title": "比特币复苏需要 USDT 供应增长：CryptoQuant、K33 权衡人工智能对比特币的威胁等",
-        "summary": "In today's newsletter, CryptoQuant says bitcoin price recovery needs USDT supply growth; K33 assesses AI's growing threat to Bitcoin security; and more.",
-        "url": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-27",
-        "tag": "CNBC Markets",
-        "title": "莱斯曼：英伟达的鞭打测试了凯文·沃什（Kevin Warsh）解读市场信号的努力",
-        "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-        "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-        "source": "CNBC Markets",
+        "tag": "MarketWatch",
+        "title": "一名 66 岁的护士仅存了 500 美元，即将退休。谁该受责备？",
+        "summary": "“Retirement is a financial status, not an age.”",
+        "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       }
@@ -191,6 +191,16 @@
         "summary": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
         "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
         "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Nature 材料",
+        "title": "强脉冲光焊接 Sn-58Bi/ENIG 接头中 Bi 电迁移的微观结构控制抑制",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-83088-z",
+        "source": "Nature 材料",
         "region": "en",
         "category": "科研"
       },
@@ -305,16 +315,6 @@
         "category": "科研"
       },
       {
-        "date": "2026-11-29",
-        "tag": "Nature 材料",
-        "title": "使用 RSM 和 GPR 过程回归优化棒管摩擦焊接",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-80928-w",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
         "date": "2026-11-28",
         "tag": "ScienceDaily 材料",
         "title": "科学家创造出令人惊叹的不褪色涂料，无需任何单一颜料",
@@ -327,13 +327,93 @@
     ],
     "web3": [
       {
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "tag": "PANews",
-        "title": "币安研究院：加密原生AI服务商推理需求年内增长7.5倍",
-        "summary": "PANews 11月30日消息，据Crypto Briefing报道，币安研究院发布数据称，7家加密原生AI服务商的推理需求在2026年1月至10月间增长7.5倍，10月日处理量达2260亿token，代表项目包括Venice、Phala。Blockworks此前数据显示，截至10月中旬，该群体在OpenRouter上日均处理约2110亿token，约占OpenRouter日均总量（约21.9万亿token）的1%。其中Venice 10月日处理量约870亿token，11月中旬在OpenRouter上的日处理量升至约1200亿token。",
-        "url": "https://www.panewslab.com/zh/articles/01a22818-8708-74dd-996b-a5fd5db5a15a",
+        "title": "Sky联创Rune：正推进出售SKY以偿还stUSDS债务，交易已接近达成",
+        "summary": "PANews 11月30日消息，Sky 联合创始人 Rune 发文表示，过去一周一直在推进向理念一致的机构持有者出售 SKY，以偿还 stUSDS 债务。目前交易已接近达成，但尚无法披露具体细节。Rune 表示，无论是否有进展，都会在 48 小时内提供同步情况。",
+        "url": "https://www.panewslab.com/zh/articles/01a229d7-a12c-73a9-b4f8-2be79b75ce9c",
         "source": "PANews",
         "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "PANews",
+        "title": "休眠五年的某巨鲸将5000枚ETH转移至Kraken，价值约830万美元",
+        "summary": "PANews 11月30日消息，据 Onchain Lens 监测，沉寂 5 年的 ETH “巨鲸”苏醒，开始抛售 ETH。该巨鲸将 5,000 枚 ETH（约合 830 万美元）转移至一个与加密货币交易所 Kraken 关联的钱包中，此举可能意在抛售。",
+        "url": "https://www.panewslab.com/zh/articles/01a229ce-0646-71ba-8f76-275116cd96fc",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "PANews",
+        "title": "拉脱维亚金融情报机构称，俄罗斯转向加密货币表明制裁有效",
+        "summary": "PANews 11月30日消息，据 CoinDesk 报道，拉脱维亚金融情报机构（FIU）副局长 Paulis Iļjenkovs 表示，俄罗斯推动受监管的加密货币交易，显示西方制裁正在发挥作用，迫使莫斯科寻求数字支付替代方案。 莫斯科交易所计划于 12月 1 日启动比特币、以太坊和 USDT 的受监管加密交易试点。Iļjenkovs 指出，俄罗斯官员 2022 年还在讨论全面禁止加密货币，如今转向监管交易，说明加密货币已成为其支付外国商品的重要工具。“这以一种奇怪（或不那么奇怪）的方式表明，制裁正在起作用。",
+        "url": "https://www.panewslab.com/zh/articles/01a229c9-17f0-75de-83d9-264d940d9663",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "PANews",
+        "title": "USDC Treasury在Solana链上新增铸造2.5亿枚USDC",
+        "summary": "PANews 11月30日消息，据Whale Alert监测，USDC Treasury在Solana链上新铸造250,000,000枚USDC，约合2.5亿美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a229c5-0ecd-76d7-b8b9-486ba8cec688",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Cointelegraph",
+        "title": "人择格突破报告，K 形加密货币复苏：Hodler’s Digest",
+        "summary": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+        "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "CoinDesk",
+        "title": "拉脱维亚金融情报机构称，俄罗斯的加密货币转向表明，随着逃避网络的发展，制裁正在发挥作用",
+        "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+        "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+        "source": "CoinDesk",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "CoinDesk",
+        "title": "预测市场法庭的行动将需要一些时间：State of Crypto",
+        "summary": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
+        "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+        "source": "CoinDesk",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "CoinDesk",
+        "title": "随着人工智能在加密领域取得突破的谣言四起，顶级密码学家组成审查小组",
+        "summary": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+        "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+        "source": "CoinDesk",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Decrypt",
+        "title": "比特币 ETF 11 月退出金额达 55 亿美元，打破月度流出记录",
+        "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
+        "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+        "source": "Decrypt",
+        "region": "en",
         "category": "web3"
       },
       {
@@ -344,36 +424,6 @@
         "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
         "source": "Decrypt",
         "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "PANews",
-        "title": "数据：Wintermute在Hyperliquid持有约1.32亿美元空仓",
-        "summary": "PANews 11月29日消息，据Onchain Lens监测，做市商Wintermute在Hyperliquid的未平仓头寸约为1.4255亿美元，其中空头仓位约1.3189亿美元。主要空头包括价值5025万美元的BTC、2435万美元的ETH及1354万美元的SOL。",
-        "url": "https://www.panewslab.com/zh/articles/01a227fa-7f01-75b8-b0e7-f539864279d3",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "PANews",
-        "title": "MIT密码学家呼吁AI实验室用AI攻击测试现有加密体系",
-        "summary": "PANews 11月29日消息，MIT密码学家Vinod Vaikuntanathan在X发文表示，全球头部AI实验室应投入数千个AI智能体及数百万美元，测试现有密码系统能否抵御AI驱动的攻击。他提出四项重点：用最强AI模型抢在攻击者之前寻找漏洞；由政府资助密码学研究并要求公开问责；用AI开发更强的密码系统；为现有加密失效制定备份与迁移方案。他还警告，强大的密码分析能力最终可能扩散至开放权重模型。他强调这是呼吁提前测试和准备，并非称AI已破解现代加密。",
-        "url": "https://www.panewslab.com/zh/articles/01a227ef-c6d2-755c-8d2d-45619cd4f2c6",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "PANews",
-        "title": "过去24小时全网合约爆仓2.46亿美元，多空双爆",
-        "summary": "PANews 11月29日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.46亿美元，其中多单爆仓1.41亿美元，空单爆仓1.05亿美元。BTC爆仓总金额1.00亿美元，ETH爆仓总金额6554.65万美元。最大单笔爆仓单发生在Binance-BTCUSDT，价值899.67万美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a227ed-6a0d-7433-a9fc-4f4b5037106b",
-        "source": "PANews",
-        "region": "cn",
         "category": "web3"
       },
       {
@@ -417,26 +467,6 @@
         "category": "web3"
       },
       {
-        "date": "2026-11-29",
-        "tag": "Cointelegraph",
-        "title": "Pots Money IBS 漏洞导致 BNB 链上的 USDT 流失 571 万美元",
-        "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
-        "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "CoinDesk",
-        "title": "拉脱维亚央行推迟比特币储备计划，对代币化持谨慎态度",
-        "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
-        "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
         "date": "2026-11-28",
         "tag": "Decrypt",
         "title": "人工智能的使用量飙升，但支出却停滞不前。这就是它的意思",
@@ -455,47 +485,117 @@
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "CoinDesk",
-        "title": "Bitdeer 股价下跌 87%，Tether 增持 1000 万美元",
-        "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
-        "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "Decrypt",
-        "title": "俄罗斯正在将鸽子变成机器人无人机——你现在可以雇用它们",
-        "summary": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
-        "url": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "CoinDesk",
-        "title": "Bybit 价值 14 亿美元的黑客事后调查已准备就绪。你不会看到它。",
-        "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
-        "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
       {
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "tag": "IT之家",
-        "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
-        "summary": "IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 29 日 23 时 42 分， 神舟二十三号载人飞船与空间站组合体成功分离 。 分离前，航天员在地面人员的配合下，完成了空间站组合体状态设置、实验数据整理下传、留轨物资清理转运等撤离前各项工作，并进行了工作交接和在轨工作经验交流。 后续， 神舟二十三号载人飞船返回舱将在地面指令控制下择机再入返回 ，航天员张志远、黎家盈、穆罕默德 · 齐尚 · 阿里即将返回地球家园。 综合IT之家此前报道，11 月 28 日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。 根据任务计划安排，首名外籍航天员穆罕默德 · 齐尚 · 阿里将乘坐神舟二十三号飞船返回， 航天员朱杨柱将留轨完成一年期在轨驻留试验 ，与指令长汤洪波、航天员武毅共同执行神舟二十四号载人飞行任务。 相关阅读： 《 张志远担任神舟二十三号返回指令长，将与黎家盈及巴基斯坦航天员一同返回 》 《 东风着陆场准备就绪，迎接神舟二十三号飞船返回 》 《 神舟二十三号和神舟二十四号航天员完成在轨交接，首名外籍航天员将返回 》 《 东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪 》 《 神舟二十三号载人飞船返回舱即将返回，空中分队准备就绪 》",
-        "url": "https://www.ithome.com/1/034/245.htm",
+        "title": "Pulsar X2 CrazyLight 2 鼠标国行上市：标准版 849 元，另有 PRX 联名版",
+        "summary": "IT之家 11 月 30 日消息，韩国外设品牌 Pulsar（派世）即将于今日 09:00 发售鼠标新品 X2 CrazyLight 2。该型号 拥有低矮而宽大的对称式外壳 ， 适配抓握与指握姿势 。 X2 CrazyLight 2 鼠标 包含 2 种尺寸版本 ： Mini 款三维 115.6 × 61 × 36.6 (mm)，起始质量 38±2g； Medium 款三维 120.4 × 63 × 38 (mm)，起始质量 41±2g。 其 采用 XS-2 光学传感器 ，支持 42K cpi / DPI 分辨率；具备 8KHz 轮询率，提供 20K fps 帧率的 Turbo 模式；配备点击寿命达到 100M 的光学按键微动，搭配非接触式的 TTC 红外滚轮编码器。 天猫 Pulsar X2 CrazyLight 2 鼠标 849 元 直达链接 Pulsar X2 CrazyLight 2 鼠标标准版定价 849 元，另有 999 元的《无畏契约》战队 Paper Rex (PRX) 联名版。此外，Paper Rex 联名鼠标垫单品定价 149 元。 天猫 Pulsar X2 CrazyLight 2 鼠标 PRX 联名 899 元 直达链接",
+        "url": "https://www.ithome.com/1/034/280.htm",
         "source": "IT之家",
         "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "钛媒体",
+        "title": "存储芯片2026：暴利时代下的博弈、重构与反噬",
+        "summary": "2026，最好和最坏同时围绕存储芯片发生。对一些人来说，这是历史上从未有过的最好的时代：存储产品价格一年翻数倍，利润连续创纪录，客户带着现金上门排队签长约；对另一些人来说，这是最坏的时代：下游智能终端出货量创下有记录以来的最大跌幅，杠杆资金被腰斩再腰斩，市场一边看着报表上创纪录的利润，一边眼看股价跌去七成。这一年，存储产业二十年来的\"甲乙方\"秩序就此被彻底改写，繁荣与危机同时降临........",
+        "url": "https://www.tmtpost.com/8221807.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "IT之家",
+        "title": "非官方《GTA 6》PC 移植项目 ScarlettPort 更新：RTX3060 帧率最高提升 71%，新增 FSR3",
+        "summary": "IT之家 11 月 30 日消息，《GTA 6》主机版发售还不到两周，把它搬上 PC 的非官方努力正在加快节奏。ScarlettPort 已经从英伟达的 GeForce RTX 3060 上压榨出了可观的额外性能，如今又加上了实验性的 AMD FSR 3 帧生成。 IT之家注意到，在 11 月 27 日记录于 GitHub 的三组对比测试中，帧率分别从 7.9 FPS 升到 13.5 FPS，从 7.4 FPS 升到 12.2 FPS，从 8.1 FPS 升到 13.6 FPS。 约 65% 到 71% 的提升，来自在关闭光追结构构建器时消除了用于为光线追踪准备几何体的不必要的 GPU 计算。 与此同时，11 月 29 日发布的最新更新加入了 AMD FSR 3 帧生成。该功能默认关闭，目前还没有在 GPU 上实测过。 三组开发者测试显示，经过 ScarlettPort 的 GPU 优化后，RTX 3060 的帧率提升约 65% 到 71%。 在 11 月 27 日提交的一份报告里，GitHub 用户 DavidFB-creator 称自己在 GeForce RTX 4060 Ti 上，配合 Intel Core i7-12700K 和 32GB 内存，完成了序章并进入第一章开头。在 24 个帧率采样中，该用户记录到的平均帧率为 17.4 FPS，峰值为 27.2 FPS。 最新版本还解决了使用 4K 输出、从 1080p 经 FidelityFX 超分时的启动问题，以及火焰、贴花和镜面反射的渲染问题。 这些帧率谈不上理想，但毕竟这是 Xbox 版 《GTA 6》在 Windows 下运行。Rockstar 自己尚未公布 PC 版。",
+        "url": "https://www.ithome.com/1/034/279.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "IT之家",
+        "title": "价值 1950 美元，英特尔将送出一台《乐高蝙蝠侠：黑暗骑士之遗》定制游戏 PC",
+        "summary": "IT之家 11 月 30 日消息，据外媒 NotebookCheck 今天（30 日）早间报道，英特尔推出了一项抽奖活动，这次的奖品是一台《乐高蝙蝠侠：黑暗骑士之遗》主题定制游戏电脑。活动目前已开放参与，截止日期为 12 月 13 日，距离报名结束还有大约两周。 这台游戏电脑的 具体配置尚未公布 ，英特尔给出的零售价值为 1,950 美元 （IT之家注：现汇率约合 13,016 元人民币） 。整机采用黑色机箱，配备大面积钢化玻璃面板，内部硬件一览无余。 机箱正面以蓝色哥谭市为背景，印有乐高版蝙蝠侠的定制图案和游戏官方标识。侧面板下方则装饰着经典的黄黑配色蝙蝠侠标志。 本次活动通过 Gleam 平台进行，需完成活动页面列出的指定任务：在 X 上关注 @intelgaming、访问 Intel Gaming 的 YouTube 频道等。",
+        "url": "https://www.ithome.com/1/034/278.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "IT之家",
+        "title": "窃取医院专家号、篡改加油机数据，公安部网安局发布依法严厉打击黑客犯罪 10 起典型案例",
+        "summary": "IT之家 11 月 30 日消息，据公安部网安局微信公众号消息，公安机关网安部门持续推进“净网 —2026”专项行动，依法严厉打击黑客犯罪。今日（11 月 30 日），公布 10 起典型案例。 俞某等人非法获取计算机信息系统数据案 近日，山西运城公安网安部门成功侦破一起非法获取计算机信息系统数据案。经查，以俞某为首的犯罪团伙利用黑客技术非法控制当地部分企业计算机信息系统，非法获取账号密码、礼品卡等并变现牟利。 目前，该案 4 名犯罪嫌疑人已被属地公安机关依法采取刑事强制措施。 张某某等人破坏计算机信息系统案 近日，内蒙古乌兰察布公安网安部门成功侦破一起破坏计算机信息系统案，打掉一条篡改加油机计量数据犯罪产业链。经查，以张某某为首的犯罪团伙研发、生产并销售用于篡改加油机计量数据的作弊主板，帮助加油站偷逃税款，并从中牟取非法利益，严重损害国家利益，破坏经济秩序。 目前，该案 5 名犯罪嫌疑人已被属地公安机关依法采取刑事强制措施。 郑某某等人非法获取计算机信息系统数据案 近日，上海闵行公安网安部门成功侦破一起非法获取计算机信息系统数据案，打掉一个抢占倒卖医院专家号犯罪团伙。经查，以郑某某为首的犯罪团伙开发抢票脚本，抢占医院专家号并倒卖牟利，侵蚀公共医疗资源，扰乱就医秩序。 目前，该案 2 名犯罪嫌疑人已被属地公安机关依法采取刑事强制措施。 金某等人非法控制计算机信息系统案 近日，江苏南京公安网安部门成功侦破一起非法控制计算机信息系统案。经查，以金某为首的犯罪团伙收购二手路由器并植入木马后售卖，搭建僵尸网络用于实施各类网络违法活动，从中牟取非法利益。 目前，该案 3 名犯罪嫌疑人已被属地公安机关依法采取刑事强制措施。 李某破坏计算机信息系统案 近日，浙江嘉兴公安网安部门成功侦破一起破坏计算机信息系统案，斩断一条使用勒索病毒实施勒索攻击的黑产链条。经查，李某非法获取企业服务器登录信息，造成计算机系统不能正常运行，用于实施勒索攻击，从中牟取非法利益。 目前，李某已被属地公安机关依法采取刑事强制措施。 付某某等人破坏计算机信息系统案 近日，福建龙岩公安网安部门成功侦破一起破坏计算机信息系统案，打掉一条篡改机动车环保检测数据黑色产业链。经查，以付某某为首的犯罪团伙篡改车载诊断系统设备数据，帮助尾气不合格车辆违规通过环保检测，从中牟取非法利益。 目前，该案 8 名犯罪嫌疑人已被属地公安机关依法采取刑事强制措施。 潘某某、杨某等人非法控制计算机信息系统案 近日，山东淄博网安部门成功侦破一起非法控制计算机信息系统案，打掉一个制作木马、搭建钓鱼网站窃取信息牟利的犯罪团伙。经查，以潘某某为首的犯罪团伙搭建钓鱼网站，组织杨某等人诱导用户下载软件安装包后，控制受害人电脑，窃取用户信息、网络资产等，严重破坏计算机信息系统安全。 目前，该案 35 名犯罪嫌疑人已被属地公安机关依法采取刑事强制措施。 高某某等人非法控制计算机信息系统案 近日，广东广州公安网安部门成功侦破一起非法控制计算机信息系统案，打掉一个实施网络攻击的黑客团伙。经查，以高某某为首的犯罪团伙利用系统漏洞，非法控制大量网络设备，实施网络攻击，从中牟取非法利益。 目前，该案 6 名犯罪嫌疑人已被属地公安机关依法采取刑事强制措施。 袁某某等人提供侵入、非法控制计算机信息系统程序、工具案 近日，重庆万州公安网安部门成功侦破一起提供侵入、非法控制计算机信息系统程序、工具案。经查，以袁某某为首的犯罪团伙改装并销售的作弊电子秤（具备自动处理数据功能），从中牟取非法利益，严重扰乱市场经济公平秩序，损害消费者合法权益。 目前，该案 6 名犯罪嫌疑人已被属地公安机关依法采取刑事强制措施。 龚某某等人非法控制计算机系统案 近日，四川绵阳网安部门成功侦破一起非法控制计算机信息系统、盗卖 AI 算力的案件。经查，以龚某某为首的犯罪团伙入侵受害企业 AI 算力服务器，非法获取密钥并对外倒卖，严重侵害企业合法权益。 目前，该案 9 名犯罪嫌疑人已被属地公安机关依法采取刑事强制措施。",
+        "url": "https://www.ithome.com/1/034/277.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "少数派",
+        "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+        "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+        "url": "https://sspai.com/post/119766",
+        "source": "少数派",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "钛媒体",
+        "title": "【钛晨报】证监会：会同有关方面抓紧研究出台相关增量政策；融资保证金比例下限降低至80%，11月30日起实施；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速",
+        "summary": "娃哈哈下沙基地多条生产线暂停；OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作；国常会定调后，资本市场持续回暖有望获支撑；中国加快构建汽车行业智能制造标准体系；央行：研究建立在特定情景下向非银机构提供流动性的机制性安排，发挥好两项支持资本市场的货币政策工具作用；今年以来沪深两市新增披露近千单回购计划，预计回购金额上限超3000亿元；港股IPO全年募资料超4300亿港元，“A+H”与科技企业成主力；恒大汽车：联交所上市委员会已决定取消本公司的上市地位；崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%",
+        "url": "https://www.tmtpost.com/8221967.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "TechCrunch AI",
+        "title": "从智能隐形眼镜到智能绷带，科技离人体越来越近",
+        "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "The Verge AI",
+        "title": "黄仁勋定于本周在国会作证",
+        "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "TechCrunch AI",
+        "title": "无论你用人工智能做什么，都不要用它来秘密记录你的日期",
+        "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "Ars Technica",
+        "title": "评论：VisionQuest是旺达幻视三部曲的圆满结局",
+        "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+        "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+        "source": "Ars Technica",
+        "region": "en",
         "category": "科技"
       },
       {
@@ -506,36 +606,6 @@
         "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
         "source": "TechCrunch AI",
         "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "IT之家",
-        "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
-        "summary": "IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示， 他们对这款游戏的开发进展感到满意 。 IT之家从原报道获悉，陶德表示：“我们每天都在开发这款游戏。这是目前工作的重心。工作室的大多数成员都在参与其中。…… 我们正在以非常好的速度完成大量开发工作，每天都会实际游玩它。” 本月早些时候，B 社终于公布了《上古卷轴 6》的副标题“哨兵”，并暗示游戏以落锤省为背景。 陶德补充道：“我们很早以前就已经确定，游戏的背景设定在落锤省，也确定了游戏的整体方向、主题和故事。我们始终从世界观入手：玩家将探索怎样的世界？游戏整体会呈现怎样的基调？我们目前的进度符合原定计划，对游戏目前呈现出来的样子感到非常满意。”",
-        "url": "https://www.ithome.com/1/034/244.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "IT之家",
-        "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
-        "summary": "IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。 你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象 ， 挨家挨户偷走内存 ，目标是提高 RAM Altman 每个季度的业绩。 据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽车撞到，就会掉落一部分内存，这些内存可能会被加入工会的地精偷走。 这款游戏还藏着许多小彩蛋和恶搞内容。例如玩家可以打开一台笔记本电脑、阅读服务条款并诱导用户同意捐出自己的内存，或者关掉智能冰箱上的广告、将所有受害者的照片上传到云端。 IT之家从原报道获悉， 这款游戏的作者 CKx 承认自己在创作中使用了生成式 AI ，甚至连游戏说明也采用了诙谐的写法：“所有内容都是 AI 制作的。除了创意、标题、设计、游戏机制、角色、笑话、设计师的走路姿势，以及一长串解释哪些内容还不够好笑的备注之外。还有这段说明的大部分内容。” 他还表示，这款游戏是由数据中心中的 AI 制作的，而 AI 在制作过程中消耗了大量自己“不愿归还”的内存。CKx 称自己曾要求 AI 对此反思，但 AI 却要求获得更多内存才能完成反思。 相关阅读： 《 OpenAI 奥尔特曼重申：我真希望所有人都能有大量内存，自己在家折腾硬件很棒 》 《 调侃争议“内存”言论：工程师打造开源脚本，每天可向 OpenAI CEO 奥尔特曼汇报自己电脑闲置 RAM 量 》 《 OpenAI CEO 奥尔特曼回应内存言论争议：遭断章取义，希望扩大内存产能 》 《 OpenAI CEO 奥尔特曼称个人电脑浪费内存遭全网声讨，马斯克也来补刀 》 《 OpenAI 奥尔特曼谈内存短缺：全球 DRAM 应优先供给数据中心，闲置在玩家 PC 里是浪费 》",
-        "url": "https://www.ithome.com/1/034/243.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "IT之家",
-        "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
-        "summary": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。 据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。 R 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪。 除全局光照之外，该机的包围体层次结构（BVH）质量也比其他主机高出一个等级，这种数据结构能够加快光追过程中，对光线可能击中物体的搜索速度。 IT之家附 Tex2 曝光《GTA6》各主机画质设置详情如下： 设置项目 PS5 Pro PS5 Xbox Series X Xbox Series S 全局光照 高 中 中 中 BVH 质量 超高 高 高 低 光线追踪阴影（定向） 高 — — — 光线追踪阴影（局部） 高 — — — 反射效果 低 低 低 低 镜面效果 高 高 高 高 纹理 高 高 高 中 纹理流送 中 中 中 低 车辆纹理（最高等级） 超高 超高 超高 中 武器纹理（最高等级） 中 中 中 低 曲面细分 高 高 高 低 树木质量 中 中 中 低 地形质量 中 中 中 低 水体模拟 高 高 高 中 体积光照 中 中 中 低 粒子光照 高 高 高 低 头发质量 高 高 高 中 头发模拟 高 高 高 低 NPC 密度 高 高 高 中 交通密度 高 高 高 中 AI 行为 高 高 高 中 AI 动作 高 高 高 中 物理效果质量 高 高 高 中 不过需要注意的是，上述信息并非得到 R 星确认。这些画质等级名称来自主机版游戏的内部配置文件，不一定与未来 PC 版提供的画面设置选项完全对应。 在 Xbox Series S 上，罪城的街道可能会显得更加冷清。该主机的行人密度和交通密度均被设置为“中”，AI 模拟和物理模拟的质量也采用了相同等级。",
-        "url": "https://www.ithome.com/1/034/242.htm",
-        "source": "IT之家",
-        "region": "cn",
         "category": "科技"
       },
       {
@@ -575,76 +645,6 @@
         "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 2027 年 1 月 1 日起停止支持；14% 的网站仍然运行 2022 年 11 月 28 日起停止支持 PHP 7.4。",
         "url": "https://www.solidot.org/story?sid=86021",
         "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "钛媒体",
-        "title": "芒果台拿到了它的大芒果",
-        "summary": "AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。",
-        "url": "https://www.tmtpost.com/8221795.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "钛媒体",
-        "title": "字节三个男人，盘出两张豆包脸",
-        "summary": "既要严肃，又要活泼",
-        "url": "https://www.tmtpost.com/8221798.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "钛媒体",
-        "title": "具身智能的终局玩家，可能不是机器人公司",
-        "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
-        "url": "https://www.tmtpost.com/8221832.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "少数派",
-        "title": "ArcZip：更关心「下一步」的解压工具",
-        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-        "url": "https://sspai.com/post/119133",
-        "source": "少数派",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "钛媒体",
-        "title": "当车企疯狂造大车，零跑却在小车上寻找增量",
-        "summary": "从家庭用车到个性化消费，零跑试图通过Lafa5打开精品车市场。",
-        "url": "https://www.tmtpost.com/8221679.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "量子位",
-        "title": "腾讯AI赛马：WorkBuddy已立",
-        "summary": "",
-        "url": "https://www.qbitai.com/2026/11/513721.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "量子位",
-        "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-        "summary": "",
-        "url": "https://www.qbitai.com/2026/11/513695.html",
-        "source": "量子位",
         "region": "cn",
         "category": "科技"
       }
