@@ -57,7 +57,7 @@
 
     if (!isIndex) {
       var backHub = document.createElement("a");
-      backHub.href = "index.html";
+      backHub.href = "./";
       backHub.textContent = "← 备考总入口";
       links.appendChild(backHub);
     }
@@ -82,4 +82,9 @@
       wrap.insertBefore(bar, wrap.firstChild);
     }
   });
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
 })();

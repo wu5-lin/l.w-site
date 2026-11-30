@@ -10,7 +10,26 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const OFFLINE_URL = '/offline/';
-const APP_PAGES = ['/', '/now/', '/tools/', '/tools/digest/'];
+const APP_PAGES = [
+  '/',
+  '/now/',
+  '/archive/',
+  '/search/',
+  '/tools/',
+  '/tools/digest/',
+  '/tools/particle/',
+  '/tools/ncre3/',
+];
+const STATIC_EXTRAS = [
+  '/tools/ncre3/common.css',
+  '/tools/ncre3/common.js',
+  '/tools/ncre3/quiz.html',
+  '/tools/ncre3/ext.html',
+  '/tools/ncre3/guide.html',
+  '/tools/ncre3/tips.html',
+  '/tools/ncre3/subnet.html',
+  '/tools/ncre3/schedule.ics',
+];
 // Refreshed on a schedule. Fetched during install, never mixed into the hashed precache.
 const DIGEST_JSON = '/tools/digest/digest.json';
 
@@ -64,7 +83,10 @@ export async function writeServiceWorker(root) {
   }
 
   const hardPages = APP_PAGES.filter((url) => !shell.includes(url));
-  const extra = unique([...postUrls, ...icons]).filter((url) => !shell.includes(url) && !hardPages.includes(url));
+  const staticExtras = STATIC_EXTRAS.filter((url) => existsSync(urlToFile(root, url)));
+  const extra = unique([...postUrls, ...icons, ...staticExtras]).filter(
+    (url) => !shell.includes(url) && !hardPages.includes(url),
+  );
 
   // digest.json is intentionally absent here. A scheduled refresh must not mint a new worker.
   const hash = createHash('sha256');
@@ -160,28 +182,38 @@ self.addEventListener('fetch', (event) => {
 });
 
 async function networkFirstNavigation(request) {
+  const cached = await matchNavigation(request);
+  const controller = typeof AbortController === 'function' ? new AbortController() : null;
+  const timeoutMs = cached ? 6000 : 18000;
+  const timer = controller ? setTimeout(() => controller.abort(), timeoutMs) : 0;
   try {
     const headers = new Headers();
     const accept = request.headers.get('Accept');
     if (accept) headers.set('Accept', accept);
-    const response = await fetch(new Request(request.url, {
+    const init = {
       headers,
-      cache: 'no-store',
+      cache: 'no-cache',
       redirect: 'follow',
-    }));
-    if (response && response.ok && response.type === 'basic' && !response.redirected) {
-      const cache = await caches.open(CACHE);
-      try {
-        await cache.put(pagePath(new URL(request.url).pathname), response.clone());
-      } catch {
-        /* The network response is still returned when it cannot be stored. */
+    };
+    if (controller) init.signal = controller.signal;
+    const response = await fetch(new Request(request.url, init));
+    if (timer) clearTimeout(timer);
+    if (response && response.ok && response.type === 'basic') {
+      const finalPath = pagePath(new URL(response.url || request.url).pathname);
+      if (finalPath !== OFFLINE_URL) {
+        const cache = await caches.open(CACHE);
+        try {
+          await cache.put(finalPath, response.clone());
+        } catch {
+          /* The network response is still returned when it cannot be stored. */
+        }
       }
     }
-    if (response) return response;
+    if (response && (response.status < 500 || !cached)) return response;
   } catch {
-    /* Network unavailable: try a cached page, then the pause page. */
+    if (timer) clearTimeout(timer);
+    /* Network unavailable or timed out: try a cached page, then the pause page. */
   }
-  const cached = await matchNavigation(request);
   if (cached) return cached;
   const offline = await caches.match(OFFLINE_URL);
   if (offline) return offline;
@@ -192,7 +224,16 @@ async function cacheFirst(request) {
   const cached = await caches.match(request);
   if (cached) return cached;
   try {
-    return await fetch(request);
+    const response = await fetch(request);
+    if (response && response.ok && response.type === 'basic') {
+      const cache = await caches.open(CACHE);
+      try {
+        await cache.put(request, response.clone());
+      } catch {
+        /* Ignore storage quota errors on large optional data files. */
+      }
+    }
+    return response;
   } catch {
     return Response.error();
   }
@@ -200,7 +241,7 @@ async function cacheFirst(request) {
 
 async function networkFirstData(request) {
   try {
-    const response = await fetch(new Request(request.url, { cache: 'no-store' }));
+    const response = await fetch(new Request(request.url, { cache: 'no-cache' }));
     if (response && response.ok && response.type === 'basic') {
       const cache = await caches.open(CACHE);
       try {
@@ -224,6 +265,7 @@ async function matchNavigation(request) {
 }
 
 function pagePath(pathname) {
+  if (pathname.endsWith('/index.html')) return pathname.slice(0, -10);
   if (pathname.endsWith('/')) return pathname;
   const last = pathname.split('/').pop() || '';
   if (last.includes('.')) return pathname;
