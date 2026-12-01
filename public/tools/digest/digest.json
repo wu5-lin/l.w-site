@@ -1,23 +1,23 @@
 {
-  "updated": "2026-11-30 11:55 UTC",
+  "updated": "2026-12-01 00:14 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-11-30",
-        "tag": "MarketWatch",
-        "title": "牛市的下一阶段即将开始。根据摩根士丹利的迈克·威尔逊（Mike Wilson）的观点，以下是值得买入的资产。",
-        "summary": "A team at the investment bank recommends increasing exposure to quality cyclical stocks and selectively buying beneficiaries of artificial-intelligence capital expenditure.",
-        "url": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
-        "source": "MarketWatch",
+        "tag": "The Block",
+        "title": "CFTC 提名人明确参议院委员会为预测市场，人员配置成为焦点",
+        "summary": "The Senate Agriculture Committee took one step closer to confirming President Donald Trump's picks to lead the CFTC.",
+        "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+        "source": "The Block",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-11-30",
         "tag": "Seeking Alpha",
-        "title": "11 月热门金融股：Fiserv、Rocket Companies、Flywire",
+        "title": "Golden Pass LNG Train 2不太可能达到年底完工目标 - 路透中文网",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4677229-top-financial-stocks-in-november-fiserv-rocket-companies-flywire?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4677579-golden-pass-lng-train-2-unlikely-to-meet-year-end-completion-target-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -25,29 +25,9 @@
       {
         "date": "2026-11-30",
         "tag": "Seeking Alpha",
-        "title": "Shopify报告称，黑色星期五的GMV（商品交易总额）增长超过20%",
+        "title": "ONE Gas 指引 2027 财年盈利高于市场预期，并上调长期每股收益增长目标",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4677231-shopify-reports-black-friday-gmv-was-up-more-than-20?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Seeking Alpha",
-        "title": "据报道，随着Advance接近27亿美元的收购交易，Lindblad股价上涨20%",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677222-lindblad-jumps-20-as-advance-nears-27b-takeover-deal---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Seeking Alpha",
-        "title": "GEO Group将通过加速股票回购（ASR）计划回购5亿美元的普通股",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677228-geo-group-to-buy-back-500m-in-common-stock-via-asr?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4677577-one-gas-guides-fy-2027-earnings-above-consensus-lifts-long-term-eps-growth-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -55,20 +35,50 @@
       {
         "date": "2026-11-30",
         "tag": "Financial Times",
-        "title": "英伟达的黄仁勋前往华盛顿，将面临棘手问题",
-        "summary": "Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining company’s advanced AI chips",
-        "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
+        "title": "特朗普媒体集团抛售比特币以偿还 10 亿美元债务",
+        "summary": "Trump Media & Technology Group sells cryptocurrency assets and takes on new obligations to repay sum",
+        "url": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-11-30",
+        "tag": "Seeking Alpha",
+        "title": "NeoTerrex 宣布私募 118 万美元",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677575-neoterrex-announces-118m-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Seeking Alpha",
+        "title": "Sivers Semiconductors 重申 2026 年第四季度收入拐点，因为 1.6B 美元管道转向生产转换",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677578-sivers-semiconductors-reiterates-q4-2026-revenue-inflection-as-1_6b-pipeline-shifts-to?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-30",
         "tag": "Financial Times",
-        "title": "随着桑切斯落败，西班牙极右翼有机会执政",
-        "summary": "Outgoing premier quits as Socialist leader after populist Vox and conservative People’s Party secure parliamentary majority in election",
-        "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+        "title": "美国警告美国公司在华商业风险“加剧”",
+        "summary": "Washington says Beijing’s rules around supply chains and compliance with foreign laws ‘fundamentally altered the landscape’",
+        "url": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
         "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "The Block",
+        "title": "随着 WLFI 和 TRUMP 代币的下滑，特朗普媒体通过比特币支持的贷款清除了 8.835 亿美元的债务",
+        "summary": "Trump Media repurchased $883.5M in convertible notes with cash and about $450M in bitcoin-backed financing, leaving none outstanding.",
+        "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+        "source": "The Block",
         "region": "en",
         "category": "投资"
       },
@@ -76,7 +86,7 @@
         "date": "2026-11-30",
         "tag": "Financial Times",
         "title": "美国科技股有望在艰难的一个月结束时上涨",
-        "summary": "November has been marked by volatile trading as conviction in AI trade comes under strain",
+        "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
         "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
@@ -84,40 +94,20 @@
       },
       {
         "date": "2026-11-30",
-        "tag": "MarketWatch",
-        "title": "我丈夫今年 60 岁，负责维护他父亲的房子。他妹妹在那里免费住。他们父亲去世后，我们可以将她驱逐出去吗？",
-        "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-        "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "MarketWatch",
-        "title": "麦莉·赛勒斯在弗兰克·辛纳屈位于棕榈泉的前宅邸举行了婚礼，该宅邸现已成为度假屋。",
-        "summary": "After a stunning wedding ceremony in Palm Springs, Calif., Miley Cyrus and Maxx Morando are part of the history of an iconic midcentury modern estate that formerly belonged to Frank Sinatra.",
-        "url": "https://www.marketwatch.com/story/miley-cyrus-got-married-in-frank-sinatras-former-palm-springs-home-and-its-a-vacation-rental-6874b413?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "MarketWatch",
-        "title": "史蒂文·斯皮尔伯格以2230万美元的价格出售位于洛杉矶的豪华牧场，比要价低了800万美元",
-        "summary": "Filmmaker Steven Spielberg has sold the sprawling Los Angeles ranch where he housed his horses for $22.3 million—just two months after listing the palatial estate.",
-        "url": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories",
-        "source": "MarketWatch",
+        "tag": "The Block",
+        "title": "随着比特币交易价格低于 60,000 美元，加密货币挖矿和人工智能相关股票飙升",
+        "summary": "Bitdeer and Bit Digital jump 14% as miners pivot to AI and HPC, while Bitcoin miner reserves hit their lowest level since 2010.",
+        "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+        "source": "The Block",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-11-30",
         "tag": "Financial Times",
-        "title": "欧盟特使表示，欧洲可以在工业人工智能竞赛中击败美国和中国",
-        "summary": "Siemens chair Jim Snabe points to continent’s manufacturing expertise as an advantage for practical application of AI",
-        "url": "https://www.ft.com/content/102b6f9e-6351-4b8d-9931-8ba61f9dcdc8?syn-25a6b1a6=1",
+        "title": "路易威登 (Louis Vuitton) 在努力提高销售额后任命了新任首席执行官",
+        "summary": "Pietro Beccari will make way for Damien Bertrand, the former boss of cashmere specialist Loro Piana",
+        "url": "https://www.ft.com/content/a5c0cc66-5367-4ec4-8026-a728a9271d7d?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
@@ -125,39 +115,49 @@
       {
         "date": "2026-11-30",
         "tag": "The Block",
-        "title": "LayerZero正在开发基于哈希的证明器，以添加第二条后量子路径",
-        "summary": "This work aims to provide the Zero network with a second path to post-quantum proving under a different set of cryptographic assumptions.",
-        "url": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
+        "title": "TD Cowen 预计民主党将在代币暴跌后调查 World Liberty Financial",
+        "summary": "\"Democrats will investigate not just retail losses but also the inner financial workings of World Liberty,\" said Jaret Seiberg of TD Cowen.",
+        "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
         "source": "The Block",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-11-29",
-        "tag": "The Block",
-        "title": "过去两年，CZ 支持的 YZi Labs 向机器人初创公司提供的资金多于加密货币公司",
-        "summary": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.",
-        "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "The Block",
-        "title": "领先的密码学研究人员成立了揭露密码破解的小组",
-        "summary": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab.",
-        "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
-        "source": "The Block",
+        "date": "2026-11-30",
+        "tag": "CNBC Markets",
+        "title": "比尔·阿克曼 (Bill Ackman) 预计 2026 年年底将出现“牛市”",
+        "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
+        "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+        "source": "CNBC Markets",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-11-29",
         "tag": "FT中文网",
-        "title": "封测扩产遇专利考验 芯德上市12天遭前东家索偿",
-        "summary": "芯德半导体刚募资扩产，便遭长电先进索偿3.6亿元。若法院颁令涉案产品停产停售，或将冲击现有订单交付",
-        "url": "https://www.ftchinese.com/story/cd92887c-2ac2-4734-bf14-d6e08c121b22",
+        "title": "国产机器人加速走向全球：规模扩张背后的挑战与应对",
+        "summary": "何适、林怡：产品进入海外市场只是全球化经营的起点；企业能否建立品牌、渠道、服务和合规体系，将技术与制造优势转化为持续订单和合理利润，才是决定其能否真正站稳国际市场的关键。",
+        "url": "https://www.ftchinese.com/story/63f9545b-6294-4e7e-ad22-04d881dd47c2",
+        "source": "FT中文网",
+        "region": "cn",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "FT中文网",
+        "title": "美国民主党赢得中期选举后ESG未来的政策走向",
+        "summary": "郑志刚：民主党建制派所倡导的ESG运动，不仅没有为企业的实际经营和管理改善带来实质性益处，而且引发大量直接和间接治理成本。",
+        "url": "https://www.ftchinese.com/story/ad81ab4f-d64f-44d7-8354-37a98b3a7523",
+        "source": "FT中文网",
+        "region": "cn",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "FT中文网",
+        "title": "“低买高卖”为何是投资的伪策略？",
+        "summary": "黄凡：真正的策略不是预测最低点和最高点，而是在无法知道顶底的条件下，通过有效的资产配置策略以及再平衡战术来跟上市场节奏，并分享到好赛道、好公司为投资人带来的长期收益。",
+        "url": "https://www.ftchinese.com/story/d99255b6-569c-4c2e-972b-ff507a6b0533",
         "source": "FT中文网",
         "region": "cn",
         "category": "投资"
@@ -166,10 +166,70 @@
     "科研": [
       {
         "date": "2026-11-30",
+        "tag": "ScienceDaily 材料",
+        "title": "这种阻止子弹的金属泡沫可以使汽车变得更加安全",
+        "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Nature 材料",
+        "title": "作者更正：富勒烯衍生的分级 sp2 碳表现出统一的硬度、弹性和热稳定性",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-79662-8",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Nature 材料",
+        "title": "深度学习驱动的多材料结构逆向设计，具有定制的各向异性机械响应",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-79592-5",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Nature 材料",
+        "title": "下颌 All-on​-4 假体聚醚醚酮和钛合金框架的三维有限元分析",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-82743-9",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-30",
         "tag": "Nature 材料",
         "title": "元素金属的体积电子密度预测和拓扑敏感性验证",
         "summary": "",
         "url": "https://www.nature.com/articles/s41598-026-82598-0",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Nature 材料",
+        "title": "作者更正：通过磷光体辅助热激活延迟荧光敏化窄带发射实现超低功耗 OLED",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-79463-z",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Nature 材料",
+        "title": "智能隐形眼镜中的二维材料：从先进传感到眼部保护",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41699-026-00761-7",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -187,9 +247,9 @@
       {
         "date": "2026-11-30",
         "tag": "Nature 材料",
-        "title": "使用偏高岭土和稻壳灰对泥灰土进行碱活化稳定：UCS性能和SEM观察",
+        "title": "使用 IRMOF-3-AC-Pt-NPs 同时吸附合成废水中的金胺 O 和亚甲基蓝",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-81688-3",
+        "url": "https://www.nature.com/articles/s41598-026-78928-x",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -197,9 +257,9 @@
       {
         "date": "2026-11-30",
         "tag": "Nature 材料",
-        "title": "负载锦葵提取物的聚己内酯/聚乙二醇/明胶纳米纤维在感染伤口中的潜在应用",
+        "title": "在单组分碱活化粘合剂中提高洗涤水的价值",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-82794-y",
+        "url": "https://www.nature.com/articles/s41598-026-82050-3",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -207,9 +267,9 @@
       {
         "date": "2026-11-30",
         "tag": "Nature 材料",
-        "title": "用于低阻抗和抗运动表面肌电图的凹槽单微针电极",
+        "title": "通过可逆固液转变实现形状自适应生物电子学",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41528-026-00671-0",
+        "url": "https://www.nature.com/articles/s41565-026-02318-7",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -217,9 +277,9 @@
       {
         "date": "2026-11-30",
         "tag": "Nature 材料",
-        "title": "通过经实验验证的预测性计算平台发现淀粉样蛋白样短肽组装密码",
+        "title": "蓄热无花果全无花果和分半无花果日光干燥水分传输实验研究",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-79591-6",
+        "url": "https://www.nature.com/articles/s41598-026-82512-8",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -227,29 +287,9 @@
       {
         "date": "2026-11-30",
         "tag": "Nature 材料",
-        "title": "中间基台设计对数字化制作的全口种植上颌义齿周围种植体微应变的影响：一项体外研究",
+        "title": "用于定量检测 Cu2+ 和 Hg2+ 的双响应荧光介孔二氧化硅复合微球",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-76281-7",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Nature 材料",
-        "title": "用于多组分药物制剂可持续紫外-可见光化学计量分析的数字孪生辅助校准数据增强",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-76619-1",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Nature 材料",
-        "title": "使用由黄粉虫幼虫外骨骼升级再造的壳聚糖-甘油基底制成的可拉伸电子皮肤，用于人机交互",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-59969-8",
+        "url": "https://www.nature.com/articles/s41598-026-80815-4",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -283,55 +323,15 @@
         "source": "ScienceDaily 材料",
         "region": "en",
         "category": "科研"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Nature 材料",
-        "title": "强脉冲光焊接 Sn-58Bi/ENIG 接头中 Bi 电迁移的微观结构控制抑制",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-83088-z",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Nature 材料",
-        "title": "γ-氧化铝负载氧化锶上硼氢化钠甲醇解产氢的催化性能和动力学模型",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-82515-5",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Nature 材料",
-        "title": "根据 FEMA P695 对具有不同长度剪力连接的钢矩框架的抗震性能系数进行量化",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-79210-w",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-28",
-        "tag": "ScienceDaily 材料",
-        "title": "科学家创造出令人惊叹的不褪色涂料，无需任何单一颜料",
-        "summary": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silicon spheres to produce durable colors that remain consistent from different viewing angles. The coating is so lightweight that the color layer for an entire passenger airliner could theoretically weigh less than a carton of milk.",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
       }
     ],
     "web3": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "tag": "PANews",
-        "title": "Fusionist：审计预计12月1日前完成，将部署新版BEP-20 ACE合约",
-        "summary": "PANews 11月30日消息，Fusionist发文公布安全事件后续恢复进展称，相关审计预计将于12月1日前完成，审计结束后将部署新版BEP-20 ACE合约。此外，Fusionist称已加强服务器安全防护，并改进监控及预警机制，以便更早发现潜在问题，目前恢复工作正按计划推进。",
-        "url": "https://www.panewslab.com/zh/articles/01a22c4e-9084-73e8-960a-be8bd44198db",
+        "title": "特朗普媒体以4.5亿美元比特币抵押贷款回购8.835亿美元票据，拟出售未抵押BTC支持运营",
+        "summary": "PANews 12月1日消息，据The Block报道，特朗普媒体与科技集团（TMTG）已通过现金和新的比特币抵押融资，回购了全部8.835亿美元将于2028年5月到期的可转换债券。公司使用了约4.5亿美元新比特币担保融资的收益，并利用出售比特币相关证券所得的资金来偿还剩余款项，目前公司已无未偿还的可转换债券。截至9月30日，特朗普媒体报告持有3.934亿美元现金及短期投资，并持有约15,649枚BTC。 特朗普媒体临时CEO Kevin McGurn表示：“正如我们在第三季度财报电话会议上所述，我们使用现金和信贷相结合的方式，如期履行了债券义务。",
+        "url": "https://www.panewslab.com/zh/articles/01a22ef0-2db6-720f-8d3a-f87c6dd63f07",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -339,9 +339,9 @@
       {
         "date": "2026-11-30",
         "tag": "PANews",
-        "title": "币安钱包上线 RWA 理财专区，集成多类机构级代币化资产收益产品",
-        "summary": "PANews 11月30日消息，据币安公告，币安钱包在 DeFi 板块上线 RWA 理财专区，集成多个第三方协议的机构级代币化现实世界资产（RWA）收益产品，包括代币化再保险、债券、投资基金、私募股权及机构借贷策略。用户可以查看底层资产、收益来源、费用、预期年化收益率（APY）及赎回规则，并在钱包内直接申购和管理持仓。币安钱包还将推出 RWA 理财季活动，联合 Bitwise、Ember、Plume、Unitas 提供总计 100 万美元等值奖励。公告称，币安钱包不发行、不担保相关产品，投资本金不受保障。",
-        "url": "https://www.panewslab.com/zh/articles/01a22c4c-4394-77d1-9d8f-15bc73badd61",
+        "title": "SpaceX旗下Cursor更名Grok Build，智能体窗口提速3倍",
+        "summary": "PANews 12月1日消息，马斯克于11月30日发布公告，宣布将旗下AI编程产品Cursor与原有编程产品统一整合为“Grok Build”品牌，推出面向开发者和企业团队的全新AI编程平台。整合后，Cursor升级为Grok Build桌面应用，原有集成开发环境、智能体会话和第三方模型支持均保持不变；Grok Build TUI则成为配套终端产品。 官方称，本次版本完全重写了“智能体窗口”，使其加载更快、内存占用更低，响应速度提升3倍，长时间智能体会话之间的切换也由数秒缩短至近乎即时。此外，新平台还引入了多人协作“项目”功能、托管应用部署、智能体开发套件及计算机使用能力等。",
+        "url": "https://www.panewslab.com/zh/articles/01a22ee5-003d-77f2-9a60-94913baf3ba5",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -349,9 +349,9 @@
       {
         "date": "2026-11-30",
         "tag": "PANews",
-        "title": "7年前以约8000美元买入BTC的巨鲸转出117 BTC，疑似获利了结",
-        "summary": "PANews 11月30日消息，据Onchain Lens监测，一巨鲸地址（1JaLc…pf5Q）将117.19枚BTC（约700万美元）转入Galaxy Digital、Wintermute、Cumberland、Kraken和Bitstamp，可能准备出售。该地址约7年前以每枚约7970美元的价格买入这批BTC，目前潜在盈利约606万美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a22c42-8ca7-7690-ad90-0bfb5c74b326",
+        "title": "别让 AI 失控！Anthropic CEO 提出五项立法原则，为行业“踩刹车”",
+        "summary": "Anthropic CEO Dario Amodei 发文提出前沿AI立法五项原则，并披露公司已将下一代模型预训练推迟至少六周、对新模型设14天等待期等自愿举措。",
+        "url": "https://www.panewslab.com/zh/articles/01a22d58-57c7-74c4-82f8-ac5d7760e511",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -359,59 +359,19 @@
       {
         "date": "2026-11-30",
         "tag": "PANews",
-        "title": "香港证监会提醒投资者提防无牌虚拟资产交易平台Ju.com（聚币）",
-        "summary": "PANews 11月30日消息，香港证监会（SFC）官方微信公众号发文称，提醒投资者提防无牌虚拟资产交易平台Ju.com（中文名称或为“聚币”）。证监会可疑虚拟资产交易平台警示名单显示，该实体自称在 ju.com 经营虚拟资产交易平台，涉嫌从事无牌活动，有投资者反映提取资产困难。Ju.com于2026年1月26日被列入该名单，相关记录于11月11日更新。证监会提示，未持牌平台不受其监管，若平台停运、倒闭或遭黑客攻击，投资者可能损失全部资产。",
-        "url": "https://www.panewslab.com/zh/articles/01a22c40-3450-73f9-b582-5b7deae08773",
+        "title": "OpenAI告诫研究人员应规避涉及破解密码学的数学研究",
+        "summary": "PANews 12月1日消息，据The Information报道，OpenAI首席研究官Mark Chen近日告诉公司研究人员，停止利用公司的AI技术来解决可能破坏密码学的数学或算法问题。Mark Chen提醒员工，公司需要“谨慎行事”。他表示，一旦在加密技术领域取得突破，其造成的冲击可能比近期多个网站紧急修复的安全漏洞更加严重，甚至可能“让整个互联网陷入瘫痪”。",
+        "url": "https://www.panewslab.com/zh/articles/01a22ee1-52d1-779d-b810-12f28b1b9f5a",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-11-30",
-        "tag": "Decrypt",
-        "title": "皇家联合军种防卫研究所：落后的政府有成为加密货币犯罪“威胁的一部分”的风险",
-        "summary": "A RUSI paper warns that drug dealers, sanctions evaders and spies increasingly rely on the same crypto infrastructure to move money.",
-        "url": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "CoinDesk",
-        "title": "随着股市反弹，比特币预计将在11月下跌，期权交易员转向看跌期权",
-        "summary": "Bitcoin (BTC) started the week lower, and is on course for its worst month since June 2022 with the price stuck in a range as stocks rebound.",
-        "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-30",
         "tag": "Cointelegraph",
-        "title": "2025 年和 2026 年，YZi Labs 在机器人领域的投资超过了加密货币领域。",
-        "summary": "The former Binance Labs deployed a total of $905 million across 134 investments in 2025 and 2026, including $242 million for robotics.",
-        "url": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Decrypt",
-        "title": "WLFI发生了什么？特朗普支持的代币在周末暴跌中腰斩",
-        "summary": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out.",
-        "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Cointelegraph",
-        "title": "2018年以来最糟糕的11月：本周比特币的三大看点",
-        "summary": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week.",
-        "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Cosmos Hub 验证器停止区块链以修补安全漏洞",
+        "summary": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain.",
+        "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
@@ -419,9 +379,29 @@
       {
         "date": "2026-11-30",
         "tag": "CoinDesk",
-        "title": "美国就业数据、Strategy退出MSCI、纳斯达克延长交易时间：下周加密货币市场展望",
-        "summary": "Your look at what’s coming in the week starting Nov. 30.",
-        "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+        "title": "Anthropic 的人工智能找到了攻击加密的新方法，但不会造成“现实世界”的后果",
+        "summary": "The Claude maker says its discovery could have implications for future encryption, but the attack cannot practically break systems used today.",
+        "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+        "source": "CoinDesk",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Decrypt",
+        "title": "比特币研究人员提出了保留钱包功能的抗量子签名",
+        "summary": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.",
+        "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "CoinDesk",
+        "title": "美国参议院委员会推进 CFTC 提名人进行最终投票",
+        "summary": "The Commodity Futures Trading Commission is closer to shedding the unusual status as a single-member commission, with a confirmation vote pending on two additions.",
+        "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
         "source": "CoinDesk",
         "region": "en",
         "category": "web3"
@@ -429,9 +409,29 @@
       {
         "date": "2026-11-30",
         "tag": "Cointelegraph",
-        "title": "法国参议院推进2027年预算，拟议提高加密货币罚款金额",
-        "summary": "The proposed penalties remain subject to the legislative process, with the Senate scheduled to vote on the full 2027 budget on Dec. 9.",
-        "url": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "这是今天加密货币领域发生的事情",
+        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Decrypt",
+        "title": "这个人工智能聊天机器人可以处理加密的提示——但暂时不要与它分享你的秘密",
+        "summary": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.",
+        "url": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Cointelegraph",
+        "title": "USD1 恢复了挂钩，但 Gate 的客户能按时取回他们的代币吗？",
+        "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
+        "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
@@ -439,19 +439,39 @@
       {
         "date": "2026-11-30",
         "tag": "Cointelegraph",
-        "title": "在11月最后一个交易日之前，比特币ETF的资金流出接近60亿美元",
-        "summary": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
-        "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Mercado Bitcoin 在遭受 4900 万美元黑客攻击后恢复了更多交易服务",
+        "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
+        "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
       },
       {
         "date": "2026-11-30",
+        "tag": "Decrypt",
+        "title": "黄仁勋在婚外情丑闻中幸存下来。英伟达董事会可能没那么幸运",
+        "summary": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
+        "url": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Decrypt",
+        "title": "Anthropic 推迟了下一个人工智能模型的训练，限制了人工智能的自我改进速度",
+        "summary": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.",
+        "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-11-30",
         "tag": "CoinDesk",
-        "title": "Ripple的借贷系统获得了足够的投票，将利息支付引入XRP账本",
-        "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
-        "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+        "title": "Anthropic 的克劳德发现了密码学的重大突破，但研究人员表示比特币和以太坊是安全的",
+        "summary": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
+        "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
         "source": "CoinDesk",
         "region": "en",
         "category": "web3"
@@ -459,193 +479,173 @@
       {
         "date": "2026-11-30",
         "tag": "CoinDesk",
-        "title": "随着人工智能板块的反弹提振亚洲股市，比特币跌至 59,000 美元",
-        "summary": "Bitcoin gave up most of an early climb to $60,500, while one analyst said the daily chart still shows lower highs and pointed to $58,000 as support.",
-        "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+        "title": "人工智能购物代理覆盖了一半的黑色星期五商家，但处理的订单量不到 1%",
+        "summary": "Agent orders are growing fast, but remain a sliver of commerce: Forter saw 115× year-over-year growth, while agents made 68.3 million blockchain payments worth $3.7 million in Q3.",
+        "url": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
         "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Decrypt",
-        "title": "比特币 ETF 11 月退出金额达 55 亿美元，打破月度流出记录",
-        "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
-        "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "Decrypt",
-        "title": "什么是Qwen？阿里巴巴AI模型家族指南",
-        "summary": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its models work, and which ones you should use right now.",
-        "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
-        "source": "Decrypt",
         "region": "en",
         "category": "web3"
       }
     ],
     "科技": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "tag": "IT之家",
-        "title": "DeepSeek 招聘新岗位，加码 AI 智能体开发",
-        "summary": "IT之家 11 月 30 日消息，DeepSeek 官网招聘信息显示，该公司正在为办公 Agent 和 Computer Use Agent 团队招聘实习 / 全职员工，工作地点位于浙江杭州或北京。 IT之家查询 DeepSeek 官网获悉，该岗位的工作职责包括识别 Agent 能力短板、构建多维度评测体系，以及建设高质量数据等。 通用要求方面， 两个岗位均要求应聘者拥有主流 Agent 产品的深度使用经验 ，对模型产出有清晰的判断标准与内在追求，对“好”有明确的界定能力。 同时，这些岗位要求应聘者理解模型训练与优化的基本原理、 精通 Prompt Engineering （提示词工程）和 Vibe Coding（氛围编程） ，对 AI Agent 领域有真实的热情，持续关注前沿进展。 细分要求方面，办公 Agent 岗位需要对工作任务中的知识创造、信息表达与设计美学有深入理解和独到追求，或在专业工作产出、创意内容等方向拥有深度实践经验。 Computer Use Agent 岗位将负责 CUA 的模型能力优化，定义 CUA 的评估标准和典型场景。应聘者需深度使用过 CUA 产品，对某类场景的常用软件或工作流有深入了解和使用经验。或是曾经参与 Computer Use / Browser Use Agent 的测评。",
-        "url": "https://www.ithome.com/1/034/703.htm",
+        "title": "苹果称 OpenAI 涉嫌窃取其至少 481 项商业机密，而且这个数字只是“冰山一角”",
+        "summary": "IT之家 12 月 1 日消息，据彭博社报道，苹果公司已经查实至少 481 项其声称被 OpenAI 通过挖角窃取的商业秘密，这家 iPhone 厂商在当地时间周一提交的法庭文件中表示，这个数字“仅仅是冰山一角”。 苹果计划更新今年七月提起的诉讼，补充更多细节。苹果指控这家 ChatGPT 开发企业有组织地通过应聘人员和入职员工，窃取其在硬件与设计方面的商业秘密。 苹果的代理律师表示，随着证据进一步核查，预计还会发现更多泄密事项。 IT之家注意到，这份文件提交的几天前， OpenAI 刚刚提出反指控 ，称苹果破坏它的供应商合作关系，依靠不公平的雇佣协议限制人才流动。OpenAI 还在周五向加州圣何塞联邦法院提交反诉，指控苹果窃取了 OpenAI 的商业秘密。 这场双向的知识产权纠纷，让曾经的合作方在关键节点走向对立。两家企业此前达成协议，把 ChatGPT 直接集成到 iPhone、iPad 以及 Mac 系统中，而 OpenAI 同时在推进自有硬件产品的研发销售计划，这会让它和苹果形成竞争关系。 这场商业秘密纠纷的背景是数百名苹果员工跳槽加入 OpenAI。苹果起诉了 OpenAI、其硬件负责人以及一名前 iPhone 硬件工程师，指控几人串通， 从苹果离职员工处获取和产品设计、生产制造、元器件技术、测试方法以及供应链相关的机密信息。 苹果在周一的文件中提出， 有迹象显示 OpenAI 还窃取了涉及产品战略、成本、销售以及人员信息的商业秘密。 作为回应，OpenAI 援引了周五提交的诉状内容，指控苹果借助内部制度“困住”并惩罚想要跳槽的员工。 “才华出众的年轻人本以为自己要来库比蒂诺工作，”OpenAI 的律师在文书中写道，“结果却是踏入了加州旅馆：你随时可以办理退房，却永远无法离开。” OpenAI 此前已经否认苹果的相关指控，并在十月的一份法庭文件中称，公司“正在开发面向人工智能时代的全新系列硬件产品”，因此“不需要，也无意获取苹果的商业秘密”。 在诉讼进行期间，OpenAI 主动承诺不会使用苹果声称由前员工窃取的任何商业秘密。 本案案号为 Apple v. Liu，5:26-cv-07078，受理法院是美国加利福尼亚北区联邦地区法院（圣何塞）。",
+        "url": "https://www.ithome.com/1/034/783.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "tag": "IT之家",
-        "title": "大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元",
-        "summary": "IT之家 11 月 30 日消息，大众集团与埃森哲（Accenture）11 月 30 日宣布达成协议，将德国工程服务公司 IAV 转型为 AI 驱动的工程服务与解决方案提供商。 根据协议，埃森哲将收购 IAV 70% 多数股权并主导这家合资公司，大众集团保留 30% 少数股权。IAV 成立于 1983 年，总部位于柏林， 为汽车行业及系统供应商提供工程开发服务 ，大众汽车股份公司目前是其最大股东。 新公司将把 IAV 四十余年的产品工程经验，与埃森哲在 AI 和数据、软件定义产品（SDP）及软件定义汽车（SDV）开发方面的能力、全球交付体系结合，借助埃森哲的客户网络扩大 IAV 的客户群。 大众集团称，IAV 面向的汽车、航空航天、工业设备、能源与国防领域的 SDP 开发与工程转型市场， 2026 年规模约为 698 亿美元 （IT之家注：现汇率约合 4,651.4 亿元人民币） ，预计到 2030 年以年均 11.0% 的速度增至 1,058 亿美元 （现汇率约合 7,050.41 亿元人民币） 。 交易完成后，大众集团仍将是 IAV 的锚定客户。官方称，这笔交易属于大众集团未来规划的一部分，即把投资组合进一步集中于汽车核心业务，同时保持对关键工程与开发能力的战略获取。 埃森哲全球汽车与出行业务负责人 Jürgen Reers 表示，AI 和软件如今定义着任何复杂的工业产品，制造商必须快速重塑自身才能在这一市场中胜出；借助 IAV，双方正在打造一家欧洲工程领域的领军企业。 大众集团负责研发的扩展执行委员会成员 Werner Tietz 表示，新的股权结构让 IAV 获得更大独立性，并打开了汽车行业之外的更多机会；大众集团将继续受益于 IAV 的能力，而埃森哲的加入将加快这一增长阶段。 除汽车业务外，IAV 还将在埃森哲 支持下向航空航天、工业设备、能源和国防 等领域扩展工程能力，并计划开发一个把 AI 贯穿嵌入式系统与 SDP 工程的平台，以提升工程效率。交易仍需满足常规交割条件并取得监管批准。",
-        "url": "https://www.ithome.com/1/034/702.htm",
+        "title": "工程师被谷歌误封号，皮查伊承诺改进自动化账户封禁机制",
+        "summary": "IT之家 12 月 1 日消息，据《商业内幕》报道，一名软件工程师遭谷歌封号的经历近日引发广泛关注。谷歌 CEO 桑达尔 · 皮查伊对此作出承诺：公司将采取措施，避免类似事件再次发生。 当地时间 11 月 29 日，皮查伊在 X 上发文称，谷歌将 改进自动化账户封禁机制 。公司会扩大短信验证的适用范围，让被锁定账户的用户能够 通过短信验证重新获得访问权限 。 此前，AI 智能体初创公司 Railway 的技术支持工程师诺亚 · 邓纳根在 X 上发帖称，自己的谷歌账户遭到封禁。这一事件引发外界猜测，有人怀疑封号 是否与他使用谷歌 AI 工具有关 。 帖子迅速引来大量讨论。不少 X 用户担心，自己使用谷歌 AI 开发工具 Antigravity 是否也会面临类似问题。更令人不安的是，一旦谷歌账户被封，许多存放在谷歌服务中的工作资料和个人文件也可能无法访问。 邓纳根随后透露，自己的账户最终得以恢复正常。他解释说， 重新启用一个长期未使用的账户，触发了谷歌系统的多项欺诈风险检测信号 。 在给《商业内幕》的邮件中，邓纳根进一步还原了事情经过：他先登录一个闲置账户，准备激活赠送的 Google One 服务；随后又登录 Antigravity 的操作环境，系统要求他通过谷歌验证身份。然而，身份验证还没完成，账户就遭到了停用。 邓纳根对此解释道：“所以，严格来说，并不是我使用 Antigravity 本身导致账户停用，而是整个操作链条中的某个环节触发了问题！” 据IT之家了解，谷歌官方账号在 X 上解释称，此次封号与使用 Gemini 或 Antigravity 无关。“我们设有自动化系统，用来识别可能存在账户劫持或滥用行为的异常信号，就像银行会监测可疑的账户访问行为一样。” 谷歌还指出，尽管邓纳根遇到的情况较为罕见，但这类系统仍有可能出现误报。 还有人认为，邓纳根的账户之所以能够恢复， 帖子在 X 上的广泛传播起到了作用 。一位创业公司创始人在 X 上评论道：“如果你在 X 上没有知名账号，就别指望能得到客服支持。” 邓纳根本人对此却没有表现出不满。他在给《商业内幕》的邮件中写道：“我非常感谢谷歌为处理此事所采取的行动，也很高兴他们愿意为广大用户改进服务。我对此没有任何怨言。”",
+        "url": "https://www.ithome.com/1/034/782.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "tag": "IT之家",
-        "title": "R 星为《GTA6》游戏推送 01.003.000 更新，修复大量 Bug",
-        "summary": "IT之家 11 月 30 日消息，RockstarGames 现已为《GTA6》游戏推送 01.003.000 更新，PS5 版体积 1.178GB，XBOX Series X|S 版约 2.6GB。 本次更新修复了大量 Bug ，涉及玩家行为、搭档行为、NPC AI、商店与服装系统，以及警方和通缉系统等。同时修复多个可能导致支线任务和主线任务无法继续推进的问题。 IT之家附本次更新详情如下： 主要修复内容 修复了所有章节中大量阻碍游戏进度的问题。 修复了可能导致支线任务进度卡住或无法继续推进的问题。 修复了多个导致主线任务无法触发的问题。 优化了游戏重启机制。此前，名为「Catering Truck」的任务可能出现重复触发的情况，导致玩家无法完成任务。现在重启游戏即可解决这一问题。 修复了第三章中，玩家完成「Missing Tourists」任务后无法切换角色的问题。 修复了「It's a Date」任务标记从地图上消失的问题。 修复了杰森有时会丢失装有露西亚衣服的袋子的问题。 修复了多个与天气有关的问题，包括天气变化进度卡住或天气快速切换的情况。 修复了第二章中游戏内时间停止推进的问题。 修复了多个导致玩家被困在黑屏界面的问题。 修复了大量可能导致游戏崩溃的问题。 修复了多个游戏音频丢失或音画不同步的问题。 修复了多个导致「无法自动保存」警告错误出现的问题。 修复了 Xbox Series X|S 主机从暂停状态恢复游戏后帧率显示异常的问题。 修复了玩家使用游戏内手机后被困在第一人称视角的问题。 修复了多个游戏内 GPS 问题，包括语音导航过早播报即将到来的转弯、显示错误目的地，以及小地图上不显示导航路线等。 修复了部分终极版内容未能在游戏内商店和商业场所正常显示的问题。 修复了游戏商店菜单中的多个栏目显示异常的问题。 修复了启用「降低载具损伤」设置后，车辆仍会出现不合理损坏的问题。 修复了元交账户余额无法获得利息的问题。 修复了多处碰撞检测和地图边界问题。 玩家行为修复 修复了多个导致玩家被传送到地图其他位置的问题。 修复了玩家身体持续出汗、无法恢复正常状态的问题。 修复了玩家暂时失去角色控制权的问题。 修复了玩家模型陷入地面或悬浮在空中的问题。 修复了玩家被困在各种商店、车库和电梯内的问题。 修复了玩家在 Pay 'n' Spray 汽车改装店内时被强制赶下车的问题。 修复了玩家远距离射击时，攻击无法造成伤害的问题。 修复了玩家引爆染料包后，无法拾取藏匿袋的问题。 修复了多种动画问题，包括肢体异常移动、手臂穿模，以及使用武器、参与战斗或双手持物进行活动时出现的动画异常。 修复了玩家执行某些动作时，角色动画出现扭曲或抖动的问题。 修复了多个武器模型消失或悬浮在空中的问题。 修复了多个手持物品卡在玩家手上、与玩家或其他物品发生穿模，以及物品模型消失的问题。 修复了多个导致玩家无法装备或使用特定武器，以及在某些情况下无法使用武器的问题。 修复了玩家无法在任务中使用自定义武器的问题。 修复了多个玩家处于掩体状态时投掷物轨迹异常的问题。 修复了多个飞刀投掷行为异常的问题。 修复了多个可能导致玩家或搭档角色模型消失的问题。 修复了玩家无法拿出手机的问题。 修复了多个游戏内手机摄像头动画问题，包括手机穿入玩家身体、从行走切换至蹲伏后查看手机时出现动画跳变，以及无法收起手机等。 修复了多个游戏镜头问题，包括镜头转动异常、穿过墙壁或玩家模型，以及镜头与玩家角色脱离等。 修复了徒手近战战斗中双人协同处决无法正常触发的问题。 搭档行为修复 修复了多个角色搭档之间传递武器时出现的问题。 修复了多个武器切换动画无法播放或播放速度过快的问题。 修复了搭档偶尔在游戏过程中或角色切换后突然传送的问题。 修复了角色切换时出现错误强制切换的问题。 修复了玩家在切换角色时死亡的问题。 修复了角色切换功能被阻止的问题。 修复了多个搭档行为异常的问题，包括行走时被卡住、驾驶车辆时发生崩溃、对话内容错误、动画重复播放、在商店内行动异常、无法进入战斗，以及遭到攻击时不寻找掩体等。 环境人群及 NPC 行为修复 修复了 NPC 原地站立、始终无法移动的问题。 修复了环境中的 NPC 在玩家面前突然刷新的问题。 修复了多个 NPC 无法正确回应玩家行为的问题。 修复了 NPC 在发生抢劫事件时没有作出反应的问题。 修复了乘坐皮划艇的 NPC 以极高速度逃离的问题。 修复了手无寸铁的环境 NPC 错误播放掏出武器动画的问题。 修复了多个 NPC 生死状态显示错误的问题，包括本应存活的 NPC 显示为死亡，以及本应死亡的 NPC 仍然存活。 修复了环境 NPC、敌人、任务友方 NPC 和同伴的多个寻路异常问题。 修复了敌方直升机不进行攻击的问题。 修复了吹口哨无法吸引敌人的问题。 修复了多个任务友方 NPC 的问题，包括攻击玩家、被卡住时传送到玩家身边、穿过地面，以及受到惊吓或玩家获得通缉等级后逃跑等。 修复了多个环境 NPC 与玩家或周围场景发生穿模的问题。 修复了酒吧或夜店无法进入或内部没有 NPC 的问题。 修复了起重机行为异常的问题。 修复了多个敌人动画异常的问题，包括动作不自然以及突然切换至其他姿势。 修复了受到威胁或攻击的 NPC 突然恢复站立姿势的问题。 修复了失去意识的 NPC 与船只发生穿模并掉落的问题。 修复了动物原地站立、无法移动的问题。 修复了鱼类漂浮在水面上方，或在玩家面前突然消失的问题。 警方行为及通缉系统修复 修复了警方行为和对话异常的问题。 修复了多个导致通缉等级系统无法正常运行的问题，包括玩家被错误标记为通缉状态、通缉等级错误升降或完全不发生变化，以及周围没有目击者时玩家仍然被通缉等情况。 修复了打开扣押停车场后警报没有响起的问题。 修复了警报系统和监控摄像头的破坏机制无法正常运作的问题。 商店及服装系统修复 修复了多个导致商店店员无法出现的问题。 修复了商店遭到抢劫后关闭时间过长或完全不关闭的问题。 修复了 Pay 'n' Spray 汽车改装店无法使用的问题。 修复了玩家无法购买某些特定武器的问题。 修复了部分商店商品价格显示错误的问题。 修复了多个已拥有的服装从衣柜中消失的问题。 修复了部分临时服装在玩家身上停留时间超出预期的问题。 游戏玩法修复 修复了特技跳跃计数异常的问题，该问题可能导致玩家完成全部特技跳跃后仍无法解锁对应奖励。 修复了多个进度菜单条目显示错误或无法正常更新的问题。 修复了多个游戏内活动的问题，包括射击场靶子重复出现、台球和迷你高尔夫活动中的瞄准行为异常，以及玩家在钓鱼时从船上掉落等。 修复了游戏内 JoySystem 游戏机所提供的多款游戏中的多个问题。 修复了玩家穿戴水肺潜水装备后仍然会耗尽氧气的问题。 修复了玩家在某项任务中拥有无限僵立停的问题。 画面及视觉效果修复 修复了多个纹理显示问题。 修复了预览武器时出现的画面异常问题。 修复了多个反射效果显示错误或异常的问题。 修复了多个遮挡效果异常的问题。 修复了多个抗锯齿效果异常的问题。 修复了多个阴影显示异常的问题，包括画面损坏、像素化、闪烁或突然跳变等。 修复了多个画面异常问题，包括玩家和 NPC 周围出现残影、块状瑕疵或锯齿状异常图像等。 修复了多个充气物体出现异常泄气效果的问题。 修复了多个专注模式下的画面显示问题。 修复了多个使用双筒望远镜和武器瞄准具时的画面问题。 修复了多个场景加载问题，这些问题会导致光照效果突然出现。 修复了多个草地和水面加载异常、突然出现的问题。 修复了 HDR 显示异常导致方向性音频提示图标无法正常变化的问题。 修复了威胁指示器出现画面异常的问题。 修复了道路纹理模糊的问题。 修复了使用 AI 爽窥应用时画面短暂闪烁的问题。 修复了多个载具细节等级异常的问题，包括载具模型细节过低以及不同细节等级模型切换时出现明显跳变的问题。 载具物理效果及行为修复 修复了多个载具突然出现或彼此穿模的问题。 修复了载具重量异常的问题。 修复了多个载具在玩家面前突然消失的问题。 修复了多个载具穿过地面的问题。 修复了环境交通中的车辆保险杠过于容易脱落的问题。 修复了环境交通中的拖车行为异常的问题。 修复了多个环境交通行为异常的问题，包括车辆行驶速度不正确等。 修复了多个车载机枪移动异常的问题。 修复了飞机坠毁后行为异常的问题。 用户界面及显示修复 修复了角色切换后，部分操作提示无法显示的问题。 修复了地图上所有任务标记被移除的问题。 修复了区域用户界面显示异常的问题。 修复了热水浴缸场景中无法显示「坐下」提示的问题。 修复了游戏内手机的所有应用均显示为「不可用」的问题。 修复了使用游戏内手机的相机应用时，照片图库错误显示已满的问题。",
-        "url": "https://www.ithome.com/1/034/701.htm",
+        "title": "苹果 watchOS 27.3 开发者预览版 Beta 3 发布",
+        "summary": "【 点此直达升级教程 】 IT之家 12 月 1 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 开发者预览版 Beta 3 更新（内部版本号：24S5304a），本次更新距离上次发布 Beta/RC 间隔 14 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS 历史固件下载大全： 《 苹果 iOS / iPadOS / macOS 固件下载 / 更新日志大全 》 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 watchOS 27 发布历史： 2026-11-17：watchOS 27.3 Beta 2 (24S5296d) 2026-11-10：watchOS 27.2.1 (24S132) 2026-10-27：watchOS 27.2 (24S118) 2026-10-20：watchOS 27.2 RC (24S116) 2026-10-14：watchOS 27.2 Beta 4 (24S5112a) 2026-10-06：watchOS 27.2 Beta 3 (24S5101f) 2026-09-29：watchOS 27.0.1 (24R365) 2026-09-22：watchOS 27.2 Beta 2 (24S5091f) 2026-09-17：watchOS 27.2 Beta (24S5086l) 2026-09-15：watchOS 27.0 (24R364) 2026-09-10：watchOS 27.0 RC (24R363) 2026-09-01：watchOS 27.0 Beta 8 (24R5360a) 2026-08-25：watchOS 27.0 Beta 7 (24R5358a) 2026-08-18：watchOS 27.0 Beta 6 (24R5353a) 2026-08-11：watchOS 27.0 Beta 5 (24R5347a) 2026-07-21：watchOS 27.0 Beta 4 (24R5325h) 2026-07-07：watchOS 27.0 Beta 3 (24R5315i) 2026-06-24：watchOS 27.0 Beta 2 (24R5305g) 2026-06-09：watchOS 27 Beta (24R5289n) IT之家小伙伴如果找到更多新内容，可以在投稿或评论区中提出你的发现~[微笑]",
+        "url": "https://www.ithome.com/1/034/781.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
+        "date": "2026-12-01",
+        "tag": "IT之家",
+        "title": "苹果 visionOS 27.3 开发者预览版 Beta 3 发布",
+        "summary": "IT之家 12 月 1 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3 开发者预览版 Beta 3 更新（内部版本号：24N5307a），本次更新距离上次发布 Beta/RC 间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 visionOS 27 发布历史： 2026-11-17：visionOS 27.3 Beta 2 (24N5298d) 2026-11-10：visionOS 27.2.1 (24N124) 2026-10-27：visionOS 27.2 (24N120) 2026-10-20：visionOS 27.2 RC (24N118) 2026-10-14：visionOS 27.2 Beta 4 (24N5114a) 2026-10-06：visionOS 27.2 Beta 3 (24N5103f) 2026-09-29：visionOS 27.0.1 (24M372) 2026-09-22：visionOS 27.2 Beta 2 (24N5093f) 2026-09-17：visionOS 27.2 Beta (24N5088l) 2026-09-15：visionOS 27.0 (24M362) 2026-09-10：visionOS 27.0 RC (24M362) 2026-09-01：visionOS 27.0 Beta 8 (24M5361a) 2026-08-25：visionOS 27.0 Beta 7 (24M5359a) 2026-08-18：visionOS 27.0 Beta 6 (24M5355a) 2026-08-11：visionOS 27.0 Beta 5 (24M5348b) 2026-07-21：visionOS 27.0 Beta 4 (24M5326g) 2026-07-07：visionOS 27.0 Beta 3 (24M5316k) 2026-06-23：visionOS 27.0 Beta 2 (24M5306i) 2026-06-09：visionOS 27 Beta (24M5291p) IT之家小伙伴如果找到更多新内容，可以在投稿或评论区中提出你的发现~[微笑]",
+        "url": "https://www.ithome.com/1/034/780.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "爱范儿",
+        "title": "早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价",
+        "summary": "· Google 承认误封开发者账号，将扩大短信自助解封范围 · Cursor 桌面版更名为 Grok Build · 奕境汽车与宇树签约，机器人将进店做导购 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
         "date": "2026-11-30",
+        "tag": "Ars Technica",
+        "title": "VMware 迁移将 Romanoff Renovations 的 IT 成本降低了 40%",
+        "summary": "\"We made our accounting folks extremely ecstatic.\"",
+        "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-01",
         "tag": "钛媒体",
-        "title": "明阳智能终止德华芯片收购，十个月跨界航天并购终折戟",
-        "summary": "监管问询悬顶、主业巨亏承压，关联题材炒作终回归基本面。",
-        "url": "https://www.tmtpost.com/8223106.html",
+        "title": "【钛晨报】中国发布伦理指引规范智能机器人研发；中国对部分腿式机器人相关物项实施出口管制；大摩最新发声：新一轮上涨行情开启，应提高周期股以及高风险股票配置比例",
+        "summary": "生物制造产业发展“十五五”规划发布；品胜旗舰店已下架全部充电宝；奈雪的茶回应网传创始人资不抵税：为不实信息；腾讯混元研究员谭旭加入智元机器人？智元：目前没有更多信息透露；DeepSeek招聘AI Agent方向实习生及全职员工；特朗普透露英伟达将推出两款全新芯片；Anthropic首席执行官：已将下一代模型的预训练推迟了至少六周；“2026中国企业500强”发布，千亿级企业扩容；12月5日起国内航线燃油附加费调整",
+        "url": "https://www.tmtpost.com/8223572.html",
         "source": "钛媒体",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-11-30",
-        "tag": "钛媒体",
-        "title": "慧博云通走出20cm两连板，“蛇吞象”式并购切入华为算力遭问询",
-        "summary": "慧博云通拟购宝德计算，整机收入确认受问询。",
-        "url": "https://www.tmtpost.com/8223389.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "IT之家",
-        "title": "博主多次使用贬损意味称谓代指小鹏汽车，公开致歉",
-        "summary": "IT之家 11 月 30 日消息，今日下午，博主“HouYin 才会赢”公开发布致歉信，称“本人此前在该微博账号发布的部分微博及评论内容，向广东小鹏汽车科技集团有限公司郑重道歉。” 致歉信称，其在过往多条微博中使用 带有贬损意味的称谓指代小鹏汽车 ，这种表述属于不恰当的侮辱性表述，并非理性客观的行业讨论，也超出正常产品评论的合理边界，客观上对小鹏汽车的品牌形象造成了不良影响。 信中同时更正并道歉称，此前关于小鹏汽车公司的部分陈述存在不实。例如在 2025 年 3 月发布的微博中，关于小鹏汽车“专利技术最少”、小鹏 X9 中保研（C-IASI）碰撞测评成绩以及“抄袭特斯拉”等说法， 均没有事实依据 。 该用户在信中承诺，经过本次纠纷已认识到：在网络公共空间发言时，应当履行审慎核实义务；今后不再发表攻击小鹏汽车的言论，不再使用侮辱贬损性言辞，不再发布未经核实、与客观事实不符的信息。 IT之家附道歉信截图：",
-        "url": "https://www.ithome.com/1/034/698.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Solidot",
-        "title": "韩国交易所上市信息公示系统被入侵",
-        "summary": "韩国交易所发布公告称，交易所上市信息公示系统本月 27 日前后被植入恶意代码，导致该所登记保存的部分个人信息泄露。此次泄露的信息包括姓名、公司电话号码，共涉及 138 人。韩国交易所得知情况后，立即切断相关访问途径，并对系统漏洞进行检查，同时通过电子邮件等方式逐一通知受害人员。上市信息公示系统是上市公司录入并提交重大经营事项（如财报、增资、并购等）的专用渠道，这些信息在正式向市场公开前会先经由此系统处理。该系统存储着上市公司信息披露负责人的账户信息。此次被植入恶意代码被视为交易所安全管理存在漏洞的证据。韩国交易所称已从源头上排除了损害波及交易及结算系统的可能性，理由是这些系统之间有严格的物理隔离。",
-        "url": "https://www.solidot.org/story?sid=86029",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "钛媒体",
-        "title": "咖啡店都开始卷时间了",
-        "summary": "卖凌晨5点的早咖，是一门怎样的生意？",
-        "url": "https://www.tmtpost.com/8223133.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "钛媒体",
-        "title": "买份炸鸡结果号没了，谷歌封号“乌龙”引马斯克怒批",
-        "summary": "谷歌刚支棱一点，好感瞬间就败光了。",
-        "url": "https://www.tmtpost.com/8223066.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "MIT Tech Review",
-        "title": "人工智能向我们学习。我们如何向人工智能学习？",
-        "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
-        "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-        "source": "MIT Tech Review",
+        "tag": "The Verge AI",
+        "title": "一篇神秘的网络安全论文正在人工智能世界中散布恐慌",
+        "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "source": "The Verge AI",
         "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-11-30",
-        "tag": "少数派",
-        "title": "派评 | 近期值得关注的 App",
-        "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-        "url": "https://sspai.com/post/119811",
-        "source": "少数派",
+        "tag": "Ars Technica",
+        "title": "由于 AI 问题淹没 Valve，二月份的 Steam Next Fest 被取消",
+        "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+        "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "爱范儿",
+        "title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
+        "summary": "「我们宁愿永远不构建超级智能，也不愿以牺牲人类对自身未来的控制权为代价构建它。」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1696778?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-11-30",
-        "tag": "少数派",
-        "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
-        "summary": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
-        "url": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
-        "source": "少数派",
-        "region": "cn",
+        "tag": "Ars Technica",
+        "title": "中国的新出口规则可能会阻止美国获得机器人硬件",
+        "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+        "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "source": "Ars Technica",
+        "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-11-30",
-        "tag": "量子位",
-        "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-        "summary": "",
-        "url": "https://www.qbitai.com/2026/11/513919.html",
-        "source": "量子位",
-        "region": "cn",
+        "tag": "Ars Technica",
+        "title": "Apple 推出三年内首款 (RED) 产品",
+        "summary": "(RED) Apple products return for World AIDS day.",
+        "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+        "source": "Ars Technica",
+        "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-11-30",
-        "tag": "Solidot",
-        "title": "微软将弃用其 Telnet 应用",
-        "summary": "微软宣布将弃用 Windows 系统中的 Telnet 客户端 telnet.exe。Telnet 是应用层协议，其开发始于 1969 年。传统 Telnet 会话所传输的数据并未加密，账号和密码等敏感数据容易会被窃听，因此很多服务器都会屏蔽 Telnet 服务。Telnet 已被 PowerShell 和 PuTTY 等工具所取代。微软 Windows 从 Vista 起不再默认安装 Telnet 客户端，而是作为一种可选组件提供给用户。微软未说明何时将 Telnet 客户端从 Windows 中彻底移除，它只是表示将在未来的 Windows 版本中移除 telnet.exe。",
-        "url": "https://www.solidot.org/story?sid=86028",
-        "source": "Solidot",
-        "region": "cn",
+        "tag": "TechCrunch AI",
+        "title": "OpenAI 响应了 Anthropic 加快人工智能步伐的号召，但省略了细节",
+        "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "source": "TechCrunch AI",
+        "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-11-30",
-        "tag": "量子位",
-        "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-        "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-        "url": "https://www.qbitai.com/2026/11/513915.html",
-        "source": "量子位",
-        "region": "cn",
+        "tag": "The Verge AI",
+        "title": "Anthropic 的首席执行官仍在呼吁有人给人工智能踩刹车",
+        "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+        "source": "The Verge AI",
+        "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-11-30",
-        "tag": "极客公园",
-        "title": "一家百年美妆公司的科技长期主义",
-        "summary": "走进 2026 年进博会消费品展区，欧莱雅的展台很难被忽略。展台中央，引人注目的大型艺术装置作品「龙凤美神」，引导参观者开启对「美之奥德赛」的探索。展台前，不少人排着队，等待亲身体验最新的美妆科技：把面部取样贴片贴在脸上，放进形似「电饭煲」的仪器，几分钟就能拿到个性化皮肤报告；再往前走，K-SCAN AI 智能精测仪用三种光源分析头皮，快速输出评级与风险分析。 巴黎卡诗 K-SPA「院线级」护理（K-SCAN+K-STATION） 从不断推陈出新的美妆产品，到大胆前瞻的美妆科技探索，创新始终是欧莱雅鲜明的标签。而走进展台，人们看到的是这份创新背后更深厚的科技积淀，以及欧莱雅对美妆未来的持续探索。除了展台上这些新奇的体验，更值得关注的变化藏在看不见的地方：AI 开始参与分子设计和配方预测，科学家能够按照具体需求个体化构建不同肤质的模型，而新一轮生命科学研究，则让「皮肤寿命」的研究和延长，有了更多可能性。 欧莱雅对科技的投入并非从这轮 AI 热潮才开始。早在 2010 年，欧莱雅集团就启动数字化转型，2018 年进一步明确了美妆科技的发展方向。今天的问题已经不只是如何在产品里加入新技术，而是如何把长期积累的科学知识、数据与外部创新，变成持续推出新产品、给消费者带来「美」的能力。 进博会期间，我们与欧莱雅集团全球研发、创新和科技事务副首席执行官 Barbara Lavernos 聊了聊。从 AI 带来的全新可能，到数十载如一日的底层科研，再到中国本土技术走向全球市场，她给出的不仅是一份份切实的答卷，更是欧莱雅关于「科学、科技与美」的深度思考与未来图景。 欧莱雅集团全球研发、创新和科技事务副首席执行官 Barbara LAVERNOS 当长期积累遇上 AI，研发方式正在改变 提起 AI 在美妆行业营销端的应用，虚拟试妆、智能导购等消费者熟悉的场景已不陌生。而在消费者看不见的研发环节，AI 同样正在发挥重要作用，推动美妆创新向更高效、更精准的方向发展。 「AI 正在重塑我们的研发方式。」Barbara 告诉极客公园，AI 的应用离不开大量数据，而这恰恰是欧莱雅集团长期积累的最大优势之一。 作为一家百年美妆企业，欧莱雅已经积累了覆盖原料、配方、功效评估、消费者护理习惯乃至销售等多个环节的数据。这些积累，如今正成为欧莱雅利用 AI 开展分子模拟、预测配方表现等研究的重要基础。 例如，在新配方研发过程中，科学家可以利用计算机模拟和预测，研究分子在原子层面的表现，以及多个分子组合在同一个配方中的相互作用。对于防晒产品，这意味着可以在进入实验室正式测试前，提前模拟、比较数千种不同组合的潜在表现，从中挑选值得进一步验证的配方方向。 Barbara 解释，研究者现在关注的不只是单一分子，而是不同分子放在一起能否更好地发挥作用。借助数字化模拟，研发从完全依赖反复实验，逐渐变成计算预测和实体实验相互配合。AI 不能替代验证环节，却能帮助科学家更有针对性、更高效地开展工作。 欧莱雅的头发数字孪生模型，也是这一思路的延伸。过去数字孪生模型主要针对不同肤质构建，但针对头发的模型几乎空白，现在欧莱雅甚至能为不同自然发质分别构建模型，测试不同用于护理、滋养和修复头发的分子，在这些模型上的表现效果。 据介绍，这个基于全球最大头发科学数据库构建的模型，涵盖 1 至 8 度自然头发卷度类型，能够以比传统实验室高出 100 倍的分辨率进行计算机模拟筛选，预测活性分子如何渗透发丝或塑造卷度。 欧莱雅头发数字孪生模型（ L』Oréal Hair Digital Twin ） 不仅如此，欧莱雅还借助 OpenAI 的生命科学推理模型，大规模开展皮肤微生态研究，识别有益菌群，以加速新一代天然且高效的护肤科技开发，目前该研究已取得一定成果，首批将从欧莱雅旗下的理肤泉品牌产品开始应用。 在 Barbara 看来，科技不断进入美妆行业，改变的是研发方式和产品能力，但欧莱雅对于美妆产品核心价值的判断标准并没有变，技术可以预测质地、筛选配方、提供更多可能性，但一款产品好不好用、适不适合消费者，最终还是回到人的感受和需求。 毕竟，即使 AI 越来越能理解一款面霜的质地，也能把不同成分组合出多种配方，但机器算出的「最优解」，并不一定代表着消费者心中最好的产品。也正因如此，欧莱雅更愿意把 AI 看作一种能力，而不是目的本身，「AI 能提供很多能力，但最终重要的是你用它们做什么。」 AI 正在为美妆研发开辟新的可能，而其背后离不开企业长期积累的科研实力。从科学问题的发现、历史数据的解读，到计算结果的实验验证，科研积淀始终是推动技术创新落地的基础。 当人越来越长寿，护肤也要重新定义 AI 改变了研究皮肤的工具，而除了防晒、保湿这些基础需求，欧莱雅还在尝试将这些技术应用在更复杂的领域。这也是欧莱雅展台上的另一条科技主线——长寿科学。 Barbara 讲起，自己童年的时候，百岁老人还很少见，甚至会因为高龄出现在电视上；今天，人类活得越来越久，我们的下一代也可能拥有更长的寿命。但她反问我们：如果只是寿命延长，健康状态却没有跟上，没有生活质量的长寿究竟有多大的意义？ 这个问题放在美妆行业，有一个常用词「抗衰」。对美妆企业而言，研究的是作为人体重要器官的皮肤，怎样在更长的生命历程中保持良好状态。过去「抗衰」常被理解为减少皱纹、改善外观，而欧莱雅基于在长寿科学领域逾 15 年的积淀，进一步提出「新龄美」理念（The Beauty of Longevity），强调从被动改善转向主动预防，并从组织、细胞和分子层面探索衰老的根本机制。 理解皮肤本身，是这条研究路线的起点。欧莱雅早在 1979 年就开始重建人体表皮，1986 年进一步建立包含表皮和真皮的皮肤模型。四十多年的研究，让这些模型成为评估产品安全性和功效性，以及开展皮肤科学研究的重要工具。 全新人类皮肤生物工程 Barbara 在采访中举了个有画面感的例子：研究人员不仅可以模拟有痤疮、特应性皮炎等状态的皮肤，还能观察重建皮肤受到光照后的变化，包括颜色变深等反应。对于普通人来说，这比一长串科研名词更容易理解——科学家要做的，就是在实验室里尽可能还原真实皮肤所经历的日常变化。 在中国，这一专注于体外重建人体皮肤技术研究的斯安肤诺研究中心于 2014 年落地上海，开始专注开发更贴合中国人群皮肤特征的模型。这套扎根中国的世界级科研实力获得了高度认可，斯安肤诺中国研发于今年获静安区认定，成为外资研发创新中心。 此外，研究还在向更复杂的组织结构推进。极客公园了解到，欧莱雅集团正与科研机构合作探索熔融电写等前沿 3D 打印工艺，尝试构建更接近皮肤细胞外基质的体外重组皮肤模型，为研究老化组织状态、评估新成分提供实验基础。这些工作与前面提到的「微生物群落研究」一样，未必短时间内就能转化成一件上市的商品，却是后续创新能够发生的前提。 在此基础上，欧莱雅又把研究延伸到细胞衰老相关的生物学通路。欧莱雅介绍，其长寿科学研究已覆盖 260 多个相关生物标志物，试图从更细致的层面认识皮肤状态差异，并探索有针对性的成分与护理方案。 而一旦开始研究差异，就会遇到另一个现实问题：每个人的皮肤都不一样。年龄、遗传因素以及生活环境，都会影响皮肤状态。Barbara 因此反复强调一个步骤：「你需要先诊断。」 进博会展台上的「兰蔻芯级肌肤解码仪」，正是在解决「检测」的问题。通过一小片面部取样贴片，设备可以在几分钟内生成与个人皮肤状态相关的分析，为后续选择更适合的护理方案提供参考。它所代表的方向，是先理解个体情况，再讨论使用什么产品。 兰蔻「芯」级肌肤解码仪 Cell BioPrint 从实验室里的重建皮肤，到消费者面前的个性化分析和护理设备，这些技术正在围绕「皮肤长寿」，形成一个从研发到检测再到产品的闭环。这背后是美妆企业开始尝试更准确地认识皮肤，再围绕不同人的需求寻找产品和服务机会。 「长寿其实是把美、皮肤和健康融合在一起，让人健康地活得更久。」Barbara 总结道。 一家大公司的创新，不只发生在自己的实验室 科技创新并不总发生在一家企业自己的实验室。越是深入生命科学、材料和 AI 等领域，企业越需要与不同专业的机构合作。对欧莱雅而言，开放创新既是获取新技术的方式，也是在全球市场持续推出产品的一种组织能力。 在进博会的北亚 BIG BANG 颁奖典礼中，Barbara 谈到，许多大胆的技术突破不是一个组织能够独自完成的。欧莱雅的合作对象既包括高校、医院等科研机构，也包括有具体技术优势的初创企业。 欧莱雅 BIG BANG 美妆科技共创计划优胜企业与欧莱雅嘉宾合影 中国是欧莱雅重要的市场和创新引擎。Barbara 对中国消费者的评价很高：她认为这里的消费者对产品更加了解，要求也非常细致。为了理解这种需求，欧莱雅在中国建立了自己的研发队伍；她在采访中提到，欧莱雅研发与创新中心自 2005 年在上海成立，目前约有 400 名研发科学家，长期研究中国消费者的皮肤、头发和头皮特征。这份投入也获得了政府层面的高度肯定，在本月举行的第四十三批跨国公司地区总部和研发中心颁证仪式上，欧莱雅中国获颁全球外资研发中心证书。 欧莱雅中国获颁全球外资研发中心证书 欧莱雅在中国与本土合作伙伴开展皮肤科学研究，通过本地皮肤模型和临床、科研资源，更具体地认识中国消费者的皮肤特征。研究在中国展开，但一部分技术突破有机会进一步服务全球市场。 Barbara 在采访中提到了杉海创新。欧莱雅从 2022 年开始与这家中国生物科技企业合作，将其超分子技术引入集团旗下的产品开发，并应用在巴黎欧莱雅、理肤泉等品牌的相关产品中。随着产品进入更多市场，一项最初来自中国创业团队的技术，获得了更广阔的商业化路径。 而达成这样的合作，需要的是持续发现伙伴的机制。欧莱雅于 2020 年在中国推出 BIG BANG 美妆科技共创计划，迄今为止吸引了 2800 多家科技企业参与，其中 100 多个项目发展成了真正的商业合作，还有 3 家初创企业获得了欧莱雅的投资，其中就包括杉海创新，以及于本届进博会期间宣布投资的柏垠生物（PAM2L）。柏垠生物是中国创新 AI 原生生物材料研发和应用企业，双方将共同研发创新生物活性成分，其中包括独家可拉因，已应用于巴黎欧莱雅金致驭龄系列。 现在，这个项目已从中国走向北亚，并拓展至 SAPMENA（南亚太、中东、北非和撒哈拉以南的非洲地区）市场。在今年的领奖台上，20 多家获奖企业来自中国、日本、韩国和法国，让更多中国及区域内的创新企业获得国际展示和合作机会。 欧莱雅 BIG BANG 美妆科技共创计划 今年 BIG BANG 的获奖项目覆盖消费体验、研发、运营和可持续等不同方向，也说明美妆科技的创新范围早已超出单一护肤配方。欧莱雅要做的，是在这些外部技术和自己的科研体系、品牌渠道之间建立连接，让更多创新有机会从实验室走向货架，最终释放开放式创新生态圈活力，为中国乃至全球消费者带来更多元、高效的美妆解决方案。 正如 Barbara 在颁奖礼上所说：「美的未来不是一个人的事。它属于那些向他人敞开、每天一起创新、发明和创造的人。」 所谓的「科技长期主义」，最终落在指尖的真实感知 正如今年进博会的主题「美之奥德赛」，欧莱雅在科技变革的浪潮中，正以创新为帆，以消费者需求为灯塔，在不断探索中驶向属于所有人的未来之美：从 AI 配方模拟、皮肤长寿研究，到本土初创企业参与的项目成果，它们并不只是展示不同的创新方向，而是欧莱雅将上百年沉淀的科研能力、皮肤数据与品牌资源，与前沿 AI 技术和开放生态深度咬合，最终转化为真实产品的一条清晰路径。 新技术正在重构寻找答案的方式，但过去的厚重积淀也因此变得前所未有地重要。 对欧莱雅而言，拥抱 AI 等前沿技术，是在百年科研的积累上，以更先进的科技方法纵深解码皮肤机理，以更开放的生态架构吸纳跨界灵感，再将这些前沿能力沉淀为下一款触手可及的产品。 所谓的「科技长期主义」，从来不是停留在实验室里的概念狂欢，它最终的度量衡，永远落在消费者指尖抚过肌肤、头发时，真实感知到的那份美好之中。 *头图来源：欧莱雅",
-        "url": "http://www.geekpark.net/news/374687",
-        "source": "极客公园",
-        "region": "cn",
+        "tag": "The Verge AI",
+        "title": "美国大学理事会表示 SAT 考生数据在人工智能的帮助下被泄露",
+        "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "TechCrunch AI",
+        "title": "OpenAI 的最新模型破解了一个历史谜团。这是对未来的警告。",
+        "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "source": "TechCrunch AI",
+        "region": "en",
         "category": "科技"
       }
     ]
