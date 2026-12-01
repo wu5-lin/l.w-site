@@ -1,7 +1,77 @@
 {
-  "updated": "2026-12-01 00:14 UTC",
+  "updated": "2026-12-01 02:42 UTC",
   "categories": {
     "投资": [
+      {
+        "date": "2026-12-01",
+        "tag": "Financial Times",
+        "title": "Anthropic 发现了解决加密中使用的复杂数学的理论方法",
+        "summary": "AI start-up’s announcement sparks security concerns from global cryptographers",
+        "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Seeking Alpha",
+        "title": "澳大利亚批准 Saipem 与 Subsea 7 合并；欧盟许可仍有待确定",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677583-australia-approves-saipem-subsea-7-merger-eu-clearance-still-to-be-determined?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Seeking Alpha",
+        "title": "Gold Reserve 向 Citgo 提交新的 12.1B 美元出价，请求法院撤销 Elliott 出售",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677582-gold-reserve-submits-new-12_1b-bid-for-citgo-asks-court-to-void-elliott-sale?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "Financial Times",
+        "title": "贝恩资本老板警告人工智能黑客正在推高公司成本",
+        "summary": "Managing partner David Gross says technology has helped expand potential buyout targets for private equity firms",
+        "url": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "Financial Times",
+        "title": "朝鲜金正恩来华与习近平会谈",
+        "summary": "Analysts say visit aimed at deepening countries’ economic and geopolitical partnership",
+        "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Seeking Alpha",
+        "title": "美国原油录得2020年3月以来最大单月跌幅",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677580-u-s-crude-oil-ends-with-largest-monthly-loss-since-march-2020?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "Seeking Alpha",
+        "title": "Tharisa 计划在 3 亿美元 Karo 债券融资的支持下于 2027 年第四季度投产第一批矿石",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4677581-tharisa-outlines-first-ore-in-mill-in-q4-2027-backed-by-300m-karo-bond-funding?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
       {
         "date": "2026-11-30",
         "tag": "The Block",
@@ -9,26 +79,6 @@
         "summary": "The Senate Agriculture Committee took one step closer to confirming President Donald Trump's picks to lead the CFTC.",
         "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
         "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Seeking Alpha",
-        "title": "Golden Pass LNG Train 2不太可能达到年底完工目标 - 路透中文网",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677579-golden-pass-lng-train-2-unlikely-to-meet-year-end-completion-target-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Seeking Alpha",
-        "title": "ONE Gas 指引 2027 财年盈利高于市场预期，并上调长期每股收益增长目标",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677577-one-gas-guides-fy-2027-earnings-above-consensus-lifts-long-term-eps-growth-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
@@ -44,31 +94,31 @@
       },
       {
         "date": "2026-11-30",
-        "tag": "Seeking Alpha",
-        "title": "NeoTerrex 宣布私募 118 万美元",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677575-neoterrex-announces-118m-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
+        "tag": "MarketWatch",
+        "title": "我丈夫承担他父亲的住​​房费用，而他姐姐则免费住在那里。他们的父亲去世后我们可以驱逐她吗？",
+        "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+        "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-11-30",
-        "tag": "Seeking Alpha",
-        "title": "Sivers Semiconductors 重申 2026 年第四季度收入拐点，因为 1.6B 美元管道转向生产转换",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4677578-sivers-semiconductors-reiterates-q4-2026-revenue-inflection-as-1_6b-pipeline-shifts-to?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
+        "tag": "MarketWatch",
+        "title": "12月股市会上涨吗？道琼斯指数、标准普尔 500 指数和纳斯达克指数的历史表现如何。",
+        "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+        "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-11-30",
-        "tag": "Financial Times",
-        "title": "美国警告美国公司在华商业风险“加剧”",
-        "summary": "Washington says Beijing’s rules around supply chains and compliance with foreign laws ‘fundamentally altered the landscape’",
-        "url": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
-        "source": "Financial Times",
+        "tag": "MarketWatch",
+        "title": "肺癌药物跑赢默克公司的 Keytruda，该生物科技公司股价飙升 92%",
+        "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+        "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
@@ -84,11 +134,11 @@
       },
       {
         "date": "2026-11-30",
-        "tag": "Financial Times",
-        "title": "美国科技股有望在艰难的一个月结束时上涨",
-        "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
-        "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-        "source": "Financial Times",
+        "tag": "MarketWatch",
+        "title": "我的丈夫在前妻失业后每月偷偷地寄给她 1,500 美元。我们节省了 240 万美元。他是否因疏忽而撒了谎？",
+        "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+        "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
@@ -104,16 +154,6 @@
       },
       {
         "date": "2026-11-30",
-        "tag": "Financial Times",
-        "title": "路易威登 (Louis Vuitton) 在努力提高销售额后任命了新任首席执行官",
-        "summary": "Pietro Beccari will make way for Damien Bertrand, the former boss of cashmere specialist Loro Piana",
-        "url": "https://www.ft.com/content/a5c0cc66-5367-4ec4-8026-a728a9271d7d?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-30",
         "tag": "The Block",
         "title": "TD Cowen 预计民主党将在代币暴跌后调查 World Liberty Financial",
         "summary": "\"Democrats will investigate not just retail losses but also the inner financial workings of World Liberty,\" said Jaret Seiberg of TD Cowen.",
@@ -121,49 +161,29 @@
         "source": "The Block",
         "region": "en",
         "category": "投资"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "CNBC Markets",
-        "title": "比尔·阿克曼 (Bill Ackman) 预计 2026 年年底将出现“牛市”",
-        "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
-        "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "FT中文网",
-        "title": "国产机器人加速走向全球：规模扩张背后的挑战与应对",
-        "summary": "何适、林怡：产品进入海外市场只是全球化经营的起点；企业能否建立品牌、渠道、服务和合规体系，将技术与制造优势转化为持续订单和合理利润，才是决定其能否真正站稳国际市场的关键。",
-        "url": "https://www.ftchinese.com/story/63f9545b-6294-4e7e-ad22-04d881dd47c2",
-        "source": "FT中文网",
-        "region": "cn",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "FT中文网",
-        "title": "美国民主党赢得中期选举后ESG未来的政策走向",
-        "summary": "郑志刚：民主党建制派所倡导的ESG运动，不仅没有为企业的实际经营和管理改善带来实质性益处，而且引发大量直接和间接治理成本。",
-        "url": "https://www.ftchinese.com/story/ad81ab4f-d64f-44d7-8354-37a98b3a7523",
-        "source": "FT中文网",
-        "region": "cn",
-        "category": "投资"
-      },
-      {
-        "date": "2026-11-29",
-        "tag": "FT中文网",
-        "title": "“低买高卖”为何是投资的伪策略？",
-        "summary": "黄凡：真正的策略不是预测最低点和最高点，而是在无法知道顶底的条件下，通过有效的资产配置策略以及再平衡战术来跟上市场节奏，并分享到好赛道、好公司为投资人带来的长期收益。",
-        "url": "https://www.ftchinese.com/story/d99255b6-569c-4c2e-972b-ff507a6b0533",
-        "source": "FT中文网",
-        "region": "cn",
-        "category": "投资"
       }
     ],
     "科研": [
+      {
+        "date": "2026-12-01",
+        "tag": "Nature 材料",
+        "title": "开发机器视觉框架，使用渗透性图像加速评估隔离涂层的腐蚀防护性能",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41529-026-00923-4",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "Nature 材料",
+        "title": "耦合最小跳跃和蒙特卡罗主动学习催化势能表面",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41524-026-02393-3",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
       {
         "date": "2026-11-30",
         "tag": "ScienceDaily 材料",
@@ -275,26 +295,6 @@
         "category": "科研"
       },
       {
-        "date": "2026-11-30",
-        "tag": "Nature 材料",
-        "title": "蓄热无花果全无花果和分半无花果日光干燥水分传输实验研究",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-82512-8",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Nature 材料",
-        "title": "用于定量检测 Cu2+ 和 Hg2+ 的双响应荧光介孔二氧化硅复合微球",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-80815-4",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
         "date": "2026-11-29",
         "tag": "ScienceDaily 材料",
         "title": "隐藏在飞机机翼中的微小振动可以减少燃油消耗",
@@ -329,41 +329,51 @@
       {
         "date": "2026-12-01",
         "tag": "PANews",
-        "title": "特朗普媒体以4.5亿美元比特币抵押贷款回购8.835亿美元票据，拟出售未抵押BTC支持运营",
-        "summary": "PANews 12月1日消息，据The Block报道，特朗普媒体与科技集团（TMTG）已通过现金和新的比特币抵押融资，回购了全部8.835亿美元将于2028年5月到期的可转换债券。公司使用了约4.5亿美元新比特币担保融资的收益，并利用出售比特币相关证券所得的资金来偿还剩余款项，目前公司已无未偿还的可转换债券。截至9月30日，特朗普媒体报告持有3.934亿美元现金及短期投资，并持有约15,649枚BTC。 特朗普媒体临时CEO Kevin McGurn表示：“正如我们在第三季度财报电话会议上所述，我们使用现金和信贷相结合的方式，如期履行了债券义务。",
-        "url": "https://www.panewslab.com/zh/articles/01a22ef0-2db6-720f-8d3a-f87c6dd63f07",
+        "title": "2023年建仓PEPE的聪明钱时隔两年苏醒，转移全部PEPE及4334枚ETH至新地址",
+        "summary": "PANews 12月1日消息，据链上分析师Ai姨监测，2023年12月低点建仓PEPE的聪明钱时隔两年于今日苏醒，成本低至0.000001404美元。地址0x84F…0cB10曾两年前花费149万美元买入1.06万亿枚PEPE，2024年12月牛市期间一度浮盈超2,364万美元，回报率达1,586%，但从未减仓，现浮盈218万美元。11小时前，其将所有PEPE以及4,334枚ETH（709万美元）转移至新地址0x9Bc…d87F4，意图不明。",
+        "url": "https://www.panewslab.com/zh/articles/01a22f75-1716-7020-9fe6-b0c6734b63b1",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "tag": "PANews",
-        "title": "SpaceX旗下Cursor更名Grok Build，智能体窗口提速3倍",
-        "summary": "PANews 12月1日消息，马斯克于11月30日发布公告，宣布将旗下AI编程产品Cursor与原有编程产品统一整合为“Grok Build”品牌，推出面向开发者和企业团队的全新AI编程平台。整合后，Cursor升级为Grok Build桌面应用，原有集成开发环境、智能体会话和第三方模型支持均保持不变；Grok Build TUI则成为配套终端产品。 官方称，本次版本完全重写了“智能体窗口”，使其加载更快、内存占用更低，响应速度提升3倍，长时间智能体会话之间的切换也由数秒缩短至近乎即时。此外，新平台还引入了多人协作“项目”功能、托管应用部署、智能体开发套件及计算机使用能力等。",
-        "url": "https://www.panewslab.com/zh/articles/01a22ee5-003d-77f2-9a60-94913baf3ba5",
+        "title": "Securitize宣布其已加入MSCI美国小盘股指数",
+        "summary": "PANews 12月1日消息，资产代币化平台Securitize发文称，其已加入MSCI美国小盘股指数，这是MSCI 2026年11月指数评审的一部分，于当日市场收盘后生效。",
+        "url": "https://www.panewslab.com/zh/articles/01a22f73-832e-735b-90cb-cdcbb781779c",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "tag": "PANews",
-        "title": "别让 AI 失控！Anthropic CEO 提出五项立法原则，为行业“踩刹车”",
-        "summary": "Anthropic CEO Dario Amodei 发文提出前沿AI立法五项原则，并披露公司已将下一代模型预训练推迟至少六周、对新模型设14天等待期等自愿举措。",
-        "url": "https://www.panewslab.com/zh/articles/01a22d58-57c7-74c4-82f8-ac5d7760e511",
+        "title": "Vitalik：格密码学量子风险显现，需寻找替代性密码学原语并看好混淆方向",
+        "summary": "PANews 12月1日消息，Vitalik Buterin针对近期格密码学的量子攻击相关研究，对全同态加密（FHE）及混淆技术的未来发展给出了一些非共识的乐观预测与建议。Vitalik指出，该量子攻击影响环LWE及其泛化模块LWE，BFV、CKKS等高效FHE算法因此受到冲击，但仅依赖普通LWE的GSW算法目前仍安全。他认为，这凸显了寻找替代性可编程密码学原语的迫切性。随着 AI 加速密码分析、抽象复杂性理论进步，开发新的密码学假设比以往更具可行性。",
+        "url": "https://www.panewslab.com/zh/articles/01a22f6e-af65-7786-acfc-2225d8b86a53",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "tag": "PANews",
-        "title": "OpenAI告诫研究人员应规避涉及破解密码学的数学研究",
-        "summary": "PANews 12月1日消息，据The Information报道，OpenAI首席研究官Mark Chen近日告诉公司研究人员，停止利用公司的AI技术来解决可能破坏密码学的数学或算法问题。Mark Chen提醒员工，公司需要“谨慎行事”。他表示，一旦在加密技术领域取得突破，其造成的冲击可能比近期多个网站紧急修复的安全漏洞更加严重，甚至可能“让整个互联网陷入瘫痪”。",
-        "url": "https://www.panewslab.com/zh/articles/01a22ee1-52d1-779d-b810-12f28b1b9f5a",
+        "title": "4个巨鲸合计接收或提取1.86万枚ETH，价值约3065万美元",
+        "summary": "PANews 12月1日消息，据Lookonchain监测，巨鲸正在积累ETH。0x6EBB在8小时前从GalaxyDigital接收8100枚ETH（1327万美元）；0xE0cd在3小时前从BitGo接收5000枚ETH（826万美元）；0x14A6在沉寂4个月后从Binance提取3000枚ETH（498万美元）；0x8587在沉寂2个月后从Kraken提取2500枚ETH（414万美元）。",
+        "url": "https://www.panewslab.com/zh/articles/01a22f65-5834-7106-9a3c-1df251ef3993",
         "source": "PANews",
         "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "Cointelegraph",
+        "title": "Anthropic 测试人工智能模型构建后继者的 14 天“速度限制”",
+        "summary": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security.",
+        "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
         "category": "web3"
       },
       {
@@ -438,16 +448,6 @@
       },
       {
         "date": "2026-11-30",
-        "tag": "Cointelegraph",
-        "title": "Mercado Bitcoin 在遭受 4900 万美元黑客攻击后恢复了更多交易服务",
-        "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
-        "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-11-30",
         "tag": "Decrypt",
         "title": "黄仁勋在婚外情丑闻中幸存下来。英伟达董事会可能没那么幸运",
         "summary": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
@@ -490,10 +490,50 @@
     "科技": [
       {
         "date": "2026-12-01",
+        "tag": "钛媒体",
+        "title": "金银或已触底，惠顿贵金属蓄势待发",
+        "summary": "白银和黄金可能已经触底。Wheaton Precious Metals 蓄势待发，即将大放异彩。",
+        "url": "https://www.tmtpost.com/8223907.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "钛媒体",
+        "title": "机器人出口限令，哪些公司会受到影响？",
+        "summary": "这一纸公告并不会终结讲了整整一年的机器人出海故事。",
+        "url": "https://www.tmtpost.com/8223844.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "钛媒体",
+        "title": "OpenAI警示、谷歌确认、英伟达表态：“AI造AI”这次是真的",
+        "summary": "继OpenAI和英伟达之后，第三家巨头开口，RSI从叙事变成产业事实，而人类还没想好怎么踩刹车。",
+        "url": "https://www.tmtpost.com/8223854.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "钛媒体",
+        "title": "先买入、后等盈利：瑞银建议逢低布局Affirm",
+        "summary": "现在买，之后赚钱？为什么瑞银表示该买入遭受重挫的 Affirm。",
+        "url": "https://www.tmtpost.com/8223872.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-01",
         "tag": "IT之家",
-        "title": "苹果称 OpenAI 涉嫌窃取其至少 481 项商业机密，而且这个数字只是“冰山一角”",
-        "summary": "IT之家 12 月 1 日消息，据彭博社报道，苹果公司已经查实至少 481 项其声称被 OpenAI 通过挖角窃取的商业秘密，这家 iPhone 厂商在当地时间周一提交的法庭文件中表示，这个数字“仅仅是冰山一角”。 苹果计划更新今年七月提起的诉讼，补充更多细节。苹果指控这家 ChatGPT 开发企业有组织地通过应聘人员和入职员工，窃取其在硬件与设计方面的商业秘密。 苹果的代理律师表示，随着证据进一步核查，预计还会发现更多泄密事项。 IT之家注意到，这份文件提交的几天前， OpenAI 刚刚提出反指控 ，称苹果破坏它的供应商合作关系，依靠不公平的雇佣协议限制人才流动。OpenAI 还在周五向加州圣何塞联邦法院提交反诉，指控苹果窃取了 OpenAI 的商业秘密。 这场双向的知识产权纠纷，让曾经的合作方在关键节点走向对立。两家企业此前达成协议，把 ChatGPT 直接集成到 iPhone、iPad 以及 Mac 系统中，而 OpenAI 同时在推进自有硬件产品的研发销售计划，这会让它和苹果形成竞争关系。 这场商业秘密纠纷的背景是数百名苹果员工跳槽加入 OpenAI。苹果起诉了 OpenAI、其硬件负责人以及一名前 iPhone 硬件工程师，指控几人串通， 从苹果离职员工处获取和产品设计、生产制造、元器件技术、测试方法以及供应链相关的机密信息。 苹果在周一的文件中提出， 有迹象显示 OpenAI 还窃取了涉及产品战略、成本、销售以及人员信息的商业秘密。 作为回应，OpenAI 援引了周五提交的诉状内容，指控苹果借助内部制度“困住”并惩罚想要跳槽的员工。 “才华出众的年轻人本以为自己要来库比蒂诺工作，”OpenAI 的律师在文书中写道，“结果却是踏入了加州旅馆：你随时可以办理退房，却永远无法离开。” OpenAI 此前已经否认苹果的相关指控，并在十月的一份法庭文件中称，公司“正在开发面向人工智能时代的全新系列硬件产品”，因此“不需要，也无意获取苹果的商业秘密”。 在诉讼进行期间，OpenAI 主动承诺不会使用苹果声称由前员工窃取的任何商业秘密。 本案案号为 Apple v. Liu，5:26-cv-07078，受理法院是美国加利福尼亚北区联邦地区法院（圣何塞）。",
-        "url": "https://www.ithome.com/1/034/783.htm",
+        "title": "网络安全事件致案件管理系统瘫痪，美国库克县巡回法院暂时全面改用纸质办公",
+        "summary": "IT之家 12 月 1 日消息，据外媒 The Verge 报道，美国库克县巡回法院书记官办公室的案件管理系统遭遇网络安全事件后 陷入瘫痪 ，办公室 暂时全面改用纸质流程 处理业务。 法院发布的通知显示，从当地时间 11 月 30 日起，所有类型的案件都将由人工处理，直至数据库问题得到解决。 此次系统故障源于感恩节当天发生的一起针对法院在线门户的网络安全事件。书记官办公室确认，用户个人信息没有遭到泄露，目前事件仍在调查。系统何时恢复尚未公布，部分业务预计会出现处理延误，但所有法庭听证仍将照常举行。 书记官玛丽亚娜 ·T· 斯皮罗普洛斯说：“我们理解这次系统中断可能给公众带来不便。我们的团队正在努力恢复系统的全部功能，在此期间，我们会尽力保障必要的公共服务。感谢各位法院服务使用者的耐心与配合。” 这起事件再次体现了纸质办公在数字系统发生故障时的实用价值。据IT之家此前报道，本月早些时候微软 365 发生服务中断，日本企业就曾依靠传真机维持日常工作。 相关阅读： 《 日媒：微软 Microsoft 365 服务宕机时，不少企业只能重新启用传真机 》",
+        "url": "https://www.ithome.com/1/034/827.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -501,9 +541,9 @@
       {
         "date": "2026-12-01",
         "tag": "IT之家",
-        "title": "工程师被谷歌误封号，皮查伊承诺改进自动化账户封禁机制",
-        "summary": "IT之家 12 月 1 日消息，据《商业内幕》报道，一名软件工程师遭谷歌封号的经历近日引发广泛关注。谷歌 CEO 桑达尔 · 皮查伊对此作出承诺：公司将采取措施，避免类似事件再次发生。 当地时间 11 月 29 日，皮查伊在 X 上发文称，谷歌将 改进自动化账户封禁机制 。公司会扩大短信验证的适用范围，让被锁定账户的用户能够 通过短信验证重新获得访问权限 。 此前，AI 智能体初创公司 Railway 的技术支持工程师诺亚 · 邓纳根在 X 上发帖称，自己的谷歌账户遭到封禁。这一事件引发外界猜测，有人怀疑封号 是否与他使用谷歌 AI 工具有关 。 帖子迅速引来大量讨论。不少 X 用户担心，自己使用谷歌 AI 开发工具 Antigravity 是否也会面临类似问题。更令人不安的是，一旦谷歌账户被封，许多存放在谷歌服务中的工作资料和个人文件也可能无法访问。 邓纳根随后透露，自己的账户最终得以恢复正常。他解释说， 重新启用一个长期未使用的账户，触发了谷歌系统的多项欺诈风险检测信号 。 在给《商业内幕》的邮件中，邓纳根进一步还原了事情经过：他先登录一个闲置账户，准备激活赠送的 Google One 服务；随后又登录 Antigravity 的操作环境，系统要求他通过谷歌验证身份。然而，身份验证还没完成，账户就遭到了停用。 邓纳根对此解释道：“所以，严格来说，并不是我使用 Antigravity 本身导致账户停用，而是整个操作链条中的某个环节触发了问题！” 据IT之家了解，谷歌官方账号在 X 上解释称，此次封号与使用 Gemini 或 Antigravity 无关。“我们设有自动化系统，用来识别可能存在账户劫持或滥用行为的异常信号，就像银行会监测可疑的账户访问行为一样。” 谷歌还指出，尽管邓纳根遇到的情况较为罕见，但这类系统仍有可能出现误报。 还有人认为，邓纳根的账户之所以能够恢复， 帖子在 X 上的广泛传播起到了作用 。一位创业公司创始人在 X 上评论道：“如果你在 X 上没有知名账号，就别指望能得到客服支持。” 邓纳根本人对此却没有表现出不满。他在给《商业内幕》的邮件中写道：“我非常感谢谷歌为处理此事所采取的行动，也很高兴他们愿意为广大用户改进服务。我对此没有任何怨言。”",
-        "url": "https://www.ithome.com/1/034/782.htm",
+        "title": "R 星确认《GTA 6》地图面向长期更新设计，预留扩展空间",
+        "summary": "IT之家 12 月 1 日消息，Rockstar Games 表示，在设计《GTA 6》时就已经考虑到游戏的长期生命周期。 IT之家注意到，Rockstar 设计副总裁斯蒂芬 · 唐金（Stephen Donkin）在接受 Kotaku 采访时透露，开发团队制作《GTA 6》地图时采用了可拓展的架构，后续如果有需要，就能对地图进行扩容。不过他也提到，这套设计并不是围绕一套非常明确的长期规划打造的，更多是为后续更新留出选择空间。 “这张地图是按照长期使用来打造的，设计时考量了诸多因素，”唐金说，“地图里预留了一些区域，未来如果有玩法或者剧情上的需求，我们就可以利用这些地方。” 而《GTA 5》的地图最初并没有按照这种可拓展思路开发，不过 Rockstar 后来还是想出办法对其进行了扩充。赌场就是最典型的例子，这栋建筑在游戏里封闭多年，之后被改造成面向高端玩家的繁华娱乐场所。开发团队还在圣安地列斯近海新增了一座岛屿，玩家可以前往那里参加舞会、执行抢劫任务。《GTAOL》原本并没有计划运营这么久，Rockstar 只能在现有地图基础上见缝插针更新内容。 而《GTA 6》就不会再受这样的限制。目前 Rockstar 还没有公布后续的具体规划。会不会推出剧情 DLC，这件事仍然没有定论。但基本可以确定游戏会包含线上模式，后续大部分更新内容大概率会围绕线上部分展开。莱昂尼达地区本身内容密度已经很高，唐金所说的预留区域具体是哪些地方，暂时还不清楚。无论如何，在长达十年专注单款作品、艰难维持老游戏更新之后，能看到工作室做出这种前瞻性设计，是一个好消息。",
+        "url": "https://www.ithome.com/1/034/826.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -511,9 +551,9 @@
       {
         "date": "2026-12-01",
         "tag": "IT之家",
-        "title": "苹果 watchOS 27.3 开发者预览版 Beta 3 发布",
-        "summary": "【 点此直达升级教程 】 IT之家 12 月 1 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 开发者预览版 Beta 3 更新（内部版本号：24S5304a），本次更新距离上次发布 Beta/RC 间隔 14 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS 历史固件下载大全： 《 苹果 iOS / iPadOS / macOS 固件下载 / 更新日志大全 》 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 watchOS 27 发布历史： 2026-11-17：watchOS 27.3 Beta 2 (24S5296d) 2026-11-10：watchOS 27.2.1 (24S132) 2026-10-27：watchOS 27.2 (24S118) 2026-10-20：watchOS 27.2 RC (24S116) 2026-10-14：watchOS 27.2 Beta 4 (24S5112a) 2026-10-06：watchOS 27.2 Beta 3 (24S5101f) 2026-09-29：watchOS 27.0.1 (24R365) 2026-09-22：watchOS 27.2 Beta 2 (24S5091f) 2026-09-17：watchOS 27.2 Beta (24S5086l) 2026-09-15：watchOS 27.0 (24R364) 2026-09-10：watchOS 27.0 RC (24R363) 2026-09-01：watchOS 27.0 Beta 8 (24R5360a) 2026-08-25：watchOS 27.0 Beta 7 (24R5358a) 2026-08-18：watchOS 27.0 Beta 6 (24R5353a) 2026-08-11：watchOS 27.0 Beta 5 (24R5347a) 2026-07-21：watchOS 27.0 Beta 4 (24R5325h) 2026-07-07：watchOS 27.0 Beta 3 (24R5315i) 2026-06-24：watchOS 27.0 Beta 2 (24R5305g) 2026-06-09：watchOS 27 Beta (24R5289n) IT之家小伙伴如果找到更多新内容，可以在投稿或评论区中提出你的发现~[微笑]",
-        "url": "https://www.ithome.com/1/034/781.htm",
+        "title": "GPD WIN Mini Ultra 掌机国行预售启动：锐炫 G3 Extreme，到手价 9899 元",
+        "summary": "IT之家 12 月 1 日消息，GPD（中软赢科）现已启动 WIN Mini Ultra 掌机国行预售。其 基于英特尔锐炫 G3 Extreme 处理器 ，配备 32GB 内存、1TB 存储，本体到手价 9,899 元。 GPD 计划 2026 年 12 月中旬启动 WIN Mini Ultra 的量产。本次定金交付窗口持续到 2027 年 1 月 4 日 10:00，尾款支付时间为 1 月 4~7 日， 最晚 1 月 30 日发货 。 挡位 预售价 零售价 本体 9,899 元 12,999 元 本体 + GPD G2 显卡坞（有电源无卡） 11,699 元 15,199 元 天猫 GPD WIN Mini Ultra 掌机 9899 元起 直达链接 GPD WIN Mini Ultra 三维 182.5×133×30 (mm)，配备 8\" 屏幕，搭载 2 风扇 4 热管散热系统，内置 56Whr 电池， 质量 845g 。 其采用 LTPS IPS LCD 十点触控 防眩镜面屏幕 ，显示规格为 WUXGA 48~120Hz，峰值 575nits，高色域；拥有电容摇杆、霍尔效应扳机、精准触控板、L4/R4 宏键、双线性马达、六轴体感、双 1W 扬声器。 该机型搭载英特尔 AX211 无线网卡； 支持 microSD Express 存储卡 ，提供 2 个全功能 USB4 v2.0 (80Gbps)、1 个 USB-A 10Gbps、1 个 3.5mm 音频插孔。",
+        "url": "https://www.ithome.com/1/034/825.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -521,10 +561,60 @@
       {
         "date": "2026-12-01",
         "tag": "IT之家",
-        "title": "苹果 visionOS 27.3 开发者预览版 Beta 3 发布",
-        "summary": "IT之家 12 月 1 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3 开发者预览版 Beta 3 更新（内部版本号：24N5307a），本次更新距离上次发布 Beta/RC 间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 visionOS 27 发布历史： 2026-11-17：visionOS 27.3 Beta 2 (24N5298d) 2026-11-10：visionOS 27.2.1 (24N124) 2026-10-27：visionOS 27.2 (24N120) 2026-10-20：visionOS 27.2 RC (24N118) 2026-10-14：visionOS 27.2 Beta 4 (24N5114a) 2026-10-06：visionOS 27.2 Beta 3 (24N5103f) 2026-09-29：visionOS 27.0.1 (24M372) 2026-09-22：visionOS 27.2 Beta 2 (24N5093f) 2026-09-17：visionOS 27.2 Beta (24N5088l) 2026-09-15：visionOS 27.0 (24M362) 2026-09-10：visionOS 27.0 RC (24M362) 2026-09-01：visionOS 27.0 Beta 8 (24M5361a) 2026-08-25：visionOS 27.0 Beta 7 (24M5359a) 2026-08-18：visionOS 27.0 Beta 6 (24M5355a) 2026-08-11：visionOS 27.0 Beta 5 (24M5348b) 2026-07-21：visionOS 27.0 Beta 4 (24M5326g) 2026-07-07：visionOS 27.0 Beta 3 (24M5316k) 2026-06-23：visionOS 27.0 Beta 2 (24M5306i) 2026-06-09：visionOS 27 Beta (24M5291p) IT之家小伙伴如果找到更多新内容，可以在投稿或评论区中提出你的发现~[微笑]",
-        "url": "https://www.ithome.com/1/034/780.htm",
+        "title": "微软联合创始人比尔 · 盖茨警告：AI 编程能力已超越人类",
+        "summary": "IT之家 12 月 1 日消息，科技媒体 Windows Latest 于 11 月 29 日发布博文， 报道称微软联合创始人比尔 · 盖茨（Bill Gates）近日警告，人工智能（AI）编程能力已达到“超越任何人类”的水平 ，可能被用于发现银行、医院和电网等关键系统中的软件漏洞，从而引发网络攻击急剧增加。 IT之家附上相关视频如下： 11 月 4 日在《金融时报》人工智能未来峰会上，盖茨表示自 2025 年年底开始，以 Claude Code 为代表的编程 AI 能力，已开始超越任何人类。他认为这项 AI 进展是把双刃剑，一方面极大提速软件开发，也能用于发现网络安全漏洞，但另一方面也带来不容忽视的安全风险。 盖茨指出，银行、医院和电网等关键基础设施均依赖复杂的软件系统。如果攻击者借助最新 AI 工具，尤其是可移除监控和安全防护机制的开放权重模型，将更容易发现并利用系统缺陷。他预计，即便各方高度重视，修复这些脆弱软件仍需约五年时间；未来几年，针对关键系统的网络攻击可能显著增加。 他进一步警告，开放权重 AI 可能让攻击者绕过安全措施，令防御方难以提前察觉。盖茨还表示，AI 被用于生物攻击的风险令他更加担忧，相关威胁可能比新冠疫情更为严重，且因缺乏商业动机而更难预测。 开放权重与封闭 AI 模型的发展历程。 在治理方面，盖茨认为，随着 AI 企业数量不断增加，仅靠行业自律已不足以应对风险。美国政府应决定是否允许开放权重模型发布，并要求新模型接受安全基准测试、部署监控机制以及第三方审计。他强调，即使是封闭模型，也可能通过“越狱”绕过防护，因此仍需外部监督。",
+        "url": "https://www.ithome.com/1/034/823.htm",
         "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "量子位",
+        "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+        "summary": "不必从头训模型",
+        "url": "https://www.qbitai.com/2026/12/514038.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "量子位",
+        "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+        "summary": "全球AI前沿研究，又盯上了游戏",
+        "url": "https://www.qbitai.com/2026/12/514008.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-11-30",
+        "tag": "The Verge AI",
+        "title": "一篇神秘的网络安全论文正在人工智能世界中散布恐慌",
+        "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "少数派",
+        "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
+        "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ... 查看全文",
+        "url": "https://sspai.com/post/119840",
+        "source": "少数派",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-01",
+        "tag": "极客公园",
+        "title": "与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道",
+        "summary": "黄仁勋预计缺席 GTC 大会，与国会听证撞期 11 月 30 日，据外媒报道，英伟达首席执行官黄仁勋正面临重返岗位后的首个重大考验，其国会听证会日程与该公司在华盛顿举行的年度 GTC 开发者大会发生罕见的「撞期」。 最新的日程冲突显示，在 12 月 1 日原定发表 GTC 主题演讲的同一天，黄仁勋必须接受美国众议院三个委员会的闭门质询，随后在 12 月 3 日作为唯一证人出席参议院银行委员会的公开听证会。 受此影响，其主题演讲已被重新分配给公司副总裁 Ian Buck，英伟达方面拒绝透露黄仁勋是否会亲自出席这场首次在美国首都举办的旗舰活动。（来源：格隆汇） 苹果宣布与多家新闻机构合作，在 Siri AI 回答中拓展新闻内容调取能力 11 月 30 日，苹果宣布和一大批新闻出版商达成商业合作，将新闻内容接入 Siri AI 的回答结果中。这项合作拓展了 Siri AI 的能力，可向用户提供来自互联网的准确、实时资讯，同时延续苹果长期对新闻行业的支持。依托该合作，全球多家指定媒体的往期报道与实时新闻，将被整合进 Siri AI 的通识类问答回复里。 首批参与合作的媒体包括美联社、《大西洋月刊》、澳大利亚广播公司、Axios、英国广播公司（BBC）、《朝鲜日报》、CNN、康泰纳仕集团、《环球邮报》、《卫报》、赫斯特集团、《洛杉矶时报》、Newsmax、People 杂志、Postmedia、新西兰国家广播电台、《体育画报》、《每日电讯报》、《多伦多星报》、《华盛顿邮报》、《今日美国》集团（含《今日美国》以及《亚利桑那共和报》《底特律新闻》《印第安纳波利斯星报》《田纳西人报》等地方报刊）等，后续还会有更多出版商加入。 借助这些合作，Siri AI 可以引用丰富的实时新闻信源，输出时效性、准确度更高的回答。（来源：格隆汇） Anthropic CEO：自研下一代大模型主动推迟预训练六周 11 月 30 日，Anthropic CEO 达里奥·阿莫代在新文章中披露，公司已将下一代前沿模型的预训练从原定的 11 月推迟至明年 1 月，延期至少六周，以加强模型权重保护和对齐能力。他称，这一决定由公司主动作出，并非已发生安全事故；如果到 1 月仍未达到内部安全标准，训练还会继续延后。较小规模的内部研发目前仍在进行。 阿莫代同时提出五项前沿 AI 立法原则，包括训练前风险评估、强制测试与审计、允许独立评估人员深入企业内部，以及限制 AI 用于加速研发下一代模型。他建议，法律可为能力显著提升的前沿模型设置初期约 60 至 90 天的等待期。 Anthropic 目前先试行较短的规则：新训练出的前沿模型在最初 14 天内，不用于提升后续模型能力的研究。公司还称，已将部分核心研发人员转向安全工作，建设限制访问的计算集群，并修复了超过 1.8 万项内部安全问题。这些措施仍处于试行和完善阶段。（来源：ITBears） 英伟达扩大出口管制合规计划，增设首席合规官 11 月 30 日，英伟达宣布扩大国家安全及出口管制合规计划，加强对旗下技术在全球销售、部署和使用情况的监管。公司将要求美国以外的新型云服务商使用 Fleet Intelligence 工具，核验所持设备的身份和位置，并继续在客户现场开展出货后核查。英伟达还表示，正在全球范围内落实美国商务部新的远程访问规则。 在人事安排上，英伟达新设首席合规官一职，负责包括出口管制和贸易合规在内的全公司合规工作，直接向 CEO 和董事会汇报，目前正评估外部候选人。首席安全官今后也将直接向 CEO 汇报；新设的全球情报及国家安全副总裁将领导团队，评估产品、服务和客户涉及的国家安全风险。此前，英伟达董事会已成立国家安全与出口管制监督委员会。（来源：IT 之家） SpaceX 与特斯拉据称商谈全换股合并，最快年底达成协议 11 月 30 日，据财联社援引外媒及知情人士消息，马斯克旗下 SpaceX 与特斯拉正商谈全换股合并，双方可能在今年年底或稍晚达成协议。目前最关键的分歧是换股比例：特斯拉股东持有的股票能换取多少 SpaceX 股份，以及交易是否需要提供收购溢价。报道提及的约 20% 溢价，是投资者和顾问对促成股东投票所需条件的估计，尚未成为商定条款。 两家公司已分别成立特别委员会评估潜在交易，这一点也见于双方的公开文件。不过，成立委员会不等于决定合并。即使双方达成协议，交易仍需经过董事会、股东及相关监管程序；特斯拉在文件中明确表示，无法保证交易最终完成。（来源：财联社） Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI 11 月 30 日，据报道，Anthropic 已对 Claude 增加限制措施，禁止其协助重新制作现有电子游戏，以及可能涉及知识产权侵权的游戏克隆、逆向工程等工作，导致参与《GTA6》非官方 PC 移植项目的开发者无法继续使用 Claude 辅助相关工作。 此前，《GTA6》Xbox 版本安装包泄露后，有开发者尝试通过逆向工程将游戏移植至 PC。据 X 用户 Pixel VI 透露，Claude 目前已拒绝协助这类移植尝试。与此同时，游戏发行商 Take-Two Interactive 已针对 GitHub 上 3000 多个利用泄露 Xbox 文件制作非授权 PC 移植的相关仓库发出 DMCA 下架请求。 面对云端 AI 服务限制和代码仓库下架，一些开发者据称已将项目转移至私人 Linux 服务器，并改用可本地部署的替代 AI 模型，以绕开在线服务的使用限制。 目前，Rockstar Games 尚未公布《GTA6》官方 PC 版发售日期。由于缺乏原始源代码和官方开发工具，非官方移植不仅面临法律与版权风险，还需要解决主机与 PC 平台之间的技术适配问题。此次事件也反映出，AI 编程工具在游戏逆向工程和知识产权保护之间的边界正在受到更多关注。（来源：aibase） 杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能 11 月 30 日，一段杨立昆谈大语言模型局限的访谈片段再次受到关注。他认为，持续扩大文本训练规模，仍不足以让 AI 获得人类对物理世界的理解；系统还需要从视觉等感官数据中学习现实世界如何运作。这是他长期坚持的研究判断，并非此次提出的新结论。 杨立昆用一组粗略估算说明自己的观点：大型语言模型训练所用的文本约为 100TB，与儿童四岁前通过视觉接收的原始数据量处于同一数量级。不过，字节数相近不等于两类数据包含同样的信息，也无法单凭这一计算证明哪条技术路线最终可行。（来源：DoNews） 索尼 PS6 按计划开发，内存涨价或加大定价与玩家换代压力 11 月 30 日，索尼首席财务官林涛在财报电话会上表示，PS6 开发正按计划推进。索尼计划在下一财年继续投入，同时通过推出新游戏和扩展服务维持现有业务。GameRant 分析认为，内存涨价可能加大 PS6 的定价压力，也让索尼更难说服 PS5 玩家换机。 数据中心扩建推高了内存需求。GameRant 援引摩根大通的研究称，DRAM 价格在不到两年内上涨逾 400%。另有消息称，硬件爆料者 KeplerL2 估算 PS6 单台物料成本约为 960 美元，未计入运输等支出。这项估算仍待确认。 前 PlayStation 高管吉田修平认为，考虑到零部件成本和消费者预算，索尼与任天堂可以尽量延长现有主机的销售周期。如果玩家对 PS5 仍然满意，索尼就得给出足以让他们多花钱的换代理由。延长 PS5 的销售周期或能为控制零部件成本、准备新机争取时间，实际选择仍取决于生产安排和市场变化。（来源：cnBeta） Token 当选有道词典 2026 年度词汇，搜索量达 1732 万次 11 月 30 日，网易有道词典公布 2026 年度词汇，AI 大模型领域的热门词 Token（词元）当选。 Token 是大模型理解与生成文本时的基本处理单元，输入指令、上下文长度以及调用成本，都与 Token 密切相关。对普通用户而言，每一次与 AI 对话，从提出问题到 AI 给出回答，都会消耗一定数量的 Token。 有道词典的统计显示，今年以来 Token 在该词典内的搜索量达到 1732 万次，单日环比增幅最高时达到 1850%。 从搜索趋势来看，Token 的热度整体处于上升通道，年初为 29 万次，最高攀升至 265 万次，其间多次出现搜索高峰。（来源：ITBears） 苹果推出 5 款（RED）特别版新品：含 AirPods Max 2、Apple Watch Series 12 等 11 月 30 日，苹果发布新闻稿，宣布推出 5 款（RED）特别版新品，包括 AirPods Max 2、Apple Watch Series 12、HomePod mini 2、配腕带的 AirPods Pro 3，以及配红色精织斜纹钥匙扣的 AirTag。 苹果表示，在过去的二十年里，苹果及其客户已为全球终结艾滋病的努力筹集了超过 2.5 亿美元（现汇率约合 16.66 亿元人民币），为纪念世界艾滋病日以及与（RED）在抗击并终结艾滋病方面合作 20 周年，苹果推出全新的（RED）系列产品。 AirPods Max 2（银色） 国行售价 3999 元，采用点缀红色细节的银色外观； HomePod mini 2（红色） 国行售价 1099 元，配有同色系编织电源线；Apple Watch Series 12 钛金属原色（红色系列） 国行售价 5799 元（42mm）、6199 元（46mm），采用原色钛金属表壳，并配有定制运动型表带；配腕带的 AirPods Pro 3 国行售价 2049 元，搭配醒目红色腕带；配红色精织斜纹钥匙扣的 AirTag 国行售价 499 元，随附专属精织斜纹钥匙扣。（来源：IT 之家） 腾讯 AI 原生语音助手 Chatterfly 发布：首发上线四端，鸿蒙版稍后到来 11 月 30 日，腾讯 AI 原生语音助手 Chatterfly 正式发布，号称「能动口绝不动手」。 据介绍，腾讯 Chatterfly 除了将语音变成文字外，还能理解上下文，识别不同的意图和场景，还能听懂用户的需求，帮用户执行任务。 目前，Chatterfly 官网已上线，支持 Windows、macOS、Android、iOS 版下载体验，华为鸿蒙 HarmonyOS 版本则显示「即将发布」。 Chatterfly 核心亮点如下： 语音输入：翻译模式支持一键唤起，将语音直接翻译为指定语言，让交流如母语般自然。 实时翻译：联网问答、文本创作、信息提炼…… 只需按下快捷键，说话就能下达指令让 Chatterfly 直接输出结果。 AI 指令：联网问答、文本创作、信息提炼…… 只需按下快捷键，说话就能下达指令，让 Chatterfly 直接输出结果。 表达 Skills：工作汇报、会议纪要、AI 提示词、营销文案…… 启用 Skills，AI 自动识别场景，深度润色加工。 全场景 AI 打字：超强意图理解能力，超全词库品类，持续学习你的打字习惯，输入更省心。 影之刃零满月好评升至 95% 制作人发文感谢玩家 11 月 30 日，《影之刃零》迎来上线整一个月。制作人梁其伟发布文章《让所有玩家都有 VIP 票》，向玩家表达感谢，并谈到希望所有玩家都能平等体验动作游戏的爽快和成就感。 梁其伟在文中披露了多项数据：Steam 全语言评论数已超过 25 万条，好评率从最初的 79% 提高到 95%；PS5 评论评分稳定在 4.77。Steam 最高同时在线人数从首日的 71 万逐步升至 73 万、78 万、81 万，最终达到 83 万；上线一个月后，每日峰值玩家数仍保持在 10 万以上。 他还提到，全平台已有接近 50% 的玩家完成通关。对一款通关时长超过 30 小时、包含高强度探索和战斗的作品来说，这一比例超出团队预期。首月销量也远超预期，但他没有将其作为文章重点。 梁其伟表示，游戏会继续优化和打磨，新玩法正在研发，后续《影之刃》系列故事也会继续讲述。该系列植根于中国武侠文化和功夫电影，团队有信心让它跨越文化鸿沟，成为全球流行文化的一部分。（来源：ITBears）",
+        "url": "http://www.geekpark.net/news/374705",
+        "source": "极客公园",
         "region": "cn",
         "category": "科技"
       },
@@ -549,102 +639,12 @@
         "category": "科技"
       },
       {
-        "date": "2026-12-01",
-        "tag": "钛媒体",
-        "title": "【钛晨报】中国发布伦理指引规范智能机器人研发；中国对部分腿式机器人相关物项实施出口管制；大摩最新发声：新一轮上涨行情开启，应提高周期股以及高风险股票配置比例",
-        "summary": "生物制造产业发展“十五五”规划发布；品胜旗舰店已下架全部充电宝；奈雪的茶回应网传创始人资不抵税：为不实信息；腾讯混元研究员谭旭加入智元机器人？智元：目前没有更多信息透露；DeepSeek招聘AI Agent方向实习生及全职员工；特朗普透露英伟达将推出两款全新芯片；Anthropic首席执行官：已将下一代模型的预训练推迟了至少六周；“2026中国企业500强”发布，千亿级企业扩容；12月5日起国内航线燃油附加费调整",
-        "url": "https://www.tmtpost.com/8223572.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "The Verge AI",
-        "title": "一篇神秘的网络安全论文正在人工智能世界中散布恐慌",
-        "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
         "date": "2026-11-30",
         "tag": "Ars Technica",
         "title": "由于 AI 问题淹没 Valve，二月份的 Steam Next Fest 被取消",
         "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
         "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
         "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "爱范儿",
-        "title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
-        "summary": "「我们宁愿永远不构建超级智能，也不愿以牺牲人类对自身未来的控制权为代价构建它。」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1696778?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Ars Technica",
-        "title": "中国的新出口规则可能会阻止美国获得机器人硬件",
-        "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-        "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "Ars Technica",
-        "title": "Apple 推出三年内首款 (RED) 产品",
-        "summary": "(RED) Apple products return for World AIDS day.",
-        "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "TechCrunch AI",
-        "title": "OpenAI 响应了 Anthropic 加快人工智能步伐的号召，但省略了细节",
-        "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "The Verge AI",
-        "title": "Anthropic 的首席执行官仍在呼吁有人给人工智能踩刹车",
-        "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "The Verge AI",
-        "title": "美国大学理事会表示 SAT 考生数据在人工智能的帮助下被泄露",
-        "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "TechCrunch AI",
-        "title": "OpenAI 的最新模型破解了一个历史谜团。这是对未来的警告。",
-        "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-        "source": "TechCrunch AI",
         "region": "en",
         "category": "科技"
       }
