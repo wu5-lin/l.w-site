@@ -1,7 +1,7 @@
 # 只有能写这个仓库的人（你自己，或你加为协作者的人）能在 Pages CMS 里保存。
 # 访客打不开编辑器。保存会在 GitHub 上产生一次提交；提交到 main 后，现有的
 # “Deploy to GitHub Pages” 工作流会自动构建并发布。
-# 编辑器：https://app.pagescms.org/wu5-lin/l.w-site/main
+# 编辑器：https://app.pagescms.org/github/wu5-lin/l.w-site/main
 
 media:
   - name: images
@@ -34,9 +34,13 @@ content:
       template: "{year}-{month}-{day}-{primary}.md"
       field: create
     view:
+      fields: [title, date, draft]
       primary: title
-      sort: date
-      order: desc
+      sort: [date, title]
+      search: [title, summary]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
         label: 标题

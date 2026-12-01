@@ -6,7 +6,7 @@
 
 网站是静态的，没有后台账号密码。改内容用 [Pages CMS](https://pagescms.org)：用 GitHub 登录，只有这个仓库的协作者能保存。访客只能看页面。
 
-编辑器地址：<https://app.pagescms.org/wu5-lin/l.w-site/main>
+编辑器地址：<https://app.pagescms.org/github/wu5-lin/l.w-site/main>
 
 页脚最右边有一个很淡的「编辑」，也是这个地址。导航里没有入口。
 
