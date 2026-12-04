@@ -1,13 +1,63 @@
 {
-  "updated": "2026-12-04 18:15 UTC",
+  "updated": "2026-12-04 21:02 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-12-04",
         "tag": "Seeking Alpha",
-        "title": "股东就Greenfire Resources拟议出售给Strathcona一事展开争斗",
+        "title": "杰富瑞上调PACCAR评级，下调WAB评级；卡特彼勒仍是机械板块的首选",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4679681-shareholder-battle-brewing-over-greenfire-resources-proposed-sale-to-strathcona?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4679703-paccar-upgraded-wab-cut-at-jefferies-caterpillar-remains-top-machinery-pick?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Seeking Alpha",
+        "title": "报告称，Anthropic和OpenAI的系统仍易受中国黑客攻击",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679707-anthropic-and-openai-systems-remain-vulnerable-to-chinese-hackers-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "CNBC Markets",
+        "title": "在国会作证后，黄仁勋再次离开英伟达的可能性增加",
+        "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+        "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+        "source": "CNBC Markets",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Seeking Alpha",
+        "title": "据报道，中国利用人工智能对美国机构发动黑客攻击",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679708-china-was-behind-hacks-on-us-agencies-using-ai-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "The Block",
+        "title": "在加密货币动荡之后，民主党人推动阻止World Liberty Financial银行牌照的审批",
+        "summary": "Democrats are urging the Trump administration’s top banking regulator to consider revoking World Liberty Financial’s bank charter.",
+        "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Seeking Alpha",
+        "title": "SA 提问：英伟达让黄仁勋回归是否犯了错误？",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679705-sa-asks-did-nvidia-make-a-mistake-bringing-back-jensen-huang?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -15,49 +65,19 @@
       {
         "date": "2026-12-04",
         "tag": "MarketWatch",
-        "title": "美国提出了超加工食品的定义。根据该定义，大多数全麦面包与碳酸饮料归为同一类别。",
-        "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
-        "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+        "title": "人工智能不会抢走您的工作。相反，它正在创造新的工作岗位。",
+        "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.",
+        "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-04",
-        "tag": "Seeking Alpha",
-        "title": "摩根士丹利下调美国银行评级，原因是资本市场增长和费用灵活性",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679683-morgan-stanley-downgrades-bank-of-america-on-capital-markets-growth-expense-flexibility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Seeking Alpha",
-        "title": "值得在年底关注的十只具有强劲量化评级的房地产股",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679684-ten-real-estate-stocks-with-strong-quant-ratings-to-watch-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Seeking Alpha",
-        "title": "罗氏获得FDA批准将Gazyva的适应证扩展至SLE",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679686-roche-wins-fda-label-expansion-gazyva-in-sle?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
         "tag": "MarketWatch",
-        "title": "我用飞行里程为我的伴侣和我购买了机票。他坚持认为这是白来的钱。谁说得对？",
-        "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-        "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+        "title": "随着对债务的担忧加剧，甲骨文股价跌至2001年以来的最低水平",
+        "summary": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
+        "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "region": "en",
         "category": "投资"
@@ -65,9 +85,9 @@
       {
         "date": "2026-12-04",
         "tag": "MarketWatch",
-        "title": "这位对冲基金经理表示，这两只股票可能是真正的人工智能概念股",
-        "summary": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade.",
-        "url": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+        "title": "住房成本不仅仅是Z世代的问题——当年轻人买房时，他们的父母也需要付出代价",
+        "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
+        "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "region": "en",
         "category": "投资"
@@ -75,10 +95,20 @@
       {
         "date": "2026-12-04",
         "tag": "Financial Times",
-        "title": "沃伦·巴菲特的意义",
-        "summary": "An American icon leaves enduring lessons for business and society",
-        "url": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
+        "title": "Anthropic和OpenAI系统易受中国国家黑客攻击",
+        "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+        "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
         "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "The Block",
+        "title": "Aptos首席执行官表示，人工智能的威胁“与量子威胁同样令人担忧，甚至更令人担忧”",
+        "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+        "source": "The Block",
         "region": "en",
         "category": "投资"
       },
@@ -94,60 +124,30 @@
       },
       {
         "date": "2026-12-04",
-        "tag": "Financial Times",
-        "title": "莫斯科就马克龙与伯恩汉姆的通话传闻召见英国和法国特使",
-        "summary": "Fake text of leaders discussing ‘seizing Russian territory’ has circulated on social media and in state media. Moscow has threatened retaliatory action",
-        "url": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
         "tag": "MarketWatch",
-        "title": "标普500指数即将发生变化。这些公司是加入该指数的热门人选。",
-        "summary": "Cheniere Energy, Astera Labs and Atlassian are among the large eligible contenders.",
-        "url": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
+        "title": "一位基金经理表示，这3只股票看起来是蓬勃发展的医疗保健板块的强劲押注",
+        "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
+        "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-04",
-        "tag": "The Block",
-        "title": "CFTC采取行动，通过公共利益规则来加强对体育博彩的监管",
-        "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming.",
-        "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
-        "source": "The Block",
+        "tag": "Financial Times",
+        "title": "美国证监会指控哈萨克斯坦亿万富翁涉嫌40亿美元欺诈",
+        "summary": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
+        "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-04",
         "tag": "The Block",
-        "title": "F2Pool联合创始人支持后量子比特币升级，开发人员瞄准1月份提案",
-        "summary": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers.",
-        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "The Block",
-        "title": "“重大沟通失误”：Ethlabs研究人员表示，不透明的量子警告在以太坊上永远行不通",
-        "summary": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.",
-        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "The Block",
-        "title": "Espresso揭示了不寻常的主网交易背后“量子安全”的比特币方法",
-        "summary": "Espresso Systems said it sent the quantum-safe Bitcoin transaction that developer Mononaut spotted in the mempool this week.",
-        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+        "title": "自2024年2月以来，比特币首次跌破49,000美元，清算额超过10亿美元",
+        "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
+        "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
         "source": "The Block",
         "region": "en",
         "category": "投资"
@@ -155,9 +155,9 @@
       {
         "date": "2026-12-04",
         "tag": "Financial Times",
-        "title": "美国经济在11月份意外减少6000个工作岗位",
-        "summary": "Report comes ahead of Federal Reserve meeting next week",
-        "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+        "title": "约翰·博尔顿因处理机密文件不当被判处六个月监禁",
+        "summary": "Department of Justice had asked US District Judge to order the former Trump official to serve five years in prison",
+        "url": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
@@ -277,9 +277,9 @@
       {
         "date": "2026-12-04",
         "tag": "Nature 材料",
-        "title": "裂隙软岩注浆加固稳定性试验及工程应用研究",
+        "title": "基于离散元方法的辣椒果穗主茎模型参数标定与试验",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-81646-z",
+        "url": "https://www.nature.com/articles/s41598-026-74594-1",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -329,31 +329,111 @@
       {
         "date": "2026-12-04",
         "tag": "PANews",
-        "title": "Cointelegraph：Tether持有1228亿美元美债，占海外官方持仓43%",
-        "summary": "PANews 12月5日消息，据Cointelegraph在X平台发布的内容，截至2026年9月，Tether持有1228亿美元美国国债，相当于所有海外官方持有量的43%。",
-        "url": "https://www.panewslab.com/zh/articles/01a24243-3c27-748b-8aa2-fd932fb5165f",
+        "title": "数据：过去24小时加密仓位清算12.9亿美元，多单占9.858亿",
+        "summary": "PANews 12月5日消息，据Cointelegraph报道，CoinGlass数据显示，过去24小时加密仓位清算总额达12.9亿美元，其中多单清算9.858亿美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a242d4-e97e-703b-8a7f-e7f01adf2e27",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-12-04",
+        "tag": "Cointelegraph",
+        "title": "索拉纳高管：必须“淘汰”迷因币，才能让代币化RWA大展拳脚",
+        "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
+        "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
         "tag": "PANews",
-        "title": "OKX已向美国OCC申请国家信托银行牌照",
-        "summary": "PANews 12月5日消息，据Eleanor Terrett报道，加密交易所OKX已向美国货币监理署（OCC）申请国家信托银行牌照。拟设银行将设于纽约，提供数字资产托管及相关信托服务。申请文件将前CFTC委员Brian Quintenz列为组织者之一。",
-        "url": "https://www.panewslab.com/zh/articles/01a24238-754f-752a-aa88-8926a1b7d0d4",
+        "title": "BTC跌破48000美元，日内下跌 6.16%",
+        "summary": "PANews 12月5日消息，欧易OKX行情显示，BTC刚刚跌破48000美元，现报47999.00美元/枚，日内下跌 6.16%。",
+        "url": "https://www.panewslab.com/zh/articles/01a242bf-42a6-7406-89db-0ade6540cc99",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-12-04",
+        "tag": "CoinDesk",
+        "title": "比特币暴跌增加了特朗普媒体2亿美元贷款的清算风险",
+        "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
+        "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+        "source": "CoinDesk",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
         "tag": "PANews",
-        "title": "BTC跌破50000美元，日内下跌 2.25%",
-        "summary": "PANews 12月5日消息，欧易OKX行情显示，BTC刚刚跌破50000美元，现报49998.00美元/枚，日内下跌 2.25%。",
-        "url": "https://www.panewslab.com/zh/articles/01a24236-d7df-71c6-bc47-05f662a3c683",
+        "title": "富达提交Hyperliquid基金文件，追踪HYPE代币并含质押收益",
+        "summary": "PANews 12月5日消息，据Solid Intel援引路透社报道，富达（Fidelity）已提交一只Hyperliquid基金的文件，该基金追踪HYPE代币并包含质押收益。另据相关信息，富达已在美国特拉华州提交文件注册一只Hyperliquid基金，这是推出HYPE ETF的第一个正式步骤，但尚未是向美国SEC提交的申请。",
+        "url": "https://www.panewslab.com/zh/articles/01a242b8-f7c5-746b-bbbd-ac6cfe1d8d6a",
         "source": "PANews",
         "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Cointelegraph",
+        "title": "比特币交易所流入量达到FTX崩盘以来的最高水平",
+        "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
+        "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Decrypt",
+        "title": "在市场崩盘之际，凯茜·伍德的ARK斥资3700万美元购买加密货币股票和比特币ETF",
+        "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
+        "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Cointelegraph",
+        "title": "Token Terminal将收购Artemis的加密货币数据业务",
+        "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
+        "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "PANews",
+        "title": "The Kobeissi Letter：MSTR单日跌近10%，比特币持仓浮亏近230亿美元",
+        "summary": "PANews 12月5日消息，据The Kobeissi Letter监测，MicroStrategy（MSTR）当日跌幅扩大至近10%，其比特币持仓未实现亏损接近230亿美元。该股较历史高点已下跌88%。",
+        "url": "https://www.panewslab.com/zh/articles/01a2427c-9dca-75da-916f-333faea4ba82",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Decrypt",
+        "title": "随着加密货币恐惧指数跌至历史新低，比特币价格跌破5万美元：接下来会怎样？",
+        "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
+        "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Decrypt",
+        "title": "埃隆·马斯克表示，随着加密货币安全担忧加剧，比特币“不会面临人工智能的即时风险”",
+        "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
+        "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+        "source": "Decrypt",
+        "region": "en",
         "category": "web3"
       },
       {
@@ -368,31 +448,11 @@
       },
       {
         "date": "2026-12-04",
-        "tag": "PANews",
-        "title": "数据：USDC Treasury新增铸造2.5亿枚USDC",
-        "summary": "PANews 12月5日消息，据Whale Alert监测，USDC Treasury新增铸造2.5亿枚USDC，按美元计价约合2.50046亿美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a24223-4f9c-72f1-bb46-547ec27638a5",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
         "tag": "Decrypt",
         "title": "马克·库班对比特币持悲观态度，但“以防万一”仍持有数百万美元的比特币",
         "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
         "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
         "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Cointelegraph",
-        "title": "在美联储利率决议之前，美国经济在11月份流失了6000个工作岗位",
-        "summary": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
-        "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
       },
@@ -408,51 +468,11 @@
       },
       {
         "date": "2026-12-04",
-        "tag": "Cointelegraph",
-        "title": "比特币守住5万美元关口，股市无视美国就业数据不佳，Nvidia股价受挫",
-        "summary": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
-        "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Decrypt",
-        "title": "Google将屏蔽某些椭圆曲线加密证书：这对比特币意味着什么",
-        "summary": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algorithm.",
-        "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
         "tag": "CoinDesk",
         "title": "比特币跌幅加剧，近三年来首次跌破5万美元",
         "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
         "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
         "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Cointelegraph",
-        "title": "Espresso在量子抗性比特币测试中平均用时17秒",
-        "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
-        "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Decrypt",
-        "title": "渣打银行因人工智能和量子风险将长期比特币预测下调一半",
-        "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
-        "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-        "source": "Decrypt",
         "region": "en",
         "category": "web3"
       },
@@ -465,29 +485,79 @@
         "source": "CoinDesk",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "CoinDesk",
-        "title": "尽管失业率降至4%，但美国11月份意外减少了6000个工作岗位",
-        "summary": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
-        "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Decrypt",
-        "title": "晨间要闻：比特币核心开发者承诺在1月底前提出量子提案",
-        "summary": "The NSA forced Bitcoin core devs' hands, now moving up their post quantum timeline; plus Vitalik, Justin Drake and Brian Armstrong weigh in.",
-        "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
+      {
+        "date": "2026-12-04",
+        "tag": "Ars Technica",
+        "title": "机器人士兵初创公司在联合创始人被解雇、错过发薪日后陷入崩溃",
+        "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+        "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Ars Technica",
+        "title": "Chrome将于3月停止信任常见的HTTPS证书",
+        "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+        "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Ars Technica",
+        "title": "Ars Live：如何确保人工智能造福社会",
+        "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+        "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Ars Technica",
+        "title": "特朗普令人费解地希望将MMR疫苗拆分；FDA令人费解地在推进此事：报道",
+        "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+        "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "The Verge AI",
+        "title": "硅谷，这是你们的王者吗？",
+        "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "TechCrunch AI",
+        "title": "Jensen Huang 的证词让 Nvidia 的麻烦变得更大",
+        "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+        "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "The Verge AI",
+        "title": "特朗普对黄仁勋的态度反复无常——还是他另有打算？",
+        "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
       {
         "date": "2026-12-04",
         "tag": "The Verge AI",
@@ -500,31 +570,11 @@
       },
       {
         "date": "2026-12-04",
-        "tag": "Ars Technica",
-        "title": "机器人狗和无人机赢得DARPA的灾害分流挑战赛",
-        "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-        "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
         "tag": "The Verge AI",
         "title": "DoorDash 系统遭到“自动化人工智能工具”的黑客攻击",
         "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
         "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
         "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Ars Technica",
-        "title": "研究综述：我们差点错过的6个精彩科学故事",
-        "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
-        "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-        "source": "Ars Technica",
         "region": "en",
         "category": "科技"
       },
@@ -546,16 +596,6 @@
         "url": "https://www.ithome.com/1/037/316.htm",
         "source": "IT之家",
         "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Ars Technica",
-        "title": "火箭报告：伊朗向盟友求购洲际弹道导弹；亚马逊加强发射能力",
-        "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-        "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-        "source": "Ars Technica",
-        "region": "en",
         "category": "科技"
       },
       {
@@ -605,46 +645,6 @@
         "summary": "密苏里州的一名 35 岁左右的男子吃了一顿牛排芝士三明治晚餐，他身体健康，但过了 6 小时他就因为剧痛惊醒，之后就去世了。医学专家没能确定其具体死因，但所有证据显示他死于 AGS 过敏反应导致的致命休克。当地的一种硬蜱孤星蜱（lone star tick）在叮咬人之后会诱发名为 alpha-gal syndrome（AGS）的过敏反应。被孤星蜱叮咬后人体会产生针对 alpha-gal 的抗体——此类抗体属于 immunoglobulin E 或 IgE。在孤星蜱常见的地区，体内携带针对 alpha-gal 的特异性 IgE 抗体的人群比例可能高达 30%。对大多数人而言，携带 IgE 抗体不会产生问题。但如果接触了 alpha-gal 来源如牛排，少数人会发生 AGS 过敏反应。AGS 症状通常会出现延迟，通常在进食数小时后才发作，有时是在睡眠期间。这使得难以将所出现的症状与之前吃过的食物联系起来。",
         "url": "https://www.solidot.org/story?sid=86082",
         "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Solidot",
-        "title": "全球暖化增加闪电的频率",
-        "summary": "根据发表在《Earth’s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上。而闪电会增加火灾、基础设施受损以及人被雷击的风险。研究人员借助机器学习技术，利用历史天气数据，预测了随着气候变暖，落地闪电的频率将会如何变化。数据显示，20 世纪落地闪电的发生频率增加了 11%；到本世纪末，这一增幅最高达到 140%，即全球每升温 1 摄氏度，闪电频率增加 30%。热带地区预计将会出现总量上的最大增幅；而高纬度地区——目前闪电较为罕见——则会出现比例上最大的增幅，其中阿拉斯加地区的闪电频率预计会增加 500%。",
-        "url": "https://www.solidot.org/story?sid=86081",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Ars Technica",
-        "title": "前所未有的厄尔尼诺现象正在使糟糕的气候状况雪上加霜",
-        "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
-        "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Solidot",
-        "title": "英国 AI 大臣建议英国人开设两个银行账号",
-        "summary": "英国 AI 大臣 Kanishka Narayan 建议英国民众开设第二个银行账号以应对 AI 辅助的网络攻击或由此导致的 IT 故障，避免出问题后无法取款。Narayan 称他自己就有两个银行账号去增强应对风险的能力，建议其他人也这么做。问题是如果两个银行使用相同的 IT 系统，那么一家银行发生问题，显然另一家银行也会出现相同问题。如果一个人持有的两个账号所属银行有关联关系，他们应对风险的能力并未因此增强。居民应尽量选择不同的银行卡支付网络，如果一个账号属于 Visa 卡，那么另一个账号不妨考虑选择万事达卡。",
-        "url": "https://www.solidot.org/story?sid=86080",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "钛媒体",
-        "title": "字节何以多女将",
-        "summary": "一家企业能够成就一两个杰出人物，或许有时代和机遇的因素；能够持续产生一批突破年龄、性别和资历限制的管理者，则体现了某种组织能力。",
-        "url": "https://www.tmtpost.com/8227972.html",
-        "source": "钛媒体",
         "region": "cn",
         "category": "科技"
       }
