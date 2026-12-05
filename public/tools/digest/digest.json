@@ -1,93 +1,23 @@
 {
-  "updated": "2026-12-05 13:32 UTC",
+  "updated": "2026-12-05 21:58 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-12-05",
-        "tag": "MarketWatch",
-        "title": "一项新研究表明，适度饮酒者寿命更长。但这可能与财富的关系比与葡萄酒的关系更大。",
-        "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
-        "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "MarketWatch",
-        "title": "传奇投资者兼MarketWatch粉丝沃伦·巴菲特去世后，伯克希尔·哈撒韦将面临以下情况。",
-        "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-        "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "MarketWatch",
-        "title": "目前，所有人的社会保障全额退休年龄均为67岁——这一年龄可能还需要再次调整",
-        "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
-        "url": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "MarketWatch",
-        "title": "住房成本不仅仅是Z世代的问题——当年轻人买房时，他们的父母也需要付出代价。",
-        "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-        "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Seeking Alpha",
-        "title": "Cheniere、Roivant将取代Alexandria Real Estate和Mosaic，入选标普500指数",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679766-cheniere-roivant-to-join-sp-500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Seeking Alpha",
-        "title": "认识一下您的新汽车销售员：侠盗猎车手6",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679153-meet-your-new-car-salesman-grand-theft-auto-6?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Seeking Alpha",
-        "title": "美国F-16战斗机在霍尔木兹海峡坠毁；飞行员被无人驾驶船只救起",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679765-us-f-16-fighter-jet-downed-strait-of-hormuz?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Seeking Alpha",
-        "title": "RBC表示，网络连接是人工智能的下一个重大芯片机遇",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679651-rbc-says-network-connectivity-is-ais-next-big-chip-opportunity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
+        "tag": "The Block",
+        "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+        "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+        "source": "The Block",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-05",
         "tag": "Financial Times",
-        "title": "“沃伦·巴菲特的家乡”：奥马哈为本土英雄哀悼",
-        "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
-        "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+        "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+        "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
+        "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
@@ -95,29 +25,59 @@
       {
         "date": "2026-12-05",
         "tag": "Financial Times",
-        "title": "F-16战斗机在伊朗附近坠毁后，美国飞行员获救",
-        "summary": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
-        "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+        "title": "US military executes Fort Hood murderer by firing squad",
+        "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
+        "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-05",
-        "tag": "Financial Times",
-        "title": "英国情报部门负责人警告俄罗斯利用人工智能进行“认知战”",
-        "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
-        "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-        "source": "Financial Times",
+        "tag": "Seeking Alpha",
+        "title": "Key deals this week: HSY, TRGP, SSNLF and more",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Seeking Alpha",
+        "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "MarketWatch",
+        "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+        "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+        "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Seeking Alpha",
+        "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-05",
         "tag": "Financial Times",
-        "title": "多受点苦，多尝点甜",
-        "summary": "The case for winter and other hardships",
-        "url": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
+        "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+        "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+        "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
@@ -125,40 +85,80 @@
       {
         "date": "2026-12-05",
         "tag": "The Block",
-        "title": "渣打银行下调比特币价格目标，Metaplanet可能出售价值3.2亿美元的比特币等",
-        "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
-        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+        "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+        "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
         "source": "The Block",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-05",
-        "tag": "The Block",
-        "title": "比特币价格下跌迫使特朗普媒体公司支付2500万美元以满足Blockchain.com的追加保证金要求：路透社",
-        "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
-        "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-        "source": "The Block",
+        "tag": "Seeking Alpha",
+        "title": "Mercedes to invest over €7B in Germany as part of five-year labor deal",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679774-mercedes-to-invest-over-7b-under-german-labor-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-04",
-        "tag": "The Block",
-        "title": "随着比特币跌至48,000美元，Twenty One Capital超越Metaplanet，成为第二大比特币持有机构",
-        "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
-        "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-        "source": "The Block",
+        "date": "2026-12-05",
+        "tag": "MarketWatch",
+        "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+        "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+        "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
+        "tag": "MarketWatch",
+        "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+        "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+        "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "MarketWatch",
+        "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+        "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+        "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
         "tag": "CNBC Markets",
-        "title": "在国会作证后，黄仁勋再次离开英伟达的可能性增加",
-        "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-        "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+        "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+        "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+        "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
         "source": "CNBC Markets",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "The Block",
+        "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+        "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+        "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Financial Times",
+        "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+        "summary": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
+        "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
+        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       }
@@ -217,6 +217,26 @@
       {
         "date": "2026-12-05",
         "tag": "Nature 材料",
+        "title": "Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-79888-6",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Nature 材料",
+        "title": "Bio-functionalized Fe3O4 nanocatalyst based on basil seed mucilage for the synthesis of γ-lactam and 4H-pyran derivatives",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-78935-y",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Nature 材料",
         "title": "用于低剂量和高分辨率CT成像的大尺寸无应变钙钛矿晶圆",
         "summary": "",
         "url": "https://www.nature.com/articles/s41467-026-79831-9",
@@ -247,9 +267,9 @@
       {
         "date": "2026-12-05",
         "tag": "Nature 材料",
-        "title": "使用基于工业废弃物的粘合剂并结合CO₂固化来稳定钙质边际土壤",
+        "title": "Synthesis of methyl benzoate derivatives using a g-C3N4-supported Pd hybrid catalyst for the efficient esterification of aryl aldehydes",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-83527-x",
+        "url": "https://www.nature.com/articles/s41598-026-67739-9",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -257,29 +277,9 @@
       {
         "date": "2026-12-05",
         "tag": "Nature 材料",
-        "title": "用于CZTSSe太阳能电池耦合损耗映射和器件匹配性能重建的基于文献的降阶框架",
+        "title": "Recycling plastic waste into high-performance asphalt through RSM-optimized HDPE/PET hybrid modification for enhanced marshall and volumetric properties",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-82600-9",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "用于潜在皮肤组织工程应用的3D打印阿魏酸负载藻酸盐/PEG/纳米晶纤维素复合水凝胶油墨",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-81561-3",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "IRMA：基于第一性原理和机器学习势能的热中子散射数据和仪器谱",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41524-026-02399-x",
+        "url": "https://www.nature.com/articles/s41598-026-83673-2",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -329,9 +329,9 @@
       {
         "date": "2026-12-05",
         "tag": "PANews",
-        "title": "大白话拆解：重挫比特币价格的“P=BQP”，为何极难证明",
-        "summary": "网传OpenAI已证明P=BQP致比特币短线跌至42000美元附近，OpenAI迅速辟谣。Wei Dai、Yang Liu等指出先证P=BPP才谈得上P=BQP，且P-256非比特币所用secp256k1。",
-        "url": "https://www.panewslab.com/zh/articles/01a2463a-406b-73d3-8b56-504e1b0ad683",
+        "title": "ApeChain原生收益漏洞补丁已部署测试网Blue",
+        "summary": "PANews 12月6日消息，据ApeCoin在X平台发文称，针对ApeChain原生收益漏洞的补丁已部署至测试网Blue，该测试网现已恢复在线。补丁代码库的初步测试已成功，团队正在进行进一步的安全测试与验证，为主网运营恢复做准备。",
+        "url": "https://www.panewslab.com/zh/articles/01a24833-fc33-75cc-9fd9-f862227ff9fa",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -339,9 +339,9 @@
       {
         "date": "2026-12-05",
         "tag": "PANews",
-        "title": "Hyperliquid援助基金已累计回购超5000万枚HYPE",
-        "summary": "PANews 12月5日消息，据Mlm Onchain监测，Hyperliquid援助基金已累计回购超5000万枚HYPE（28亿美元），共花费15.08亿美元，平均买入价30.16美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a24661-671a-771f-90cd-9a3da490e2c5",
+        "title": "数据：早期矿工转移189笔50 BTC区块奖励，价值约4.14亿美元",
+        "summary": "PANews 12月6日消息，据The Block报道，价值约4.14亿美元的早期比特币已开始移动。2009年和2010年间挖出的189笔50 BTC挖矿奖励在周三至周六之间发生转移，多为完全相同的转账模式。专家将这些转账与同一名早期矿工关联，而非Satoshi Nakamoto。 不过，在12月3日至12月5日期间，该早期矿工将超过130笔50 BTC区块奖励转入现代SegWit（bc1q）地址。12月5日，另一笔来自30178号区块的50 BTC奖励被转移；调查人员确认该交易与此前两天的同一早期矿工迁移模式一致。",
+        "url": "https://www.panewslab.com/zh/articles/01a247b3-43bb-7517-b087-056d1f201099",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -349,21 +349,101 @@
       {
         "date": "2026-12-05",
         "tag": "PANews",
-        "title": "BitMine以太坊持仓浮亏达124亿美元，亏损幅度达61.58%",
-        "summary": "PANews 12月5日消息，据DEGEN NEWS数据，Tom Lee旗下的以太坊财库公司BitMine在ETH持仓上录得124亿美元的未实现亏损，亏损幅度达61.58%。过去24小时内，其ETH持仓价值缩水18.5亿美元，降至77.5亿美元。此外，ETH今日跌破1,250美元，为2023年1月以来的最低水平。",
-        "url": "https://www.panewslab.com/zh/articles/01a2465c-8d38-77be-9c77-aa1df5a31ac7",
+        "title": "数据：加密借贷协议单日清算超6.3亿美元，创纪录",
+        "summary": "PANews 12月6日消息，据Solid Intel监测并援引Blockworks数据，加密借贷协议单日清算额超过6.3亿美元，创纪录。",
+        "url": "https://www.panewslab.com/zh/articles/01a247a4-7d82-7767-9cd1-da27a1dd48ba",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-12-05",
+        "tag": "CoinDesk",
+        "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+        "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+        "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+        "source": "CoinDesk",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-05",
         "tag": "PANews",
-        "title": "赵长鹏：攻击我们的AI也将保护我们，下一个10亿加密用户将是需要钱包机器",
-        "summary": "PANews 12月5日消息，彭博社ETF分析师Eric Balchunas在X平台发文称，其在阿布扎比Proof of Talk活动上采访了币安创始人赵长鹏。赵长鹏表示，“攻击我们的AI也将保护我们”，主张利用AI加强针对AI的安全防御。他还预测，加密行业下一个10亿用户将不是人类而是机器，而这些机器都需要钱包。Balchunas称，尽管价格大幅下跌，赵长鹏仍对行业未来保持乐观。",
-        "url": "https://www.panewslab.com/zh/articles/01a24659-73f5-75ce-8efb-9a47101e7330",
+        "title": "数据：比特币12月4日收盘价45,316美元，首次跌破已实现价格",
+        "summary": "PANews 12月6日消息，据Bitcoin News报道，比特币自2023年1月12日以来首次收于已实现价格之下。12月4日日线收盘价为45316美元，较已实现价格52250美元低13.3%。此次跌破伴随单日14.3%的跌幅，为2022年11月9日FTX崩盘当周以来最大单日跌幅。简而言之，市场目前对比特币的估值已低于持有者的总体买入成本。",
+        "url": "https://www.panewslab.com/zh/articles/01a24747-400a-7720-a858-48c8658f18ab",
         "source": "PANews",
         "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Decrypt",
+        "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+        "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+        "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "CoinDesk",
+        "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+        "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
+        "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+        "source": "CoinDesk",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Decrypt",
+        "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+        "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
+        "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Cointelegraph",
+        "title": "以下是今天加密货币领域发生的事情",
+        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "CoinDesk",
+        "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+        "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
+        "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+        "source": "CoinDesk",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Cointelegraph",
+        "title": "Binance announces post-quantum upgrade for blockchain security",
+        "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
+        "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Decrypt",
+        "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+        "summary": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
+        "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+        "source": "Decrypt",
+        "region": "en",
         "category": "web3"
       },
       {
@@ -388,60 +468,10 @@
       },
       {
         "date": "2026-12-05",
-        "tag": "CoinDesk",
-        "title": "Lottura推出基于区块链的透明全球彩票，由加密货币提供支持",
-        "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
-        "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-05",
         "tag": "Cointelegraph",
         "title": "据报道，特朗普媒体转账2500万美元以支付比特币抵押贷款的追加保证金要求",
         "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
         "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "CoinDesk",
-        "title": "比特币跌破4.2万美元，使杠杆交易者和以比特币为抵押的借款人面临风险",
-        "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
-        "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "CoinDesk",
-        "title": "Maple Finance表示，随着比特币暴跌，整个行业都在发出追加保证金通知",
-        "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
-        "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Cointelegraph",
-        "title": "为什么Metaplanet可能会出售比特币以回购其股票",
-        "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-        "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Cointelegraph",
-        "title": "以下是今天加密货币领域发生的事情",
-        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
@@ -455,45 +485,75 @@
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Decrypt",
-        "title": "CFTC在新预测市场规则中对体育博彩合约划定界限",
-        "summary": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred.",
-        "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Decrypt",
-        "title": "在市场崩盘之际，凯茜·伍德的ARK斥资3700万美元购买加密货币股票和比特币ETF",
-        "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
-        "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Decrypt",
-        "title": "随着加密货币恐惧指数跌至历史新低，比特币价格跌破5万美元：接下来会怎样？",
-        "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-        "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
       {
         "date": "2026-12-05",
+        "tag": "Ars Technica",
+        "title": "US official: China tested a new kind of space weapon nobody else has",
+        "summary": "\"China appears to have done something the United States has not done.\"",
+        "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "TechCrunch AI",
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "The Verge AI",
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "TechCrunch AI",
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "TechCrunch AI",
+        "title": "Jensen Huang does not recall",
+        "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "爱范儿",
+        "title": "鸿蒙星光盛典把排面留给伙伴",
+        "summary": "好底座托举好应用，好伙伴成就好生态，当每一份微光汇成星河，万千共建者正“在一起，向未来”，奔赴更广阔的鸿蒙新世界！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
         "tag": "IT之家",
-        "title": "距今超万年：宁波发现我国最早、最深海岸贝丘遗址，填补沿海史前史空白",
-        "summary": "IT之家 12 月 5 日消息，昨日下午，宁波举行万年云湖遗址重大考古发现新闻发布会。会上宣布发现我国目前年代最早、埋藏最深的海岸贝丘遗址 —— 云湖遗址，并同步发布新发现的嘉溪遗址。 云湖遗址位于宁波江北区慈城镇，总面积约 1.7 万平方米，埋藏深度达 33 至 37 米。经北京大学和美国 BETA 实验室的碳十四测年，该遗址距今约 10180 至 9540 年。 嘉溪遗址位于宁波北仑区大碶街道，总面积约 7 万平方米。今年 4 至 6 月完成 500 平方米发掘，出土陶器、骨器等小件标本 107 件，年代距今约 7900 至 7000 年。 遗址的发现源于对地质线索的捕捉。今年 3 月，考古人员在江北地块的钻孔土芯中发现陶片等遗物。嘉溪遗址则是通过河道清淤翻土意外发现，后经洛阳铲普探结合机械钻探探明。 两处遗址与井头山遗址、河姆渡文化，共同构建了距今约 1 万年至 5000 年的演进链条，形成我国沿海年代最早、序列最清晰的史前海岸贝丘遗址群。 云湖遗址将中华先民适应海洋的历史从 8000 年前大幅前推 2000 年，填补了我国沿海新石器时代早期遗址的发现空白，首次实证中华文明具有万年海洋文化史。 中国社会科学院研究员王巍表示，云湖遗址年代早、埋藏深且完整封存，为全球海平面变化研究提供了高精度样本，填补了环太平洋西海岸早期海洋适应的时间空白。海岸贝丘即史前人群在海边生活、吃剩的贝壳与废弃物长年累积形成的文化堆积。 IT之家注：碳十四测年法是通过测定样品中碳-14 的放射性衰变程度，来推断有机物死亡年代的科学方法。 目前，两处遗址已纳入第四次全国文物普查新发现登记。云湖遗址将于明年申报第九批全国重点文物保护单位，嘉溪遗址已初步编制十年考古工作规划。",
-        "url": "https://www.ithome.com/1/037/545.htm",
+        "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
+        "summary": "IT之家 12 月 5 日消息，中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算。 这一成果标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，为通用容错量子计算奠定了关键技术基础。相关成果于 12 月 4 日发表于《科学》（Science）。 ▲ 基于“Patch”的表面码逻辑操作架构：数据 Patch 存储逻辑比特，辅助 Patch 承担路由与联合测量，魔术态工厂提供非 Clifford 资源；绿色实线框为本工作演示的容错原语层与克利福德门集 据中国科学技术大学介绍，容错通用量子计算机需要先通过量子纠错，将多个物理量子比特编码为一个逻辑量子比特，从而降低量子信息存储和处理过程中的错误率。 表面码是目前较成熟的量子纠错方案之一，但能够稳定存储量子信息，并不意味着能够在维持纠错保护的同时执行计算。如何在编码状态下完成逻辑门操作，是实现容错量子计算需要解决的关键问题。 此前，2022 年，合肥国家实验室基于“祖冲之 2 号”超导量子处理器实现了码距为 3 的表面码逻辑量子比特；2023 年，谷歌实现码距为 5 的表面码纠错；2025 年，谷歌团队与合肥国家实验室团队分别在码距为 7 的表面码上实现低于阈值的逻辑存储，推动量子纠错达到“越纠越对”的重要里程碑。 此次研究进一步解决了如何在表面码保护下执行逻辑运算的问题。团队首先在“祖冲之 3.2 号”的二维量子比特阵列上，实现并标定了一套可复用的逻辑操作基础单元（Primitive），包括逻辑泡利态的制备与测量、码块的合并与拆分、码块的扩张与收缩，以及通过畴壁和扭结缺陷实现的码形变。 随后，研究人员将这些基础操作编译为模块化逻辑指令，在同一块固定的芯片版图上完成逻辑态路由、逻辑受控非门（CNOT）、逻辑 Hadamard 门和逻辑相位门（S），构成完整的逻辑克利福德生成门集。所有操作均在码距为 3 的旋转表面码码块上完成，采用多轮综合征测量和神经网络解码，且没有使用后选择。 ▲ 逻辑 CNOT 门的实现与表征。左：控制、目标与辅助区域的时空结构及补丁操作序列；中：等效逻辑线路与六种输入下的贝尔态保真度；右：实验重构的两逻辑比特泡利转移矩阵，呈现理想 CNOT 的符号置换结构 研究团队还通过逻辑态层析和逻辑过程层析，对各项操作进行了性能表征。在逻辑态路由实验中，团队比较了基于晶格手术的隐形传态与基于码形变的直接移动两种方案，两者占用的时空资源基本相同，解码后的逻辑态保真度为 0.84 至 0.91。 在逻辑 CNOT 门实验中，团队通过码块合并与拆分，完成联合 ZZ 和 XX 宇称测量。六种输入态经过门操作后生成的贝尔态保真度为 0.550 至 0.624，均超过 0.5 的可分离界限，证明输出码块之间形成了逻辑纠缠。通过逻辑过程层析重构得到的平均逻辑门保真度为 0.643。 此外，逻辑 Hadamard 门通过码块 90 度几何旋转与物理 Hadamard 操作实现，平均逻辑门保真度达到 0.854；逻辑 S 门则借助对角扭结缺陷，在码块内部容错制备辅助态，并通过门隐形传态实现，平均保真度达到 0.846。上述逻辑门保真度均包含逻辑态制备和测量误差。 研究团队表示，这项成果的意义不仅在于完成多种逻辑门操作，更在于建立了一套可以复用的表面码逻辑操作架构。同一套基础操作单元既能实现逻辑比特路由，也能支撑完整的克利福德生成门集，使表面码逻辑门能够像计算机指令一样进行编译、标定、解码和基准测试，为未来构建表面码架构的容错量子计算机提供了可操作的技术方案。 不过，目前这套逻辑运算仍然局限于码距为 3 的表面码。研究团队通过电路级模拟发现，如果将基本物理错误率降低至当前水平的一半左右，逻辑 Hadamard 门、S 门和 CNOT 门的逻辑错误率有望随着码距增加而得到明显抑制。后续研究还需要结合高保真魔术态的制备、培育与蒸馏，以及更高效的逻辑操作时空编译方案，进一步降低逻辑错误率并扩大码距。 论文审稿人评价称，这是一项“真正令人振奋的工作”，并认为其“明确标志着实验与架构层面的突破”。 IT之家附论文地址： https://doi.org/10.1126/science.aek2102",
+        "url": "https://www.ithome.com/1/037/558.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -501,9 +561,9 @@
       {
         "date": "2026-12-05",
         "tag": "IT之家",
-        "title": "“六边形战士”新一代预警雷达 YLC-34 亮相中国航展",
-        "summary": "IT之家 12 月 5 日消息，据央视军事报道，第 16 届中国航展即将开幕，现场首次展出 YLC-34 雷达， 是新一代预警雷达 。 IT之家从报道获悉，YLC-34 雷达号称“ 六边形战士 ”，无论是固定翼飞机、直升机、无人机、巡航导弹、火箭弹，都在它的作战对象里。它的集成度很高， 整套雷达直接装在一辆车上 ，山地、平原、戈壁等各种环境都能用得上。 据介绍，本次还展出了像 YLC-2E、SLC-2E 等不同波段的相关雷达，承担不同的任务， 共同构建起新一代预警探测体系 。 延伸阅读 公开信息显示，YLC 系列与 SLC 系列雷达的字母各有含义：Y 代表地面移动式，S 代表地面运输式，L 代表雷达，C 代表探测。其中 YLC 系列属于情报雷达，侧重预警探测；SLC 系列属于要地防御雷达，侧重对炮弹的防御，为弹道测量和拦截提供精准信息。 文中提到的 YLC-2E 由中国电科 14 所研制，是一款 S 波段远程多功能雷达，也是全球首款非米波反隐身雷达，摆脱了传统反隐身雷达对米波频段的依赖，于 2024 年第十五届中国航展首次公开亮相。 SLC-2E 则是 SLC-2 系列的最新改进型号，属于武器定位雷达，采用两维相扫一维机扫全数字有源相控阵体制，具备炮位侦察和防空监视等功能，可对 360 度范围内多类型重点威胁目标进行预警探测。公开资料显示，其早期型号对 155 毫米火炮炮位的探测距离超过 50 公里，对 300 毫米火箭炮炮位的探测距离超过 90 公里，能够同时定位跟踪 10 个目标。 这些雷达的研制方中国电科 14 所是中国雷达工业的发源地，因在历届珠海航展上相继推出 YLC-8B、YLC-8E、YLC-2E、SLC-7、SLC-6 等多款明星雷达产品，被称为“反隐身雷达旗舰店”。 本届航展即第十六届中国国际航空航天博览会，将于 2026 年 12 月 7 日至 13 日在广东珠海国际航展中心举办，恰逢航展创办 30 周年，现场将集中展出我国航空航天、国防领域多款新型装备与前沿技术。",
-        "url": "https://www.ithome.com/1/037/544.htm",
+        "title": "华为何刚：鸿蒙终端设备数突破一亿是全新起点，将持续加码鸿蒙投入",
+        "summary": "IT之家 12 月 5 日消息，华为董事、终端 BG CEO 何刚今日发文称，鸿蒙终端设备数突破一亿是全新起点， 华为将持续加码鸿蒙投入 。 IT之家注意到，今年 11 月 24 日，华为鸿蒙 HarmonyOS 终端设备数官宣破亿。针对“鸿蒙终端设备数量突破 1 亿台，对鸿蒙生态发展意味着什么？这个里程碑为何有意义？”这一问题，华为官方在官网中也给出了解答： 这标志着鸿蒙生态跨越规模临界点，已融入日常生活，深入千行百业，进入发展新阶段。这是由众多合作伙伴、开发者协同攻坚和集体冲锋的结果，他们将中国互联网的应用创新、用户服务和商业实践带入了鸿蒙，奠定了生态可持续发展的基础。 ▲ IT之家开箱：华为鸿蒙一亿感恩有礼实体纪念章 华为鸿蒙一亿感恩有礼实体纪念章领取活动于今天 10:00 开启报名，用户可以在“我的华为”App 首页入口处跳转。用户在报名成功后，可以在 12 月 31 日 20:00 前，前往报名门店，在活动页完成签到， 即可获得实体纪念章兑换券 ，根据店员指引领取纪念章。",
+        "url": "https://www.ithome.com/1/037/557.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -511,9 +571,9 @@
       {
         "date": "2026-12-05",
         "tag": "IT之家",
-        "title": "Take-Two 扩大《GTA 6》维权行动：九天内封禁近 1.39 万个 GitHub 仓库，连 Xbox 兼容层也不放过",
-        "summary": "IT之家 12 月 5 日消息，Take-Two 进一步扩大了针对《GTA 6》非官方 PC 移植项目的版权投诉行动。 根据 GitHub 公开的 DMCA（数字千年版权法）投诉记录，自 2026 年 11 月 24 日以来，Take-Two 已分三轮提交 22 份版权投诉，涉及约 1.39 万个 GitHub 仓库及其分支，受影响项目已不再局限于《GTA 6》PC 移植，还包括通用 Xbox 游戏兼容层。 其中，第一轮投诉发生于 11 月 24 日，Take-Two 要求 GitHub 屏蔽非官方移植项目 Leonida，涉及约 3007 个仓库。 12 月 1 日，Take-Two 又提交 11 份投诉，主要针对 VIctory、VIctory-NVIDIA 等项目，涉及约 7857 个仓库。12 月 3 日，Take-Two 再提交 10 份投诉，新增约 3028 个仓库。 其中，12 月 3 日的最新一轮投诉将 Xbox Compatibility Layer（XCL）也列为目标。该项目是一款开源 Xbox 兼容层，原本旨在让 Xbox Series X|S 游戏能够在 Windows 系统上运行。它通过模拟主机系统库，并将针对 Xbox RDNA 2 GPU 编写的着色器转换为可在 PC DirectX 环境中执行的形式。开发者此前还使用 XCL 测试过《我的世界》。 XCL 开发者在项目文档中表示，该软件没有包含 Xbox 软件开发工具包（SDK）中的专有代码、加密密钥或游戏文件。IT之家注意到，Take-Two 在提交给 GitHub 的 DMCA 投诉中指出，XCL 的第三方依赖列表引用了此前已经被下架的 VIctory 项目，并认为该兼容层也为《GTA 6》相关侵权活动提供了便利。仅 XCL 及其分支仓库就涉及约 1200 个项目。 GitHub 在公开的 XCL 下架通知中明确表示，Take-Two 提供的材料不足以证明该项目构成美国版权法所规定的有效规避技术保护措施行为。不过，GitHub 认为投诉中还包含其他有效的版权主张，因此仍然执行了仓库下架处理。 除 XCL 外，最新一轮投诉还涉及《GTA 6》非官方移植项目及其衍生工具。其中包括 Xbox2Windows、VIctory-macOS 等项目。Take-Two 甚至专门针对一款复刻《GTA 6》内置街机小游戏 Street Trash 3 Dezombifier 的项目提交了投诉，该项目及其唯一一个分支仓库也被纳入下架范围。 Take-Two 在投诉文件中称，未经授权的第三方于 2026 年 11 月 20 日前后获取并传播了《GTA 6》的 Xbox 和 PS5 版本游戏文件，并利用 GitHub 发布相关成果，将主机版游戏代码反编译、转换并重新编译为非官方 PC 版本。 对于开发者提出的用户自行提供游戏文件（Bring Your Own Files）方案，Take-Two 认为这是有意误导，理由是相关项目的开发时间和用途均与此前泄露的游戏文件存在联系。 根据 GitHub 公布的投诉记录及德国科技媒体 ComputerBase 的统计，三轮行动涉及的仓库数量合计约为 13892 个。不过，这一数字并非精确统计，因为 GitHub 对部分大型分支网络仅提供四舍五入后的数量，而且不同轮次投诉涉及的仓库可能存在重叠。 相关阅读： 《 Take-Two 持续打击〈GTA 6〉VIctory 第三方 PC 移植项目，约 3400 个 GitHub 仓库被禁 》 《 Take-Two 出手：GitHub 近 7800 个〈GTA 6〉PC 移植项目代码仓库被下架 》 《 Take-Two 证实发起 DMCA 投诉，下架〈GTA 6〉民间 PC 移植项目及 3007 个代码仓库 》",
-        "url": "https://www.ithome.com/1/037/543.htm",
+        "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
+        "summary": "IT之家 12 月 5 日消息，据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。 根据起诉书，居民们表示， 60 多台燃气发电机发出持续的轰鸣声，堪比“喷气发动机” ，在夜间尤为明显。 提起诉讼的三名房主之一杰森 · 埃尔南德斯（Jason Hernandez）住在距离该设施约 1.2 公里的地方。起诉书称，尽管他已尽力对房间进行隔音处理，他和五岁的女儿仍难以入睡。 这项于周三提起的联邦集体诉讼指控微软、DataOne 和 Nebius 未能控制位于瓦恩兰（Vineland）的这座 300 兆瓦数据中心的噪音。根据与微软达成的一项价值 170 亿美元 （IT之家注：现汇率约合 1,135.7 亿元人民币） 的协议，DataOne 正在为 Nebius 建造该设施，以支持微软的 AI 基础设施。 居民们指控，噪音和低频震动扰乱了他们的睡眠，导致头痛和恶心，推高了公用事业账单，并降低了房产价值。 根据诉讼文件，当该项目于 2024 年首次提交给瓦恩兰规划委员会审查时，委员会成员被告知“数据中心几乎没有任何噪音”。 另据当地媒体 WHYY 报道，今年 9 月，新泽西州环境监管机构因 DataOne 未经许可运行全部 62 台发电机而对其处以超过 100 万美元 （现汇率约合 668.1 万元人民币） 的罚款。 该公司此前曾表示，在安静得多的布鲁姆能源（Bloom Energy）燃料电池投入运行之前，这些发电机只是权宜之计。 在诉讼中，居民要求赔偿其房屋价值遭受的损失。他们还要求法院叫停该数据中心的运营，除非这些公司能够在不损害周边社区的情况下运行它。他们的律师认为，居住在大约三英里 （约合 4.8 公里） 范围内的超过 10,000 名居民最终可能会加入他们的行列。",
+        "url": "https://www.ithome.com/1/037/556.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -521,10 +581,60 @@
       {
         "date": "2026-12-05",
         "tag": "IT之家",
-        "title": "法拉利全新 Hypercar 定名 499 P2：明年 2 月 8 日正式亮相征战 WEC 2027",
-        "summary": "IT之家 12 月 5 日消息，当地时间 12 月 4 日，法拉利正式宣布旗下全新 Hypercar 赛车定名为 499 P2，计划于 2027 年 2 月 8 日至 9 日正式亮相。 该车将接替曾连续三年夺得勒芒 24 小时耐力赛冠军的 499P，代表法拉利出战 2027 赛季国际汽联世界耐力锦标赛（FIA WEC）最高级别 Hypercar（超级跑车组）。 该命名延续了法拉利品牌历史传统。上世纪 60 年代，法拉利曾使用 P2、P3 和 P4 命名旗下不同进化阶段的 Sport Prototype（运动原型赛车）。IT之家注意到，其中 1965 年推出的 275 P2 和 330 P2 曾在塔格 · 弗洛里奥公路赛、蒙扎 1000 公里耐力赛以及纽博格林 1000 公里耐力赛中取得胜利。 499 P2 的前身 499P 于 2023 年首次参加勒芒 24 小时耐力赛，并在 2023 年、2024 年和 2025 年连续三年夺冠。 2025 赛季，法拉利还凭借 499P 同时拿下 FIA WEC 厂商和车手世界冠军，这是法拉利自 1972 年以来首次获得世界耐力锦标赛相关年度冠军。 根据 FIA WEC 公布的信息，499 P2 将于 2027 年 3 月 25 日至 27 日举行的卡塔尔 1812 公里耐力赛迎来正式赛事首秀，这也是 2027 赛季 FIA WEC 的揭幕战。 目前，法拉利尚未公布 499 P2 的完整技术参数及具体设计细节，相关信息预计将在明年 2 月的正式揭幕活动中进一步披露。",
-        "url": "https://www.ithome.com/1/037/542.htm",
+        "title": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年",
+        "summary": "IT之家 12 月 5 日消息，Windows XP 经典壁纸的拍摄者查尔斯 · 奥里尔（Charles O'Rear）于 11 月 17 日在北卡罗来纳州亨德森维尔（Hendersonville）因癌症病逝，享年 84 岁。 据《圣海伦娜星报》（St. Helena Star）当地时间 12 月 3 日报道，奥里尔曾是圣海伦娜居民，以拍摄 Windows XP 默认壁纸《Bliss》（原名《Bucolic Green Hills》）而闻名。 这张照片拍摄于 1996 年 1 月。奥里尔当时驱车前往加州马林县看望妻子拉金，途中在索诺玛县被一片连绵的翠绿山丘吸引，用玛米亚（Mamiya）RZ67 相机搭配富士胶卷拍下这一画面。 微软于 2000 年左右购得版权，2001 年将其作为 Windows XP 默认桌面壁纸，估计被超过 10 亿人看到。 据公开报道，该山坡此前因葡萄园遭病虫害被清除，才长出连片青草。奥里尔生前多次表示，这张照片没有经过后期处理，画面效果来自富士胶卷的色彩表现和镜头本身。 照片最初以《Bucolic Green Hills》（意为“田园般的绿色山丘”）之名收录进西光图片社（Westlight）图库。1998 年，比尔 · 盖茨旗下的 Corbis 图片公司收购了西光图片社；2000 年，微软联系奥里尔，买下这张照片的全部版权并将其命名为《幸福》（Bliss），用作 Windows XP 的默认壁纸。该壁纸被认为用于全球超 10 亿台设备上。 公开资料显示，奥里尔曾为《国家地理》等媒体拍摄过多地风光，包括加州酒乡。报道提到，照片拍摄地所在的山坡如今已重新种植葡萄园，原有景象已不复存在。",
+        "url": "https://www.ithome.com/1/037/555.htm",
         "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "极客公园",
+        "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
+        "summary": "作者｜Moonshot 编辑｜ 靖宇 当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？ 当拍摄、剪辑乃至内容创意的门槛都在下降，专业创作者又该如何建立自己的竞争力？ 过去十几年，消费级影像设备的技术演进，大多围绕着如何让人拍得更好展开。从手机的计算摄影，到运动相机的防抖技术，再到全景相机对取景方式的改变，影像厂商不断降低专业摄影的技术门槛。 但 AI 的出现，让影像行业开始重新审视一个更基础的问题： 人为什么需要记录，以及记录下来的东西，还能产生怎样的价值 ？ 影像所承载的信息正在发生变化。一张照片保存的是某个瞬间，一段视频保存的是一段时间内特定视角下发生的事情，而空间影像则有机会更完整地保留一段真实的时空。 当这些信息进一步成为 AI 理解物理世界和个人生活的上下文，影像的使用对象也将从人延伸至 AI Agent。 技术的变化，同样在重塑影像行业的商业逻辑。 对于一家硬件公司而言，自动拍摄、智能剪辑、云存储等服务正在延长一台相机的价值链。对于一家内容创作公司而言，AI 降低了进入陌生行业的知识与技术门槛，个人 IP、品牌影响力和对用户需求的理解，也有机会转化为新的产品和商业模式。 在技术能力不断增强的同时，两位长期与影像打交道的创业者，却都在重新思考人的价值。当工具越来越容易被制造，当精致的画面不再稀缺，什么样的体验值得被创造？什么样的问题值得被解决？又是什么让一家公司在规模不断扩大的过程中，依然能够保持创作的活力？ 12 月 5 日，在极客公园创新大会 IF 2027 上，极客公园创始人 & CEO 张鹏，与影石 Insta360 创始人刘靖康、影视飓风创始人 Tim 展开了一场对谈。 左：Tim，影视飓风创始人；中：刘靖康，影石 Insta360 创始人；右：张鹏，极客公园创始人｜图片来源：极客公园 从过去一年各自被验证与证伪的商业判断，到空间影像、AI 剪辑、个人数据资产，再到 AI 时代创业者与年轻人的机会，两位创业者结合自己的实践，讨论了影像行业正在发生的价值重估。 以下为对谈实录，经 极客公园 编辑整理： 张鹏： 等了三年，终于把这两位好朋友拉到极客公园创新大会，让他们两个来聊一聊。 在 2026 年，你们有什么问题想在这一年的探索里拿到答案 ？ 01 人多人少不是问题，问题是「人感」 Tim： 这是我去年抛出的一个核心问题。团队变大了，会不会更缺少自媒体那种个人化的感觉？这是我们花了一年时间探索的事情。 最后我们得出的结论是，人多不一定让一件事情变得更好，但是可以通过在一个人多的组织里面打造一个个小组，实现更多的资源共享，同时每一个组又有自己的事情。 这是我们今年的尝试。大家可能看到我们探索的百万支票系列、躲猫猫系列，以及各种各样的系列，它们背后是不同的小组。一个组就几个人，他们都非常有经验，包括剪辑师也是在这个组内的。剪辑师、编导能够以非常紧密的方式，像一个很小的创业团队一样工作，但是我们后端又有一整条工业化的生产管线来保障他们。 这是我们比较好地保持「人感」的方式。包括我们自己拍节目，我去一趟纽约拍节目，可能就三四个人，保持最真、最好的状态。 张鹏：所以你觉得，「人感」才是一个好内容的灵魂？ Tim： 对，我觉得做产品也是一样的。刘靖康也很可爱，他也很有人感，「人感」还挺重要的。 张鹏： 转到你这儿了。靖康，你当时在 2026 年想探索的问题和想要的答案是什么？ 刘靖康： 我记得一年前拍一些样片的时候，我在想， 我们纯靠差异化的产品创新，是否能够赢得市场竞争？ 经过过去一年的探索，这个判断并没有得到验证。我们创造了一个全新的细分品类，但离团队最初给自己设定的目标还有一点距离。一年之后发现，产品的差异化创新，或者说无限地追求产品差异化创新，首先肯定不是赢得市场竞争的充分条件，它甚至只是必要条件里面的一小部分。 在供应链、品牌、渠道，以及消费电子行业里，像华为比较彻底的 IPD、IPMS、QMS 矩阵化管理体系，把公司切分成很多团队，同时有非常大的后台作为保障，我们没有做得非常好。 我们有可能低估了人才密度这件事情， 在协作链条非常长的工作中，人才的问题会导致很多其他问题。 去年想探索的问题，更多是在过去一年里被证伪了，我觉得这也是一个很好的反馈。 张鹏： 这是一个很好的强化学习的问题。你走完了一个闭环，拿到了一些还没有被证实，以及一些已经被证伪的东西。 刘靖康： 对，它被证伪并没有导致这件事情停止，只是途径会稍微调整。 02 从记录画面到记录时空， 影像的下一种形态 张鹏： 对你来讲依旧是有收获的，可能是在探索这个问题的过程中学到了真正的能力。 我们再把话题往技术的角度稍微延展一下。去年我记得 Tim 当时就说，4D 高斯泼溅是你特别关注的一项技术。今年我听到的消息是，你们已经在这个技术的基础上拍出了一部片子。 能不能跟我们讲一下， 你是怎么关注到这个技术的？这部片子又是一个什么样的东西？ Tim： 4D 高斯这个技术，我认为是未来影像媒介中很重要的一个方向。它本质上不是用像素来成像，而是采集空间。好比把空间里的东西变成类似粒子的东西，再通过这些东西呈现出一个完整的影像。 两年前，我们团队和一个叫 4DV 的团队让我看了这个技术，我当时就惊呆了。怎么可能在一个浏览器里面，把一整个空间实时呈现出来，并且几乎不需要很大的算力？这听起来是一个不可能实现的东西。 我当时还不是很清楚这个技术到底有什么用。公司里有一个非常厉害的同学叫桃子，他跟我说，这个技术太值得投入了，一定要试着做一部片子。正好导演是他女朋友。他们创作了那部叫《鸽环》的影片，是少有的完全用 4D 高斯技术采集的短片。这部影片的特点是，你可以走进时空，完全回到当时的场景里面，看到一切东西。 这部片子最终在今年的威尼斯电影节上展映，获得了威尼斯电影节沉浸单元大奖，算是这个领域奥斯卡级别的奖项。这个跟我没太大关系，是他们的成果，我们公司很多同事也参与了。 这是一种很新的影像形式。各位如果没有体验过，可以在我们频道上搜一下 4D 高斯。它不是视频，而是一种难以置信的全息影像技术。 Tim 提及的视频｜图片来源：Bilibili @影视飓风 你想，只要戴上 VR 眼镜，你就可以真的回到以前的老家，你以前身边的亲人会从你身边走过，而且它的清晰度难以置信。你会觉得，我怎么回到 20 年前了？真的是这种感觉。 张鹏： 这部片子国内的观众什么时候可以看到？ Tim： 我们正在准备展映。展映有一些难点，我们需要在现实空间里面搭建出一个真的可以用手摸得到的场景，和影片里面的空间完全对齐。 要获得最好的体验，你必须戴上头显。然后你就会发现，现实中的这张桌子变成了影片里房子中的桌子，你可以摸到它，也可以拿起桌子上的东西。 张鹏： 4D 高斯和 3D 高斯的区别，就在于是静态还是动态，有没有时间轴在里面。影石在 3D 高斯方面也有一些自己的尝试，靖康可以分享一下？ 刘靖康： 跟 Tim 交流 4D 高斯，我们也受到了启发。这是一个能够非常完整地保留整个时空，也就是空间和时间的技术。 但是 4D 高斯还是依赖多个相机的同步拍摄。我们就会思考，影石在只用一台相机的情况下，怎么可以做到类似的事情？后来我们打通了一些算法模型，也和一些合作伙伴开展了合作，结合消费者的需求，推出了 3D 高斯的功能，叫「3D 时光舱」。 我们的同事在湖北宜昌葛洲坝，偶遇了一家开了 35 年的理发店。 这家店的老板是一位听障人士，尽管努力学习了发音，但在那个年代依旧没有找到工作。于是阿姨开了这间理发店，自己养活自己。 现在这个老片区即将拆掉，于是我们决定给她一个惊喜 —— 用 3D 时光舱，帮阿姨留住了这间理发店最全的样子。老式剃须椅、家人手工做的窗框、大花盆，这些细节都能看到。 张鹏： 我们可以通过现场的展示直接看到。 3D 高斯在你们看来，是最近几年非常有潜力的一项技术？ Tim： 其实它已经存在一段时间了，只是最近才开始兴起。现在大家看到的像是地图上的一个街景，但它不是这么简单的街景，它在空间里是有景深的，可以移动，你可以走进去。 你要知道，这不是游戏，这是一个用高斯椭球构建出来的世界。 Tim 介绍 3D 高斯类作品｜图片来源：极客公园 你可以理解成这个世界里的分子特别大，每个分子都很大，但又恰好处于你的眼睛不太能分辨出来的量级。我们没有办法完全模拟真实的物理世界，但已经可以模拟到这个程度了。 张鹏： 像是一个平行世界。 Tim： 就是一个很特殊的时空胶囊。 刘靖康： 目前人像还是静态的，未来会有 4D 高斯，人也是动态的。你可以回老家拍一个，有一些同学毕业了可以拍一个，或者男女朋友分手了也可以拍一个。 张鹏： 我们对于人生某个阶段的记忆，不再是一段视频，它可能是一个空间，这个空间甚至可以互动。结合 AI，非常值得期待。 Tim： 我个人的观点是，它不止可以互动。高斯的特点在于它是一个球，所以当你在真实世界采集了一种可能性之后， 未来有了 AI，你可以问「如果呢？」 它可以通过另外一种球的形态来演化。当你做出另外一种选择以后，它会怎么演化？这是我认为高斯技术非常核心的一个点。 你也许就能看到，如果当时换一个说法，事情会怎么发展？你可以在那个世界里看到。我不知道这是好还是坏，但起码你可以看到不同的可能性。 张鹏： 感觉你们都在创造平行宇宙，在里面可以有不同的选择，所以分手有可能在那个世界不会发生。 Tim： 它甚至可以帮你复盘，就站在你的旁边，跟你讲，当时这里的垃圾没有扔。如果你扔了，事情具体会怎么演化。 真的像漫威里面那种感觉，在扭曲时空，带你看到时空中不同的可能性。这个技术并不是很遥远。 03 当 AI 降低了产品门槛， 商业模式如何进化？ 张鹏： 过去一年，AI 技术发展的速度非常快，对于用户的渗透速度也非常快。在 2026 年，AI 给你们的业务或者你们自己带来了什么样的影响？ 刘靖康： AI 在我们这里最大的应用场景，就是让我们的拍摄设备，包括无人机，可以变得非常智能。 很多时候我们出去玩，会花太多的时间专注于拍摄这件事情。因为我们觉得，今天经历的每一个场景可能都不会再出现了，所以大家会用手机拍下当时的情景。但是记录的时候，你又一直盯着手机或者相机的屏幕。包括我们想拍出好的照片，其实是需要专业的构图和摄影能力的，但很多客户并不具备这个能力。 这也是我们提出「摄影机器人」这个概念的原因。我们公司是做相机和无人机的，能不能用 AI 使它们充分理解当下正在发生什么，像摄影师一样移动到合适的角度，选取合适的构图，抓拍照片和视频？ 我们希望让享受当下和记录美好生活 ， 这两件事情不再冲突。 很多人拍完之后，素材都会留在相机里面，因为大部分人没有时间和能力很好地完成剪辑。AI 很大的一个赋能，就是帮助客户做好剪辑。 当然，今天还远远没有到专业的水平，像 Tim 可能就看不上眼。但是可能到了明年，你就分不清到底哪一个是他们团队剪的，哪一个是我们剪的。 刘靖康希望记录和享受当下能同时进行｜图片来源：极客公园 我们去年推出了云上的 AI 剪辑，每给客户推荐两个片子，就会有超过一个片子被导出。今年我们在这个基础上又增加了 10%，相当于有六成多的导出率，而且客户的留存率比这个还要更高一点。 所以，我们看到了非常大的希望，AI 在帮助人更好地记录和分享生活这件事情上，真的有可能给相机和影像产品带来范式的变化。 包括大家今天看到的 AI 生成，我们也在思考。虽然你可以用 AI 重新处理图像、调整色彩，但被拍摄者的表情、微表情和姿态，不能轻易改变。在真实拍摄的照片基础上，AI 可以做很多微调。 我们认为这对于相机本身的意义也很大。过去我们重视光学、传感器，现在 AI 可以做得更多。 张鹏： 听起来，AI 不光会在拍摄过程中扮演更大的角色，尤其是在后面交付价值的过程中，硬件和软件的边界会越来越模糊。 正好这个问题我想问一下 Tim ， 你们的软件这一年发展得如何？当时为什么决定做这个软件？ Tim： 我们做了一个软件，叫飓风相机。 这个 App 现在已经有 1000 万用户了。 我们的观点是，移动影像注定会越来越多，尤其是用手机拍摄。手机拍摄有多种需求，有的人要的是便捷，有的人要极强的风格感，有的人可能想要稍微专业一点，但又非常易用的 App。 我们发现，飓风相机比较适合卡在这个位置，就是相对专业，但是易用。 飓风相机 App，支持 iOS 和 iPadOS｜图片来源：App Store 我们更多地把相机的重心放在了 Live Photo 上，因为我们发现苹果原生的 Live Photo 太丑了，怎么把它变得更好看？后来我们发现，通过苹果的 Apple Log 影像管线，可以获得非常清晰的画面。这是我们的基石。 飓风相机花了很长时间去适配不同的 iPhone 机型，但我们不想把它变成一个工具。 我们观察下来，如果在当今的市场上做一款工具，并且通过 SaaS 的方式做订阅，很容易挂掉。 因为 AI 太容易做出一个工具了，重点要做的是情绪和体验。 如果各位想通过 Vibe Coding 开发自己的软件，一定要注意，你做的是一种情绪体验，而不是一个工具。 做工具是非常危险的。工具意味着你要满足所有人的预期，别人提出一个新的需求，你就要开发一个新的功能，最终做出来的是一个很大的工具箱。 做工具是非常低效的，做情绪才是正确的。假如你做一个拍立得，那你就做好拍立得这一件事，它就可以是一个成功的软件。这是我们的感受。 张鹏： 当时做决策的时候，有没有把你自己的个人 IP、影视飓风过去的品牌积累，当成某种竞争力来计算？ Tim： 这个很重要。大家先知道我，这是一个很重要的先发优势，我们确实有考虑这一点。 这也是为什么我们把定价定在 20 块钱永久使用。这在正常的商业逻辑上是不成立的，应该做订阅制，哪怕是 10 块钱一个月。 为什么我们敢做 20 块钱永久使用？因为我们有能力实现规模效应，所以可以把单价降得很低，同时这个产品本身又可以反哺我们的生态。这是一个定价策略。 张鹏： 在 AI 拥有这么强大生产力的时代，IP 反而会变得非常重要？ Tim： IP 非常重要。市场能力可能大于你做产品本身的能力，也不能说大于，至少是一样重要的。能不能让大家看到你的产品，并且产生兴趣，这是非常重要的。 Tim 认为 IP 非常重要｜图片来源：极客公园 张鹏： 如果有 IP 的能力，在商业模式的计算里面，可能就是一个重大的优势。 刚才聊到 AI 剪辑，影石已经在这件事情上看到了一条成长曲线。到了 2027 年， 你希望 AI 剪辑这种智能交付最终结果的能力，爬坡到什么程度？会对影石带来什么样的结构性影响？ 刘靖康： 首先，我们的目标不要太激进。我觉得可能每年提升 10%，也可能会少一点，主要是导出率和留存率的提升。因为这才是反映你的产品是否真的满足客户预期和需求的指标。 第二点，目前我们收到很多需求，客户想剪片子，但是有非常多珍贵的回忆，其实是存在相册里面的。几年前我们办过一个什么活动，这些素材还留在过去的记录里面。 我们希望将来的自动剪辑可以往前追溯，有点像苹果相册里的「回忆」功能，但肯定是更进阶的。它可以把你那些快要忘掉的、很好的回忆整理起来，通过 AI 做出质量很高的内容。 从商业角度来看，今天影石云的 ARR（年度经常性收入）超过九位数，且 ARR 月环比增速达到 10%-20%，它应该是公司历史上增长速度最快的业务。 对于我来讲，很遗憾，他们一年多可能就有 400 多万用户，我们可能一年也就卖 400 多万台设备。而且他们这 400 多万用户是付费购买的，这个潜力是非常大的。 在影石体系内，也看到云业务占公司收入的比例越来越高。我们公司一直自认为是一家软件公司，将来我们的收入结构也会发生比较大的转变，可能软件的比重会很高。 张鹏： 硬件是一门苦生意。大家看到的硬件很酷，但做硬件是一件很苦的事情。软件能够有效改变硬件公司的商业模式，但这个梦想我们都听过很多次了。 你觉得软件要做到什么程度，才有可能真正改变一家硬件公司的商业模式？ 刘靖康： 我认为有两个发展路径。 第一个发展路径是把价值做得更深，把客单价提升。 你的硬件可能是几千块钱，软件收入真的想超越硬件，客户为软件付出的费用就要比硬件更高，所以一定要把价值链做深。我们今天最贵的版本，可能是一年 119.9 美元，还要继续挖掘客户价值。 另外一方面，像 Tim 他们做纯软件，可以有非常大的用户量，从一个很大的漏斗里面转化出非常大的用户群。 我们也在思考，今天我们的硬件可能卖几千块钱，将来能不能极大地压缩硬件本身的成本？ 越来越依赖 AI，对硬件的依赖就会越来越少，甚至可以做出几百块钱的产品。 这样用户规模可以得到极大的扩张，再通过软件提供更多的增值服务，就真的有机会实现超过硬件的收入。 张鹏： 不要再回到广告模式。 Tim，在过去的时代里，创作者的商业模式是相对被锁定的。今天感觉你也在不断探索新的边界。 除了技术能力和产品思考之外，你对商业模式有什么新的思考？ Tim： 这两年对我教育最多的是规模效应这个概念。 你没有办法实现规模，就没有办法实现所谓真正意义上的竞争力，或者产品的差异化。 我们今天挺幸运的，AI 大大弥补了我的知识空缺。以前我始终不清楚，做一个东西到底有多难。AI 不能说 100% 正确，但起码能帮我调研这个事情的难度，我们就有胆子去试一些以前不敢试的东西。 我举个例子，我们在研究一款糖果，已经研究了三年，就是一个很奇特的咖啡糖。以前你想做这件事情，不知道该怎么做。后来我们研究咖啡糖，发现中国人目前饮用咖啡，是一个相对比较复杂的消费场景。 你要先购买，还要保证咖啡是热的，你要喝它。喝咖啡的目的是什么？很多人是希望自己清醒一点，大家都很累，有清醒的需求。 我们在思考，能不能让你摄入咖啡因、获得提神效果的链路变得更短，有一个更快的消费路径。我们有这么一个项目，大家可以再等一等，我不能再说了。 这是我们的一个洞察，我们花了很长时间来研究，AI 帮我们很好地研究了这个点。 在 AI 时代，我们怎么才能不被替代？我个人的观点是， 能够让 AI 出现「语料过载」的行业，是不容易被替代的。 AI 吸收的视频、音频、文字，都是语料的一种。法律类、金融类，或者任何以文字、声音方式记录的信息，都是比较容易被 AI 快速理解并且掌握的。 什么东西能让 AI 语料过载？比如品酒师，他有味觉。味觉对于 AI 来说就是一种语料过载，它没有办法快速获得跟人一样的味觉。咖啡师也很难被替代，他的语料也是过载的。 如果你的行业能够让 AI 快速在感官层面过载，比如床垫测试师，AI 就很难替代他，登山我们就不说了。 AI 现在缺了三种感官能力，触觉、嗅觉和味觉。跟这三种感官相关的行业，都不太容易被替代。 这是我个人的观点。只要你从事的是一个能让 AI 语料过载的职业，并且能够保持这个优势，就不用太担心 AI。 04 当 AI 也成为影像的「观众」 张鹏： 你现在处在一个特别兴奋的创新状态，要探索的边界远比我们想象的更丰富，这可能反而是 AI 给你解锁的一些东西。 影像对于人类很重要的一项功能叫作记录。过去 Tim 记录的很多过程，吸引我成为了你的粉丝，因为你参与的那些事情、挑战的那些东西，我觉得非常有意义。影石提供的也是非常好的记录工具，我今天出去玩，拿一个设备，360 度的场景都可以记录下来。 但是以前我记录完了，是要给自己看，给朋友分享。现在我希望我的 Agent 能够理解我的上下文， 记录这件事情似乎出现了新的目标和新的分享对象。 刘靖康，你怎么看这种变化？它会带来什么样的影响？ 刘靖康： 今天你拍过的影像数据，甚至你拍过的全景数据，都会使得你的 Agent 更好地理解你，给你更好的建议。 刚才 Tim 在说的，情侣吵架的时候，可能是因为没倒垃圾。家里的全景相机拍到了你们吵架，也看到了旁边的垃圾没有倒。可能刚吵完架，你的 Agent 就会告诉你，为什么你女朋友会发脾气。 我们现在也在关注具身智能的数据采集领域。很多具身智能的数据采集人员会在头上戴一个相机，现在很多公司都在用全景相机采集数据。 刘靖康介绍 AI Agent 未来会变成标配｜图片来源：极客公园 举个例子，以前用单视角采集数据的时候，你会采集到一个人在电脑上工作的一些情况。但是 AI 理解不了一件事情，为什么一个人在看影视剧、看 B 站的时候，毫无征兆地通过快捷键切换了画面？ 只有全景数据才会采集到一个信息，他在看影视飓风的时候，老板从后面经过了。 我认为，将来 AI Agent 应该会变成一个标配。今天很多大模型都是基于公开的信息训练出来的，将来个人数据作为一种资产，会变得越来越重要。 它是帮助 AI Agent 更好地理解你、为你提供服务的重要资产，而且它是一种不可再生的资产。 比如今天发生的事情，不可能再来一遍。如果今天能够记录下来，将来无论是对过去的回忆进行整理，还是给个人提供建议，都会很有帮助。 记录这件事情在 AI 时代也可以有很多衍生。比如大家坐飞机的时候没网了，你会干吗？可能会提前缓存一个剧，但也有非常多的人会打开手机，看以前拍摄的照片和视频。 平时有太多东西会抢占你的屏幕，飞书、影视飓风也会抢占你的屏幕。但我们当时拍一张照片的目的，是为了把珍贵的东西保存下来，以后可以回忆。 我们刚刚推出了一个小产品，可以贴在家里的冰箱、门框等日常高频出现的地方。你可以授权它读取你的云相册，它会挑选一些很好的照片，每天更新一张给你。 张鹏： 你都拿出来了，就大大方方地展示一下，让大家看一看。 Tim 现场展示影石待发布的新品｜图片来源：极客公园 Tim： 前一段时间我还第一次用了这个产品。 刘靖康： 对。这个产品就是这么简单，你可以把它放在爸爸妈妈的屋子里，把一些照片发给他们，让他们看到你的小朋友最近做了什么事情。 还有一个方向，就是怎么样把记录做得更加低成本、更加无感。比如相机可以跟着你的头部移动，你就可以享受当下。 未来也可能有像 AI 眼镜这样更好的记录方式，在帮助我们更好地保护隐私的情况下，帮助人们记录日常生活中最美好的时刻。这些日常记录，在未来的 AI 时代会有很大的意义。 05 AI 时代，做一个好奇的人 张鹏： 我们再回到正题。Tim， 从记录这件事情出发，你对未来的创作有什么新的思考？2027 年会有什么新思路？ Tim： 记录方面，我还是觉得返璞归真比较好。其实现在大家没有那么追求画质，这是我的感受，能看清就好。我现在拍摄用的设备也很简单，就用 Luna Ultra，我片子里 80% 以上的内容都是用它来拍摄的。 现在大家讲究「人感」， 你做得越精致，别人可能越不想看，因为精致代表着距离感。 这几年最大的变化，是从以前的精英式讲述变成了自由式讲述。画质会影响观众接收信息的方式。当你看到很精致的画面的时候，你知道背后永远有一个摄影师在帮你调参数，天然就会有一种距离感。这种距离感很难受，我自己也不是很喜欢。 现在我们真的可以更自由地表达。这种方式的难点在于，你首先要有很好的临场表达能力，不能磕巴；其次，你要有大量的素材可以剪辑。 以前很难，现在有了更方便的拍摄设备，也有了更强的 Agent，可以把这些素材作为语料全部输给它，让它帮你剪辑。虽然目前做得还没有这么好，但是它变好的速度非常快，我觉得还是有机会的。 张鹏： 反而 是「人感」、在场感和自我特点的表达，变成了更重要的东西？ Tim： 比如说一场很大的演唱会，以前我可能会把摄像头对着前面，现在我会把摄像头对着我自己。我现在是用这种方式来记录的。 张鹏： 举着全景相机留下的瞬间，会变成专属于你的影像。 Tim： 我一直有一个很大的疑惑，为什么全景相机没有一个分别录制两段视频的方案？ 全景相机是不是应该直接输出两个 4K 的前后镜头画面？然后它们的轨道是自动锁定在一起的。这样的话，AI 就可以自动读取两个机位的画面。 张鹏： 现场完成了一个产品提案。 Tim： 我觉得大家应该有这个需求，因为编辑全景影像是比较复杂的，但是如果同时输出两段视频，就相当于一前一后给你拍下来了。这样你做一个采访，只需要把一台相机放在中间就好了。 张鹏： 两位都是非常成功的创业者，也一直在做很多创新的事情。 在今天这个状态下， 让你们还能够保持兴奋，还能够有心气去折腾的东西，是什么？ Tim： 对我自己来说，我觉得现在是一种很美妙的体验。以前一个职业的壁垒是难以想象的，要从一个行业进入另外一个行业，听起来是一件不可能发生的事情。 但现在，你可以充分了解到这个行业里面到底有哪些门道，你只要向 AI 提出正确的问题就可以了。 张鹏： 就是没有限制，可以自由探索。 Tim： 而且，这是一种非常大的知识普惠。 虽然 AI 可能会被批判，认为它削弱了所有人的智力，但确确实实，你自己的智力被融入了 AI，别人的智力也可以融入到里面。你可以了解到别人的职业路径是什么样的。 当然，你不能把它讲的所有东西都当成是对的，但我觉得这个机会还挺好的。我每天很兴奋，就是这个原因。我超级喜欢问它各种有意思的问题。 做一个好奇的人，总归是不吃亏的。 刘靖康： 像全景无人机是一个全新的细分品类，但离我们团队最初给自己设定的目标还有一点距离。希望在新的一年里面，我们能够成功地教育市场。 我们也希望在影像行业其他的几个品类里，无论是拍立得、微单，还是一些新的品类，像眼镜，都有机会重新去改造一遍这些产品。 影石 Insta360 首款全景无人机影翎Antigravity A1 ｜图源：影石 还是回到我之前在公开采访里面一直提到的， 我们希望能够做出一个年出货量千万级的世界级产品。 当然，肯定不是明年就可以做到，但我们还是希望在明年，能够有具备这种潜能的产品诞生。 这次我非常认同 Tim 讲的一个点，我认为还是要做好一个世界级的产品。 张鹏： 所以你依旧有一个自己追求的目标，就是结合技术的变化，去创造一个新的、千万量级的产品。 刘靖康： 对。 张鹏： 今天有很多年轻人在不同的公司里面工作，大家可能也会有一些焦虑。 在你们看来，年轻人要有什么样的气质或者能力，才能够被像你们这样充满活力的创业者认可，加入你们，一起参与探索？他们最应该保护自己的什么东西，或者最应该建设的能力是什么？ 刘靖康： 我们公司有针对目标用户需求的探索，也有针对公司内部效率的探索。 有一个让我印象很深刻的例子。其实很多人使用相机的目的，是在遇到一些伤害的时候，能够有一种举证的手段。我们公司有一个小组，他们做了一个 App，相机拍完之后，你可以通过 AI 跟它交流一些内容，比如你在路上遇到了什么有意思的事情。 我们发现，这些同学有非常强烈的好奇心，有非常强的动手能力，也有非常强的利他的想法。 当变革触手可及的时候，如何利用智能去帮助企业，有非常大的空间。如果我们在 AI 里面卷效率、卷商业竞争，岗位会慢慢变少。 但是如果你能够通过 AI 造出更多的工具，做出更多的东西，并且通过这些东西实现商业变现，我会非常欣赏这样的人。 张鹏： 你们前段时间有一个评奖，奖励在软件层面有巨大贡献的人。当时内部都说应该把奖颁给 AI，好像被你们内部否定了，说不能给 AI，一定要给人。 今天 AI 写的代码可能比人写得更好，也比人写得多很多。 当你决定把奖颁给人的时候，你看重的是人的什么价值？ 刘靖康： 今天我们公司颁这个奖，不是颁给谁效率最高，或者谁给公司挣了更多的钱，而是颁给能够挖掘出更多问题的人。 人性是 AI 不能取代的。AI 做工具，可以有很高的效率、很低的成本，但是它到底要解决什么问题？什么样的问题值得被解决？ 我们公司现在也在开展一些帮助残障人士的项目。残障人士有很多问题，但因为他们的市场规模太小，过去商业公司开发一个软件或者工具的成本很高，现在通过 AI，成本就变低了。 我们能够通过这样的技术解决更多的问题，但我觉得，这些问题是 AI 自己不会主动探索出来的。 因为 AI 不会主动为那些非效率、非理性的事情投入。 张鹏： Tim 帮我们收个尾。假如有一个人愿意参与探索，他身上应该有什么样的气质？ Tim： 我觉得是搞笑的人，你得会搞笑，搞笑是一个很重要的能力。 我觉得幽默是人生最美好的体验之一。有的事情很难做，你一直盯着它，大家可能都很紧张，但你用一个笑话，就可以很好地缓解当场尴尬的气氛。 有人讲过， 幽默是一种经过思考的冒犯。 假如你没有经过思考，那就是冒犯，就是不礼貌。 我觉得这还挺重要的，说明这个人在情商和思维边界上都很清楚，他知道在这个时候能做什么，让大家觉得有趣。我很在意这个能力。 张鹏： 你做过最搞笑的事情是什么？ Tim： 我现在可以一本正经地讲，昨天我跟朋友还在新西兰的火山口，我爬了三天才上去。 刚才上台的时候走得贼慢，不是我想走得慢，是因为我现在腿痛得要死。到时候大家可以看我们的节目，这两天的经历很离谱。 我朋友一点事都没有，我坐了一个小飞机，现在飞过来。我手表上有一个指数是 1 分，睡眠指数是 30 分，非常低。我说我已经不行了，但我还是在硬撑。 张鹏： 今天感受到你的脑子过来了，肌肉留在了新西兰。特别感谢 Tim 和刘靖康，谢谢！ *头图来源： 极客公园 本文为极客公园原创文章，转载请联系极客君微信 geekparkGO",
+        "url": "http://www.geekpark.net/news/374938",
+        "source": "极客公园",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "The Verge AI",
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Solidot",
+        "title": "比特币币值跌至 4.1 万美元左右",
+        "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是排除人为干预——锁本身就是产品的全部。问题是这把锁的加固和达成共识需要多长时间。比特币的核心开发者们已经将转向后量子签名作为优先事项，将 2027 年 1 月底设为提交提案草案的期限。",
+        "url": "https://www.solidot.org/story?sid=86088",
+        "source": "Solidot",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Solidot",
+        "title": "天问二号完成首次小行星采样",
+        "summary": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。天问二号探测器于 2025 年 5 月 29 日发射，2026 年 7 月 1 日与小行星交会。在 2027 年 4 月启程返回地球前，天问二号将继续实施采样和科学探测。",
+        "url": "https://www.solidot.org/story?sid=86087",
+        "source": "Solidot",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Solidot",
+        "title": "加州居民有权要求与大公司的真人客服对话",
+        "summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。法律规定对首次违规行为最高可处以 5000 美元罚款，此后每次违规最高可处以 1 万美元罚款。该法案由众议员 Rick Chavez Zbur 提出，9 月由州长 Gavin Newsom 签署成为法律。",
+        "url": "https://www.solidot.org/story?sid=86086",
+        "source": "Solidot",
         "region": "cn",
         "category": "科技"
       },
@@ -535,116 +645,6 @@
         "summary": "知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P-256 算法的 CA 机构。网站运营者也应自检其使用的证书链，如果使用 ECC P-256 需联系 CA 机构或托管服务提供商进行更换。Google 还建议将服务器密钥从 ECDSA P-256 迁移到其它算法，鼓励采用混合式 ML-KEM 密钥协商机制 X25519MLKEM768，以加强针对新兴攻击的防御能力。Mozilla 也计划弃用 P-256，但采用的策略更谨慎，未设定强制性的最后期限。Mozilla 仍在权衡：是应将更强大的传统加密算法作为过渡方案，还是直接转向后量子加密方案。",
         "url": "https://www.solidot.org/story?sid=86085",
         "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Ars Technica",
-        "title": "TikTok 向虚假的青少年账户推送了“颜值提升”和自残视频",
-        "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Solidot",
-        "title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
-        "summary": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏览算法推荐的 for you 信息流。Meta 也在 Facebook 上为美国青少年用户推出了类似的调整。Meta 还同意对青少年用户实施多项其它调整，包括设置夜间停用时段以及更严格的屏幕使用时间限制。和解协议还包含一项不同寻常的条款：如果 TikTok、YouTube 和 Snap 也同意采取相同的限制措施，Meta 将进一步收紧部分限制。目前其它社交平台尚未采取类似行动。",
-        "url": "https://www.solidot.org/story?sid=86084",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "钛媒体",
-        "title": "50万人一夜爆仓！比特币跌破4.3万美元",
-        "summary": "AI砸出来的坑，谁来填?",
-        "url": "https://www.tmtpost.com/8230137.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "钛媒体",
-        "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
-        "summary": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？本文梳理中美十几年的拉新激励，讲清\"动作\"和\"行为\"的区别，以及怎样用对照组算出每个真新增的价格。",
-        "url": "https://www.tmtpost.com/8230048.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "钛媒体",
-        "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
-        "summary": "人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性",
-        "url": "https://www.tmtpost.com/8229966.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "钛媒体",
-        "title": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？",
-        "summary": "电网又要花一笔大钱了。",
-        "url": "https://www.tmtpost.com/8230083.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "量子位",
-        "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-        "summary": "循环放进编码器，真的更有用吗？",
-        "url": "https://www.qbitai.com/2026/12/515552.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "量子位",
-        "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-        "summary": "Anthropic公开历代Claude训练底牌",
-        "url": "https://www.qbitai.com/2026/12/515539.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "量子位",
-        "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-        "summary": "1999年，Agent就得有记忆了",
-        "url": "https://www.qbitai.com/2026/12/515519.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "量子位",
-        "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-        "summary": "两条技术路线，寻找四维空间的反例",
-        "url": "https://www.qbitai.com/2026/12/515507.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "少数派",
-        "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
-        "summary": "[......] 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
-        "url": "https://sspai.com/prime/story/inside-release-notes-261205",
-        "source": "少数派",
         "region": "cn",
         "category": "科技"
       }
