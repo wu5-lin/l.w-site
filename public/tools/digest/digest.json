@@ -1,13 +1,83 @@
 {
-  "updated": "2026-12-04 21:02 UTC",
+  "updated": "2026-12-05 03:42 UTC",
   "categories": {
     "投资": [
       {
+        "date": "2026-12-05",
+        "tag": "MarketWatch",
+        "title": "为什么英伟达的首席执行官说他与Alice Huang断绝了联系——以及他在众议院作证时的其他要点",
+        "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+        "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Financial Times",
+        "title": "英伟达延迟提交文件为芯片集团带来新问题",
+        "summary": "Improper ‘tone at the top’ casts doubt over quality of financial reporting",
+        "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
         "date": "2026-12-04",
         "tag": "Seeking Alpha",
-        "title": "杰富瑞上调PACCAR评级，下调WAB评级；卡特彼勒仍是机械板块的首选",
+        "title": "Zigup的目标是在2028财年实现2500万英镑的简化成本节约，同时设定2亿英镑的稳态现金目标",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4679703-paccar-upgraded-wab-cut-at-jefferies-caterpillar-remains-top-machinery-pick?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4679763-zigup-targets-25m-simplification-savings-by-fy-28-while-setting-200m-steady-state-cash-goal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "MarketWatch",
+        "title": "您很快就能几乎全天候交易股票。关于新的23/5交易，您需要了解什么。",
+        "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+        "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "Financial Times",
+        "title": "F-16战斗机在伊朗附近坠毁后，美国飞行员获救",
+        "summary": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
+        "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "The Block",
+        "title": "比特币价格下跌迫使特朗普媒体公司支付2500万美元以满足Blockchain.com的追加保证金要求：路透社",
+        "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
+        "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "MarketWatch",
+        "title": "我有一个70万美元的投资账户。我的顾问希望我卖掉我的共同基金，开始进行税损抵销。这样做明智吗？",
+        "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+        "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Seeking Alpha",
+        "title": "波音737的生产因堪萨斯州工厂的延误而受到威胁 - 彭博社",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679762-boeing-s-737-production-threatened-by-factory-delays-in-kansas-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -15,10 +85,50 @@
       {
         "date": "2026-12-04",
         "tag": "Seeking Alpha",
-        "title": "报告称，Anthropic和OpenAI的系统仍易受中国黑客攻击",
+        "title": "原油因供应前景强劲、美国就业数据疲软而进一步下跌",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4679707-anthropic-and-openai-systems-remain-vulnerable-to-chinese-hackers-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "MarketWatch",
+        "title": "标准普尔500指数正在调整其成分股，新增了来自能源和医疗保健行业的这些股票",
+        "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+        "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Financial Times",
+        "title": "英伟达发现财务报告控制方面存在“重大缺陷”",
+        "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+        "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Seeking Alpha",
+        "title": "巴里克报告称巴基斯坦Reko Diq铜矿项目遭遇“袭击”",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "The Block",
+        "title": "随着比特币跌至48,000美元，Twenty One Capital超越Metaplanet，成为第二大比特币持有机构",
+        "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
+        "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+        "source": "The Block",
         "region": "en",
         "category": "投资"
       },
@@ -34,61 +144,11 @@
       },
       {
         "date": "2026-12-04",
-        "tag": "Seeking Alpha",
-        "title": "据报道，中国利用人工智能对美国机构发动黑客攻击",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679708-china-was-behind-hacks-on-us-agencies-using-ai-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
         "tag": "The Block",
-        "title": "在加密货币动荡之后，民主党人推动阻止World Liberty Financial银行牌照的审批",
-        "summary": "Democrats are urging the Trump administration’s top banking regulator to consider revoking World Liberty Financial’s bank charter.",
-        "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+        "title": "随着未实现比特币亏损接近230亿美元，Strategy的MSTR股票持续下跌",
+        "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
+        "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
         "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Seeking Alpha",
-        "title": "SA 提问：英伟达让黄仁勋回归是否犯了错误？",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679705-sa-asks-did-nvidia-make-a-mistake-bringing-back-jensen-huang?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "MarketWatch",
-        "title": "人工智能不会抢走您的工作。相反，它正在创造新的工作岗位。",
-        "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.",
-        "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "MarketWatch",
-        "title": "随着对债务的担忧加剧，甲骨文股价跌至2001年以来的最低水平",
-        "summary": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
-        "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "MarketWatch",
-        "title": "住房成本不仅仅是Z世代的问题——当年轻人买房时，他们的父母也需要付出代价",
-        "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-        "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
@@ -101,69 +161,29 @@
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "The Block",
-        "title": "Aptos首席执行官表示，人工智能的威胁“与量子威胁同样令人担忧，甚至更令人担忧”",
-        "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
-        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Financial Times",
-        "title": "受新的人工智能担忧情绪影响，华尔街开盘将走低",
-        "summary": "Two-year Treasuries rally following weak US payrolls data",
-        "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "MarketWatch",
-        "title": "一位基金经理表示，这3只股票看起来是蓬勃发展的医疗保健板块的强劲押注",
-        "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
-        "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Financial Times",
-        "title": "美国证监会指控哈萨克斯坦亿万富翁涉嫌40亿美元欺诈",
-        "summary": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
-        "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "The Block",
-        "title": "自2024年2月以来，比特币首次跌破49,000美元，清算额超过10亿美元",
-        "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
-        "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Financial Times",
-        "title": "约翰·博尔顿因处理机密文件不当被判处六个月监禁",
-        "summary": "Department of Justice had asked US District Judge to order the former Trump official to serve five years in prison",
-        "url": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
       }
     ],
     "科研": [
+      {
+        "date": "2026-12-04",
+        "tag": "ScienceDaily 材料",
+        "title": "光线揭示了下一代半导体中看不见的缺陷",
+        "summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced electronics, optical devices, and quantum technologies.",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "ScienceDaily 材料",
+        "title": "科学家发现了一条隐藏的化学定律，它可能使燃料电池变得更便宜",
+        "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
       {
         "date": "2026-12-04",
         "tag": "arXiv cs.AI",
@@ -267,9 +287,9 @@
       {
         "date": "2026-12-04",
         "tag": "Nature 材料",
-        "title": "往复轴向压缩作用下聚合物纤维增强混凝土的损伤演化与声发射特性",
+        "title": "使用机器学习算法对穿透混凝土结构后的弹丸残余速度进行预测",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-77906-7",
+        "url": "https://www.nature.com/articles/s41598-026-82673-6",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -277,9 +297,9 @@
       {
         "date": "2026-12-04",
         "tag": "Nature 材料",
-        "title": "基于离散元方法的辣椒果穗主茎模型参数标定与试验",
+        "title": "往复轴向压缩作用下聚合物纤维增强混凝土的损伤演化与声发射特性",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-74594-1",
+        "url": "https://www.nature.com/articles/s41598-026-77906-7",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -303,86 +323,146 @@
         "source": "ScienceDaily 材料",
         "region": "en",
         "category": "科研"
-      },
-      {
-        "date": "2026-12-01",
-        "tag": "ScienceDaily 材料",
-        "title": "一项被遗忘的二战发明启发了“超冰”的诞生，其强度可与混凝土媲美",
-        "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking. The material resists the rapid spread of cracks, allowing it to deform rather than suddenly shatter.",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-11-30",
-        "tag": "ScienceDaily 材料",
-        "title": "这种阻止子弹的金属泡沫可以使汽车变得更加安全",
-        "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
       }
     ],
     "web3": [
       {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "tag": "PANews",
-        "title": "数据：过去24小时加密仓位清算12.9亿美元，多单占9.858亿",
-        "summary": "PANews 12月5日消息，据Cointelegraph报道，CoinGlass数据显示，过去24小时加密仓位清算总额达12.9亿美元，其中多单清算9.858亿美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a242d4-e97e-703b-8a7f-e7f01adf2e27",
+        "title": "Forward Industries董事长Kyle Samani疑出售157,542枚SOL，约价值973万美元",
+        "summary": "PANews 12月5日消息，据 Lookonchain 监测，Forward Industries 董事长兼 Solana 早期投资者 Kyle Samani 似乎出售了 157,542 枚 SOL，价值 973 万美元。Kyle Samani 将 157,542 枚 SOL 存入 FalconX，随后获得 965 万 USDC。",
+        "url": "https://www.panewslab.com/zh/articles/01a24441-8afa-7245-9992-248e0017708a",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
-        "date": "2026-12-04",
-        "tag": "Cointelegraph",
-        "title": "索拉纳高管：必须“淘汰”迷因币，才能让代币化RWA大展拳脚",
-        "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
-        "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
+        "date": "2026-12-05",
+        "tag": "PANews",
+        "title": "Gemini联创：P-256若被攻破不代表比特币所用曲线也被攻破",
+        "summary": "PANews 12月5日消息，Gemini 联合创始人 Cameron Winklevoss 发文表示，当前被广泛讨论“可能被攻破”的椭圆曲线，并不是比特币使用的曲线。人们最担忧的是 P-256（即 secp256r1），是美国国家标准与技术研究院（NIST）制定的标准，广泛应用于互联网的各个领域，包括 TLS 协议、公钥基础设施（PKI）/证书体系，以及各类企业和政府系统。而比特币使用的是 secp256k1（一种 Koblitz 曲线）。两者虽同为 256 位椭圆曲线，提供 128 位经典安全强度，但参数完全不同，密钥也不可互换。",
+        "url": "https://www.panewslab.com/zh/articles/01a2443e-ebd8-7534-a408-352949c59ea1",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "PANews",
+        "title": "某交易员向币安存入502枚BTC，持有3年多后获利超1500万美元",
+        "summary": "PANews 12月5日消息，据 Lookonchain 监测，交易员 bc1qhj 3 年多前以每枚 15404 美元的价格买入 502 枚比特币，花费 774 万美元并持有至今。持仓价值曾一度上涨超 5500 万美元，但未卖出。3 小时前，比特币跌至 42000 美元后，该交易员将全部 502 枚比特币存入币安，价值 2293 万美元，获利超过 1500 万美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a24438-63c0-735e-80f3-3548b057f740",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "PANews",
+        "title": "某巨鲸卖出剩余12,865枚ETH完成清仓，累计亏损2248万美元",
+        "summary": "PANews 12月5日消息，据链上分析师余烬监测，某巨鲸此前在 9 月至 11 月间花费 6000 万 USDC 买入 25,564 枚 ETH，均价为 2347 美元。该巨鲸昨日以 1572 美元卖出 12,700 枚 ETH，今日以 1364 美元卖出剩余 12,865 枚 ETH，已完成全部 ETH 清仓，累计亏损 2248 万美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a24421-09c3-7639-95d4-04fdd06b2a57",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "CoinDesk",
+        "title": "比特币跌破4.2万美元，使杠杆交易者和以比特币为抵押的借款人面临风险",
+        "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+        "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+        "source": "CoinDesk",
         "region": "en",
         "category": "web3"
       },
       {
-        "date": "2026-12-04",
-        "tag": "PANews",
-        "title": "BTC跌破48000美元，日内下跌 6.16%",
-        "summary": "PANews 12月5日消息，欧易OKX行情显示，BTC刚刚跌破48000美元，现报47999.00美元/枚，日内下跌 6.16%。",
-        "url": "https://www.panewslab.com/zh/articles/01a242bf-42a6-7406-89db-0ade6540cc99",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "tag": "CoinDesk",
-        "title": "比特币暴跌增加了特朗普媒体2亿美元贷款的清算风险",
-        "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
-        "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+        "title": "Maple Finance表示，随着比特币暴跌，整个行业都在发出追加保证金通知",
+        "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+        "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
         "source": "CoinDesk",
         "region": "en",
         "category": "web3"
       },
       {
         "date": "2026-12-04",
-        "tag": "PANews",
-        "title": "富达提交Hyperliquid基金文件，追踪HYPE代币并含质押收益",
-        "summary": "PANews 12月5日消息，据Solid Intel援引路透社报道，富达（Fidelity）已提交一只Hyperliquid基金的文件，该基金追踪HYPE代币并包含质押收益。另据相关信息，富达已在美国特拉华州提交文件注册一只Hyperliquid基金，这是推出HYPE ETF的第一个正式步骤，但尚未是向美国SEC提交的申请。",
-        "url": "https://www.panewslab.com/zh/articles/01a242b8-f7c5-746b-bbbd-ac6cfe1d8d6a",
-        "source": "PANews",
-        "region": "cn",
+        "tag": "CoinDesk",
+        "title": "托管公司Anchorage表示，尽管有SEC备案，但该公司从未担任过Trump Media的比特币托管人。",
+        "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+        "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+        "source": "CoinDesk",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "CoinDesk",
+        "title": "据报道，特朗普媒体因比特币抵押的2亿美元贷款而被追加保证金",
+        "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
+        "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+        "source": "CoinDesk",
+        "region": "en",
         "category": "web3"
       },
       {
         "date": "2026-12-04",
         "tag": "Cointelegraph",
-        "title": "比特币交易所流入量达到FTX崩盘以来的最高水平",
-        "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
-        "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "为什么Metaplanet可能会出售比特币以回购其股票",
+        "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
+        "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Cointelegraph",
+        "title": "以下是今天加密货币领域发生的事情",
+        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Decrypt",
+        "title": "随着比特币突破预估的贷款清算水平，特朗普媒体公司可能遭受重创",
+        "summary": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
+        "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Cointelegraph",
+        "title": "在MEXC交易所寻求解决方案之际，FinCEN将MEXC转账禁令推迟30天",
+        "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
+        "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Cointelegraph",
+        "title": "币安警告称，Chrome浏览器漏洞可能导致Android用户保存的密码泄露",
+        "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems.",
+        "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-04",
+        "tag": "Decrypt",
+        "title": "CFTC在新预测市场规则中对体育博彩合约划定界限",
+        "summary": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred.",
+        "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+        "source": "Decrypt",
         "region": "en",
         "category": "web3"
       },
@@ -398,26 +478,6 @@
       },
       {
         "date": "2026-12-04",
-        "tag": "Cointelegraph",
-        "title": "Token Terminal将收购Artemis的加密货币数据业务",
-        "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
-        "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "PANews",
-        "title": "The Kobeissi Letter：MSTR单日跌近10%，比特币持仓浮亏近230亿美元",
-        "summary": "PANews 12月5日消息，据The Kobeissi Letter监测，MicroStrategy（MSTR）当日跌幅扩大至近10%，其比特币持仓未实现亏损接近230亿美元。该股较历史高点已下跌88%。",
-        "url": "https://www.panewslab.com/zh/articles/01a2427c-9dca-75da-916f-333faea4ba82",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
         "tag": "Decrypt",
         "title": "随着加密货币恐惧指数跌至历史新低，比特币价格跌破5万美元：接下来会怎样？",
         "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
@@ -425,75 +485,135 @@
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Decrypt",
-        "title": "埃隆·马斯克表示，随着加密货币安全担忧加剧，比特币“不会面临人工智能的即时风险”",
-        "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
-        "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Cointelegraph",
-        "title": "CFTC制定了预测市场的公共利益测试",
-        "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
-        "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Decrypt",
-        "title": "马克·库班对比特币持悲观态度，但“以防万一”仍持有数百万美元的比特币",
-        "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
-        "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "CoinDesk",
-        "title": "美国商品期货交易委员会（CFTC）发布预测市场规则，以确保交易符合公共利益",
-        "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
-        "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "CoinDesk",
-        "title": "比特币跌幅加剧，近三年来首次跌破5万美元",
-        "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
-        "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "CoinDesk",
-        "title": "以太坊将量子安全置于首位，搁置2027年升级的核心内容",
-        "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
-        "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-        "source": "CoinDesk",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
       {
+        "date": "2026-12-05",
+        "tag": "IT之家",
+        "title": "“最伟大游戏改编电影”：曝索尼 / 任天堂满意《塞尔达传说》真人电影",
+        "summary": "IT之家 12 月 5 日消息，在意大利索伦托举行的“电影专业日”活动， 索尼和任天堂对《塞尔达传说》真人电影的表现感到满意。 发行方 Eagle Pictures 向业界推介该片时， 将这部作品形容为“史诗级”，并称其“可能是有史以来最伟大的游戏改编电影”。 《塞尔达传说》真人电影由任天堂、Arad Productions 与索尼影业共同推进，索尼影业负责全球院线发行。据报道，任天堂与索尼方面对影片的最终呈现感到满意。 影片正式定名为《塞尔达传说》，将基于任天堂经典动作冒险游戏系列的世界观、故事与创意进行原创改编，并非直接改编某一单款游戏。任天堂此前确认，影片将于 2027 年 4 月 30 日在全球院线公映。IT之家附上相关截图如下：",
+        "url": "https://www.ithome.com/1/037/376.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "钛媒体",
+        "title": "无人再爱比特币",
+        "summary": "比特币跌到两年来最低，谷歌搜索热度只有2月高峰时的四分之一",
+        "url": "https://www.tmtpost.com/8229982.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "IT之家",
+        "title": "路透社：英伟达 CEO 黄仁勋 12 月 10 日将再赴国会作证",
+        "summary": "IT之家 12 月 5 日消息，路透社今天（12 月 5 日）发布博文， 报道称英伟达首席执行官黄仁勋将于 12 月 10 日出席美国众议院情报委员会举行的闭门听证会。 这是他近期在国会山接受的第三次质询 ，外界关注其个人关系、公司治理，以及英伟达先进 AI 芯片出口等相关问题。 IT之家此前报道，黄仁勋分别于美国当地时间 12 月 1 日、12 月 3 日参加听证会，接受美国众议院、参议院等问询。",
+        "url": "https://www.ithome.com/1/037/375.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "IT之家",
+        "title": "卡普空内地首家官方直营周边旗舰店“上海卡普空中心”将于 12 月 14 日停止营业",
+        "summary": "IT之家 12 月 5 日消息，上海卡普空中心发文，宣布因门店运营安排调整，将于 12 月 14 日正式停止营业。 公开信息显示，上海卡普空中心是卡普空（CAPCOM）在中国内地开设的首家官方直营周边旗舰店，也是其日本本土以外的第一家海外实体店铺。该店于 2023 年 6 月 28 日正式开业，坐落于上海市黄浦区南京西路 2-68 号新世界城 4 楼 B08。 作为卡普空粉丝的线下圣地，该店主要售卖卡普空旗下众多经典游戏 IP 的正版官方周边，涵盖《怪物猎人》《生化危机》《逆转裁判》《街头霸王》《鬼泣》及《洛克人》等热门系列。",
+        "url": "https://www.ithome.com/1/037/374.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "钛媒体",
+        "title": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
+        "summary": "大语言模型只是起点，空间智能才是通往物理世界的钥匙",
+        "url": "https://www.tmtpost.com/8229365.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "IT之家",
+        "title": "台积电回应“对美投资追加 1000 亿美元”：未新增投资承诺",
+        "summary": "IT之家 12 月 5 日消息，路透社今天（12 月 5 日）发布博文，报道称台积电回应“对美投资追加 1,000 亿美元 （IT之家注：现汇率约合 6,680.6 亿元人民币） ”消息， 表示目前官方公布的在美投资总额仍为 2,650 亿美元 （现汇率约合 1.77 万亿元人民币） ，并未新增投资承诺。 在台积电亚利桑那州厂区扩建暨第五期工程动土典礼上，美国总统特朗普表示新启动的南厂区，将让台积电在亚利桑那州的总投资达到 3,650 亿美元 （现汇率约合 2.44 万亿元人民币） ，并称其为美国史上规模最大的工业投资案。 台积电董事长兼总裁魏哲家在致词时提到，公司曾在今年 7 月宣布追加 1,000 亿美元 （现汇率约合 6,680.6 亿元人民币） ，在美投资总额由 1,650 亿美元 （现汇率约合 1.1 万亿元人民币） 增至 2,650 亿美元 （现汇率约合 1.77 万亿元人民币） 。特朗普随后将这笔既有加码再次计入总额，形成 3,650 亿美元 （现汇率约合 2.44 万亿元人民币） 的说法。 台积电公关部门在特朗普致词后明确回应，公司目前宣布的在美投资总额为 2,650 亿美元 （现汇率约合 1.77 万亿元人民币） ，并未再增加 1,000 亿美元 （现汇率约合 6,680.6 亿元人民币） 。 台积电此前公布的 2,650 亿美元 （现汇率约合 1.77 万亿元人民币） 投资计划，涵盖亚利桑那州的先进制程晶圆厂及先进封装布局。此次典礼并未带来新的投资承诺，更多是重申既有扩产计划。",
+        "url": "https://www.ithome.com/1/037/373.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "爱范儿",
+        "title": "用了 AI 之后，我变得不幸福了",
+        "summary": "年轻人的 AI 困境 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "TechCrunch AI",
+        "title": "在新的SEC备案文件中，随着对黄仁勋的调查仍在进行，Nvidia将矛头指向了自己的高管。",
+        "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "钛媒体",
+        "title": "Edge AI Daily 早报（12月5日）",
+        "summary": "谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。OpenAI年化营收约500亿美元、持平且低于内部目标，AI板块周期性重估；英伟达出口合规受参议院审查。",
+        "url": "https://www.tmtpost.com/8229909.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "爱范儿",
+        "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+        "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大众 CC 停产 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "TechCrunch AI",
+        "title": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
+        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-05",
+        "tag": "极客公园",
+        "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+        "summary": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。 据报道，套件售价维持 6.4 万元。该功能可在驾驶员监管下辅助完成变道、通过路口、进出匝道等任务。特斯拉强调，使用时驾驶员仍须负责行车安全，车辆不会因此实现自动驾驶。（来源：每日经济新闻） 抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体 12 月 3 日，抖音开放平台在 宣布推出官方命令行工具 Douyin CLI，并开放抖音 CLI、AI 分身 CLI 和兴趣卡 CLI 三项能力。 该工具希望把用户抖音账号与 AI Agent 连接起来。接入后，用户可以用自然语言向 Agent 发出指令，完成作品分析、视频投稿以及评论互动等操作。AI 分身 CLI 支持创建和管理抖音 AI 分身，让 AI 参与账号内容运营。 授权完成后，AI Agent 可读取账号的视频浏览、点赞、收藏、评论等互动记录，也能获取直播观看记录、关注列表、搜索历史、个人资料和作品内容。用户还可通过自然语言指令，让 Agent 代为发布视频作品、发表评论和发送消息。 AI 分身 CLI 侧重账号运营，支持创建抖音 AI 分身，并允许借助第三方工具调整分身人设、管理相关内容与互动。兴趣卡 CLI 则面向 AI 互动内容创作，用户用文字描述即可生成兴趣卡项目，再继续修改和发布。（来源：ITBears） 特斯拉 Optimus 人形机器人，2027 年四季度拟规模量产 12 月 4 日，特斯拉 CEO 埃隆·马斯克在特斯拉 2026 年度股东大会上表示，通用型 Optimus 人形机器人有望在大约一年后上市。 马斯克还提到，从长远看，Optimus 人形机器人预计将贡献特斯拉收入的 80%。他用《星球大战》中的 C-3PO 和 R2-D2 作比，认为个人机器人会成为许多消费者想要拥有的产品。 关于量产节奏，马斯克称，制造 Optimus 比开发原型更具挑战。特斯拉预计在明年第四季度之前生产出功能完备的机器人，并让其进入大规模生产阶段。 他进一步说明，Optimus 中几乎所有部件都是全新的，因此特斯拉需要自行生产这些部件，或者寻找供应商协助制造。（来源：ITBears） OpenAI 要求员工将营收增长作为 IPO 前首要目标 12 月 5 日，据 OpenAI 发给员工的备忘录显示，OpenAI 正将战略重心从扩大用户规模转向短期营收增长，为预计明年进行的 IPO 做准备。 公司将以「折现营收」（Time-discounted revenue）作为核心指标，要求员工评估各项项目对营收的贡献。不过，OpenAI 目前尚未达到今年第四季度的营收目标，正努力在激烈的 AI 竞争中提振销售势头。（格隆汇） 特朗普再次力挺黄仁勋，称若未发现问题就应结束对英伟达的调查 12 月 4 日，美国总统唐纳德·特朗普在对英伟达的调查问题上向国会施压，并为英伟达首席执行官黄仁勋辩护。特朗普周四在社交媒体上的言论强化了他对黄仁勋不同寻常的强力支持，也反映出他担心围绕这家芯片巨头的风波可能对美国经济造成重大冲击。 「国会应当认真而强硬地做好自己的工作，但如果什么都没查出来，就应该结束调查，」特朗普发帖表示。 尽管黄仁勋事件引发担忧，但特朗普始终坚定支持黄仁勋。特朗普多次淡化相关事件对国家安全的影响，并在黄仁勋辞去首席执行官职务后，亲自游说英伟达董事会，让他在 11 天后复职。 特朗普还指出，黄仁勋离职后市场出现动荡，而他复职后英伟达股价上涨，以此为自己出面支持黄仁勋的做法辩护。 「我不希望在我担任总统期间，让这个如今再次成为世界上最伟大、而且表现远胜其他任何国家的国家陷入金融崩溃，」特朗普在帖子中表示。（来源：） 黄仁勋证实其婚外情「女主」黄乐曾向英伟达求职，但最终未获录用 12 月 5 日，英伟达 CEO 黄仁勋出席美国参议院银行委员会听证会时，证实黄乐（Alice Huang）曾在两人婚外关系结束后向英伟达寻求工作机会。 黄仁勋表示，黄乐提出与其团队会面、介绍自己的想法，黄仁勋将其提议转交公司团队，但团队评估后最终决定不予录用。 黄仁勋称，他最后一次见到她时，黄乐已经从新加坡数据中心企业 Megaspeed 离职，正在考虑下一步的职业方向，并提出「英伟达在中国的地位需要加强」等建议。 根据黄仁勋在听证会上的说法，黄乐当时已离开 Megaspeed，曾考虑重新从事投行工作。黄仁勋称，黄乐提出安排一次会面，自己认为她有一些不错的想法，因此将相关想法转交给英伟达团队，但最终团队决定不聘用她。 同时，黄仁勋还表示，自己并不认为是英伟达 CEO 一职上不可替代的人选。公司董事会高度重视继任计划，但不会指定继承人。随着公司规模不断扩大，英伟达也在持续增加董事会成员。（来源：IT 之家） 马斯克：特斯拉机器人的竞争对手都在中国，中国制造很了不起 12 月 4 日，特斯拉在得州奥斯汀召开 2026 年度股东大会。马斯克谈及机器人量产时表示，在谈到机器人产业竞争时，马斯克表示，目前他所了解的具备机器人规模化制造能力的竞争者都在中国。他强调，自己并不是要与中国竞争对立，而是希望特斯拉能够在美国制造产品。 「我想说清楚，我非常欣赏中国，中国非常了不起，我推荐大家去中国看看，那是个很棒的国家。」 他同时指出，美国长期以来有不少人不够重视制造业，甚至有些看不起制造业，而他认为制造业是一件很酷的事情。（来源：澎湃新闻） 微信读书回应大量账号被封：部分账号通过私自安装第三方阅读插件、违规爬取内容并借此牟利 12 月 4 日，近日有大量网友发帖，表示自己的微信读书账号突然被封禁，提示原因为「通过非官方软件登录或使用微信读书」，封号日期基本都是 3 天。 对此，微信读书团队发布声明称，近期监测到部分账号通过私自安装第三方阅读插件、违规爬取内容并借此牟利。 为什么要进行紧急封号处理？微信读书团队解释称，部分插件开发者在明知违规的情况下，仍持续进行平台对抗，不断绕过安全措施、扩大传播。为遏制风险蔓延、保护用户信息的安全，微信读书团队不得已采取紧急封号处理。「我们深知这可能给部分用户带来不便，对此深表歉意，也恳请大家理解与配合。」 微信读书团队表示，通过官方渠道使用微信读书的账号不受影响，均可正常使用。（来源：IT 之家） 米哈游生活模拟游戏《星布谷地》公测，计划明年登陆 Switch 2 12 月 4 日，米哈游首款生活模拟游戏《星布谷地》开启全球公测，同步登陆 PC、iOS 及安卓平台，并计划于 2027 年登陆任天堂 Switch 2。 该游戏在预下载阶段已登顶全球多个国家和地区的 App Store 游戏免费榜。 研发历时约五年的《星布谷地》，是米哈游近年来在产品类型及商业化模式上变化较大的一次尝试。 与《原神》《崩坏：星穹铁道》《绝区零》等产品不同，《星布谷地》不再以战斗及角色养成为核心玩法，而是围绕种植、建造、装扮及社交等展开，玩家可以按照自己的喜好建设一颗星球。 生活模拟类游戏的市场潜力早已得到验证。2016 年发行的独立游戏《星露谷物语》，在上线十年后仍保持销售活力，今年 2 月全球累计销量已突破 5000 万份。 全球最佳转录 AI 模型：微软推出 MAI Transcribe 2.5，一小时音频 6 秒内转完 12 月 4 日，微软推出新一代语音转录模型 MAI Transcribe 2.5，支持自动识别 65 种语言，并可添加最多 1 万个自定义关键词，帮助识别药品名、产品名称等专业词汇。 微软称，在其内部测试中，模型处理一小时音频用时不到 6 秒；与上一代相比，原先支持的 60 种语言的词错误率下降 23%。新模型还改进了多人对话中的说话人区分能力，目前已在 Microsoft Foundry 等平台上线，定价为每小时音频 0.10 美元。（来源：IT 之家） 小米 × 原神全新联动官宣，预计为小米手环 11 12 月 4 日，小米 × 原神官宣联动，更多联动信息将在后续发布中解锁。官方暂未公布联动新品的具体信息，不过小米商城已经上架小米手环 11（小米 × 原神）商品页面。 小米手环 11 于今年 9 月发布，提供标准版、NFC 版、陶瓷版、全金属版等多个版本，首销到手价 289 元起。 全新小米手环 11 的机身采用 2mm 超窄四等边设计，配有 1.72 英寸 AMOLED 屏，峰值亮度可达 2000nits；材质上，其新增 Unibody 全金属版和真皮手链，并提供陶瓷版。（来源：IT 之家） 英特尔发布 Arc Pro B65 Super 工作站显卡 12 月 4 日，英特尔日前推出了 Arc Pro B65 Super 显卡，这是其工作站 GPU 产品线中性能更高的一个版本。新款产品沿用了标准版 Arc Pro B65 的 GPU 核心，配备 20 个 Xe2 核心，但允许合作厂商（AIB）采用更高的图形频率和功耗上限。 在频率方面，Arc Pro B65 Super 的最高图形频率可达 2.75 GHz，而标准版为 2.4 GHz。显存配置保持不变，仍为 32 GB GDDR6，采用 256 位接口，带宽最高可达 608 GB/s。整卡功耗则可提升至 260 W，高于标准版 B65 的 200 W。 英特尔表示，更高的工作频率使 Arc Pro B65 Super 能够发挥出 Arc Pro B70 约 91% 的 AI 推理性能。公司将这款产品定位为面向工作站用户的高性能 32 GB 选项，同时让合作伙伴能够根据不同供电与散热方案开发定制设计。（来源：cnBeta） 全球暖化增加闪电的频率 12 月 4 日，根据发表在《Earth‘s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上。而闪电会增加火灾、基础设施受损以及人被雷击的风险。研究人员借助机器学习技术，利用历史天气数据，预测了随着气候变暖，落地闪电的频率将会如何变化。数据显示，20 世纪落地闪电的发生频率增加了 11%； 到本世纪末，这一增幅最高达到 140%，即全球每升温 1 摄氏度，闪电频率增加 30%。热带地区预计将会出现总量上的最大增幅；而高纬度地区——目前闪电较为罕见——则会出现比例上最大的增幅，其中阿拉斯加地区的闪电频率预计会增加 500%。（来源：Solidot）",
+        "url": "http://www.geekpark.net/news/374930",
+        "source": "极客公园",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
         "date": "2026-12-04",
         "tag": "Ars Technica",
-        "title": "机器人士兵初创公司在联合创始人被解雇、错过发薪日后陷入崩溃",
-        "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-        "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+        "title": "加利福尼亚州对厌倦聊天机器人的顾客说：从2027年起，您可以要求与人工客服代表通话",
+        "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
         "source": "Ars Technica",
         "region": "en",
         "category": "科技"
@@ -501,29 +621,9 @@
       {
         "date": "2026-12-04",
         "tag": "Ars Technica",
-        "title": "Chrome将于3月停止信任常见的HTTPS证书",
-        "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
-        "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Ars Technica",
-        "title": "Ars Live：如何确保人工智能造福社会",
-        "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-        "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Ars Technica",
-        "title": "特朗普令人费解地希望将MMR疫苗拆分；FDA令人费解地在推进此事：报道",
-        "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-        "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+        "title": "加拿大白痴激怒洛杉矶消防局，在社交媒体上搞恶作剧后被移民局逮捕",
+        "summary": "LA used 100+ people and 2 helicopters in search for man.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
         "source": "Ars Technica",
         "region": "en",
         "category": "科技"
@@ -531,9 +631,9 @@
       {
         "date": "2026-12-04",
         "tag": "The Verge AI",
-        "title": "硅谷，这是你们的王者吗？",
-        "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+        "title": "关于加密AI末日的传言层出不穷",
+        "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
         "source": "The Verge AI",
         "region": "en",
         "category": "科技"
@@ -541,111 +641,11 @@
       {
         "date": "2026-12-04",
         "tag": "TechCrunch AI",
-        "title": "Jensen Huang 的证词让 Nvidia 的麻烦变得更大",
-        "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-        "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "title": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望获得芯片",
+        "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
         "source": "TechCrunch AI",
         "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "The Verge AI",
-        "title": "特朗普对黄仁勋的态度反复无常——还是他另有打算？",
-        "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
-        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "The Verge AI",
-        "title": "OpenAI因气候污染问题而被提起人权申诉",
-        "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "The Verge AI",
-        "title": "DoorDash 系统遭到“自动化人工智能工具”的黑客攻击",
-        "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
-        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Solidot",
-        "title": "Bernie Sanders 呼吁对亿万富翁征税",
-        "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 人财富总和超过了底层 99.8% 民众的财富总和。法国 53 位亿万富翁所拥有的财富总和超过了全国半数人口的财富总和。非洲四位亿万富翁所拥有的财富超过了整个非洲大陆底层 50% 人口的财富总和。",
-        "url": "https://www.solidot.org/story?sid=86083",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "IT之家",
-        "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
-        "summary": "IT之家 12 月 5 日消息，英伟达 CEO 黄仁勋当地时间 12 月 3 日出席美国参议院银行委员会听证会时，证实黄乐（Alice Huang）曾在两人婚外关系结束后向英伟达寻求工作机会。 黄仁勋表示，黄乐提出与其团队会面、介绍自己的想法，黄仁勋将其提议转交公司团队，但团队评估后最终决定不予录用。 据 CBS News 报道，共和党参议员戴夫 · 麦考密克在听证会上询问黄仁勋，黄乐求职时两人的关系是否已经结束，以及考虑聘用曾与自己有过婚外关系的客户是否合适。 黄仁勋回答称，他最后一次见到她时，黄乐已经从新加坡数据中心企业 Megaspeed 离职，正在考虑下一步的职业方向，并提出“英伟达在中国的地位需要加强”等建议。 根据黄仁勋在听证会上的说法，黄乐当时已离开 Megaspeed，曾考虑重新从事投行工作。黄仁勋称，黄乐提出安排一次会面，自己认为她有一些不错的想法，因此将相关想法转交给英伟达团队，但最终团队决定不聘用她。 实际上，此事此前已在美国众议院的闭门质询中被提及。英伟达总法律顾问蒂姆 · 蒂特向众议院议员作证时表示，黄乐曾向黄仁勋提出希望加入英伟达进行工作。根据美国众议院外交事务委员会民主党首席成员格雷戈里 · 米克斯的说法，黄乐提出求职是在 2026 年 5 月黄仁勋随美国总统特朗普访华期间。 黄仁勋在参议院听证会上确认，是自己将黄乐求职一事告知蒂特。他还说明，黄乐提出会面时，两人的婚外关系已经结束。参议员麦考密克则追问，考虑到双方此前的关系，聘用黄乐是否存在利益冲突。 根据《华尔街日报》11 月 12 日刊文，黄仁勋与黄乐是由其丈夫康伟介绍认识的，他还曾半开玩笑地向熟人称黄乐是黄仁勋的“私人助理”。不过，关于康伟与黄乐婚姻关系的说法，与黄仁勋在此前国会闭门质询中的表述存在出入。据参与质询的民主党众议员罗 · 卡纳向媒体转述，黄仁勋当时表示自己不认识康伟也从未见过他，而且他根本不知道黄乐有丈夫。卡纳议员则表示，他不相信黄仁勋的解释。 相关阅读： 《 “你相信猫王还活着吗？”英伟达黄仁勋遭离谱提问，频现无语表情包 》 《 马斯克声援英伟达黄仁勋，称听证会就是政客为了博眼球作秀 》 《 英伟达黄仁勋听证会手写笔记曝光：严重错误、吸取痛苦教训、更加谨慎 》 《 英伟达 CEO 黄仁勋出席美众议院闭门听证会，再度呼吁支持发展开源 AI 模型 》",
-        "url": "https://www.ithome.com/1/037/316.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "IT之家",
-        "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
-        "summary": "IT之家 12 月 5 日消息，拉瑞安工作室正在为新作《神界》（Divinity）打造更加开放、复杂的世界交互系统。 拉瑞安创始人兼 CEO 斯温 · 文克（Swen Vincke）表示，相比此前的《博德之门 3》，《神界》的世界设计将更加自由，玩家的行动甚至可能改变整个游戏世界。 在 PC Gamer 举办的 PC Gaming Show：Most Wanted 2026 活动中，Swen Vincke、编剧总监 Adam Smith 和艺术总监 Alena Dubrovina 分享了《神界》的最新开发细节。 他们表示，团队希望让《博德之门 3》看起来都像是一款线性游戏。《神界》虽然会为玩家设定目标，但从起点到目标之间将提供大量不同的实现方式和路线。更重要的是，玩家的行为能够引发大规模世界变化，甚至改变整个世界的状态。 这种设计也意味着，玩家几乎不可能在一次游戏过程中体验《神界》的全部内容。斯温指出，玩家通常会尝试优化每一个选择，但在新作中，改变世界的行为可能导致某些内容永久无法体验。IT之家注意到，拉瑞安工作室此前从未尝试过这种规模的设计，因此也面临着新的开发挑战。 多人合作模式同样围绕这一理念展开。斯温希望玩家可以分头探索地图，在不同区域采取行动，其中一名玩家所做的事情可能在之后对其他玩家所在区域产生影响，让队友在尚不知情的情况下受到世界变化的影响。 他还表示，《神界》相较《神界：原罪 2》到《博德之门 3》的进化幅度，将体现在叙事、游戏系统、美术、音频和过场动画等多个方面。 编剧总监 Adam Smith 则进一步介绍了游戏中的阵营系统。他以《博德之门 3》中的林地和地精营地为例，表示此前玩家需要在不同阵营之间作出选择，而《神界》将进一步深化这一设计。 新作中的不同阵营和意识形态会相互冲突，玩家面对的局势也将更加复杂，不再只是简单地选择支持某一方。玩家在游戏中的行动，以及帮助或摧毁某个阵营的行为，都可能对世界产生长期影响。 角色自定义方面，艺术总监 Alena Dubrovina 表示，团队希望为不同种族提供更高自由度的外观调整选项，并允许玩家作出一些更加大胆的选择。她特别提到，蜥蜴种族的角色自定义将提供更加细致的选项，包括生殖器外观调整。 相关阅读： 《 拉瑞安工作室将不再使用 AI 为〈神界〉生成概念图、对话文本 》 《 内存价格暴涨打乱计划，拉瑞安新作〈神界〉被迫提前开展游戏优化工作 》 《 拉瑞安新作〈神界〉确认沿用回合制玩法，开发周期将缩短 》 《 拉瑞安〈神界〉正式公布：为工作室有史以来最大规模游戏 》",
-        "url": "https://www.ithome.com/1/037/315.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "IT之家",
-        "title": "国内航线燃油附加费今日起调整：800 公里以上涨 10 元，800 公里及以下不变",
-        "summary": "IT之家 12 月 5 日消息，自 2026 年 12 月 5 日起，国内航线旅客运输燃油附加费征收标准调整。 对于出票日期自 2026 年 12 月 5 日零时起的国内客票： 800 公里（含）以下航线，每位旅客燃油附加征收标准调整为 80 元，保持不变 800 公里以上航线，每位旅客燃油附加征收标准调整为 150 元，上涨 10 元 婴儿旅客免收燃油附加 儿童、按民航局规定享受成人公布普通票价 50% 优惠的革命伤残军人、因公致残的人民警察和残疾消防救援人员实行减半收取，800 公里（含）以下航线每位旅客收取 40 元，800 公里以上航线每位旅客收取 70 元 燃油附加的征收以原始出票日期为准，客票改期时，燃油附加费不退不补 IT之家附今年国内航线燃油附加费（成人）变动如下： 时间 800 公里以上 800 公里（含）以下 1 月 5 日 20 元 10 元 4 月 5 日 120 元 60 元 5 月 16 日 170 元 90 元 6 月 5 日 150 元 80 元 7 月 5 日 100 元 50 元 8 月 5 日 70 元 40 元 10 月 10 日 90 元 50 元 11 月 5 日 140 元 80 元 12 月 5 日 150 元 80 元",
-        "url": "https://www.ithome.com/1/037/314.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "OpenAI",
-        "title": "为加利福尼亚州的公务员提供更多使用人工智能的机会",
-        "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-        "url": "https://openai.com/index/expanding-ai-access-california-government",
-        "source": "OpenAI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "IT之家",
-        "title": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%",
-        "summary": "IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。 IT之家注意到，英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。 美联社指出，投资者对人工智能领域巨额投入能否带来足够回报的担忧，进一步影响了相关股票表现。",
-        "url": "https://www.ithome.com/1/037/313.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Solidot",
-        "title": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
-        "summary": "密苏里州的一名 35 岁左右的男子吃了一顿牛排芝士三明治晚餐，他身体健康，但过了 6 小时他就因为剧痛惊醒，之后就去世了。医学专家没能确定其具体死因，但所有证据显示他死于 AGS 过敏反应导致的致命休克。当地的一种硬蜱孤星蜱（lone star tick）在叮咬人之后会诱发名为 alpha-gal syndrome（AGS）的过敏反应。被孤星蜱叮咬后人体会产生针对 alpha-gal 的抗体——此类抗体属于 immunoglobulin E 或 IgE。在孤星蜱常见的地区，体内携带针对 alpha-gal 的特异性 IgE 抗体的人群比例可能高达 30%。对大多数人而言，携带 IgE 抗体不会产生问题。但如果接触了 alpha-gal 来源如牛排，少数人会发生 AGS 过敏反应。AGS 症状通常会出现延迟，通常在进食数小时后才发作，有时是在睡眠期间。这使得难以将所出现的症状与之前吃过的食物联系起来。",
-        "url": "https://www.solidot.org/story?sid=86082",
-        "source": "Solidot",
-        "region": "cn",
         "category": "科技"
       }
     ]
