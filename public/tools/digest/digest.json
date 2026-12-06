@@ -1,7 +1,107 @@
 {
-  "updated": "2026-12-06 03:21 UTC",
+  "updated": "2026-12-06 13:45 UTC",
   "categories": {
     "投资": [
+      {
+        "date": "2026-12-06",
+        "tag": "Seeking Alpha",
+        "title": "舒默计划于2028年卸任，为纽约州参议员席位和参议院领导层开启角逐",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679783-schumer-plans-2028-exit-opening-contest-for-new-york-seat-senate-leadership?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Financial Times",
+        "title": "参议院民主党领袖舒默将于2028年卸任",
+        "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
+        "url": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Seeking Alpha",
+        "title": "比特币在触及4万美元后反弹",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679782-bitcoin-rebounds-after-testing-40k?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Seeking Alpha",
+        "title": "下周财报：AVGO、COST、ADBE、LULU 等",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4679485-earnings-week-ahead-avgo-cost-adbe-lulu-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "MarketWatch",
+        "title": "随着美联储和一份关键通胀报告的临近，美元的上涨行情将面临重大考验",
+        "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+        "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "MarketWatch",
+        "title": "黄仁勋在参议院的表现耐人寻味——但并非因为他的回答",
+        "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+        "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "MarketWatch",
+        "title": "分析师预计标普500指数明年将创下历史新高。但历史表明，他们往往高估了增长。",
+        "summary": "Earnings are due from Adobe and Broadcom this week.",
+        "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Financial Times",
+        "title": "随着民主党人誓言削减其战争经费，特朗普在伊朗问题上的时间所剩无几。",
+        "summary": "Lawmakers in new Congress could force a US withdrawal by blocking funds",
+        "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Financial Times",
+        "title": "一位华尔街的“喷火者”学会了外交的艺术",
+        "summary": "Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them",
+        "url": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Financial Times",
+        "title": "大卫·埃利森（David Ellison）的得意之作华纳兄弟在票房上遭遇了糟糕的一年",
+        "summary": "The studio at the centre of the $111bn Hollywood takeover has produced a series of expensive flops",
+        "url": "https://www.ft.com/content/e2be06a4-71d0-4119-8c47-4cf8c29f7789?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
       {
         "date": "2026-12-05",
         "tag": "Seeking Alpha",
@@ -24,61 +124,11 @@
       },
       {
         "date": "2026-12-05",
-        "tag": "Financial Times",
-        "title": "Apollo就创始人涉嫌签订优惠税务协议的诉讼达成和解",
-        "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
-        "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Financial Times",
-        "title": "美国军方以行刑队枪决的方式处决了福特胡德枪击案凶手",
-        "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
-        "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Seeking Alpha",
-        "title": "本周重要交易：HSY、TRGP、SSNLF 等",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Seeking Alpha",
-        "title": "随着PG&E股价上涨和Vistra股价下跌，公用事业板块在11月份录得小幅涨幅",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Seeking Alpha",
-        "title": "特朗普媒体支付2500万美元以支付Blockchain.com的追加保证金：路透社",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Financial Times",
-        "title": "OpenAI和Anthropic加速推进加密系统改造计划",
-        "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
-        "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-        "source": "Financial Times",
+        "tag": "MarketWatch",
+        "title": "我有一个70万美元的投资账户。我的顾问希望我卖掉我的共同基金，开始进行税损抵销。这样做明智吗？",
+        "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+        "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
@@ -111,176 +161,156 @@
         "source": "The Block",
         "region": "en",
         "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Financial Times",
-        "title": "埃里克·特朗普加入瞄准“特殊情况”的纽约对冲基金",
-        "summary": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
-        "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "The Block",
-        "title": "渣打银行下调比特币价格目标，Metaplanet可能出售价值3.2亿美元的比特币等",
-        "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
-        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "CNBC Markets",
-        "title": "在国会作证后，Jensen Huang再次离开英伟达的可能性增加",
-        "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-        "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "CNBC Markets",
-        "title": "中国顶级高尔夫球场在“最大规模”的整治行动中突然关闭",
-        "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-        "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "CNBC Markets",
-        "title": "机器人初创公司Foundation的首席执行官因460万美元贷款纠纷解雇了联合创始人Mike LeBlanc",
-        "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-        "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
       }
     ],
     "科研": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
+        "tag": "ScienceDaily 材料",
+        "title": "将物质凝聚在一起的物理学原理，也可能正在将宇宙推向分离。",
+        "summary": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "ScienceDaily 材料",
+        "title": "两个量子线索或可揭开高温超导之谜",
+        "summary": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
         "tag": "Nature 材料",
-        "title": "异质氧中间体耦合机制实现海水长期电解",
+        "title": "摩擦生电材料中的非平衡极化",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-80175-7",
+        "url": "https://www.nature.com/articles/s41467-026-79877-9",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Nature 材料",
+        "title": "用于无线气体传感系统的厘米级柔性导电金属有机框架薄膜",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-80104-8",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Nature 材料",
+        "title": "通过碳点连接的蛋清水凝胶实现机械驱动质子泵，用于压电质子器件",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-80354-6",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Nature 材料",
+        "title": "高分子科学中的协同有机催化",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-80351-9",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Nature 材料",
+        "title": "SnS/SnSSe量子阱薄膜太阳能电池的数值研究和优化，以提高光伏性能",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-83489-0",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Nature 材料",
+        "title": "掺硅灰的混合再生工业钢纤维混凝土：强度、韧性和延性",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-82993-7",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Nature 材料",
+        "title": "基于旋转环形电极阵列的输电线路覆冰厚度在线监测方法",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-81310-6",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Nature 材料",
+        "title": "基于双分子量透明质酸的牙周创面敷料的配方及其物理力学和生物学特性的探索",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-81822-1",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Nature 材料",
+        "title": "MgO-CuO纳米复合材料的绿色合成用于直接红31的快速可见光光催化降解",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-83389-3",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Nature 材料",
+        "title": "用于水溶液中高效降解四环素的磁性MnFe2O4纳米催化剂的合成",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-82627-y",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Nature 材料",
+        "title": "受人肩关节启发，采用超润滑吸盘，实现稳定灵活的关节运动",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-80347-5",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Nature 材料",
+        "title": "采用MCDM方法选择含有边际材料的可持续砂浆配合比",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-81311-5",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
       },
       {
         "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "质子辐照钙钛矿太阳能电池的恢复动力学和运行稳定性",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-79531-4",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "通过按需直接保形打印液态金属颗粒实现可拉伸的自由形状3D电子器件",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-79808-8",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "基于一维超双曲超材料的拓扑光子晶体异质结构中具有偏振依赖性、角度不敏感的类EIT响应",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-81883-2",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "稠密颗粒流中的几何互锁和蠕变动力学",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-83379-5",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "计算振动光谱鉴定六方金刚石中的键不对称性",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-79888-6",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "基于罗勒籽黏液的生物官能化Fe3O4纳米催化剂用于合成γ-内酰胺和4H-吡喃衍生物",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-78935-y",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "用于低剂量和高分辨率CT成像的大尺寸无应变钙钛矿晶圆",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-79831-9",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "生漆衍生的可持续界面实现了高倍率和低温锌离子电池的稳定锌负极",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-80486-9",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "用于全钙钛矿串联电池增强光捕获和载流子传输的纳米结构铟锡氧化物界面接触层",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-79842-6",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "使用g-C3N4负载的Pd杂化催化剂合成苯甲酸甲酯衍生物，以实现芳醛的高效酯化",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-67739-9",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Nature 材料",
-        "title": "通过RSM优化的HDPE/PET混合改性将塑料废弃物回收利用为高性能沥青，以改善马歇尔性能和体积性能",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-83673-2",
-        "source": "Nature 材料",
+        "tag": "ScienceDaily 材料",
+        "title": "核聚变突破可能有助于在地球上释放太阳的能量",
+        "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work together to trigger this remarkable transformation.",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+        "source": "ScienceDaily 材料",
         "region": "en",
         "category": "科研"
       },
@@ -293,45 +323,15 @@
         "source": "ScienceDaily 材料",
         "region": "en",
         "category": "科研"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "ScienceDaily 材料",
-        "title": "科学家发现了一条隐藏的化学定律，它可能使燃料电池变得更便宜",
-        "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-03",
-        "tag": "ScienceDaily 材料",
-        "title": "科学家们可能终于解开了关于氮的50年之谜",
-        "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-02",
-        "tag": "ScienceDaily 材料",
-        "title": "牛津大学科学家发现一种打破太阳能基本定律的材料",
-        "summary": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new generation of more efficient solar panels.",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
       }
     ],
     "web3": [
       {
         "date": "2026-12-06",
         "tag": "PANews",
-        "title": "某巨鲸向Binance存入65万枚UNI，此前买入的132万枚UNI目前浮亏超600万美元",
-        "summary": "PANews 12月6日消息，据 Lookonchain 监测，11小时前，巨鲸 0xC374 向 Binance 存入 65 万枚 UNI（价值 235 万美元），旨在止损。该巨鲸在 9 月 24 日至 11 月 6 日期间累计买入了 132 万枚 UNI（价值 1105 万美元），平均成本价为 8.35 美元；目前已亏损超过 600 万美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a24957-dbab-73df-8c67-ef162194750d",
+        "title": "Michael Saylor再次发布持仓追踪图，Strategy或将披露新一轮BTC增持",
+        "summary": "PANews 12月6日消息，Strategy创始人Michael Saylor发帖称，“One dot at a time.”（一点一点来）。此前，Saylor多次在周日发布Strategy的比特币持仓追踪信息，Strategy随后通常在次日披露新一轮比特币增持。",
+        "url": "https://www.panewslab.com/zh/articles/01a24b8a-9a04-701b-bc0f-a8f0373d801c",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -339,9 +339,9 @@
       {
         "date": "2026-12-06",
         "tag": "PANews",
-        "title": "BTC突破44000美元，日内涨幅 4.12%",
-        "summary": "PANews 12月6日消息，欧易OKX行情显示，BTC刚刚突破44000美元，现报44007.30美元/枚，日内涨幅 4.12%。",
-        "url": "https://www.panewslab.com/zh/articles/01a24953-c7e1-743c-b9d2-c813c15d2416",
+        "title": "美国商务部长：美国芯片需求的50%将实现本土制造",
+        "summary": "PANews 12月6日消息，美国商务部长卢特尼克（Howard Lutnick）发帖称，特朗普上任时，美国使用的芯片中只有不到2%在美国本土生产，而现在美国50%的芯片需求将在本土制造。",
+        "url": "https://www.panewslab.com/zh/articles/01a24b76-9cec-77c0-8343-6de8b43cc0c0",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -349,9 +349,9 @@
       {
         "date": "2026-12-06",
         "tag": "PANews",
-        "title": "glassnode：从高点算起本轮熊市已历时425天，超过以往任何一轮熊市触及底部所需的时间",
-        "summary": "PANews 12月6日消息，据 glassnode 数据，本轮为 BTC 历史上持续时间最长的熊市。从高点算起，已历时 425 天，超过了以往任何一轮熊市触及底部所需的时间。然而，这也是迄今为止四轮熊市中跌幅最浅的一次。此前每一轮周期的跌幅都更深，且都在第 406 天之前就已见底。",
-        "url": "https://www.panewslab.com/zh/articles/01a24945-8c1f-704d-a3dc-6e4d91c39aab",
+        "title": "PlanB：仍相信比特币四年周期，称当前AI与量子恐慌只是换了由头的周期压力",
+        "summary": "PANews 12月6日消息，比特币分析师PlanB今日凌晨在 X 发帖称，他仍然相信比特币的四年周期。他写道，发帖时比特币价格约4.4万美元，并低于200周均线和实现价格。在他看来，2026年的人工智能与量子计算恐慌，与2022年Luna、三箭资本（3AC）崩盘及FTX破产、2018年ICO整顿及自称中本聪者推动的BSV分叉、2014年Mt.Gox破产及Bitstamp遭黑客攻击等，属于同一类周期压力，只是由头不同。他还表示，距离下一次减半约还有15个月。",
+        "url": "https://www.panewslab.com/zh/articles/01a24b75-7d66-75f9-b61b-3059c3c63c64",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -359,11 +359,41 @@
       {
         "date": "2026-12-06",
         "tag": "PANews",
-        "title": "过去3天共216个矿工钱包在沉寂近17年后被激活，共持有10,800枚BTC",
-        "summary": "PANews 12月6日消息，据 Lookonchain 监测，在过去 3 天里，216 个比特币矿工钱包在沉寂近 17 年后被激活。其共持有 10,800 枚 BTC，价值 4.71 亿美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a24938-a93c-7358-b3df-554f28c812a1",
+        "title": "某巨鲸抛售16904枚ETH，两次高买低卖累计亏损1195万美元",
+        "summary": "PANews 12月6日消息，链上分析师余烬在X平台发帖称，某巨鲸地址（0x4b6b开头）今日再次进行高买低卖操作，以1407美元的价格卖出10天前抄底的16904枚ETH，兑换为2378万枚DAI，亏损478万美元。此前，该地址曾于7月以1988美元买入ETH，并于11月底以1669美元卖出，亏损717万美元；随后在卖出次日以1690美元的价格重新买回。连续两次高买低卖操作已使其累计亏损1195万美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a24b6b-e4e5-7538-a842-2b56f452112c",
         "source": "PANews",
         "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Decrypt",
+        "title": "Anthropic和OpenAI表示，人工智能发现的加密漏洞并非“迫在眉睫的威胁”",
+        "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+        "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Cointelegraph",
+        "title": "路透社：澳大利亚禁止青少年使用社交媒体后，Meta 已注销 150 万个青少年账户",
+        "summary": "Regulations went into effect last December to address concerns about children’s health.",
+        "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "Cointelegraph",
+        "title": "OpenAI和Anthropic表示，加密技术存在弱点，但并不面临直接威胁",
+        "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+        "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
         "category": "web3"
       },
       {
@@ -455,45 +485,15 @@
         "source": "CoinDesk",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Cointelegraph",
-        "title": "布朗克斯男子因涉嫌冒充Coinbase实施600万美元加密货币盗窃而被起诉",
-        "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
-        "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Cointelegraph",
-        "title": "据报道，特朗普媒体转账2500万美元以支付比特币抵押贷款的追加保证金要求",
-        "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
-        "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-04",
-        "tag": "Decrypt",
-        "title": "随着比特币突破预估的贷款清算水平，特朗普媒体公司可能遭受重创",
-        "summary": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
-        "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
       {
         "date": "2026-12-06",
         "tag": "IT之家",
-        "title": "字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑",
-        "summary": "IT之家 12 月 6 日消息， 2026 字节跳动奖学金颁奖典礼于 12 月 3 日在北京举行 ，字节跳动大模型后训练相关负责人朱文佳在现场做了分享。 朱文佳坦言，在这一次的 AI 浪潮中，“ 我们目前没跑在最前面 ”。“客观来讲，我们和 Frontier Labs 还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。” 朱文佳认为， 未来国产卡可能会为大规模训练提供关键支撑 。“我们很早也有相关探索，比如去年开源的 Seed-OSS 系列模型，其预训练就是在国产卡上完成的。这个过程帮助我们积累了大量经验， 也将助力我们在下一代国产卡上进行更大规模的训练 。” 据路透社 12 月 2 日报道 ，四位知情人士透露，中国科技巨头腾讯、阿里巴巴和字节跳动将他们 2027 年预算中用于英伟达芯片和计算服务的 部分资金转向了国内替代产品 。 报道提到，字节跳动计划在投入更多资金研发自己的 AI 芯片的同时， 继续从长期合作的供应商（如华为和寒武纪）采购相关产品 。 综合IT之家此前报道，全球 AI 计算卡巨头英伟达于当地时间 11 月 30 日宣布 扩大其国家安全和出口管制合规项目 ，以加强对其技术在全球范围内销售、部署和获取方式的监管。 当地时间 12 月 1 日， 英伟达 CEO 黄仁勋向美国国会提交书面声明 ，强调英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在转移芯片行为的客户出售受限芯片。",
-        "url": "https://www.ithome.com/1/037/614.htm",
+        "title": "安克在欧洲败诉飞利浦：涉及无线充电“握手”专利，涉案产品被勒令停售",
+        "summary": "IT之家 12 月 6 日消息，据德媒 Golem 今天报道，统一专利法院（UPC）近期裁定，安克（Anker）旗下多款无线充电产品侵犯飞利浦专利，安克必须立即停售涉案产品，并从销售渠道撤回相关设备。此次禁令涉及欧洲 8 个国家，涵盖 Qi 1.2、Qi 1.3、Qi2 和 MagSafe 等标准的无线充电器。 据报道，此次专利纠纷始于 2025 年 6 月，飞利浦当时对安克集团旗下 6 家公司提起诉讼。上月末，统一专利法院慕尼黑地方分庭作出裁决，支持飞利浦的诉讼请求。 据悉，双方争议核心是飞利浦持有的欧洲专利 EP2867997B1。该专利并非保护无线充电技术本身，而是涉及充电器与手机建立连接时的“握手”过程。 在开始无线充电之前，充电器和手机需要交换信息，并根据具体情况协商能量传输参数。飞利浦的专利规定，设备可以根据实际情况请求或发送额外信息，以便不同代际的充电设备能够顺利充电。 法院最终认为，安克相关产品采用的通信方案，落入了飞利浦专利的保护范围，构成专利侵权。安克必须停止销售涉案无线充电器，并向飞利浦支付约 12.7 万欧元 （IT之家注：现汇率约合 91.8 万元人民币） 临时损害赔偿金。目前禁令已经生效， 安克仍有机会上诉 。 此次判决的影响已经开始显现，安克官方商城及亚马逊等电商平台已开始下架涉事产品，由于禁令覆盖欧洲 8 个国家，相关产品在当地市场的供应将受到影响。 安克对此回应称：“我们非常重视知识产权。 尽管对法院的裁决感到失望 ， 但我们仍将遵守相关命令 ，并直接与零售合作伙伴及电商平台合作，落实必要措施。”",
+        "url": "https://www.ithome.com/1/037/775.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -501,9 +501,9 @@
       {
         "date": "2026-12-06",
         "tag": "IT之家",
-        "title": "凯迪拉克：已对“虚假召回”诈骗行为取证，将追责",
-        "summary": "IT之家 12 月 6 日消息，今日凯迪拉克官方微信公众号发布声明称，近日有不法分子冒用“上汽通用”“凯迪拉克”等看似官方的名义，向凯迪拉克车主发送虚假短信，谎称车辆涉及召回，“以逾期召回将取消质保服务”等理由相要挟，将不明链接谎称为上汽通用或凯迪拉克官网地址，诱导车主提供个人信息、办理所谓召回手续。 对此，凯迪拉克郑重声明： 1. 凯迪拉克官方从未发布过上述短信和链接, 亦未委托任何第三方通过短信、彩信或社交平台向车主发送上述召回信息，凯迪拉克官方网址为： www.cadillac.com.cn ； 2. 上述虚假短信中提及的产品召回纯属虚构； 3. 凯迪拉克官方已对该侵权行为取证, 将追究相关主体法律责任，并提醒广大车主提高警惕，切勿点击可疑链接、回复相关信息或向不明来源提供个人及车辆信息，谨防上当受骗。",
-        "url": "https://www.ithome.com/1/037/613.htm",
+        "title": "美国纽约州 High NA EUV 光刻中心正式启动研发活动",
+        "summary": "IT之家 12 月 6 日消息，根据奥尔巴尼纳米技术综合体运营方 NY Creates 当地时间 1 日公告，位于美国纽约州境内的 High NA EUV 光刻中心正式启动研发活动 。 这一光刻中心在今年 7 月收到了来自 ASML 的 High NA EUV 光刻机首批组件，后续接收和组装工作也已经完成。该 High NA EUV 机台不仅成功实现“第一束光”里程碑，还 成功加工了首批晶圆 。 IT之家了解到，“第一束光”意味着光刻系统的光源已激活，光子已成功到达并曝光硅片上的感光材料， 表明系统运行正常 。 位于奥尔巴尼纳米技术综合体的 High NA EUV 光刻中心 总投资 100 亿美元 （IT之家注：现汇率约合 668.59 亿元人民币） ，其中 10 亿美元来自纽约州经济发展支持机构 Empire State Development。 相关阅读： 《 ASML High NA EUV 光刻机首批组件抵达纽约州奥尔巴尼纳米技术综合体 》",
+        "url": "https://www.ithome.com/1/037/774.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -511,9 +511,9 @@
       {
         "date": "2026-12-06",
         "tag": "IT之家",
-        "title": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时",
-        "summary": "IT之家 12 月 6 日消息，当地时间 12 月 6 日，梅赛德斯-奔驰集团股份公司和工会代表达成初步协议，将保留德国所有工厂并投入数十亿欧元升级；作为交换，员工不再维持 35 小时工作制且不会因此获得额外薪资，这场围绕本土工厂前景的漫长对峙就此落幕。 公司和工会联合发布的声明称， 奔驰将向德国整车及零部件工厂投入超过 70 亿欧元（IT之家注：现汇率约合 505.97 亿元人民币），员工每周增加 2.5 小时工时，且没有加班费。 这份临时协议确定保留奔驰在德国全部生产基地 ，同时为工厂后续发展设定具有约束力的目标。 协议规定，从 2027 年起，集体协商约定的补贴将按比例下调，另一部分补贴自 2027 年 1 月 1 日起停止发放。相关条款有效期至 2031 年 12 月。 在此之前，奔驰管理层和工会代表已经就降低德国本土生产成本进行了数周的紧张谈判。德国车企面临全球最高的人力成本，同时能源、税负、行政流程开销高昂。随着中国车企在欧洲市场持续扩张，德国工厂相比其他低成本制造地区的竞争压力越来越大。 奔驰工会负责人布里塔 · 塞格（Britta Seeger）在声明中表示：“经济层面的挑战依旧严峻。这套方案是保障德国工厂能够继续获得投资的底线安排。” 这番表态也说明，即便工人做出让步保住工厂，德国汽车制造业的长期前景依旧充满不确定性。 福特汽车本周的案例就证明，即便是数十亿美元规模的投资计划也可能快速搁浅。这家美国车企宣布，将在 2028 年年中停止科隆工厂乘用车生产，距离其斥资约 20 亿美元 （现汇率约合 133.72 亿元人民币） 改造工厂、开始在该厂生产电动汽车还不到五年时间。 大众汽车集团也在争取推行类似方案：将每周 35 小时工作制延长且不支付额外报酬，并且冻结薪资两年。德国最大产业工会金属工业工会（IG Metall）透露，大众三家德国工厂以及奥迪在内卡苏姆工厂的存续正在协商中，工人面临的让步压力进一步上升。 就在奔驰达成共识之前，金属工业工会上周已经和雇主方达成覆盖面更广的薪资协议，覆盖德国两大核心工业区约 170 万名工人。该框架允许各家企业单独谈判，在企业承诺保障岗位和投资的前提下，延长工时不发加班费，或是最高削减 8% 的福利。",
-        "url": "https://www.ithome.com/1/037/612.htm",
+        "title": "近四成为首次亮相：中国航空工业集团官宣携 370 余项产品参加第十六届中国航展",
+        "summary": "IT之家 12 月 6 日消息，12 月 7 日，第十六届中国国际航空航天博览会将在广东珠海盛大启幕。中国航空工业集团今日宣布携 370 余项产品参展， 其中近四成为首次亮相 。 IT之家附官方已公布的部分产品介绍如下： UX2 高速无人直升机：多次刷新国产直升机飞行速度纪录 第十六届中国航展上，我国自主研制的 UX2 高速无人直升机首次在航空工业集团静展区以真机形式亮相。 “这型机的旋翼系统采用共轴刚性双旋翼，并在尾部加装推力螺旋桨，这是它能够突破常规直升机速度边界的关键布局。”航空工业直升机所设计员刘文杰介绍。该型机是我国首款三吨级共轴高速无人直升机，也是该系列的技术验证机，其突破常规构型直升机速度极限，多次刷新国产直升机飞行速度纪录。 8 吨级民用倾转旋翼机：填补我国多项技术空白 在航空工业集团静展区中央，停放着一架机身通体蓝灰色的民用倾转旋翼机，两侧旋翼短舱处于水平状态 —— 这是我国首型 8 吨级民用倾转旋翼机首次公开亮相。 “在这型机的研制过程中，技术团队突破了倾转过渡控制、旋翼与机翼气动干扰、大功率传动系统可靠性等关键技术。”科研人员介绍。该型机由航空工业集团自主研制，填补了我国在大吨位倾转旋翼、分体传动、多模式飞行控制等领域的多项技术空白，实现了从技术研究向工程应用的跨越。 复合翼高速直升机：尽显构型之变与速度之跃 以真机亮相的，还有复合翼高速直升机。该机突破传统直升机气动布局，采用复合翼构型，在保留传统直升机垂直起降、悬停和低空低速良好性能的同时，实现飞行速度的跨越式提升。 “长期以来，传统直升机最大平飞速度只能达到 300 千米 / 时左右。这主要受制于旋翼自身的气动特性”工作人员表示。复合翼高速直升机延续常规直升机单旋翼倾斜尾桨的气动布局，通过机身两侧增设辅助升力短翼与推力桨，实现从常规通用直升机向高速突击直升机的能力跨越。 “新舟”60 民用搜救机：补上中远海航空搜救装备体系关键一环 除了静展区这些“王炸”新品，航空工业集团自主研制的“新舟”60 民用搜救机也首次亮相中国航展并参与飞行表演。 “作为一款中远程海上搜索救援专用涡桨固定翼飞机，它并非支线客机的简单改装，而是面向海上复杂环境专门设计的专业救援平台”工作人员介绍。伴随着沉稳有力的通场飞行，这型肩负海上生命救援使命的固定翼应急救援型飞机向公众揭开面纱，也标志着我国大中型固定翼民用搜救机长期空白的历史正式画上句号。",
+        "url": "https://www.ithome.com/1/037/773.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -521,19 +521,29 @@
       {
         "date": "2026-12-06",
         "tag": "IT之家",
-        "title": "首销期结束：字节 PICO Space Pro 头显今日按照零售价开启预售，售 15999 元起",
-        "summary": "IT之家 12 月 6 日消息，字节旗下 XR 品牌 PICO 今日宣布，PICO Space Pro 头显首销期已结束，将于今日（12 月 6 日）上午 11:00 按照零售价 15999 元（256GB）/17499 元（512GB）开启预售。PICO 方面解释，目前产能正在全力爬坡中，暂时还无法做到现货供应。本次预售数量有限，预计到货时间为 12 月 20 日左右。 IT之家注意到，PICO 还公布了今日凌晨的销售战报，PICO Space Pro 于 0 点开售，全平台限量 1000 台，目前线上平台已全部售罄。抖音 PICO 官方旗舰店、PICO 京东自营旗舰店、京东 PICO 官方旗舰店及天猫 PICO 旗舰店均在 10 秒内售罄，PICO 官方商城则在 2 分钟内售罄。 PICO Space Pro 于 2026 年 12 月 2 日正式发布 ，是 PICO 面向空间智能时代打造的分体式 MR（混合现实）设备。其采用分体式架构，把芯片、存储、电池等计算单元从头显上剥离，头显仅保留显示、光学、感知和音频器件，头显本体重量仅为 264 克。 在性能方面，PICO Space Pro 搭载 3nm 骁龙至尊空间计算处理器与自研 PICO Luna 处理器双芯架构，两颗芯片均置于随身计算单元中。其中 PICO Luna 处理器支持全部 13 路传感器（12 颗摄像头加 1 颗 dToF 深度传感器）同时接入，负责感知、建图与追踪，系统端到端延迟仅 10 毫秒；头显与计算盒之间通过一条带宽 100Gbps（10 条 10Gbps 通道聚合）的定制聚合光纤线连接，线径仅 4.2mm。 显示方面，该产品搭载两块 1.35 英寸定制 Micro-OLED 显示屏，实现单眼 4K 级显示（总分辨率 7680 × 3552），平均 PPD 为 40，中心区域 PPD 达 45，约为上一代产品的 2 倍；双眼视场角为 105° 水平 × 85° 垂直，光学方案为 Pancake。 续航与重量方面，PICO Space Pro 内置 7000mAh 电池，续航约为 2 至 2.5 小时（高负载下 1.5 至 2 小时），支持最高 100W 充电（标配 65W 适配器）；主机重量小于 390 克，头显不含线缆小于 264 克。设备还深度与豆包合作，结合 XR 的实时感知，能结合眼前画面进行交互和回答。 PICO Space Pro 中国首发前五日每天限量 1000 台，16GB+256GB 版本首发价为 13499 元，同时赠送价值 888 元的配件礼包；中国市场标准版 16GB+256GB 售价 15999 元，海外市场计划于 2027 年陆续发售。 公开资料显示，PICO 成立于 2015 年，由现任 CEO 周宏伟发起创立，2021 年被字节跳动收购。2022 年 9 月 27 日，PICO 发布新一代 VR 一体机 PICO 4 系列，售价 2499 元起；2023 年 10 月，字节跳动被曝重新考虑 PICO 的 VR 业务战略定位，同年 11 月 PICO 对组织架构进行调整，聚焦硬件与核心技术的长期探索和突破。 京东 PICO Space Pro MR / VR 眼镜一体机 15999 元 直达链接",
-        "url": "https://www.ithome.com/1/037/611.htm",
+        "title": "全球最大浮式海上风电厂之一：英国苏格兰政府批准 3.6GW Ossian 项目",
+        "summary": "IT之家 12 月 6 日消息，英国苏格兰政府当地时间本月 3 日宣布批准在北海上建设一座 设计总容量达 3.6GW 的漂浮式海上风力发电厂。这一名为 Ossian 的项目将成为 全球最大的同类设施之一 。 IT之家了解到，Ossian 浮式海上风电厂在阿伯丁郡海岸东南方向约 84km 处，由 265 台涡轮发电机组和配套变电设施组成，覆盖 858km² 的海域， 发电量足以满足至少 490 万户家庭的需求 。 这一项目由苏格兰本地可再生能源公司 SSE、日本丸红商社和来自丹麦的哥本哈根海上合作伙伴公司合资开发， 预计 30 年代中期建成 。英国苏格兰政府在批准项目的同时也要求开发方保护海鸟等当地野生动物。",
+        "url": "https://www.ithome.com/1/037/771.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-06",
+        "tag": "Ars Technica",
+        "title": "Steam取消Next Fest，独立游戏开发者为生存而挣扎",
+        "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+        "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-06",
         "tag": "钛媒体",
-        "title": "Edge AI Daily 早报（12月6日）",
-        "summary": "前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达保留调查裁量。",
-        "url": "https://www.tmtpost.com/8230339.html",
+        "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+        "summary": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。",
+        "url": "https://www.tmtpost.com/8230850.html",
         "source": "钛媒体",
         "region": "cn",
         "category": "科技"
@@ -541,9 +551,9 @@
       {
         "date": "2026-12-06",
         "tag": "钛媒体",
-        "title": "从追问垄断到自证忠诚：六场听证里的硅谷28年",
-        "summary": "一部科技权力交接史。",
-        "url": "https://www.tmtpost.com/8229054.html",
+        "title": "公募基金市场近期关注",
+        "summary": "根据国家统计局发布的最新数据显示，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，表明制造业生产活动较上月扩张。政府应从扩内需、纾困市场主体等多维度协同发力，夯实经济企稳回升基础。",
+        "url": "https://www.tmtpost.com/8230841.html",
         "source": "钛媒体",
         "region": "cn",
         "category": "科技"
@@ -551,9 +561,9 @@
       {
         "date": "2026-12-06",
         "tag": "钛媒体",
-        "title": "关店潮之后：摸索三年，超市是否摸出一条新路？",
-        "summary": "三年出清，超市走出低谷。这不是行情回暖，而是盈利范式换轨——从场地租金生意转向商品价值生意。会员店、硬折扣、生鲜熟食、平台店各认一种活法；复苏是结构性而非普涨。商业地产招商，须从看面积转向看商品力。",
-        "url": "https://www.tmtpost.com/8230211.html",
+        "title": "辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？",
+        "summary": "本次辽宁71家样本中，AAA企业0家、AA企业1家、A企业12家，A及以上共13家，占18.3%%；BBB、BB、B合计42家，占59.2%%；CCC及以下共16家，占22.5%%。总体评级以BB、B和BBB等中间档位为主，说明辽宁上市公司整体表现仍有较大的内部差异，产业基础并未自动转化为企业层面的高评级。",
+        "url": "https://www.tmtpost.com/8230834.html",
         "source": "钛媒体",
         "region": "cn",
         "category": "科技"
@@ -561,10 +571,60 @@
       {
         "date": "2026-12-06",
         "tag": "钛媒体",
-        "title": "短剧放慢，不是惩罚，是补考",
-        "summary": "广电整治之后，短剧还是字节的天下。",
-        "url": "https://www.tmtpost.com/8230254.html",
+        "title": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
+        "summary": "综合三个层级的排名，行业中位数PE（整体法）是暴露行业困境的诚实标尺，层级偏离度则把\"谁被高估、谁被低估\"转化为可按图索骥的结构化坐标；在剔除亏损干扰后，A股估值呈现清晰的\"成长溢价集中于硬科技军工、价值折价留给红利与地产链\"的定价梯度。",
+        "url": "https://www.tmtpost.com/8230831.html",
         "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "极客公园",
+        "title": "当好产品开始懂得「分寸感」：2026 年度极客最爱好物",
+        "summary": "",
+        "url": "http://www.geekpark.net/news/374948",
+        "source": "极客公园",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "少数派",
+        "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+        "url": "https://sspai.com/post/119330",
+        "source": "少数派",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "爱范儿",
+        "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
+        "summary": "音乐会自己说话 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "量子位",
+        "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "summary": "Agent框架也有苦涩的教训",
+        "url": "https://www.qbitai.com/2026/12/515599.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-06",
+        "tag": "量子位",
+        "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+        "summary": "皮衣换成了夹克，没变的是面临的危机。",
+        "url": "https://www.qbitai.com/2026/12/515585.html",
+        "source": "量子位",
         "region": "cn",
         "category": "科技"
       },
@@ -586,66 +646,6 @@
         "url": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
         "source": "爱范儿",
         "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "The Verge AI",
-        "title": "布鲁克林艺术空间在举办Palantir假日派对后遭遇强烈反弹",
-        "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "Ars Technica",
-        "title": "美国官员：中国试射了一种其他国家都没有的新型太空武器",
-        "summary": "\"China appears to have done something the United States has not done.\"",
-        "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "TechCrunch AI",
-        "title": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
-        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "The Verge AI",
-        "title": "OpenAI和Anthropic发现了互联网加密技术的“弱点”",
-        "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "TechCrunch AI",
-        "title": "YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目",
-        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-05",
-        "tag": "TechCrunch AI",
-        "title": "Jensen Huang 不记得了",
-        "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-        "source": "TechCrunch AI",
-        "region": "en",
         "category": "科技"
       }
     ]
