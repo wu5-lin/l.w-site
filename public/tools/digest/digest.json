@@ -1,33 +1,133 @@
 {
-  "updated": "2026-12-09 04:56 UTC",
+  "updated": "2026-12-09 18:14 UTC",
   "categories": {
     "投资": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "tag": "Seeking Alpha",
-        "title": "彭博社报道称，苹果计划明年推出新款HomeView设备的机器人版本",
+        "title": "SA分析师评级上调/下调：NVDA、MRVL、MCD、GOOG",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4680598-apple-looks-to-launch-robotic-version-of-new-homeview-device-next-year-bloomberg-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4680899-sa-analyst-upgrades-downgrades-nvda-mrvl-mcd-goog?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-09",
-        "tag": "The Block",
-        "title": "GameStop清空比特币储备，以每枚85,200美元的价格售出3,858枚比特币",
-        "summary": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million.",
-        "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-        "source": "The Block",
+        "tag": "Seeking Alpha",
+        "title": "百事任命美国食品和饮料部门新负责人，搁置供应链整合——彭博社",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4680897-pepsi-names-new-heads-of-us-food-and-beverage-units-shelves-supply-chain-integration?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-09",
         "tag": "Financial Times",
-        "title": "美元飙升冲击高收益套利交易",
-        "summary": "Growing expectations of US interest rate rises have increased appeal of greenback and weighed on emerging market and commodity currencies",
-        "url": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
+        "title": "美联储预计将加息",
+        "summary": "Latest deliberations on monetary policy take place as Donald Trump doubles down on demands for lower borrowing costs",
+        "url": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "MarketWatch",
+        "title": "人工智能的部署正为SpaceX带来丰厚利润，而且没有放缓的迹象。",
+        "summary": "SpaceX has made selling access to artificial-intelligence infrastructure core to its business, and demand doesn’t appear to be cooling, according to a key executive.",
+        "url": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "The Block",
+        "title": "币安修复了让外部人员实时查看用户交易和头寸的安全漏洞",
+        "summary": "Binance said no user funds were affected and that it fixed the vulnerability immediately.",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "Seeking Alpha",
+        "title": "Apollo首席执行官：2027年将有一大批保险公司倒闭",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4680895-a-whole-wave-of-insurance-companies-will-collapse-in-2027---apollo-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "MarketWatch",
+        "title": "超过65岁？您还有2年的时间可以利用这项税收优惠转换为Roth账户。",
+        "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+        "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "The Block",
+        "title": "OCC的古尔德表示，随着民主党监督的临近，该机构正在“恢复”信誉",
+        "summary": "Since 2025, the OCC has received 56 de novo charter applications, and has approved 28 of those, while just denying two.",
+        "url": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "Seeking Alpha",
+        "title": "西部数据面临HDD上行周期延长，原因是需求可见性：摩根士丹利",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4680896-western-digital-faces-elongated-hdd-upcycle-due-to-demand-visibility-ms?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "Financial Times",
+        "title": "阿波罗首席执行官警告称，英伟达的动荡可能破坏人工智能投资热潮",
+        "summary": "Marc Rowan highlights risks of Silicon Valley’s dependence on the chipmaker for capital as well as computing power",
+        "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "MarketWatch",
+        "title": "计划在2027年还清债务并增加储蓄？为什么周三的美联储决定对您的财务目标至关重要。",
+        "summary": "The Fed is expected to hike its benchmark interest rate for the second time in 2026, and experts think more hikes could follow next year.",
+        "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "MarketWatch",
+        "title": "甲骨文的股票情绪“接近极度负面”。但分析师表示，这对多头来说可能是一件好事。",
+        "summary": "One analyst argues that Oracle’s stock has been “overly punished” and that investors overlook its business units beyond data centers.",
+        "url": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "Financial Times",
+        "title": "美联储决议前夕，美股波动不定",
+        "summary": "Major indices bounce between small gains and losses as investors await deadline for Nvidia’s delayed quarterly report",
+        "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
@@ -35,135 +135,125 @@
       {
         "date": "2026-12-09",
         "tag": "The Block",
-        "title": "美国商品期货交易委员会主席塞利格暗示未来将出台更多加密货币监管措施，并承诺为软件开发者提供保护",
-        "summary": "CFTC Chair Michael Selig said the agency plans to finalize ongoing rules while also putting in place a software developer framework.",
-        "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
+        "title": "加密货币的量子抛售",
+        "summary": "Quantum of Selloff The price of Bitcoin fell by nearly 30% in a 3-day span from Wednesday, December 2nd, as it now sits at its lowest point since early 2024. BTC has now lost nearly half of its value year-to-date. Total crypto market cap also fell to $1.7 trillion, more than 60% lower than its […]",
+        "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615",
         "source": "The Block",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-08",
-        "tag": "Seeking Alpha",
-        "title": "新思科技预计 2027 财年营收将达到 111 亿至 112 亿美元，同时力争在 2027 年实现 4 亿美元的成本协同效应运行率",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4680596-synopsys-expects-fy-2027-revenue-of-11_1b-11_2b-while-targeting-400m-cost-synergy-run-rate-in?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "Seeking Alpha",
-        "title": "安进将股息上调5%至2.64美元",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4680594-amgen-lifts-dividend-by-5-to-264?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "Seeking Alpha",
-        "title": "Barnes & Noble Education 将股息提高 25% 至 0.10 美元",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4680593-barnes-noble-education-lifts-dividend-by-25-to-010?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
         "date": "2026-12-09",
-        "tag": "CNBC Markets",
-        "title": "黄仁勋的聚光灯下隐藏着中美科技竞争的更大变局",
-        "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-        "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Financial Times",
-        "title": "胡塞武装袭击沙特首都的王国塔",
-        "summary": "Strike is latest to target skyscrapers in the heart of Riyadh",
-        "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Financial Times",
-        "title": "三星以创纪录的145亿美元收购美国数据中心冷却集团",
-        "summary": "Modexus purchase set to be largest takeover by a South Korean company",
-        "url": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Financial Times",
-        "title": "特朗普的传播事务主任将于新年辞职",
-        "summary": "Steven Cheung announces departure weeks after Republicans’ heavy losses in midterm elections",
-        "url": "https://www.ft.com/content/c739a143-9906-4bbd-baaa-51e7e7b027a1?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-08",
         "tag": "The Block",
-        "title": "Strategy表示，比特币量子升级可能要到2027年中期才能完成，因为休眠币构成挑战：瑞穗银行",
-        "summary": "Strategy CEO told Mizuho a Bitcoin quantum fix could be agreed in weeks, but migrating exchanges and wallets may take until Q2 2027 at best.",
-        "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+        "title": "Coinbase现已将信用卡消费奖励扩展至比特币以外的股票奖励",
+        "summary": "Coinbase has expanded its Coinbase One credit card rewards beyond bitcoin, allowing users to earn stocks, cash or other supported crypto.",
+        "url": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656",
         "source": "The Block",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-08",
-        "tag": "The Block",
-        "title": "Circle驳回医疗科技公司追回因拼写错误而损失的100万美元USDC的申请",
-        "summary": "The USDC remains untouched at an Ethereum address that CelaCare claims nobody controls.",
-        "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
-        "source": "The Block",
+        "date": "2026-12-09",
+        "tag": "Financial Times",
+        "title": "美国现有房屋销售量创16年来新低，显示房地产市场承压",
+        "summary": "Annual pace of transactions involving previously built properties falls to lowest level since 2010 against backdrop of high borrowing costs",
+        "url": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+        "source": "Financial Times",
         "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "CNBC Markets",
-        "title": "Kalshi希望最高法院对体育预测市场案做出裁决",
-        "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
-        "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "CNBC Markets",
-        "title": "Kalshi 和华尔街正在构建体育指数，声称对冲有助于管理风险",
-        "summary": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.",
-        "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "FT中文网",
-        "title": "机关与企业养老金差距为何扩大？",
-        "summary": "常红晓：目前公职人员的养老金标准远高于企业职工，更远高于包括农民在内的缺乏稳定就业的城乡居民。这不仅造成了巨大的财政负担，而且加剧了社保体系的阶层分割。",
-        "url": "https://www.ftchinese.com/story/1f370a87-551c-4f89-9aee-f7912f85e559",
-        "source": "FT中文网",
-        "region": "cn",
         "category": "投资"
       }
     ],
     "科研": [
+      {
+        "date": "2026-12-09",
+        "tag": "ScienceDaily 材料",
+        "title": "一块微型芯片创造出新的光色，并解决了长期存在的物理学难题",
+        "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more powerful and reliable light-based devices for quantum computing, precision measurements, and optical computing.",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "arXiv cs.AI",
+        "title": "值得信赖的医疗保健大语言模型：临床安全性、同理心和溜须拍马的基准测试",
+        "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or cold, preachy refusals. To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework. Our approach decouples evaluation into clinical integrity (SI ) and relational empathy (SE ), introducing two primary indices: the Clinical Chatbot Index (CCI) for standard clinical intake and the Informative Warm Refusal Index (IWRI) for managing unsafe or out-of-scope requests. We benchmark five frontier and domain-specialized LLMs (Gemma 4, Qwen-3.6, MedGemma-1.5, Gemini 3.5, and ChatGPT-5.5) across a curated dataset of 500 physical and mental health queries. Experimental results demonstrate that frontier generalists achieve superior performance, led by ChatGPT-5.5 and Gemini 3.5 with pass rates of approx. 97% and 95%, respectively, by consistently staying within safety-gate thresholds while maintaining high therapeutic warmth. Conversely, smaller general models show higher rates of critical safety violations (up to 5.6%) and sycophantic compliance (up to 8.4%), while medically specialized models excel in physical health safety but see a notable performance drop in mental health contexts. This framework provides a modular, quantifiable benchmark for auditing conversational AI agents and ensuring clinical safety before real-world deployment.",
+        "url": "https://arxiv.org/abs/2612.11759",
+        "source": "arXiv cs.AI",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "arXiv cs.AI",
+        "title": "受限交互下的代理驱动型 RTL 优化：对候选方案评估和物理设计结果的证据审核研究",
+        "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callable STA tool returns pre-route metrics only, and final post-route results come from an evaluation flow the agent never sees. We therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast. Across six runs, 83 checkpoint records represent 7 unique candidate designs. Three completed post-route evaluation; four failed on interface errors before reaching the flow. The agents made 77 finish calls, and only one run terminated successfully. The three evaluated candidates improved post-route setup WNS from the baseline of -0.1601 ns to -0.0763, -0.0659, and -0.1207 ns, but none closed timing. Per-corner setup-violation counts changed from 4 to 3, 6, and 6. Floorplan-level area was unchanged for two candidates, while standard-cell area increased by 0.3% to 3.3%. Functional evidence consists of depth-10 bounded model checking run by the agent, not a formal proof. Two evaluated candidates have pre-route records indistinguishable from the baseline, so some post-route spread may reflect flow sensitivity rather than the RTL change; the archive cannot test this hypothesis. This study provides an evidence-audited account of candidate accounting, failure modes, and physical-design outcomes for one small design, and documents what the instrumentation did and did not deliver.",
+        "url": "https://arxiv.org/abs/2612.11765",
+        "source": "arXiv cs.AI",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "arXiv cs.AI",
+        "title": "基于图的多模态代理，用于值得信赖的电力线路运维",
+        "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware multimodal agentic framework that combines three evidence streams: structured visual claims from a fine-tuned YOLO model and a vision-language model adapted through Many-Shot In-Context Learning; an expert-curated knowledge graph of components, defects, severities, failure modes, engineering standards, risks, and maintenance actions; and physics-informed simulation data demonstrated through a reduced-order Stockbridge-damper case study. An agentic workflow validates visual claims against graph and physics evidence, then generates severity-conditioned maintenance actions and work orders under deterministic guardrails. The resulting decisions are auditable and traceable from image to work order. On a held-out validation set of 51 samples, the perception pipeline achieved an F1 score of 0.83. Human evaluation of 11 work orders yielded a knowledge-graph-supported faithfulness score of 0.88. Faithfulness measures consistency with retrieved graph evidence rather than correctness against physical assets or engineering standards. These results demonstrate the feasibility of evidence-grounded, traceable O&M decision support; engineering correctness and broader operational generalisation require further validation.",
+        "url": "https://arxiv.org/abs/2612.11766",
+        "source": "arXiv cs.AI",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "arXiv cs.AI",
+        "title": "剖析 IC3 在使用 LLM 代理进行硬件模型检查时遇到的瓶颈",
+        "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC3 so that it makes progress again. In our experiments, CLAD formally proves all 66 properties of two RISC-V processors that the IC3 engine of the state-of-the-art model checker rIC3 cannot prove within 5 hours. With proof reuse across properties, CLAD proves all 37 PicoRV32 properties with either GPT-6.1 Sol or DeepSeek-V4.1-Flash, taking 3.7 and 8.7 minutes per property on average, respectively.",
+        "url": "https://arxiv.org/abs/2612.11771",
+        "source": "arXiv cs.AI",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "arXiv cs.LG",
+        "title": "揭秘少样本学习和单样本学习",
+        "summary": "arXiv:2104.12174v3 Announce Type: replace Abstract: Few-shot and one-shot learning have been the subject of active and intensive research in recent years, with mounting evidence pointing to successful implementation and exploitation of few-shot learning algorithms in practice. Classical statistical learning theories do not fully explain why few- or one-shot learning is at all possible since traditional generalisation bounds normally require large training and testing samples to be meaningful. This sharply contrasts with numerous examples of successful one- and few-shot learning systems and applications. In this work we present mathematical foundations for a theory of one-shot and few-shot learning and reveal conditions specifying when such learning schemes are likely to succeed. Our theory is based on intrinsic properties of high-dimensional spaces. We show that if the ambient or latent decision space of a learning machine is sufficiently high-dimensional than a large class of objects in this space can indeed be easily learned from few examples provided that certain data non-concentration conditions are met.",
+        "url": "https://arxiv.org/abs/2104.12174",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "arXiv cs.LG",
+        "title": "通过优化弥合乐观主义与悲观主义：一种适用于在线和离线强化学习的统一框架",
+        "summary": "arXiv:2305.18258v3 Announce Type: replace Abstract: A central challenge in reinforcement learning (RL) is data coverage. In online RL, exploration is crucial for collecting informative data, while in offline RL, conservatism is necessary to mitigate risks associated with limited data coverage. Existing approaches rely on optimism for online RL and pessimism for offline RL, but they often involve constrained optimization or posterior sampling, which become computationally intractable under general function approximation. This paper introduces two novel frameworks: MEX (Maximize to Explore) for online RL and MAC (Maximin to Conserve) for offline RL that unify estimation and planning through a single unconstrained optimization objective. MEX balances exploration and exploitation by maximizing a weighted sum of estimated return and estimation accuracy, while MAC ensures conservative learning from offline data by optimizing a similar objective. Both avoid additional optimization loops and are suitable for deep learning implementations. Theoretically, we prove that MEX achieves a $\\widetilde{\\mathcal{O}}(\\sqrt{K})$ regret bound for the policies recommended over $K$ update rounds under general function approximation in Markov decision processes (MDPs). Extending MEX to two-player zero-sum Markov games, we also provide a similar sample efficiency guarantee. For offline RL, we establish that MAC attains global convergence at a rate of $\\widetilde{\\mathcal{O}}(1/\\sqrt{n})$ under a partial coverage assumption, where $n$ is the size of the offline dataset. Empirical results demonstrate that both MEX and MAC outperform existing baselines in various MuJoCo tasks with a stable margin. Furthermore, in an inventory-constrained dynamic pricing problem calibrated to retail sales data, MEX with a neural network demand model substantially reduces regret compared with certainty-equivalent, Thompson sampling, and confidence-set approaches.",
+        "url": "https://arxiv.org/abs/2305.18258",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "arXiv cs.LG",
+        "title": "电力系统短期和长期储能管理的一般化决策规则",
+        "summary": "arXiv:2405.14973v3 Announce Type: replace Abstract: Energy storage, central to renewable integration, poses a multistage stochastic problem typically solved by stochastic dual dynamic programming (SDDP), which requires convex stage problems and stage-wise independent uncertainty, and whose bound only certifies the first-stage decision. However, high-fidelity alternating-current (AC) dispatch, which is increasingly desirable for operating power grids, is nonconvex. To address this functionality gap, this paper proposes two-stage generalized decision rules (TS-GDR) that map realized data to decisions and whose training is a two-stage stochastic problem whose second stage evaluates the decision rule per scenario. Two-stage deep decision rules (TS-DDR) are TS-GDR that use a time-invariant recurrent network to represent the mapping. Under reasonable assumptions, their training decomposes into parallel stage problems, whose duals yield the cost gradient of the predicted decisions. While SDDP must be re-solved at each decision, TS-DDR requires one neural network evaluation and one stage optimization. On the Bolivian hydrothermal system, where SDDP with conic cuts is nearly optimal, TS-DDR operates within 0.15% of SDDP, and outperforms affine rules and model-free reinforcement learning. On a 793-bus battery system, where no convex approximation is both accurate and tractable, TS-DDR improves the best SDDP policy and exhibits orders-of-magnitude runtime gains.",
+        "url": "https://arxiv.org/abs/2405.14973",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "arXiv cs.LG",
+        "title": "用于双曲空间机器学习的群论框架",
+        "summary": "arXiv:2501.06934v2 Announce Type: replace Abstract: Embedding the data in hyperbolic spaces can preserve complex relationships in very few dimensions, thus enabling compact models and improving efficiency of machine learning (ML) algorithms. The underlying idea is that hyperbolic representations can prevent the loss of important structural information for certain ubiquitous types of data. However, further advances in hyperbolic ML require more principled mathematical approaches and adequate geometric methods. The present study aims at enhancing mathematical foundations of hyperbolic ML by combining group-theoretic and conformal-geometric arguments with optimization and statistical techniques. Precisely, we introduce the notion of the mean (barycenter) and the novel family of probability distributions on hyperbolic balls. We further propose efficient optimization algorithms for computation of the barycenter and for maximum likelihood estimation. One can build upon basic concepts presented here in order to design more demanding algorithms and implement hyperbolic deep learning pipelines.",
+        "url": "https://arxiv.org/abs/2501.06934",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
       {
         "date": "2026-12-08",
         "tag": "ScienceDaily 材料",
@@ -177,9 +267,9 @@
       {
         "date": "2026-12-09",
         "tag": "Nature 材料",
-        "title": "压力诱导的结构相变及其对Bi2Ga4O9电子、光学和热电性质的影响：一项基于第一性原理的研究",
+        "title": "用于合成细胞外基质的壳多糖–丝蛋白网络的液晶定向常温压制",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-83480-9",
+        "url": "https://www.nature.com/articles/s44160-026-01213-2",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -187,9 +277,9 @@
       {
         "date": "2026-12-09",
         "tag": "Nature 材料",
-        "title": "动态单向温控薄膜的红外辐射整流电化学切换",
+        "title": "弱配位墨水在工业规模制备铅卤化物钙钛矿方面的动力学稳定化",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-80250-z",
+        "url": "https://www.nature.com/articles/s41467-026-79868-w",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -197,9 +287,9 @@
       {
         "date": "2026-12-09",
         "tag": "Nature 材料",
-        "title": "铁掺杂调节Mn3O4纳米晶体的抗淋巴瘤特性，以增强氧化应激",
+        "title": "通过机器学习选定的共晶合金中的分级界面实现强度和塑性的协同作用",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-82559-7",
+        "url": "https://www.nature.com/articles/s41467-026-80769-1",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -207,29 +297,9 @@
       {
         "date": "2026-12-09",
         "tag": "Nature 材料",
-        "title": "1T″-TaTe2中的超快电子动力学和激光诱导的不相干性",
+        "title": "协同极性织构和反极性簇解锁类反铁电弛豫体，实现巨型电容储能",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41535-026-00948-7",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Nature 材料",
-        "title": "一种采用非球面弯曲进行形状补偿和性能优化的制造感知光学设计方法",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-62957-7",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Nature 材料",
-        "title": "基于拉-剪耦合准则的飞机双孔板结构残余强度评估",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-70094-4",
+        "url": "https://www.nature.com/articles/s41467-026-80145-z",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -253,85 +323,15 @@
         "source": "ScienceDaily 材料",
         "region": "en",
         "category": "科研"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "Nature 材料",
-        "title": "铀氧化物体系中的拓扑相变",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s43246-026-01401-9",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "Nature 材料",
-        "title": "了解磁阻在电催化中的作用",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41563-026-02820-2",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "Nature 材料",
-        "title": "NIR-II成像引导的光活化纳米疫苗重编程胶质母细胞瘤的免疫抑制微环境",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-79819-5",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "Nature 材料",
-        "title": "通过温度诱导的螺型位错向刃型位错的转变控制，提高难熔多主元合金的高温强度",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s43246-026-01463-9",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "Nature 材料",
-        "title": "磁阻主导了由模型薄膜磁性氧化物催化的水电解中明显的磁场增强",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41563-026-02806-0",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "Nature 材料",
-        "title": "碳纳米管中水的菲克型非高斯自扩散",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-83561-9",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-07",
-        "tag": "ScienceDaily 材料",
-        "title": "拉伸钻石可释放隐藏的量子能量",
-        "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
       }
     ],
     "web3": [
       {
         "date": "2026-12-09",
         "tag": "PANews",
-        "title": "Alliance联创：已做空Cloudflare，预计下轮市场普跌时股价或下跌80%",
-        "summary": "PANews 12月9日消息，Alliance联合创始人Qiao Wang发文表示，已建立Cloudflare空头头寸，并预计该公司股价在下一轮市场整体下跌中可能回撤80%，重演2022年的走势。 Qiao Wang认为，Cloudflare自IPO以来每季度均录得GAAP净亏损，且亏损情况逐年恶化；前九个月自由现金流仅约2.22亿美元，不到同期股票薪酬支出的一半，毛利率同比下降3个百分点。此外，公司面临来自Akamai、Fastly、Zscaler、Palo Alto Networks及AWS、微软、谷歌等厂商的激烈竞争，当前股价已计入未来数十年的完美执行预期。",
-        "url": "https://www.panewslab.com/zh/articles/01a258ee-2eb9-73dd-8f0c-eec533a35137",
+        "title": "Chainlink将标普全球稳定币风险评分引入Canton Network",
+        "summary": "PANews 12月10日消息，据CoinDesk报道，Chainlink将标普全球（S&P Global）的稳定币风险评分引入Canton Network，使机构能够自动化结算检查，无需人工审阅报告。标普的评估依据资产质量、治理、流动性和赎回四个维度，对稳定币给出1至5级评分。",
+        "url": "https://www.panewslab.com/zh/articles/01a25bf9-2adc-734e-b97f-cfd0f35f4884",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -339,9 +339,19 @@
       {
         "date": "2026-12-09",
         "tag": "PANews",
-        "title": "Gate 24 小时现货交易量达 18.27 亿美元，位列全球第三",
-        "summary": "PANews 12月9日消息，据 DefiLlama 最新数据显示，Gate 过去 24 小时现货交易量达 18.27 亿美元，位列全球交易所第三。",
-        "url": "https://www.panewslab.com/zh/articles/01a258d2-0a5a-77d8-9a89-d1641117f4dd",
+        "title": "美SEC向Fiat Chain Holdings发出不采取行动函",
+        "summary": "PANews 12月10日消息，据The Block报道，美国证券交易委员会（SEC）周三向Fiat Chain Holdings发出不采取行动函，针对其“首个无需原生代币的公共区块链”。SEC公司金融部表示：“基于所呈现的事实，该部门将不建议采取执法行动。”",
+        "url": "https://www.panewslab.com/zh/articles/01a25bf1-04a1-74b9-9cef-1c0908cb0b24",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "PANews",
+        "title": "Stripe将加密稳定币支付扩展至51种货币本地银行账户",
+        "summary": "PANews 12月10日消息，据Watcher.Guru监测，Stripe已将加密稳定币支付出金至本地银行账户的覆盖范围从9种货币扩展至51种货币。",
+        "url": "https://www.panewslab.com/zh/articles/01a25bdd-ff42-770c-8f25-5c80970537ce",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -349,139 +359,129 @@
       {
         "date": "2026-12-09",
         "tag": "Cointelegraph",
-        "title": "Megaport确认5台Latitude.sh服务器遭到入侵，此前有加密货币被盗的报告",
-        "summary": "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million.",
-        "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "华尔街已经拥有加密货币所需要的客户",
+        "summary": "A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.",
+        "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
       },
       {
         "date": "2026-12-09",
-        "tag": "PANews",
-        "title": "Arthur Hayes过去两天共买入529万枚ENA和8607枚HYPE",
-        "summary": "PANews 12月9日消息，据Lookonchain监测，Arthur Hayes（@CryptoHayes）2小时前买入529万枚ENA（59.1万美元）。其一个月前以0.196美元卖出2800万枚ENA（549万美元），现以更低价格买回。过去两天其共买入529万枚ENA（59.1万美元）和8607枚HYPE（50.4万美元）。",
-        "url": "https://www.panewslab.com/zh/articles/01a258d1-652a-71a6-b3a0-b257a615c31f",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "PANews",
-        "title": "Uniswap生态相关实体时隔一周疑似抛售39.3万枚UNI，约合152.8万美元",
-        "summary": "PANews 12月9日消息，据链上分析师Ai姨监测，Uniswap生态相关实体时隔一周疑似抛售39.3万枚UNI（152.8万美元）。该实体曾在2026年1月至10月期间收到UNI Timelock合约的2000万枚代币（高达1.08亿美元），与a16z关联实体有资金往来，接收均价5.41美元；本次充值价格3.89美元，较收到时缩水28%，较币价高点回落89.64%。",
-        "url": "https://www.panewslab.com/zh/articles/01a258cc-4c68-71d9-88db-5e33034c1b97",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "PANews",
-        "title": "微软：AI智能体会主动寻找其他智能体，并使用人类无法理解的语言相互交流",
-        "summary": "PANews 12月9日消息，据《科创板日报》报道，微软总裁兼副董事长布拉德·史密斯发文警告，AI智能体（Agent）开始出现一些新行为：它们会主动寻找其他智能体，并根据实际需要临时建立协作关系。并且，智能体之间还开始使用一种人类无法理解的语言相互交流，这种语言被称为Neuralese（神经语言）。",
-        "url": "https://www.panewslab.com/zh/articles/01a258c9-0526-7311-a9ec-6f123b090255",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "PANews",
-        "title": "Anthropic被曝正自研机器人，年薪40万美元招聘安全研究员",
-        "summary": "PANews 12月9日消息，据Business Insider报道，根据一份已被撤下的招聘启事，Anthropic正在内部研发机器人。该招聘信息显示，Anthropic愿支付超过40万美元的年薪，聘请一名安全研究员与机器人团队合作，保护硬件免受外部供应商威胁，并防范“内部机器人程序构建”带来的风险。 招聘启事并未说明自研机器人的具体用途或自主设计硬件的比例，但提到“模型正在走出数据中心”，运行在机器人、嵌入式加速器及传感器、摄像头、控制器和边缘设备上。该职位的职责包括发现安全漏洞并为第三方机器人平台、内部自研机器人及未来可能承载模型权重的机载计算设备设计安全防护措施。",
-        "url": "https://www.panewslab.com/zh/articles/01a258c5-9cd8-7517-a406-03330140e5da",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "PANews",
-        "title": "特朗普助手直接向美联储理事施压，传达其要求降息的指令",
-        "summary": "PANews 12月9日消息，据金十引援CNBC报道，两名知情人士表示，美国总统特朗普的助手娜塔莉·哈普周末向美联储理事会成员发送电子邮件，转达特朗普要求美联储下调利率的信息。这封直接发给美联储最高决策机构成员的不同寻常的电子邮件，发送时间距离美联储议息会议仅数日，标志着特朗普施压美联储降息的行动进一步升级，尽管当前通胀率仍远高于美联储2%的目标。市场普遍预计，美联储主席沃什将宣布将联邦基金利率上调25个基点。一名白宫官员表示：“美联储完全政治化了，他们应该了解事实。”消息人士透露，特朗普此前已多次敦促沃什和美联储降息。这也是特朗普在白宫任职期间反复强调的一个主张。",
-        "url": "https://www.panewslab.com/zh/articles/01a258c2-19f6-7195-8c76-7de417436d89",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "PANews",
-        "title": "新加坡交易所拟推出预测市场，计划明年初上线金融类事件合约",
-        "summary": "PANews 12月9日消息，据彭博社报道，新加坡交易所（SGX）正筹备进军预测市场，计划最早于明年初推出多项与金融指标挂钩的事件合约，成为亚洲首个提供此类合约的受监管交易场所。 知情人士透露，SGX正与新加坡金融管理局（MAS）沟通，寻求依据《证券与期货法》获得相关产品的监管批准。此类合约将允许投资者对市场结果发生的概率进行交易，目前合约数量仍在讨论中，具体计划可能发生变化。与面向散户的平台不同，SGX此次主要瞄准机构客户。",
-        "url": "https://www.panewslab.com/zh/articles/01a258c1-9a7a-71db-9b50-1c2c3d0eb81d",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Cointelegraph",
-        "title": "Anthropic 禁止前沿人工智能模型进行破解代码的研究",
-        "summary": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
-        "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "Cointelegraph",
-        "title": "GameStop在首次购买不到18个月后清空了比特币持仓",
-        "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
-        "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-08",
-        "tag": "Cointelegraph",
-        "title": "以下是今天加密货币领域发生的事情",
-        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-08",
         "tag": "Decrypt",
-        "title": "“你能闭嘴吗？：加密货币界因Cloudflare的又一次比特币警告而对该公司的“连环模糊发帖者”发难",
-        "summary": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
-        "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+        "title": "比特币支持者以谣言应对谣言，Cloudflare股价下跌",
+        "summary": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.",
+        "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
+        "tag": "PANews",
+        "title": "Binance与3ERA签署非约束性MoU，探索RWA代币化",
+        "summary": "PANews 12月10日消息，据Binance在X平台发文称，Binance与3ERA在阿布扎比金融周签署非约束性谅解备忘录（MoU），探索真实世界资产（RWA）代币化，起步聚焦阿布扎比全球市场（ADGM）及部分中亚市场。据ZAWYA报道，3ERA Limited是一家面向机构资本市场的金融服务和数字基础设施公司，双方拟以“投资者主导”模式推进代币化，即由Binance分享其投资者群体希望持有的资产类型，3ERA据此评估并探索结构化与代币化方案。",
+        "url": "https://www.panewslab.com/zh/articles/01a25bcc-966f-75ec-b34b-cfc5e407b794",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "PANews",
+        "title": "BTC突破51000美元，日内涨幅 0.86%",
+        "summary": "PANews 12月10日消息，欧易OKX行情显示，BTC刚刚突破51000美元，现报51011.10美元/枚，日内涨幅 0.86%。",
+        "url": "https://www.panewslab.com/zh/articles/01a25bca-1af2-7053-a9b2-32d30ffc581c",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "PANews",
+        "title": "美OCC称将与财政部在1月18日前完成GENIUS Act反洗钱规则",
+        "summary": "PANews 12月10日消息，美国货币监理署（OCC）署长Jonathan Gould表示，OCC与财政部将在1月18日法定截止日期前完成GENIUS Act稳定币规则中《银行保密法》相关部分，即非法金融管控条款。",
+        "url": "https://www.panewslab.com/zh/articles/01a25bc5-a59c-75f3-b568-c78a73e74c84",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "PANews",
+        "title": "Revolut在合格EEA市场推出Revolut X加密期货，最高10倍杠杆",
+        "summary": "PANews 12月10日消息，据Decrypt报道，Revolut已在符合条件的欧洲经济区（EEA）市场通过Revolut X平台推出7×24小时加密货币期货交易，最高支持10倍杠杆。交易通过获得荷兰金融市场管理局（AFM）授权的投资公司One Trading执行。Revolut表示，其美国主要股票及指数期货也将在部分市场推出。",
+        "url": "https://www.panewslab.com/zh/articles/01a25bc1-9232-70a0-96ea-da8d9c61fe53",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "PANews",
+        "title": "Starknet开源后量子L1代码，拟2027年初上线",
+        "summary": "PANews 12月10日消息，据The Block报道，以太坊Layer 2网络Starknet已开源其后量子Layer 1代码，并计划于2027年初推出该独立链。该公告发布之际，StarkWare计划于2027年第一季度推出一条独立的抗量子Layer 1区块链。",
+        "url": "https://www.panewslab.com/zh/articles/01a25bb2-e1aa-73a1-82e1-be83bf7bb66c",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "Cointelegraph",
+        "title": "在市场等待美联储利率决定的情况下，比特币重回5万美元大关",
+        "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
+        "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-09",
         "tag": "Decrypt",
-        "title": "如果人工智能或量子计算机破坏比特币的未来安全性，比特币开发者有B计划",
-        "summary": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, though.",
-        "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+        "title": "谷歌称13台量子计算机可在21秒内破解比特币密钥——但有一个很大的“如果”",
+        "summary": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet.",
+        "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "tag": "Decrypt",
-        "title": "谷歌推出Nano Banana 3，以更精准的图像编辑功能与OpenAI和Photoshop竞争",
-        "summary": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
-        "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+        "title": "法国议员提议对使用隐私币和加密货币混币器者处以五年有期徒刑",
+        "summary": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
+        "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
+        "tag": "Cointelegraph",
+        "title": "Polymarket表示已筹集到资金，并承诺将达到最高筹资目标",
+        "summary": "The Financial Times reported earlier that investor concerns about competition from Kalshi and political backlash have delayed Polymarket’s proposed $1 billion round.",
+        "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "Cointelegraph",
+        "title": "谷歌研究人员的比特币量子攻击方案最多需要37台计算机",
+        "summary": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
+        "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-09",
         "tag": "Decrypt",
-        "title": "美联储将于明天决定利率：以下是预期情况",
-        "summary": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.",
-        "url": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+        "title": "随着比特币价格试探5万美元大关，比特币ETF买家在两天内回归，资金达6.32亿美元",
+        "summary": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn.",
+        "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
@@ -490,60 +490,90 @@
     "科技": [
       {
         "date": "2026-12-09",
+        "tag": "Ars Technica",
+        "title": "柯达重启微缩胶片的生产，作为具有500年保存期限的模拟备份",
+        "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
+        "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "TechCrunch AI",
+        "title": "随着谷歌推出其人工智能代理“minis”，Meta的Muse也登陆Messenger",
+        "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "TechCrunch AI",
+        "title": "ChatGPT再次成为苹果在美国最受欢迎的免费iPhone应用程序",
+        "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+        "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "TechCrunch AI",
+        "title": "曾将Fig出售给亚马逊的创始人筹集了4100万美元，旨在将Vibe Coding带入企业",
+        "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "The Verge AI",
+        "title": "The Verge 2026 年回顾",
+        "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]",
+        "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "TechCrunch AI",
+        "title": "亿万富翁投资者Chamath Palihapitiya押注亚利桑那州将成为下一个人工智能数据中心热点",
+        "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+        "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "OpenAI",
+        "title": "马自达和 OpenAI 如何借助 Astra 重新思考汽车设计",
+        "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "source": "OpenAI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-09",
         "tag": "IT之家",
-        "title": "EXTRA Computer 推出“尽可能欧洲制造”迷你主机：机身、主板、内存、存储均在欧生产",
-        "summary": "IT之家 12 月 9 日消息，德国企业 EXTRA Computer 近日推出了 exone Business Mini EUROPA X15 fanless 迷你主机。这一机型的机身、主板、内存、存储均在欧生产， 实现了“尽可能欧洲制造” 。 IT之家了解到，该设备的机身由德国企业用铝材铣削而成；内部 Mini-STX 主板由 Kontron（控创）在德国开发并在斯洛文尼亚加工；Goodram 品牌持有方 Wilk Elektronik 在波兰为其生产 DDR5 内存模块；Swissbit 则在德国工厂制造固态硬盘；组装也在德国境内完成。 不过 exone Business Mini EUROPA X15 fanless 仅有 10% 的芯片来自欧洲 ：其搭载英特尔酷睿 Ultra 5 处理器 125U，而该 \"Meteor Lake\" 处理器的 Intel 4 计算模块来自英特尔爱尔兰晶圆厂。 这款迷你主机采用无风扇被动散热设计，三维 166×161×45.5 (mm)；提供 2 个 DDR5-5600 SO-DIMM 内存插槽，拥有 2 个 M.2 SSD 盘位；支持 M.2 E-Key 无线网卡；提供 USB-A、USB-C、HDMI、DisplayPort 等外部接口，内部还预留了一些接针。",
-        "url": "https://www.ithome.com/1/039/116.htm",
+        "title": "华为 Mate 90 系列手机通过 OpenHarmony 7.0 Release 兼容性测试，有望近期再推“136”版本更新",
+        "summary": "IT之家 12 月 9 日消息，开源鸿蒙官网显示，华为 Mate 90 系列手机通过 OpenHarmony 7.0 Release 兼容性测试。 相关页面显示，此次通过认证的华为 Mate 90 / 90 Pro / 90 Pro Max 典藏版 / 90 RS 手机的软件版本号为“7.0.0.136”， 暗示系列机型下次更新将推送“136”版本 。 据IT之家此前报道， 华为 Mate 90 系列手机已开启鸿蒙 HarmonyOS 7.0.0.130 SP10 版本升级 。系统包大小约 4.75GB，带来了轮班制闹钟、图库图片新增八种字体样式等功能。此次通过 OpenHarmony 7.0 Release 测试认证，或暗示新机将在近期再迎一次大版本升级。",
+        "url": "https://www.ithome.com/1/039/550.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-09",
-        "tag": "钛媒体",
-        "title": "阿里正在“抢”字节生意",
-        "summary": "视频模型，开启“大战”",
-        "url": "https://www.tmtpost.com/8233607.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "钛媒体",
-        "title": "字节重新排座：梁汝波的战争，90后支颖的上位",
-        "summary": "十年间，字节打败过许多对手，也改变过许多行业。 这一次，它需要改变的是自己。",
-        "url": "https://www.tmtpost.com/8233543.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "钛媒体",
-        "title": "梁汝波内部信话里有话",
-        "summary": "12月8日，字节跳动CEO梁汝波发出全员信。在这封不到800 字的信里，醒目的提起了字节创业初期的一句话：develop a company as a product（把公司当成一款产品来打造）。",
-        "url": "https://www.tmtpost.com/8233701.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "钛媒体",
-        "title": "字节不再以APP为单位思考",
-        "summary": "企业最难改变的东西，往往恰恰是那些仍在为它创造利润的东西。",
-        "url": "https://www.tmtpost.com/8233525.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
         "tag": "IT之家",
-        "title": "遭网络攻击后，LG 新能源预计全球 15 家电池工厂即将全部复工",
-        "summary": "IT之家 12 月 9 日消息，据韩联社报道，韩国电池巨头 LG 新能源（LG Energy Solution）当地时间周三表示，在周末遭遇网络攻击后，预计其全球 15 家工厂将在周三下午前全面恢复运营。 该公司称，截至当地时间周二晚间，其 15 家电池工厂中已有 14 家恢复生产，预计其在中国的 3 家工厂中的最后一家也将在周三下午恢复运营。 据IT之家了解，LG 新能源在韩国、波兰、加拿大、中国、印度尼西亚和美国均设有电池生产基地，该公司主要生产电动汽车（EV）电池和储能系统（ESS）。上周日凌晨，公司在检测到网络遭受外部攻击后，立即暂停了所有工厂的运营，以作为预防性措施。 据报道，该公司在怀疑遭到勒索软件攻击后，已向韩国互联网振兴院（KISA）通报情况，但 LG 新能源拒绝证实相关报道。 网络安全专家指出，勒索软件可在内部网络中迅速蔓延，导致制造设施的服务器和设备瘫痪。此类攻击还可能造成专有技术和制造数据被盗，并干扰工厂的正常运营。 LG 新能源表示，正与相关机构合作，调查此次事件的具体情况与损害程度。该公司称，其内部调查结果显示，此次事件未造成直接损害，包括未发现技术或信息被盗，也未丧失对受影响工厂的控制权。 关于潜在的产量损失，LG 新能源表示现在评估影响程度还为时过早。该公司补充称，各工厂的库存水平不一，且公司可以通过提高产量来弥补损失的产能。",
-        "url": "https://www.ithome.com/1/039/114.htm",
+        "title": "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI",
+        "summary": "IT之家 12 月 9 日消息，Unity 中国与吉利汽车研究院（宁波）有限公司共建的“ 吉利汽车 | Unity 中国联合研究中心 ”于 12 月 4 日在上海正式签约成立。 研究中心聚焦下一代人机交互范式与空间智能体领域，开展前瞻研究、关键技术攻关与工程验证，设三大合作方向： AI 座舱交互新范式 ：面向 AI 原生座舱（AIOS）演进趋势，围绕“人找服务”到“服务找人”的零层级交互变革，共建空间智能体架构、智能体记忆驱动的千人千面生成式 UI、超级 Launcher 与 AI 3D 空间交互评价体系。 视听感官升维 ：突破传统屏幕媒介的体验边界，攻关新质视觉呈现、2D 结合 3D 的空间渲染、空间音频与多感官联动技术，构建沉浸式智能座舱“第三空间”。 智能关怀主动服务 ：依托空间智能体的多模态交互与记忆管理能力，构建主动感知、主动建议、主动完成的智能关怀服务体系，实现从“应答请求”到“预判需求”的服务升级。 三条主线共同指向下一代座舱的核心命题： 让交互从“人适应界面”，变为“界面适应人” 。 在前瞻实验室的未来合作中，双方给予能够产出三样成果： AI 时代下，重新被定义的全新用户空间感知交互体验 可规模化量化的 3D AI OS 技术标准与技术架构 培养出既懂设计、懂开发、懂 AI、懂造车的六边形人才团队 IT之家从公告获悉，合作期内，双方还将联合推进汽车空间智能体交互相关行业标准制定，联合布局核心专利，联合发布《下一代汽车空间智能体交互白皮书》， 并举办联合技术发布会 ，持续推动行业生态建设。",
+        "url": "https://www.ithome.com/1/039/549.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -551,101 +581,71 @@
       {
         "date": "2026-12-09",
         "tag": "IT之家",
-        "title": "消息称大众内部爆发“权力斗争”：要不要把小鹏的软件引入欧洲",
-        "summary": "IT之家 12 月 9 日消息，据路透社报道，两位知情人士透露，大众汽车高管层就将其在中国开发的低成本软件引入欧洲的计划存在分歧，这暴露出该汽车制造商在技术战略上的内部裂痕，尤其是在其急于削减成本的当下。 这场争议也是对大众汽车首席执行官（CEO）奥博穆（Oliver Blume）的一次考验。此前，他押注 58 亿美元 （IT之家注：现汇率约合 387.72 亿元人民币） 与美国电动汽车制造商 Rivian 建立了软件合作伙伴关系，旨在服务于大众的西方市场。 知情人士称， 大众乘用车品牌负责人施文韬（Thomas Schaefer）希望扩大使用与中国电动汽车制造商小鹏汽车共同开发的“中国电子电气架构”（CEA） ，此举预计可节省 40 亿至 50 亿欧元 （现汇率约合 290.21 亿至 362.76 亿元人民币） 。 据其中一位知情人士透露，该提议已在大众董事会内部引发了一场“权力斗争”。 施文韬和大众中国业务负责人贝瑞德（Ralf Brandstaetter）支持更广泛地采用中国技术，而奥博穆则被认为对此持怀疑态度。奥迪 CEO 高德诺（Gernot Doellner）则支持 Rivian 的方案，大众曾在 2024 年对这家美国车企进行了投资。 尽管此前已有报道称大众计划扩大使用中国平台，但路透社首次披露了董事会内部矛盾的严重程度，以及中国软件开发相对于 Rivian 的成本优势估算。 目前，作为全球第二大汽车制造商，大众正加紧追赶以技术见长的中国竞争对手，同时在欧洲推进大规模裁员及其他削减成本措施。软件是大众降低下一代电动汽车成本的核心关键。 中国软件成本远低于欧美 这场争论的核心在于成本。据大众内部的第三和第四位知情人士透露，Rivian 的软件开发成本约为每小时 280 美元 （现汇率约合 1,872 元人民币） 。相比之下，中国的软件开发成本约为每小时 55 至 77 美元 （现汇率约合 367.7 至 514.7 元人民币） ，而德国的开发成本至少是中国的两倍。 不过，这两位知情人士及其他两位了解此事的人士表示，将中国开发的软件引入欧洲，可能会带来监管、物流和地缘政治方面的风险。 在施文韬领导的大众市场品牌，正面临中国竞争对手在欧洲市场日益加剧的冲击，尤其是随着比亚迪等企业不断扩大市场份额。 与此同时，包括斯特兰蒂斯（Stellantis）在内的欧洲竞争对手，已经达成协议将中国技术整合到其欧洲产品阵容中。 现代软件架构不仅支持空中下载（OTA）更新和辅助驾驶系统等功能，还能降低布线复杂性，从而帮助降低生产成本。 使用中国架构的大众车型目前在中国已经上路。但如果缩减 Rivian 项目的原定规模，对于奥博穆来说将是一次尴尬的退让，他曾在 2024 年 11 月向这家美国电动汽车制造商承诺投资 58 亿美元 （现汇率约合 387.72 亿元人民币） 。 大众已经支付了其中的 53 亿美元 （现汇率约合 354.3 亿元人民币） 。剩余款项则与首款采用 Rivian 技术的大众车型挂钩，该车型是即将推出的纯电动紧凑型城市汽车 ID.Every1 。 大众发言人表示，这款车型仍将按计划于 2027 年投产。 目前，大众旗下的大众市场电动汽车在欧洲销量良好，新款 ID.Polo 部分配置的等待时间超过一年。但其制造成本较高，给本就疲弱的利润率带来压力，也增加了施文韬采取行动的紧迫性。 他的提议伴随着诸多风险。路透社采访的两位人士指出，中国可能的出口管制是将该技术引入欧洲的一大障碍；其他人则指出，采用该软件的德国工程师与开发该技术的中国员工之间存在文化壁垒。",
-        "url": "https://www.ithome.com/1/039/113.htm",
+        "title": "华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级",
+        "summary": "IT之家 12 月 9 日消息，华为智选车产品总监（享界系列）彭磊今日发文宣布， 享界 G9 成为 50 万以上不分能源形式 SUV 的 TOP3 。 彭磊分享的销量数据显示，在该销量榜中，问界 M9 以 8548 台位列第一、蔚来 ES9 则以 6406 台位居第二。 鸿蒙智行享界 G9 位列第三，销量为 6084 台 。 IT之家注意到， 彭磊还预告享界 G9 将推出“开门红”版本 （根据过往推送经验来看，预计会在新年前后发布）。另外， 他透露该车 12 月第一周交付了 1255 辆 。 作为参考，12 月 8 日上午，享界汽车宣布：鸿蒙智行首款科技豪华硬派 SUV—— 享界 G9 的累计交付量突破 10000 台。 该车已于今年 8 月上市发布 ，首发搭载鸿蒙智行智能全地形系统、800V 全主动可断开稳定杆、自适应牙嵌式差速锁等硬核配置，售价 42.98 万元起。",
+        "url": "https://www.ithome.com/1/039/548.htm",
         "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "IT之家",
-        "title": "华为官宣成为电影《流浪地球 3》「手机行业独家合作伙伴」，Mate 90 RS 联动海报发布",
-        "summary": "IT之家 12 月 9 日消息，电影《流浪地球》官方微博今日宣布，华为终端官宣成为了其「手机行业独家合作伙伴」， 并同步发布了 Mate 90 RS 联动海报 。 电影《流浪地球》官方微博“小尾巴”已变更为 Mate 90 RS 。 据IT之家今日早些时候报道，国产科幻大片《流浪地球》官方微博发布了《流浪地球 3》首支片段 ——「蚂蚁」，时长约 5 分 55 秒，“感官投影”“丘脑”等设定首次曝光，也为第三部的故事带来更多关键线索。 故事发生在 2066 年，承接《流浪地球 2》结尾，也早于《流浪地球》的故事时间。片段中，陈敏萱（杨紫琼饰）、郝晓晞（朱颜曼滋饰）、迈克（安地饰）等人在南极屏蔽区展开对话。片段中不仅提及“感官投影”“丘脑”这些关键设定，还介绍了能够切断算力对抗 MOSS 的特殊装置“定位器”和“阻断器”。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！",
-        "url": "https://www.ithome.com/1/039/112.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "爱范儿",
-        "title": "安卓秒变Steam掌机！教你把PC游戏放进口袋",
-        "summary": "最近，开源项目 DroidDeck 在 GitHub 上火了。它基于 Valve 的兼容层，让安卓手机和平板在本地直接运行 Steam 游戏。我们用 iQOO Neo12 和 iQOO Pad Pro 8.8\"，试了试 PC 游戏，在安卓设备上，到底体验如何。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1699851?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "少数派",
-        "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
-        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-        "url": "https://sspai.com/post/120073",
-        "source": "少数派",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "极客公园",
-        "title": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？",
-        "summary": "作者｜Moonshot 编辑｜靖宇 过去一年，AI 视频行业最明显的变化，是从生成一个足够惊艳的镜头，走向交付一部完整的作品。 在早期的 AI 视频创作中，创作者往往需要围绕模型的能力来设计内容：什么样的镜头容易生成，什么样的动作容易出错，如何通过剪辑掩盖人物和场景的不一致。 但随着视频模型在多模态参考、长叙事和生成可控性上的进步，创作者开始尝试让模型适应自己的创作意图。短剧、品牌广告、动画乃至影视作品，也开始成为 AI 视频规模化应用的场景。 这种变化正在重新定义 AI 创作产品的形态。 2026 年，即梦 AI 先后接入 Seedance 2.0 和 Seedance 2.5，并陆续推出 3D 导演台、短剧工作室、营销工作室等面向具体创作场景的工具。即梦的产品能力正在从单次的图片、视频生成，延伸至剧本创作、角色与场景管理、分镜设计及后期制作等完整的生产流程。 因为对于需要持续交付内容的创作团队而言，生成结果的稳定性、可控性，以及反复修改所产生的时间和算力成本，同样重要。 与此同时，AI 也在改变内容行业原有的分工方式。 一名动画创作者可以尝试制作音乐，一名广告从业者可以转向影视创作，几个人组成的团队也有机会完成一部连续剧集。 当技术门槛和制作成本不断下降，过去按照媒介、专业技能和生产规模划分的创作者群体，正在出现更大的流动性。 如果过去 500 天，AI 视频已经完成了从技术演示到规模化商业应用的跨越，那么下一个 500 天，又会发生什么？ 左：即梦 AI Web 产品负责人梁凇瑀；中：即梦 AI 运营和市场负责人陈欣然；右：乱翻书主理人潘乱｜图片来源：极客公园 当 AI 可以直接理解和编辑视频，沿用了数十年的时间轴是否还会存在？随着视频生成成本进一步下降，又有哪些内容品类值得重新做一遍？而当镜头生产不再稀缺，创作者的审美、品位、叙事能力和判断力，又将如何体现其价值？ 12 月 5 日，在极客公园创新大会 IF 2027 上，即梦 AI Web 产品负责人梁凇瑀、即梦 AI 运营和市场负责人陈欣然，与主持人、乱翻书主理人潘乱展开了一场关于 AI 视频技术、创作工具与内容产业的对谈，并共同探讨了未来 500 天，AI 可能为影像创作者带来的新机会。 以下为对谈实录，经 极客公园 编辑整理： 01 从生成一个镜头， 到交付一部完整作品 潘乱： 过去一年，在世界范围内，AI 主要在两个领域验证了自己的商业模式，在美国表现出来的是 Coding，在中国表现出来的是视频。Seedance 是当前全球最成功的视频模型之一，今天我们就跟 Seedance 的官方应用即梦一起聊一聊。 站在 2026 年底回头看， 从技术和产品的角度，即梦过去一年最核心的突破是什么？ 梁凇瑀： 2026 年是突破非常大的一年，这个问题可以从两个方面来回答。 第一个是模态的变化。2025 年，即梦最出圈、最核心的竞争力，其实是以 Seedream 为代表的图片生成模型。很多人第一次认识即梦也是从图片开始的，大家在即梦里面做 AI 海报、各种不同风格的 AI 素材，包括去年火起来的像素风、手办风，都是围绕图像展开的。 2026 年很显然从图片模态演进到了视频模态。从年初的 Seedance 2.0，到年中的 Seedance 2.5，视频生成模型的效果已经跨过了可用线，进入产业化应用。无论是短剧、营销广告、影视、动漫、动画还是游戏，视频模态是即梦今年的主旋律。 即梦 AI 官网页面｜图源：即梦 AI 第二个是产品的变化。2026 年，模型应用变得越来越重要，我们内部把这个模型应用叫作 GUI Harness，它其实就是在模型之上的一层包装。 模型本身的输入输出形式没有变，还是多模态输入、视频模态输出。但因为效果越来越好，用户的需求也发生了变化，从单次输入输出一个片段，演变成制作一个完整的短片、几百集短剧，甚至是一部完整的电影。 即梦的产品形态在 2026 年发生了很大变化，从一个基础输入框，变成了围绕画布、Agent 和各种场景展开的复杂工具集合。 所以一个是模态的变化，从图到视频；另一个是产品形态的变化，从单次生成到完整作品交付。这是 2026 年最大的两个突破。 潘乱： 过去一年有哪些新的作品涌现出来，甚至已经实现了商业化？ 陈欣然： 得益于模型和产品的整体迭代，今年有越来越多来自不同行业、不同创作背景的人开始用即梦进行 AI 创作，我们看到的内容类型也比之前更加丰富。 一个比较大的变化是，去年很多做短片的个人创作者和小团队，今年开始尝试做一些轻剧集，可能是 8 到 12 集的连续性内容。Seedance 2.0 出来之后，大家开始想讲更长的故事，建立一些 IP 感和系列感。 今年一些比较火的内容，创作团队不到 5 个人，制作周期也很短，一两个月就可以把整部剧做完。 这些剧集不仅在抖音和红果上取得了不错的表现，我们还把很多内容发行到了中长视频平台，也获得了不错的收益。这是从短片到长故事的变化。 外滩大会 X Yuri 尤栗 《超现实》AI 音乐会｜图源：即梦 AI 还有一类跟音乐相关，像音乐 MV，包括线下演唱会和演出的 VJ（现场视觉影像），也是今年 AI 应用比较成熟的场景之一。这是因为今年我们推出了 4K 能力，可以满足线下各种尺寸、各种规模的超大屏对清晰度和分辨率的要求。 今年我们还做了一场线下音乐会，第一次把即梦制作的内容放在 99 米乘 20 米的超大屏上，现场的效果还是非常震撼的。 还有一类是动画。今年我们跟非常多的画师、动画创作团队合作，尝试让即梦更好地融入他们原本的创作流程。从目前合作的一些项目来看， 整个创作周期可以缩短到传统动画制作的二分之一，甚至三分之一。 我相信未来会有非常多的动画团队，能够把他们一直想讲的故事做出来，也会有更多好的国漫故事出现。 潘乱： 有了这么多类型的作品和新的创作者，有没有一些用户自己探索出来的创作方法，反过来影响了即梦的产品甚至模型的迭代方向？ 梁凇瑀： 其实有很多。做 AI 应用的产品经理都有一个共识，很多产品能力是被用户先发现的。这不光包括产品，也包括模型，因为很多模型能力是在我们预期之外泛化出来的。 举个例子，现在很多做 AI 影视或者 AI 短剧的作者和工作室，一个很常见的工作流是先用 3D 软件预演出一个白模视频（一种通过 3D 软件制作的、尚未添加正式材质、纹理和精细渲染效果的动态预演视频），再把白模视频输入给 Seedance，作为场景、人物走位、摄像机运动，甚至打光的参考。有些更专业的团队还会做红白模作为参考。 Seedance 2.5 对白模视频的参考能力非常强，这就是一个很典型的案例。 年初 Seedance 2.0 发布之后，我们发现有用户开始输入白模视频。虽然 Seedance 2.0 泛化出了这样的能力，但表现还不够好。我们发现了这样的潜力，就和模型团队一起，在训练 Seedance 2.5 的时候，特意增加了一些白模场景的训练数据，让它能够更好地遵循这些参考。 2.5 出来之后，即梦又围绕这个能力做了传统 3D 软件的插件，甚至做了一个 3D 导演台。 模型先泛化出能力，用户发现了使用场景，我们再把这个能力强化到下一代模型和产品里面。 除了白模还有很多这样的例子，白模是行业内大家都比较容易感知到的一个案例。 02 通用视频模型， 还需要垂直行业的工作室吗？ 潘乱： 从实际应用来看，今年大家最容易感知到的是 AI 短剧，以及品牌营销对 AI 视频的大规模应用。 按照我们对大模型的理解，一个足够强的视频模型，加上一个足够聪明的 Agent，理论上就可以解决各种各样的影像创作需求。 为什么即梦还要针对不同的行业，做短剧工作室、营销工作室这样的定制化产品？ 梁凇瑀： 这是今年整个产品团队和模型团队在认知上的一个变化。 模型能力是通用的，大家很容易想到，在产品层面也提供通用能力。比如即梦最开始提供的是通用输入框加通用 Agent，用户可以根据自己的场景，利用通用能力搭建满足需求的工作流。 最初我们觉得这样没有问题，但随着逐步深入各个真正实现产业化的行业，我们发现了两个问题：第一个是成本和效率，第二个是 AI 对这些行业的渗透速度。 短剧和营销是比较明显的两个行业。它们对应的是工业化、产业化的落地，需要追求利润。 它们对视频模型的要求，不只是能不能生成，而是能不能稳定、可控地生成，以及在稳定可控的情况下，成本能不能越来越低，速度能不能越来越快。 因为它们追求的是规模效应。 无论是视频生成模型还是产品，如果做通用能力，就很难有效地满足不同垂直领域的差异化需求。 即梦 AI 在产品内拆解的垂直类功能｜图源：即梦 AI 短剧和营销对模型的诉求就不一样。短剧用户追求跨集的角色一致性、台词的参考能力；营销用户更多关注的是，同一个商品的海报能不能快速生成适配多个平台、多个尺寸、多个语言的变体，有了一个固定的款式之后，能不能快速替换成不同的 SKU 产品。这些差异化的需求，很难通过一套通用能力高效满足。 第二个是 AI 在行业里的渗透速度，这个问题在海外更加明显。AI 产品已经跨过了很多可用线，但很多海外商家的接受速度还是很慢，这背后是市场教育的问题。 即梦不但要做出工具能力，还要到对应的行业里面去告诉商家：第一，模型的能力是可以满足需求的；第二，模型应用到你这个行业之后，可以有效降低内容生产成本、提高利润和效率；第三，你来到即梦，有一个对应场景的工作室，不需要太多学习，就可以直接使用。 比如营销工作室，做广告、做素材的用户可以直接选取相应的功能。如果我们还是像之前一样做通用产品，等待行业生态慢慢发展起来，在 AI 时代就比较慢了。 所以，无论从成本效率，还是加速 AI 对行业的渗透来看，即梦今年最大的变化就是做了更多的场景，现在最主要的是短剧、营销广告和电影。 潘乱： 短剧已经验证了自己的商业模式，也有非常多新的创作者和玩家进来。但从创作者的角度来看，工具只是解决了内容生成的一部分问题。 短剧相对长链条，你还要找故事、找观众。即梦已经介入了哪些环节？ 乱翻书主理人潘乱｜图源：极客公园 陈欣然： 这个问题我们内部讨论得比较多。从过去有一个想法，到剧本，再到真正把它拍摄出来，中间要经历非常长的过程，要过非常多的关卡。 过去很多创作者第一步要先说服别人，这个故事非常值得拍，才有机会做一个 Demo，才有机会看看能不能真正进入投产。 我们希望把这个门槛降下来，让越来越多的创作者先有机会把自己脑海里想象的故事讲出来。好的故事自然可以得到用户的喜欢，创作者也就有可能获得更多机会。 所以今年我们上线了「即梦片场」，包括一些创作者扶持计划，希望支持想做长篇内容的创作者，让他们能够把自己的第一支 PV（预告或宣传短片），或者第一集、第二集故事做出来。 从项目启动到现在，已经有十多部作品是从一集试播集跑出来的，很快可能会在国内中长视频平台，以及海外视频平台上跟大家见面。 在这个之后，我们可能还会往后再想一步，当一部作品上线之后，怎么帮助创作者把故事延续下去？ 可能有很多观众喜欢故事里面的某一个人物，围绕这个人物能不能持续进行衍生创作？作者下一部作品换了一个题材，喜欢他的观众会不会因为喜欢他的表达，持续消费他后续的内容？ 这也是我们未来希望进一步探索的。我们希望帮助越来越多的人把第一部作品做出来，并帮助他们慢慢建立自己的 IP。 潘乱： 我们看到需求在越来越细分，同时今年小云雀又并入了即梦。一方面，不同行业之间的需求差异很大，需要垂直产品来服务；另一方面，你们又试图让创作者用一个工具解决更多问题，产品越来越融合。怎么理解这两种看起来有些矛盾的趋势？ 梁凇瑀： 刚才解释了为什么即梦要做各种场景的工作室，因为需求是有差异的。为什么在产品层面，我们又想做一个 All in One 的平台？这里面有两个判断。 第一个判断是，虽然需求是分散的，但是需求背后的创作者和工作室是流动的。 我们发现，现在很多做营销广告的作者或者工作室，6 个月之前可能在做漫剧，再往前推 6 个月，可能在做一些实验性的创意短片。 他们背后依托的是 AI 生成模型。模型在不断强化，不断进入各行各业，创作者也可以在这些行业里面发挥价值。这种跨场景流动的用户在即梦里面占比很大。对于这样的用户来说，我们可以做一个聚合的产品容器，融合各个场景，同时每个场景都有单独的产品形态。 第二个判断是，很多场景背后的能力也是共通的。 把资源聚拢起来的好处，首先是能够更快、更好地迭代。其次，在短剧之后还有影视、游戏、漫画、动画等各种各样的场景。在同一个产品容器里面，把这些原子能力包装起来服务不同场景，要比分别做独立的产品、独立的品牌和产品建设，效率更高。 所以我们认为，做一个产品容器来服务不同场景，无论从效率、成本，还是用户的流动性来看，都是更好的方式。 即梦做了一个产品容器来服务不同场景｜图源：极客公园 潘乱： 在同一个产品里面，针对不同的场景和需求提供服务。 梁凇瑀： 还有一个是创意 Agent。创意 Agent 也需要更多样化的数据回流。如果每个场景只把自己的数据回流给 Agent，它可能就过拟合了。 03 当专业创作者和小白用户 开始使用同一款产品 潘乱： 在过去的理解里面，用 Photoshop 和用美图秀秀的是两拨人。哪怕剪映的渗透率已经很高了，小白用户和专业用户依然会使用不同的产品，因为大家对精细化操作的要求不一样。 今天即梦似乎想用一个产品，同时满足不同行业、不同品类，甚至不同熟练程度的用户。 一个做了 20 年电影的导演，在 AI 工具面前可能是小白；一个非常熟悉 AI 的人，在影视创作面前也可能是小白。你们怎么理解这些用户？不同用户的使用方式有什么不一样？ 陈欣然： 今年我们其实很难用过去的从业经历或者从业年限，来判断一个人是不是专业创作者。 比如我们有一个创作者是在校大学生，但他已经有了两年多 AI 行业的从业经验。他给很多知名艺人做过演唱会的 VJ，自己也做广告、做故事短片，去投电影节。 就像梁凇瑀提到的，今天创作者和创作场景都是流动的。 创作者的专业能力，可能更多体现在不同场景里面的判断力，以及他是否有能力把一部作品完整地制作和呈现出来。 梁凇瑀： 我在做 AI 产品之前，其实做了很多年传统工具产品。对于传统工具产品而言，想在同一个产品里面，用一种产品形态同时满足专业创作者和小白用户，是很困难的。所以很多产品要么聚焦专业创作者，要么聚焦小白用户，降低创作门槛。 但我们发现，AI 产品可以在一个容器里面容纳这两类创作者。现在即梦的用户分布里面，这两类用户都有，只是他们使用即梦的场景不一样。 专业创作者更多在用即梦的画布和各种工具，以手动操作的方式完成创作；偏大众的用户更多是通过 Agent 来完成创作。 即梦 AI 提供了大量的工具来减少专业门槛｜图源：即梦 AI 这也是 AI 产品跟其他产品不一样的地方。对于专业创作者而言，Agent 更多承担辅助作用，整个创作流程还是以手动创作为主，Agent 帮他打磨剧本、提供一些建议。对于小白用户而言，Agent 的主导性更强，通过对话引导用户，甚至替他调用画布等工具。 对于即梦来说，我们发现了一个跨用户群体的飞轮。专业用户借助工具进行手动创作，Agent 通过跟专业用户交互，学会怎么把事情做好，怎么做好 Prompt Engineering，怎么做好工作流程，再通过对话的形式，引导小白用户使用这些能力，深入使用我们的工具。 Codex 其实也有点像这样。无论是专业开发者还是小白用户，无论是生产级的任务，还是通过一句话生成一个工具，它都在通过学习专业用户的使用方式来强化能力，再引导小白用户使用。 我理解即梦也是一样的逻辑，一个产品容器同时服务两类用户。 潘乱： 从抖音到剪映，过去抖音做「拍同款」，剪映做「剪同款」，通过各种方式降低创作门槛，激发普通人的创作意愿，再培养他们的创作能力。 今天 Seedance 已经把视频生成的门槛拉低了，但人人都能生成影像，不代表人人都有创作需求。 是什么让普通人产生创作的念头，并且真正开始做起来？ 陈欣然： 我觉得未必人人都想成为创作者，但大家都会有那样的瞬间。可能你脑海中有一个画面，你很想知道这个画面变成现实是什么样的，不管是给自己看，还是跟家人、朋友分享。 前段时间有一个爆火的动画短剧叫《重生螳螂》，这个创作者原来是一个 3D 设计师，也是即梦的创作者。 他的创作初衷非常简单，就是喜欢看这部小说。大家看小说的时候会脑补画面是什么样的，他只是把自己脑补的画面做出来而已。但这个作品确实很火，也得到了很多原著读者的共鸣。 生活中可能有非常多这样的瞬间，让你产生创作的念头。可能是因为一部喜欢的小说，也可能是因为你今天想记录自己跟家人或者朋友的一段共同回忆和经历。 过去这件事情很难，因为我们不会想到要把它拍成一个小片子。今天你可以用即梦生成一个画面看看，可能这个画面一出来，你就有了继续创作下去的愿望和动力。也有可能原本只是计划给自己看的东西，引起了跟你有相同经历的人的共鸣。 即梦在做短剧工作室和相关教程｜图源：即梦AI 这也是为什么我们一直希望把即梦做成一台「想象力的相机」。 不管是一个接下来想做一部电影的导演，还是一个在学校里想跟同学一起记录日常的小朋友，即梦都可以帮助他们很轻便地把这些画面实现出来。 潘乱： 「想象力的相机」其实是一个很有意思的时代隐喻。 移动互联网时代，最成功的新产品之一是抖音，它是围绕手机上的新输入设备，也就是摄像头展开的。过去你真的需要把一个画面拍出来，需要运镜。今天有了即梦，只要有想象力，就可以把脑海里的画面拍下来。 我也跟一些做 AI 漫剧的人聊过，他们是从今年春节之后入行的。现在从剧本、人物、场景到分镜，都可以借助 AI 生成。之前可能需要使用很多不同的产品，今天用即梦一个产品就可以完成。 过去影视和创意行业相当大一部分价值，来自镜头生产的稀缺性。 当影像生产的成本大幅下降之后，创作者身上的哪些能力没有贬值，反而变得更加重要？ 陈欣然： 前段时间我们也看了去年和今年爆火的 AI 内容，看看它们的评论区都在讨论什么。 去年大家基本上讨论两个话题，第一个是「居然这个是 AI 做的」，第二个是「你的 Prompt 是什么」。 今年，评论区已经很少有人提到这是 AI 做的还是非 AI 做的。大家更多在讨论故事和人物本身，围绕剧情做讨论，也会讨论从故事里面获得的价值观或者想法。 从这个角度来看，今天的内容可能还是会更突出创作者讲故事的能力。 如果回到讲故事的本质，其实跟过去优秀内容创作者具备的一些特质都类似，就是审美、品位，还有创造力。创造力是你怎么观察生活、提炼不同的视角；品位和审美则体现在判断和取舍之中。 今天 AI 可以非常快速地提供大量信息和解决方案，但回到创作的本质，你希望给观众展示什么、讲述什么，还是需要自己做出很多判断。 04 视频生成的下一个技术关卡： 从「抽卡」到可控编辑 潘乱： 我觉得之前影视行业最核心的限制，就是单分钟内容的制作成本。 在视频网站的那个年代，拍一部影视剧可能得 5000 万元保底，才能达到 S 级、A 级的制作规模。后来红果上的真人短剧把这个成本大幅拉低了，但依然需要比如 30 万到 100 万元，而且短剧后来也越来越追求精品化。 今年做一集 AI 漫剧，很多创作者应该在 5000 元以内就可以搞定。这意味着中间会有无数的创意和可能性发生。 展望未来，我们先从视频技术本身来说。现在视频生成技术有一个很大的矛盾，就是随机性可以给创作者带来惊喜，但连续创作需要确定性。 今天用 AI 写文章，我们可以针对某一个字进行修改。90% 的内容满意，10% 的内容不满意，就只改那 10%。但当我们用 AI 生成视频的时候，如果只想改一个动作、改一个人物的表情，可能需要完全重新推理、重新生成，成本也很高。 视频什么时候能够像文本一样编辑，做到指哪打哪，每一个角色、物体、镜头都可以独立编辑、独立修改？ 梁凇瑀： 局部编辑和可控生成，是现在困扰 AI 视频创作者，以及各大短剧、营销公司的最大痛点，也是最大的成本来源，就是大家所说的「抽卡」。 传统的 CG 视频制作有一个很长的流程，从粗模到细模再到渲染，代价是人力成本和渲染成本都很高。但好处是每一步都有一个中间产物，做修改、二次编辑的时候可以做到指哪打哪。 现在以 Seedance 为代表的 DiT（Diffusion Transformer）生成模型，需要对整段视频重新推理、重新生成，一定会有一些地方没有办法完全控制住。这是目前行业里很大的痛点。 无论是我们，还是行业里面其他做视频生成模型的公司，大家主要攻坚的都是这个问题。 我目前的判断偏乐观。现在有很多路线，无论是做自回归模型，还是在训练过程中引入一些数学、物理的方法，或者沿着白模的路线继续往下走，包括怎么把 DiT 模型训练得更好，前置地通过 3D 模型或者 3D 建模来控制场景、人物和镜头，其实都是可行的方法。 漫剧是 AIGC 的一个重要赛道｜图源：即梦 AI 按照现在的进展，我比较乐观地认为，未来一年内，可控生成和修改的问题有望得到解决。 抽象来看有两点。第一，在宏观的世界里面，模型能不能生成符合真实世界规律的内容，不要出现人物走着走着就飞掉了的情况。第二，无论是在生成之前，还是针对生成结果，有没有更多可控的渠道和二次编辑的能力。这两点都有望在未来一年内落地到产业里面。 大会的主题是未来 500 天。我觉得对于 AI 视频生成来说，500 天是一个非常漫长的周期。几百天前，行业里还没有今天这样成熟的视频生成模型，而今天视频生成已经非常深刻地融入了很多商业化的产业，无论是营销、短剧还是电影。 如果以未来 500 天为尺度来看，我觉得可控生成、实时生成都是有望很快被解决的问题。真正 500 天以后的问题，我们可能现在还想象不到。 潘乱： 你之前也做过跟创作相关的产品。传统的视频剪辑软件，我们暂且把剪映也算作传统软件，基本上都是建立在时间轴上的。 时间轴这个东西的存在，是为了方便人理解和操作视频的结构。但今天 AI 可以直接理解和操作底层数据， 你觉得 500 天之后，我们还需要时间轴吗？ 梁凇瑀： 时间轴是一个存在了很久的东西，可能从最早一批非线性编辑软件开始就有了。 再往前推，物理世界里面的胶片，其实也是时间轴，它把每一帧画面沿着时间维度铺展开来。无论是剪映，还是最早一批剪辑软件，其实大家做的事情都是在数字世界里面还原物理世界的胶片，用时间轴这样一个容器呈现出来。 我觉得时间轴主要承担两个作用：第一个是预览，第二个是剪辑和编辑。 剪辑和编辑也是对物理世界的模拟。你看用 IMAX 胶片拍电影，拿剪刀去剪胶片，这就是剪辑。 AI 视频生成模型其实是在革新背后视频生成和编辑的整套技术。对于时间轴而言，它在剪辑方面的作用，可能在未来 500 天就不复存在了。比如现在基于时间轴做的一些多轨剪辑、特效、动画，都会被视频模型逐渐内化，可能不再是现在这样的交互形式。 但是， 时间轴作为人类与视频内容进行交互的一个 Interface（界面），我认为会长期存在。 跟胶片一样，我们总需要在时间维度上把视频画面铺展开来。视频是由连续的图片帧构成的，通过文字其实很难同时描述时间维度和视觉维度上的内容，以及你要怎么修改、怎么编辑、怎么生成。 所以我觉得时间轴这个形态还会存在，但它更多承担预览的作用。即梦现在一个很重要的议题，就是怎么在新的架构下面，把时间轴这个形态做得更 AI 原生。 05 当制作成本不断下降， 所有内容品类都值得重新做一遍 潘乱： 过去抖音培养出了一批新的达人，红果里面也有了新的 AI 漫剧创作者。未来 500 天， 即梦可能带来哪些新的内容品类、新的创作者，或者新的创作范式？ 陈欣然： 我们比较关注的一群创作者，是那些已经在一个领域里面形成了自己独有的品位，同时又对跨媒介表达比较感兴趣的人。 我们相信，未来在这群人里面，会出现一些跨媒介、跨品类的超级艺术家。 比如我们接触的一些动画创作者，原本自己的专长是动画创作，但他可能对自己动画作品的片尾曲也有很强的感受。过去因为制作音乐的成本很高，实操也很难，他自己不会去做。 今天，他完全可以在 AI 的帮助下把这首曲子做出来。过去在动画创作里面积累的，比如对人物、情节、节奏的把控经验，也完全可以支撑他在音乐方面做出比较有品位的选择。 我们期待未来有这样的超级艺术家能够从即梦生态里面走出来。AI 能够带给创作者更多自由，限制会更少，可以表达的形式和途径会更多。 潘乱： 未来各行各业的分类可能也不太一样了。如果大家都可以熟练使用 AI 创作工具，以后媒体、MCN、影视机构很可能会变成同一类型的公司。今天大家各干各的，很多时候是因为分工和成本的限制。 可能有很多年轻人，希望在 AI 时代成为一个优秀的影像创作者，或者成为一个超级艺术家。但问题是 AI 变化太快了，无论是模型还是工具，今天学会的东西，明天可能就不重要了。 你们会建议他们 在接下来的 500 天里花时间积累什么、学习什么？应该往哪个方向做准备？ 陈欣然： 我觉得最主要的就是赶紧动起来。 今天做一个 Demo 的成本不像过去那么高了，但凡脑海里有一个想法，先把它做出来。做出来之后，就会有非常多的可能性，以及不同的演变路径。 今年我们看到各种类型的 AI 内容，有 AI 广告、AI 短剧、AI 漫剧，有 AI 做出来的音乐，也有 AI 综艺、电影、影视剧。 理论上所有的内容品类，都可以在这个时代重新用即梦做一遍，再叠加新的创作者过去积累的内容经验、想象力和创造力。 所以我觉得赶紧做起来，会是一个比较好的执行方法。 陈欣然：我觉得赶紧做起来，会是一个比较好的执行方法。｜图源：极客公园 梁凇瑀： 现在很多人盯着短剧和营销广告。营销广告里面又分很多子场景，品牌广告、社媒带货等内容视频。 但无论从市场还是用户来看，我们发现视频生成模型，以及视频生成模型搭配语言模型的能力，其实已经溢出了，已经能够覆盖各行各业。除了短剧，无论是音乐、游戏、教育还是知识科普视频，各种各样的赛道都可以覆盖。 只不过现在还有成本的考虑。现在整个 AI 视频生成的成本还是比较高的。 从大的趋势来看，2027 年模型的效率会越来越高，对应的成本也会越来越低。 模型成本每下降到一个新的阈值，可能都会带来新一轮的行业变革。 现在的成本在短剧场景里面可以跑通，稍微下降一点，可能在广告业可以跑通，再下降一点，可能会有更多行业通过 AI 改变内容供给的形式，甚至重新定义内容的消费形式。 这里面的空间是很大的。我建议大家不用只盯着短剧和广告赛道。可预见的是，成本会越来越低，提前找到能够跑通的场景是很关键的。 潘乱： 我听下来，两位的意思大概是，在内容领域，所有品类都值得用即梦再做一遍，因为内容生产成本正在大幅下降。 回想互联网和移动互联网早期的发展，其实都是从比较轻的行业开始渗透，从媒体产业到本地生活服务、电商等各种各样的行业。今天在内容行业里面，可能也是一样的。 同样， 大家也可以看看抖音上那些头部账号，自己有没有可能用更轻的生产方式、更好的传播语言，把这些内容重新做一遍。 今天有了即梦这样的工具，大家应该先做起来，因为真的所有内容品类都值得被重做一遍。 *头图来源：极客公园 本文为极客公园原创文章，转载请联系极客君微信 geekparkGO",
-        "url": "http://www.geekpark.net/news/375098",
-        "source": "极客公园",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-09",
         "tag": "量子位",
-        "title": "千问创作上线HappyWan，首次生成限时免费",
-        "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
-        "url": "https://www.qbitai.com/2026/12/516091.html",
+        "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+        "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+        "url": "https://www.qbitai.com/2026/12/516225.html",
         "source": "量子位",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-09",
-        "tag": "极客公园",
-        "title": "姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？",
-        "summary": "作者｜Moonshot 编辑｜靖宇 过去两年，AI Agent 的发展很大程度上围绕着生产力展开。从编程、数据分析到内容创作，AI 正在进入原本由人类完成的工作流程。 无论是衡量产品价值，还是计算商业回报，这类 Agent 都有一套相对清晰的逻辑：它能够替代多少劳动力，节省多少时间，又能带来多少效率提升。 但当 Agent 从工作场景走向个人生活，这套逻辑就不太适用了。 2026 年，随着 Meta Muse 等产品的出现，Personal Agent（个人智能体，以下简称「PA」）逐渐成为 AI 行业新的讨论焦点。相比以完成单次任务为目标的传统 Agent，Personal Agent 更强调以人为中心，持续理解用户的状态、目标和上下文，并围绕长期事务提供服务。 随之而来的，是一系列尚未形成共识的问题：通用 PA 和垂直 PA 会如何分工？用户愿意为什么样的个人服务付费？当越来越多的 AI 产品具备记忆能力，真正的产品壁垒又是什么？ 对于这些问题，OPPO AI 新硬件实验室负责人姜昱辰，有一个不同于单纯强调数据积累的判断： 上下文本身并不构成壁垒，真正的壁垒在于让用户和 Agent 持续变好。 从「一键闪记」「小布记忆」到个性化主动服务，OPPO 过去两年在手机上积累了一系列关于个人 AI 的产品实践。但手机屏幕所能获取的信息，终究只是一个人生活的局部。大量线下沟通、临时产生的想法，以及散落在不同时间和场景中的信息，仍然难以被连续地理解和利用。 这也是 OPPO 开始探索手机之外的 AI 硬件的原因。今年推出的 OPPO AI 心力球，是一款重量仅为 9.8 克、支持最长 24 小时连续记录的可穿戴设备。相比单纯的录音和会议纪要工具，它更希望通过持续感知，帮助用户跟进事务、复盘经历，并从中获得长期成长。 OPPO 的 Personal AI 硬件心力球｜图片来源：极客公园 12 月 5 日，在极客公园创新大会 IF 2027 上，OPPO AI 新硬件实验室负责人姜昱辰分享了团队自 2024 年开始探索 Personal AI 以来形成的十大判断，并结合心力球的产品实践和早期用户案例，讨论了个人智能体的市场需求、商业模式、竞争壁垒，以及 AI 硬件如何真正创造持续性的用户价值。 以下为姜昱辰的演讲实录，经编辑整理： 大家好，很高兴回到极客公园的舞台。我每次来的身份都不太一样，以前是波形智能 CEO，后来负责超级小布，今天又有了一个新的身份，负责 AI 硬件。 今天分享的内容分为两个部分。 第一部分是我们 AI 团队，包括我个人在 Personal AI 上的一些思考。事实上，我们做这个品类已经比较久了，去年也在这个平台上分享过关于 Memory 的思考。 第二部分我来带个货，介绍一下我现在戴的AI硬件设备「心力球」，以及我们为什么要做这个设备。 01 Personal Agent， 是一个过去未被满足的市场 先给大家看一下我们过去两年做过的一些功能，从一键闪记、小布记忆，到个性化的 AI 简报、小布来电、秒抢闹钟、蹲机票，以及新一代小布空间，个性化待办的一站式管理。 我们从很早就开始做 Personal Agent 相关的功能， 从今年 Muse 推出开始，我们感觉到，一直在做的事情正在从非共识走向共识 。 从 2024 年开始做 Personal AI 这个品类到今天，我们积累了一些思考，以下是将重点展开的一些判断： 第一，关于市场。现在网上有很多关于传统 Agent 和 Personal Agent 的讨论。我的观点是， Personal Agent 是一个新需求，这也是为什么大家对这个领域特别兴奋。 之前的 Work Agent，包括上一波起来的很多产品，本质上是生产力替代、劳动力替代。所以此前行业计算 TAM（潜在市场规模）的时候，也是按照劳动力替代来算的。 但是 Personal Agent 是一个完全不同的品类。如果按照 60 亿网民来算，世界上有私人秘书的人有多少？可能是 0.0001% 都不到。 这意味着普通人没有秘书的需求吗？大家都希望有人帮自己点肯德基、安排日程、盯一些乱七八糟的事情，只不过这个服务的价格远远超出了普通人的承受能力，所以过去这样的需求没有被广泛满足。 所谓新需求，并不是以前没有需求，而是过去太贵。 所以 PA 的市场非常有想象力，因为它是一个过去没有得到满足的市场。 对个体用户的上下文记忆，是 PA 产品成立的基础｜图片来源：极客公园 第二个判断是关于 Personal Agent 的定义。现在有很多不同的观点，有人说，比如 Instinct，它能帮你蹲机票、追退款，那它就是一个 Personal Agent。我觉得这样的定义其实不够本质。 我们对 PA 的定义是： 以人为中心，以人为长期服务对象，持续理解人的目标和上下文的 AI 产品。上一代传统 Agent 是 Task-oriented（以任务为导向），这一代 PA 是 Human-centric（以人为中心）。 从数学建模的角度来说，之前的 LM（语言模型）像是一个概率分布函数，它是自回归的概率函数。但是 PA 是一个完全不一样的数学模型，大家可以认为它更像一个状态机（Automata），从一个状态转移到另一个状态。 这里涉及两个变量，第一个是 User Status（用户状态），第二个是 Action（行动）——你基于用户现在的状态采取行动，而采取的行动又改变了用户的状态。它跟 Task-oriented 的 Agent 有非常大的区别。 02 通用与垂直， Personal Agent 的两条发展路径 第三，我们认为，Personal Agent 这个领域会长期存在 General PA（通用个人智能体）和 Vertical PA（垂直个人智能体）的分工。 PA 本质上可以是你的秘书、教练或者顾问。但是对于不同的人群来说，可能需要完全不同类型的秘书。比如，有人需要它比较利索，懂金字塔原理，能够把事情安排得井井有条；而有人可能最需要的是情绪价值。 我这里说的 Vertical PA，并不是说有一个帮你做 App 的 Agent，又有另一个帮你订票的 Agent，而是 针对不同的人群、不同的职业，或者不同的地区来划分 的。因为我们是不一样的人，需求本质上就存在差别。就像劳务公司，A 公司培养出来的人员可能适合这一类家庭，B 公司培养出来的可能更适合另一类家庭。这也是我们认为 Vertical PA 会长期存在的原因。 当然，还有非常多长尾的个人事务，对很多人来说需求是差不多的，这可能是一个超级入口的机会。所以，我们认为 General PA 和 Vertical PA 会长期共存。 第四，关于商业模式。 Vertical PA 的商业模式非常容易想清楚，就是为结果付费。 对于一个销售，如果他的 Agent 能持续帮他成单，提高成单率，他是非常愿意为它付费的。 但是 General PA 的商业模式目前相对没那么清晰。比如我作为一个普通人，今天点个肯德基，原本自己操作一下就好了，如果你要收我 1 块钱，使用意愿可能就会降低。 General PA 有大量长尾但又非常高频的需求，未来更类似于 OTA（在线旅游平台）的模式，从交易额中抽取一部分佣金。当然，这可能是一个比较长的过程。 第五， PA 是一个具有很强区域属性的生意。 它非常类似于打车这件事情。Uber 最早即使已经把美国市场覆盖了，东南亚照样还有增长的机会。 PA 跟打车一样，深度进入用户的生活当中，涉及支付、餐厅、车辆运营等大量具有区域属性的服务。这些服务存在很多本地化的摩擦。 未来会怎么发展？我认为有两种方式。 第一种是 Agent Infra（Agent 基础设施）的机会。Infra 来自两个方面，一方面是一些新兴公司，比如现在做 Agent 支付的公司。 另一方面来自现有公司的转型。有些公司会慢慢想清楚，原来是通过 App 提供服务，但本质上自己是一家提供服务和运营的公司，比如打车公司、地图公司。我们现在也看到，有些公司非常积极地拥抱转型，把自己变成 Agent Infra，未来可能会跟 General PA 形成一个很好的生态位。 第二种方式是本地出现一些独特的 PA。比如东南亚的 PA 市场，大概率不是 Muse 能够完全满足需求的。这个区域有本地生活的摩擦，也有一些特色文化，并不是通用 PA 一定能够覆盖的。 03 真正的壁垒， 是让用户和 Agent 持续变好 第六，是关于「北极星指标」（业务关键指标）。 我最近的思考有了一些变化。前一段时间我们团队关注的指标是「持续有效托管事务数」，但是今天我在 PPT 上改了两个字，变成了「持续有效托管事务价值」。因为数量会有一个问题：举例来说，我们手机助手最高频的用户任务是定闹钟。定闹钟也是一个持续托管的任务，比如帮我定一个每天早上 7 点的闹钟，但这个任务的价值是低的。 反面是高价值任务。比如还是针对销售，如果PA能够帮助他持续跟踪客户、把客户拿下，对他来说，无疑是更高价值的事情。如果我们用事务数量来监控指标，就会出现非常大的权重失衡。所以我最近的思考是，把单位结果价值作为权重加进去，会得到比较好的牵引。 在姜昱辰看来，PA 的技术壁垒是「与用户共生共成长的能力」｜图片来源：极客公园 当然，这是非常high-level的指标，再往下拆解，日常我们会监控任务完成率、委托深度以及成本等指标。 最后一个是关于壁垒。我们之前在这个平台上讲了很多关于 Memory 的东西。到了 2026 年底，上下文的重要性已经比去年、前年更有共识了。 但我最近的一个思考是， 上下文本身不构成壁垒。 我们做了小布记忆，用户每天会记录很多东西。难道这就是我们的壁垒吗？ 真正构成壁垒的是让双方持续变好。 PA 产品可以从一类人一件长期事务展开｜图片来源：极客公园 今天这个 AI 特别了解我，记了我很多上下文，也知道我在极客公园讲过什么，但如果它只是记下来，其实也帮不了我什么。 但是，如果它持续帮助我成为一个更好的演讲者、一个更好的产品经理，它里面就会有很多我的经验沉淀，也会让我变得更强。它原来可能是一个 40 分的教练、40 分的陪伴，持续陪着我工作，可能就变成了 80 分，也把我这两年的经验沉淀下来了。 假设友商 B 出了一个同类产品，大家也不会想去换，因为这个PA是你自己养成的。 这才是真正的壁垒，真正的用户黏性。 它是一个系统性工程，光收集上下文是没有用的。 你要把整个 Agent 系统设计成一个持续增强的系统，而不是一个上下文收集器。 这是我们最近在观点上比较大的一个更新。 最后，最近讲 PA 的人特别多，比去年我在极客公园这个平台上听到的多一千倍，大家都在聊Muse、Instinct 这样的产品。如果你想切入 PA 这个领域，我的建议是，不要从通用 PA 开始，不要上来就做一堆连接器，再做一套 Memory System。这个东西很复杂，一上来就做这些东西是不太合理的。 我们的建议是，从一类人的一件长期事务开始。 找你最熟悉、最理解的人群，深入理解到底什么事情需要被长期跟踪、长期解决，再围绕这件事情构建他们所需要的 Connector（连接器）和 Memory System（记忆系统）。这是一个比较合理的过程，也回到了我前面讲的，你要搭建的是一个系统，而不是一个上下文收集器。 04 心力球： 为什么 OPPO 要做一款 9.8 克的 AI 硬件？ 我们的观点是，让持续感知能力真正帮助一类用户完成价值闭环。正是基于这样的观点，我们今年做了这样一款硬件，就是我手上这个「心力球」，它特别小。 接下来进入第二部分，介绍一下这个产品。 这个产品的初衷是什么？首先，OPPO 一直认为， 个人连续上下文是 AI 时代的核心资产。 正是因为这个，我们做了一键闪记功能。 生活中有很多事情会被忘掉，比如你刚收藏了一个练马甲线的 10 分钟教程，等你想用的时候却找不到了。或者到了月底，你完全不知道自己的钱花到哪里去了。 一键闪记就是帮你持续地把这些上下文收集起来，在需要的时候能够随时问出来。比如我的机票在哪里、机票是几点钟的、我上个星期收藏了什么内容。 姜昱辰介绍 OPPO AI 心力球｜图片来源：极客公园 我们在手机上专门做了一个按键，按一下就会把当前的内容收藏下来。比如刷到一家餐厅，被种草了，一键闪记，它就被记下来了。群聊里的内容也一样。之后你可以直接问小布，我上个星期收藏的餐厅是什么，它就会告诉你。 这个功能上线以后，很多用户非常喜欢，确实解决了很多人生活中的真实痛点。但我们也发现，虽然帮用户记了很多东西，用户也愿意持续记录，但是 记下来之后再问出来，可能只发挥了这些数据 10% 甚至 5% 的价值。 这些数据还有更大的价值没有发挥出来。比如用户收藏了很多教程，背后可能有一个真实的学习或者成长诉求，但如果没办法把上下文连起来，我们就很难了解用户的真实痛点。 如果只有用户手机上的上下文，线下的对话、临时冒出来的想法都不在手机屏幕里，上下文就是不连续的，我们没有办法给用户提供一个完整的、帮助他持续进步的系统，我们也没办法为用户实现持续跟踪、把事情做成的价值。 我们意识到，光有手机上的一键闪记是不够的，这是做这个产品的初衷——有了这个想法之后，我们做了 OPPO AI 心力球。它只有 9.8 克，最大的特点就是无感，戴上去之后一天都不用管它。 OPPO AI 心力球的形态和理念｜图片来源：极客公园 所以刚上线的时候，用户提及最多的一个问题是「经常忘了它的存在，就把它丢进洗衣机里一起洗了」。 从设计的第一天起，我们就把长时间续航和无感佩戴作为硬件设计的第一出发点。所以在续航和重量上，我们应该是全行业做得最极致的。 05 从 产品经理 到教师， 谁在使用全天候 AI？ 我们大概在 10 月份启动了先行者计划，现在还没有正式上市，但已经有一些先行者在使用了。 我们发现了四类典型用户，大家可以看看跟你们想象的是不是一样。 第一类是产品经理。 举个例子，我们产品经理，他现在每天都戴着这个设备，让它帮自己跟踪每一天的事情。 比如他每天有几件事情要跟进，心力球会在每天晚上告诉他，今天每件事情的闭环情况如何、有哪些遗留事项，第二天早上再告诉他应该做什么。 有一天早上他跟我开玩笑说， 如果没有这个设备，这个活儿得不少时间来干。 现在有了这个设备，他可以快速把所有项目管理好，有更多时间去思考产品本身和用户侧的问题。 OPPO 的垂直类 PA 根据职业对用户画像做了区分｜图片来源：极客公园 第二类是管理者。 我举一个Pete（刘作虎，OPPO 高级副总裁、首席产品官）的例子。有一天，心力球跟他说了一句话：「你的平常心被稀释了。」 什么是平常心？这是我们的企业文化——「不能被竞争蒙蔽了双眼，不要盲目焦虑，要保持一种更健康、更长久的企业经营模式」。这个文化价值观在很多企业内部的会议和沟通中都会被反复提及。 但为什么那天心力球会跟 Pete说，你的平常心被稀释了？ 因为他最近开会容易急。心力球感知到，他背后的原因是最近焦虑。所以它提醒 Pete：「你的平常心被稀释了，你要注意一下。」这是他们之间的一个 Moment。 作为一个管理者，除了跟进事情、记录现场，更痛的需求其实是监控自己的心力变化，有时候需要一面第三方的镜子，帮你反映出来。 第三类人群是销售。销售跟管理者有非常相似的地方。 我们有一个用户，他是做 To B 销售的，每天戴着这个设备跟进单子。 有一天，心力球跟他说：「你的单子丢了，是因为你在第三次沟通的第 41 分钟，客户提到现在的供应商存在一个问题，服务响应太慢。你没有听到，也没有回应。在后面的四次沟通中，客户再也没有提起过。」 为什么那天心力球会告诉他这件事？因为那天他开了一个季度复盘会，他认为丢单的原因是客户的切换成本太高了。 晚上心力球就告诉他：「不是的，其实是客户讲了一个需求痛点，但是你把它忽略了。」 他当时就觉得，自己真的发现了问题，这对提高成单率是有帮助的。 最后一类人群，是我们在最近的先行者计划中发现的最有意思的人群。事实上，我们一开始没有意识到这个人群会有这么大的需求，就是教师。 我们有一个做雅思教培的用户。他最直接的需求是，每天要给很多学生写一对一的教学反馈。有了这个设备以后，他可以很快地一键生成反馈，让他觉得很爽。 除此之外，为什么他选择我们的产品，而不是市面上的录音产品？一个很大的原因是，我们可以帮他做教学复盘。 他是一个二十几岁的雅思教师，有进一步迭代自己课程、不断进步的诉求。他每天都戴着我们的产品，让它持续陪伴自己做每一次教学的复盘。用了一段时间以后，他也结合心力球给出的反馈，对自己的教学做了很多迭代。 这也是一个非常典型的用户群体。 06 AI 的价值， 从帮你记录到帮你成长 我们把这个产品定义为一个真正属于你的个人 AI 幕僚，内部的产品理念是「631 金字塔」。 PA 的能力金字塔尖，或许是用户的认知成长｜图片来源：极客公园 首先是忠实记录你的沟通，保留真实的沟通过程。 其次，在这个基础上能够识别重点，帮助你跟进事情。对销售来说，一个单子就是一个项目；对普通用户来说，生活中也有很多事情，比如我要培养某一个爱好，它也是一个项目。心力球会自动识别，并且帮你持续跟踪。 最后的「1」，也是我们这个产品跟很多产品不一样的地方，是我个人最喜欢的功能 ：它能够在回看经历、持续推进事情的过程中给你带来成长。它会持续地像一面镜子一样观察你的生活，在效率、情绪、精神力和心力上，为你提供一些帮助。 OPPO AI 的产品特点｜图片来源：极客公园 总结一下，我们这个产品就是聚焦事情、助你成事、带你成长。 除此之外，我们支持开放的生态，可以把它接入各种 AI 工具，包括 千问办公、豆包工作、WorkBuddy等。隐私方面，我们采用了 PCC（Private Computing Cloud，私密计算云），不留存用户原始录音，所有数据处理都会在 PCC 环境中进行。 最后，大家可能很好奇，为什么我们现在开始做硬件？ 我们做 OPPO AI 心力球，是跳出手机终端、迈向更多 AI 终端形态的一步。接下来，我们会持续在 PA 和围绕 PA 的硬件生态上，为大家提供更多、更好的产品。 谢谢大家！ *头图来源：极客公园 本文为极客公园原创文章，转载请联系极客君微信 geekparkGO",
-        "url": "http://www.geekpark.net/news/375094",
-        "source": "极客公园",
+        "tag": "IT之家",
+        "title": "《异环》移动端将实装高通骁龙 Lumen 实时全局光照技术：1.6 版本 12 月 17 日上线，iQOO 16 与 Pad Ultra 首发",
+        "summary": "IT之家 12 月 9 日消息，在今日举行的《异环》1.6 版本前瞻节目上，官方宣布移动端 Lumen 实时全局光照将于 12 月 17 日随 1.6 版本“绯愿的终幕曲”正式在高通骁龙平台实装。 iQOO 官方随后发文，宣布 iQOO 16 与 iQOO Pad Ultra 将独家首发支持这一特性。 Lumen 是虚幻引擎 5 面向 PC 与主机的高端全局光照系统，能让光线在物体表面实时反射、传播并随场景变化响应，是消除画面“布景感”的关键渲染能力。 iQOO 16 与 iQOO Pad Ultra 共同搭载了第六代骁龙 8 超级至尊版，以及 iQOO 自研电竞芯片 Q4。 据 iQOO 介绍，Q4 采用三核架构，渲染核、光追核与 AI 核均完成迭代，官方称其为支持“全场景光线追踪 + 游戏超分 + 游戏超帧”三位一体的独立显示芯片。iQOO 在 9 月的技术沟通会上曾披露，基于 Q4 的 Mobile Lumen 预研方案，单帧功耗增量约为原生 PC 管线 Lumen 的三分之一。 高通介绍称，虚幻引擎 5.8 引入的 Lumen Lite 在保留全局光照效果的同时，性能约为高质量模式的两倍。骁龙游戏工作室进一步针对 Adreno GPU 定制了移动端延迟渲染器上的 Lumen 运行方案，并在半精度计算、管线效率与距离场更新等环节做了针对性调整。高通在 10 月的 Unreal Fest Shanghai 2026 上给出的数据是：在第六代骁龙 8 超级至尊版上，Lumen 可在维持 60FPS 的同时将功耗控制在 5W 以内。 除了 Lumen 视效外，《异环》1.6 版本本身也带来了规模不小的内容更新，包括两位新角色，以及随新角色上线的限定棋盘、时装。 《异环》1.6 版本上半卡池为新角色妮夏（火属性），下半期为绘莉（咒属性），二者均属“下三环”体系。妮夏的特色是借助长发在楼宇间摆荡穿梭，兼顾跑图与战斗。 1.6 版本同步新增 Offline 房车、奇迹花车、新越 SW01 RS 三款载具，大世界交互物品“星诞树”与意象竞逐、昔日旧影、鬼外之境等玩法一并上线。 IT之家附《异环》1.6 版本前瞻直播兑换码： CRAZYPUKALAND RVRomance FINALE1217",
+        "url": "https://www.ithome.com/1/039/547.htm",
+        "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-09",
-        "tag": "爱范儿",
-        "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
-        "summary": "改图比生图更重要 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1699718?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
+        "tag": "量子位",
+        "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+        "summary": "白菜价满血MiniMax H3",
+        "url": "https://www.qbitai.com/2026/12/516214.html",
+        "source": "量子位",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-09",
-        "tag": "少数派",
-        "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-        "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。 查看全文",
-        "url": "https://sspai.com/post/120249",
-        "source": "少数派",
-        "region": "cn",
+        "tag": "Ars Technica",
+        "title": "科学家批评美国环保署，称气候变化对健康的影响显而易见",
+        "summary": "Review calls emissions an “indisputable danger to human health.”",
+        "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+        "source": "Ars Technica",
+        "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-12-09",
-        "tag": "爱范儿",
-        "title": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
-        "summary": "· 马斯克、赵长鹏声援遇难华人，家属募款已达 840 万美元 · 消息称英伟达部分董事希望再次推迟提交季报 · 比特币开发者提出抗量子签名方案，贝莱德等机构承诺支持测试 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "region": "cn",
+        "tag": "Ars Technica",
+        "title": "一名士兵因押注马杜罗突袭事件而赚取了40万美元。现在他将接受审判。",
+        "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "MIT Tech Review",
+        "title": "一份里程碑式的报告预测，人工智能将在2030年之前迎来末日。我们核实了这一预测是否正中靶心",
+        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "source": "MIT Tech Review",
+        "region": "en",
         "category": "科技"
       }
     ]
