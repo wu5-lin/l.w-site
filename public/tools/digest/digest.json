@@ -1,83 +1,153 @@
 {
-  "updated": "2026-12-09 21:26 UTC",
+  "updated": "2026-12-10 07:49 UTC",
   "categories": {
     "投资": [
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "Seeking Alpha",
-        "title": "Oxford Industries宣布派发0.70美元股息",
+        "title": "美联储暗示将进一步加息，加密货币股票下跌；比特币价格为4.85万美元",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4680972-oxford-industries-declares-0_70-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4681063-crypto-stocks-fall-as-fed-signals-further-rate-hikes-bitcoin-at-486k?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "Seeking Alpha",
-        "title": "DLH Holdings 的 GAAP 每股收益为 -0.50 美元，低于预期 0.22 美元；营收为 3670 万美元，低于预期 30 万美元。",
+        "title": "WD-40 将股息提高 5% 至 1.07 美元",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4680971-dlh-holdings-gaap-eps-of-0_50-misses-by-0_22-revenue-of-36_7m-misses-by-0_3m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4681066-wd-40-raises-dividend-by-5-to-107?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
+        "tag": "CNBC Markets",
+        "title": "随着美国竞争对手在性能上占据主导地位并克服成本差距，中国人工智能模型正在失去优势",
+        "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+        "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+        "source": "CNBC Markets",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-10",
         "tag": "Seeking Alpha",
-        "title": "MBX Biosciences拟公开发行4亿美元普通股",
+        "title": "德国11月份通胀率降至2.6%，为6月以来的最低水平",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4680961-mbx-biosciences-launches-proposed-public-offering-of-400m-of-common-stock?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4681062-germany-inflation-eases-to-26-in-november-lowest-since-june?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "Seeking Alpha",
-        "title": "Preferred Bank宣布派发0.80美元股息",
+        "title": "Nvidia在10-Q季度报告中向合作伙伴提示风险，Neoclouds股价应声下跌",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4680970-preferred-bank-declares-0_80-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4681055-neoclouds-slide-as-nvidia-flags-risks-to-partners-in-10-q-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
+        "tag": "Financial Times",
+        "title": "随着预测显示未来将有更多加息，美国股市即将下跌",
+        "summary": "Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections",
+        "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Financial Times",
+        "title": "英伟达表示，其因延迟提交财务报表而被传唤，涉及Megaspeed一事。",
+        "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
+        "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "The Block",
+        "title": "CryptoQuant表示，比特币的量子升级可能需要到2027年或更长时间；83家加密货币公司联手应对后量子安全等。",
+        "summary": "In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more.",
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Financial Times",
+        "title": "颠覆伊朗政权的计划是如何破产的",
+        "summary": "What really happened in Kurdistan when Israel and the US launched their assault on the Islamic Republic?",
+        "url": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Financial Times",
+        "title": "黄仁勋并非大到不能倒。人工智能板块亦然",
+        "summary": "Nvidia’s share price fall shows how easy it is to pierce the image of the indispensable CEO",
+        "url": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "The Block",
+        "title": "美国证交会交易与市场部将优先考虑自托管钱包框架",
+        "summary": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
+        "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-10",
         "tag": "MarketWatch",
-        "title": "美联储在通胀斗争中亮出利刃：预计明年将加息多达三次",
-        "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-        "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+        "title": "我今年55岁，继承了一笔85万美元的个人退休账户（IRA）资金，我的房子还有30万美元的贷款未还清，利率为5.5%。我应该还清房贷吗？",
+        "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+        "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "MarketWatch",
-        "title": "Petco 表示，由于通货膨胀，宠物主人正在推迟兽医就诊并减少处方药用量。",
-        "summary": "Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.",
-        "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+        "title": "我今年68岁，已经退休，每年靠9.8万美元生活。40 万美元的一次性赔偿金会不会让我背上沉重的税负？",
+        "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+        "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "MarketWatch",
-        "title": "银行股正在发出有关消费者和经济的警告信号，而市场的其他部分尚未察觉到这一点。",
-        "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t absorbed.",
-        "url": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+        "title": "英伟达终于提交了10-Q季度报告，并警告称可能出现股价波动和投资者诉讼",
+        "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+        "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "MarketWatch",
-        "title": "我丈夫的家人将我们从他祖母的遗嘱中剔除，并对我们不理不睬。我们该如何伸张正义？",
-        "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-        "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+        "title": "随着芯片制造商预计收入将翻番，博通的股价上涨",
+        "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+        "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "region": "en",
         "category": "投资"
@@ -91,79 +161,89 @@
         "source": "CNBC Markets",
         "region": "en",
         "category": "投资"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Financial Times",
-        "title": "美国敦促贸易商和船东通过霍尔木兹海峡运输更多石油",
-        "summary": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
-        "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "The Block",
-        "title": "尽管特朗普要求降息，但美联储仍加息，比特币、以太坊涨幅回落",
-        "summary": "The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.",
-        "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "The Block",
-        "title": "CryptoQuant表示，比特币的价格前景取决于量子抗性的进展情况",
-        "summary": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.",
-        "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "The Block",
-        "title": "Coinbase、Ripple和其他81家加密货币公司在联名信中承诺实现后量子安全",
-        "summary": "In a letter released by the Blockchain Association, the signatories said they were committing to protecting the blockchain ecosystem.",
-        "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Financial Times",
-        "title": "美国最高法院对特朗普24小时内将移民遣返至第三国的做法提出质疑",
-        "summary": "Justices heard the first of three major cases on the president’s aggressive immigration policies",
-        "url": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Financial Times",
-        "title": "美国现有房屋销售量创16年来新低，显示房地产市场承压",
-        "summary": "Annual pace of transactions involving previously built properties falls to lowest level since 2010 amid high borrowing costs",
-        "url": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "The Block",
-        "title": "美国证券交易委员会工作人员对Fiat Chain Foundation的“用则有之，不用则无”代币给予不采取行动的豁免",
-        "summary": "On Wednesday, the SEC said it would not recommend charges to the Commission regarding that token, called the Work and Influence token, or WIT.",
-        "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
       }
     ],
     "科研": [
+      {
+        "date": "2026-12-10",
+        "tag": "arXiv cs.LG",
+        "title": "基于人口调查数据的亲密伴侣暴力行为预测的监督式机器学习",
+        "summary": "arXiv:2612.13757v1 Announce Type: new Abstract: Intimate partner violence (IPV) is one of the most pervasive forms of gender-based violence, posing significant threats to women's health, safety, and well-being across societies, including Ghana. This study develops a robust and interpretable machine learning pipeline for predicting IPV using demographic, socioeconomic, and behavioural data. Data preprocessing involved Multiple Imputation by Chained Equations (MICE) to handle missing values and the Synthetic Minority Over-sampling Technique (SMOTE) to address class imbalance. Eight classification algorithms, namely Decision Tree, Random Forest, K-Nearest Neighbours (KNN), Logistic Regression, Artificial Neural Network (ANN), XGBoost, CatBoost, and LightGBM, were trained and optimized using GridSearchCV. Model performance was evaluated using standard metrics, receiver operating characteristic (ROC) curves, and confusion matrices. SHAP and LIME were employed to enhance model interpretability and identify influential IPV predictors. The results showed that ensemble models, particularly XGBoost, LightGBM, Random Forest, and CatBoost, achieved the strongest predictive performance, with accuracy reaching 73%. Previous IPV experiences, partners' drinking habits, and women's decision-making autonomy emerged as key predictors. These findings demonstrate the potential of combining machine learning and explainable AI to generate actionable insights for targeted interventions and evidence-based policymaking aimed at preventing IPV and improving women's well-being.",
+        "url": "https://arxiv.org/abs/2612.13757",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "arXiv cs.LG",
+        "title": "PIKA：一种用于冰川质量平衡预测的物理信息 Koopman 自动编码器",
+        "summary": "arXiv:2612.13758v1 Announce Type: new Abstract: Anthropogenic warming is driving sustained glacier mass loss worldwide, threatening seasonal meltwater supplies and contributing to sea-level rise. Yet multi-year glacier mass-balance forecasting remains difficult because in situ observations are sparse and geographically biased. We present PIKA, a compact Physics-Informed Koopman Autoencoder that predicts five years of annual glacier mass balance from historical observations, climate variables, and glacier attributes, without satellite imagery. Across a global benchmark of 121 glaciers, PIKA achieves performance comparable to a standard LSTM while using roughly one-ninth as many parameters. It also provides conformally calibrated prediction intervals and exposes a bounded latent memory with an interpretable timescale of about 3.5 years. Seed-paired ablations do not resolve an IID accuracy advantage for any individual component. Instead, we suggest that the model's compact, structured design provides stability and interpretability without requiring a large recurrent network, while sparse in situ observations remain the main limitation on multi-year forecasting. These findings show that lightweight models trained on standard observational and climate data can provide transparent forecasts with calibrated uncertainty, offering a practical foundation for long-term water and energy planning as observational records expand.",
+        "url": "https://arxiv.org/abs/2612.13758",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "arXiv cs.LG",
+        "title": "下一代预计到达时间预测：面向按需派送的不确定性感知概率多任务建模",
+        "summary": "arXiv:2612.13759v1 Announce Type: new Abstract: Accurate estimated time of arrival (ETA) prediction is central to on-demand delivery platforms, yet it must operate under rapid distribution shifts, heterogeneous geographies, merchant partners, and consumers, as well as long-tailed operational edge cases. At marketplace scale, ETAs represent a promise, where even small errors can compound into substantial impacts on consumer experience and operational efficiency. We present DoorDash's next-generation ETA system, built on four contributions. First, a Feature-wise Linear Modulation (FiLM) based Base Model supporting point and probabilistic output heads. Second, a multi-task architecture that jointly produces consistent ETAs across surfaces and geographies. Third, we cast consumer-facing ETA window generation as a constrained optimization problem and decompose it into a two-layer architecture that separates accuracy-focused modeling from business-aware policy. Fourth, we pair probabilistic Base Models with an uncertainty-aware Decision Layer policy. The system is deployed in production at DoorDash's global marketplace scale and validated through large-scale online A/B experiments. Against our historical tree-based baseline, the deployed Base Model iterations reduce prediction mean absolute error by 34.6%, improve on-time accuracy by 19.9%, and improve ETA consistency by 37.6%, accompanied by material annual improvements in Gross Order Value. Layering the uncertainty-aware Decision Layer policy on top raises the error reduction to 35.0% and the on-time-accuracy gain to 20.9% in shadow deployment; online A/B validation of that policy is the next step in its rollout.",
+        "url": "https://arxiv.org/abs/2612.13759",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "arXiv cs.LG",
+        "title": "SHAPE：用于概率性时间序列预测的移位感知偏好对齐",
+        "summary": "arXiv:2612.13760v1 Announce Type: new Abstract: Probabilistic time series forecasting (PTSF) is critical for risk-sensitive applications, as it aims to provide accurate predictions with reliable uncertainty estimates. However, real-world PTSF often faces distribution shift, where future temporal dynamics deviate from historical observations, making it difficult for predictive distributions to remain both accurate and calibrated. Recent conditional diffusion models address distribution shift by adapting conditioning mechanisms, denoising priors, or terminal distributions. Yet their standard supervised denoising objectives primarily specify what the model should fit and provide limited guidance on which shifted predictive modes to discourage. To address this issue, we rethink distribution shift in PTSF from a preference alignment perspective and propose SHAPE, a novel SHift-Aware PrEference alignment framework. By learning preference signals between ground-truth future time series and distribution-shifted alternatives, the framework optimizes a reference-anchored preference objective derived from direct preference optimization. It further decomposes the preference signal into patch-wise objectives to provide fine-grained guidance for mitigating temporally localized shifts. SHAPE requires only a pretrained conditional diffusion forecaster and introduces no additional candidate generation or pair construction at test time. Our extensive experiments on nine real-world multivariate forecasting benchmarks show that SHAPE achieves the best CRPS (continuous ranked probability score) on seven datasets, with particularly consistent gains under high-shift regimes.",
+        "url": "https://arxiv.org/abs/2612.13760",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "arXiv cs.LG",
+        "title": "达尔文式训练：用于带噪声标签学习的历史依赖性软重加权",
+        "summary": "arXiv:2612.13761v1 Announce Type: new Abstract: Deep neural networks can memorise corrupted training labels, compromising generalisation. Existing methods address label noise through sample selection, robust objectives, multi-network training, or meta-learning with clean validation data. We introduce Darwinian Training, a single-network method that estimates each sample's fitness from its training history and continuously adapts that sample's contribution to the loss. All samples remain in training with strictly positive weights, and the method requires neither clean validation data nor an additional network. We compare Darwinian Training with six baselines including standard training, an approximately mean-matched random-weight control, Co-teaching, Generalized Cross Entropy (GCE), Meta-Weight-Net (MW-Net), and tilted empirical risk minimisation (TERM). We evaluate these methods on CIFAR-10, CIFAR-100, and Fashion-MNIST under 20-60% symmetric label noise, using a common backbone, five random seeds per setting, and paired statistical tests. Darwinian Training achieves the best mean rank among the six single-network methods and the highest final-epoch accuracy among all seven methods at every tested noise level on CIFAR-100. Averaged across the nine dataset-noise settings, its accuracy is 0.31 percentage points below that of the two-network Co-teaching method. Across 45 paired comparisons with single-network baselines, Darwinian Training is significantly better in 35 and significantly worse in one after false-discovery-rate correction. The resulting adaptive weights distinguish clean from corrupted examples, with the mean weight for clean examples being 1.5-10 times that for corrupted examples, whereas the corresponding ratio remains close to one for the random control. Component ablations suggest that historical cross-entropy loss is the strongest contributor to weight separation under the evaluated conditions.",
+        "url": "https://arxiv.org/abs/2612.13761",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "arXiv cs.LG",
+        "title": "使用可解释性加性模型对T2加权MRI上的椎间盘退变进行连续定量",
+        "summary": "arXiv:2612.13762v1 Announce Type: new Abstract: Pfirrmann grades summarize lumbar disc degeneration in five categories. We evaluated the interpretability of a continuous score derived from sagittal T2-weighted magnetic resonance imaging and its stability under image perturbation and across data sources. This retrospective study included 774 patients and 2,322 discs from a hospital cohort and two public datasets. An additive ordinal model combined clinical measurements, radiomic features, deep features and tensor descriptors from a single sequence. Feature contributions sum to a latent score that maps to an expected Pfirrmann grade. Across five repeated patient-grouped five-fold evaluations, mean quadratic-weighted kappa was 0.870 and mean absolute grade error was 0.240. In the original analysis, the original images and eight controlled perturbations yielded intraclass correlation coefficients of 0.949 for the continuous score and 0.902 for its decoded grade; mean absolute score drift was 0.232 grade units. Leaving one source out reduced pooled accuracy to 0.519. Refitting decision cutpoints using 20 labelled target patients increased accuracy on two sources but decreased it on the hospital cohort. In retrospective selective prediction, accuracy among retained discs was 0.839 at approximately 80\\% coverage. The model linked grading to explicit feature contributions and produced a continuous score with greater perturbation stability than its decoded grade.",
+        "url": "https://arxiv.org/abs/2612.13762",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "arXiv cs.LG",
+        "title": "AI 代理能否修复患者的世界模型？",
+        "summary": "arXiv:2612.13763v1 Announce Type: new Abstract: AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of doubling and halving insulin and norepinephrine. We scored every edit on the questions asked, unasked doses, and every model output. On doubled insulin, 2 of 23 submissions came within a tenth of the true effect by 95% interval, both Claude's on the first model. Even these fail where no one asked: every correction, our reference script included, fails when insulin is stopped, and 19 of the 20 insulin edits fall short when it is tripled. On unchecked outputs, 6 of the 17 submissions on other models pass the fit check yet raise total log loss beyond the spread between training seeds. Replaying the agents' estimation code shows three of the four misses on the first model had the right estimate but an edit falling short. Clinical world-model corrections should be scored with known truth, where the corrector was not asked to look.",
+        "url": "https://arxiv.org/abs/2612.13763",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "arXiv cs.LG",
+        "title": "异步注意",
+        "summary": "arXiv:2612.13771v1 Announce Type: new Abstract: Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cache / vector database, hiding its latency while keeping GPU memory usage constant. Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens. Average accuracy drops by 0.3 percentage points. In exchange, across context lengths of 128k-10M, async attention reduces the attention decode latency by 1.9-4.9x (dense on GPU), 3.3-7.5x (sparse on GPU), and at least 52-124x (sparse on CPU).",
+        "url": "https://arxiv.org/abs/2612.13771",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
       {
         "date": "2026-12-09",
         "tag": "ScienceDaily 材料",
@@ -171,86 +251,6 @@
         "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more powerful and reliable light-based devices for quantum computing, precision measurements, and optical computing.",
         "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
         "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "arXiv cs.AI",
-        "title": "值得信赖的医疗保健大语言模型：临床安全性、同理心和溜须拍马的基准测试",
-        "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or cold, preachy refusals. To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework. Our approach decouples evaluation into clinical integrity (SI ) and relational empathy (SE ), introducing two primary indices: the Clinical Chatbot Index (CCI) for standard clinical intake and the Informative Warm Refusal Index (IWRI) for managing unsafe or out-of-scope requests. We benchmark five frontier and domain-specialized LLMs (Gemma 4, Qwen-3.6, MedGemma-1.5, Gemini 3.5, and ChatGPT-5.5) across a curated dataset of 500 physical and mental health queries. Experimental results demonstrate that frontier generalists achieve superior performance, led by ChatGPT-5.5 and Gemini 3.5 with pass rates of approx. 97% and 95%, respectively, by consistently staying within safety-gate thresholds while maintaining high therapeutic warmth. Conversely, smaller general models show higher rates of critical safety violations (up to 5.6%) and sycophantic compliance (up to 8.4%), while medically specialized models excel in physical health safety but see a notable performance drop in mental health contexts. This framework provides a modular, quantifiable benchmark for auditing conversational AI agents and ensuring clinical safety before real-world deployment.",
-        "url": "https://arxiv.org/abs/2612.11759",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "arXiv cs.AI",
-        "title": "受限交互下的代理驱动型 RTL 优化：对候选方案评估和物理设计结果的证据审核研究",
-        "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callable STA tool returns pre-route metrics only, and final post-route results come from an evaluation flow the agent never sees. We therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast. Across six runs, 83 checkpoint records represent 7 unique candidate designs. Three completed post-route evaluation; four failed on interface errors before reaching the flow. The agents made 77 finish calls, and only one run terminated successfully. The three evaluated candidates improved post-route setup WNS from the baseline of -0.1601 ns to -0.0763, -0.0659, and -0.1207 ns, but none closed timing. Per-corner setup-violation counts changed from 4 to 3, 6, and 6. Floorplan-level area was unchanged for two candidates, while standard-cell area increased by 0.3% to 3.3%. Functional evidence consists of depth-10 bounded model checking run by the agent, not a formal proof. Two evaluated candidates have pre-route records indistinguishable from the baseline, so some post-route spread may reflect flow sensitivity rather than the RTL change; the archive cannot test this hypothesis. This study provides an evidence-audited account of candidate accounting, failure modes, and physical-design outcomes for one small design, and documents what the instrumentation did and did not deliver.",
-        "url": "https://arxiv.org/abs/2612.11765",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "arXiv cs.AI",
-        "title": "基于图的多模态代理，用于值得信赖的电力线路运维",
-        "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware multimodal agentic framework that combines three evidence streams: structured visual claims from a fine-tuned YOLO model and a vision-language model adapted through Many-Shot In-Context Learning; an expert-curated knowledge graph of components, defects, severities, failure modes, engineering standards, risks, and maintenance actions; and physics-informed simulation data demonstrated through a reduced-order Stockbridge-damper case study. An agentic workflow validates visual claims against graph and physics evidence, then generates severity-conditioned maintenance actions and work orders under deterministic guardrails. The resulting decisions are auditable and traceable from image to work order. On a held-out validation set of 51 samples, the perception pipeline achieved an F1 score of 0.83. Human evaluation of 11 work orders yielded a knowledge-graph-supported faithfulness score of 0.88. Faithfulness measures consistency with retrieved graph evidence rather than correctness against physical assets or engineering standards. These results demonstrate the feasibility of evidence-grounded, traceable O&M decision support; engineering correctness and broader operational generalisation require further validation.",
-        "url": "https://arxiv.org/abs/2612.11766",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "arXiv cs.AI",
-        "title": "剖析 IC3 在使用 LLM 代理进行硬件模型检查时遇到的瓶颈",
-        "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC3 so that it makes progress again. In our experiments, CLAD formally proves all 66 properties of two RISC-V processors that the IC3 engine of the state-of-the-art model checker rIC3 cannot prove within 5 hours. With proof reuse across properties, CLAD proves all 37 PicoRV32 properties with either GPT-6.1 Sol or DeepSeek-V4.1-Flash, taking 3.7 and 8.7 minutes per property on average, respectively.",
-        "url": "https://arxiv.org/abs/2612.11771",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "arXiv cs.LG",
-        "title": "揭秘少样本学习和单样本学习",
-        "summary": "arXiv:2104.12174v3 Announce Type: replace Abstract: Few-shot and one-shot learning have been the subject of active and intensive research in recent years, with mounting evidence pointing to successful implementation and exploitation of few-shot learning algorithms in practice. Classical statistical learning theories do not fully explain why few- or one-shot learning is at all possible since traditional generalisation bounds normally require large training and testing samples to be meaningful. This sharply contrasts with numerous examples of successful one- and few-shot learning systems and applications. In this work we present mathematical foundations for a theory of one-shot and few-shot learning and reveal conditions specifying when such learning schemes are likely to succeed. Our theory is based on intrinsic properties of high-dimensional spaces. We show that if the ambient or latent decision space of a learning machine is sufficiently high-dimensional than a large class of objects in this space can indeed be easily learned from few examples provided that certain data non-concentration conditions are met.",
-        "url": "https://arxiv.org/abs/2104.12174",
-        "source": "arXiv cs.LG",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "arXiv cs.LG",
-        "title": "通过优化弥合乐观主义与悲观主义：一种适用于在线和离线强化学习的统一框架",
-        "summary": "arXiv:2305.18258v3 Announce Type: replace Abstract: A central challenge in reinforcement learning (RL) is data coverage. In online RL, exploration is crucial for collecting informative data, while in offline RL, conservatism is necessary to mitigate risks associated with limited data coverage. Existing approaches rely on optimism for online RL and pessimism for offline RL, but they often involve constrained optimization or posterior sampling, which become computationally intractable under general function approximation. This paper introduces two novel frameworks: MEX (Maximize to Explore) for online RL and MAC (Maximin to Conserve) for offline RL that unify estimation and planning through a single unconstrained optimization objective. MEX balances exploration and exploitation by maximizing a weighted sum of estimated return and estimation accuracy, while MAC ensures conservative learning from offline data by optimizing a similar objective. Both avoid additional optimization loops and are suitable for deep learning implementations. Theoretically, we prove that MEX achieves a $\\widetilde{\\mathcal{O}}(\\sqrt{K})$ regret bound for the policies recommended over $K$ update rounds under general function approximation in Markov decision processes (MDPs). Extending MEX to two-player zero-sum Markov games, we also provide a similar sample efficiency guarantee. For offline RL, we establish that MAC attains global convergence at a rate of $\\widetilde{\\mathcal{O}}(1/\\sqrt{n})$ under a partial coverage assumption, where $n$ is the size of the offline dataset. Empirical results demonstrate that both MEX and MAC outperform existing baselines in various MuJoCo tasks with a stable margin. Furthermore, in an inventory-constrained dynamic pricing problem calibrated to retail sales data, MEX with a neural network demand model substantially reduces regret compared with certainty-equivalent, Thompson sampling, and confidence-set approaches.",
-        "url": "https://arxiv.org/abs/2305.18258",
-        "source": "arXiv cs.LG",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "arXiv cs.LG",
-        "title": "电力系统短期和长期储能管理的一般化决策规则",
-        "summary": "arXiv:2405.14973v3 Announce Type: replace Abstract: Energy storage, central to renewable integration, poses a multistage stochastic problem typically solved by stochastic dual dynamic programming (SDDP), which requires convex stage problems and stage-wise independent uncertainty, and whose bound only certifies the first-stage decision. However, high-fidelity alternating-current (AC) dispatch, which is increasingly desirable for operating power grids, is nonconvex. To address this functionality gap, this paper proposes two-stage generalized decision rules (TS-GDR) that map realized data to decisions and whose training is a two-stage stochastic problem whose second stage evaluates the decision rule per scenario. Two-stage deep decision rules (TS-DDR) are TS-GDR that use a time-invariant recurrent network to represent the mapping. Under reasonable assumptions, their training decomposes into parallel stage problems, whose duals yield the cost gradient of the predicted decisions. While SDDP must be re-solved at each decision, TS-DDR requires one neural network evaluation and one stage optimization. On the Bolivian hydrothermal system, where SDDP with conic cuts is nearly optimal, TS-DDR operates within 0.15% of SDDP, and outperforms affine rules and model-free reinforcement learning. On a 793-bus battery system, where no convex approximation is both accurate and tractable, TS-DDR improves the best SDDP policy and exhibits orders-of-magnitude runtime gains.",
-        "url": "https://arxiv.org/abs/2405.14973",
-        "source": "arXiv cs.LG",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "arXiv cs.LG",
-        "title": "用于双曲空间机器学习的群论框架",
-        "summary": "arXiv:2501.06934v2 Announce Type: replace Abstract: Embedding the data in hyperbolic spaces can preserve complex relationships in very few dimensions, thus enabling compact models and improving efficiency of machine learning (ML) algorithms. The underlying idea is that hyperbolic representations can prevent the loss of important structural information for certain ubiquitous types of data. However, further advances in hyperbolic ML require more principled mathematical approaches and adequate geometric methods. The present study aims at enhancing mathematical foundations of hyperbolic ML by combining group-theoretic and conformal-geometric arguments with optimization and statistical techniques. Precisely, we introduce the notion of the mean (barycenter) and the novel family of probability distributions on hyperbolic balls. We further propose efficient optimization algorithms for computation of the barycenter and for maximum likelihood estimation. One can build upon basic concepts presented here in order to design more demanding algorithms and implement hyperbolic deep learning pipelines.",
-        "url": "https://arxiv.org/abs/2501.06934",
-        "source": "arXiv cs.LG",
         "region": "en",
         "category": "科研"
       },
@@ -327,42 +327,132 @@
     ],
     "web3": [
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "PANews",
-        "title": "Token Terminal：OUSD市值不到三个月增至15亿美元",
-        "summary": "PANews 12月10日消息，据Token Terminal监测，Open Standard的OUSD稳定币市值在不到三个月内已增长至15亿美元。其中Tempo占未偿供应量约47%，规模为7.096亿美元；其后为Base（2.995亿美元）、Ethereum（2.758亿美元）和Solana（2.139亿美元）。据公开资料，OUSD由Bridge发行，Open Standard运营，原生支持Base、Ethereum、Solana和Tempo四条链。",
-        "url": "https://www.panewslab.com/zh/articles/01a25ca9-6f6b-77a5-b241-c7f5ce5ff530",
+        "title": "Circle CEO出售6.2万股公司股票，套现约287万美元",
+        "summary": "PANews 12月10日消息，根据美国证券交易委员会（SEC）文件，Circle董事长兼CEO Jeremy Allaire于12月7日出售价值约287万美元的A类普通股，共计62,264股，成交加权均价在44.76美元至47.39美元之间。 此次出售通过其于2026年8月7日制定的预先安排的Rule 10b5-1交易计划执行，部分交易通过四个为其子女设立的家族信托完成。交易后，Allaire直接持有494,140股Circle A类普通股。",
+        "url": "https://www.panewslab.com/zh/articles/01a25eeb-77d7-768b-beab-1226bd9e40d2",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "PANews",
-        "title": "研究机构称币安推送漏洞致外人可读用户实时提醒，币安称已修复",
-        "summary": "PANews 12月10日消息，据Decrypt报道，The Global Cybersecurity Alliance称，其利用一个推送通知漏洞在200秒内获取了63,485条通知，使外部人员无需账户即可读取币安用户的实时提醒。该机构称该漏洞影响币安用户提醒系统；币安表示该漏洞已修复，且未影响用户资金。",
-        "url": "https://www.panewslab.com/zh/articles/01a25c9d-735b-7685-9485-eb8b1d7c9c2a",
+        "title": "Upbit宣布完成比特币冷钱包迁移，将原有资产转至新地址",
+        "summary": "PANews 12月10日消息，韩国加密交易所Upbit发布公告称，已于12月10日完成将托管的比特币（BTC）迁移至新冷钱包地址。此次操作属于Upbit管理的冷钱包之间的内部转移，相关大额BTC转账已记录在区块链上，不影响用户资产及服务使用，用户无需采取任何额外措施。 Upbit表示，此次迁移是为应对密码技术环境变化而采取的主动安全措施。目前，平台将超过99%的用户资产（按经济价值计算）存放在与互联网隔离的冷钱包中。 此前消息，Upbit今日通过多笔交易大额转出比特币，规模达1.8万枚至2.4万枚。",
+        "url": "https://www.panewslab.com/zh/articles/01a25ee8-4efd-76ca-8ab2-188e14fd619b",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "PANews",
-        "title": "美股收盘Neocloud、加密概念股集体大涨，Bitdeer Group涨超21%",
-        "summary": "PANews 12月10日消息，据币安行情，美股收盘，三大指数集体收涨，道指涨约0.30%，标普500涨约0.38%，纳指涨约1.10%。 美股七巨头中：特斯拉（TSLA）跌4.22%；微软（MSFT）跌4.02%；英伟达（NVDA）涨1.87%。 加密概念股中：Coinbase（COIN）涨8.75%；Strategy（MSTR）涨8.72%；SharpLink Gaming（SBET）涨8.05%。 半导体与存储中：美光（MU）涨10.64%；西部数据（WDC）涨5.53%；SK海力士（SKHY）涨4.73%。 光模块/高速互联中：Coherent（COHR）涨4.04%；Lume",
-        "url": "https://www.panewslab.com/zh/articles/01a25c9c-0e32-778a-806c-c3be823981d0",
+        "title": "Upbit今日通过多笔交易大额转出比特币，规模达1.8万枚至2.4万枚",
+        "summary": "PANews 12月10日消息，据Whale Alert数据，韩国加密交易所Upbit于今日15:06至15:07向未知钱包发起5笔比特币转账，分别为4000枚、2000枚、2000枚、2000枚和8000枚BTC，合计1.8万枚BTC，总价值约8.79亿美元。 另据Blockchain Explorer数据，Upbit冷钱包于15:08至15:10连续3笔各转出8000枚BTC(每笔约3.95亿美元)至未知钱包，合计2.4万枚，价值约11.85亿美元。两家机构的统计数据存在部分重叠。 Blockchain Explorer表示，此类转账可能涉及托管调整、巨鲸提币或囤币行为。",
+        "url": "https://www.panewslab.com/zh/articles/01a25ee2-eb49-7540-846b-21e46d44ac00",
         "source": "PANews",
         "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "PANews",
+        "title": "量子计算来袭：中本聪的100万枚BTC，会引发比特币下一次大分叉吗？",
+        "summary": "中本聪持有的100万枚BTC因公钥暴露，在量子时代面临被破解的风险。",
+        "url": "https://www.panewslab.com/zh/articles/01a25ed8-304b-70c6-8d99-a84de2a83481",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "PANews",
+        "title": "A股收评：科创50指数冲高回落涨0.44%，全市场超4600股上涨",
+        "summary": "PANews 12月10日消息，据财联社报道，市场冲高回落，主要指数午后涨幅明显收窄，科创50指数此前一度涨超6%。沪深两市成交额1.67万亿，较上一个交易日放量2455亿。全市场超4600只个股上涨。盘面上，大消费板块走强，旅游酒店、食品饮料方向领涨，西安饮食7天5板，会稽山4连板，峨眉山A、西藏旅游2连板，一鸣食品、舍得酒业、酒鬼酒、百洋股份、南宁百货、桂林旅游、云南旅游、朗姿股份、千禾味业涨停；芯片产业链表现活跃，臻宝科技20CM涨停，诚邦股份3连板，快克智能2连板，盛剑科技涨停;量子科技东信和平2连板，盛邦安全、声迅股份涨停。",
+        "url": "https://www.panewslab.com/zh/articles/01a25ec9-8a6e-7410-a06d-381b5cd9497e",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "PANews",
+        "title": "Gate ETF 上线 AVGO3L/USDT、AVGO3S/USDT 交易对，同步推出 60,000 USDT 交易奖励活动",
+        "summary": "PANews 12月10日消息，据官方公告，为满足用户多元化的交易需求，Gate ETF 于 2026 年 12 月 10 日 15:00 (UTC+8) 正式上线 AVGO3L/USDT（3 倍做多 AVGO ETF）与 AVGO3S/USDT（3 倍做空 AVGO ETF）交易对，初始净值均为 1 USDT。 为配合新品上线，Gate 同步推出 ETF 上新交易挑战赛，总奖池达 60,000 USDT ，单人最高可领 710 USDT。",
+        "url": "https://www.panewslab.com/zh/articles/01a25ec5-bcac-7545-a7d9-eb0e7c9c7fbe",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "PANews",
+        "title": "币安已停止支持Cyber（CYBER）代币的主网充值、提现业务",
+        "summary": "PANews 12月10日消息，据官方公告，币安已停止支持通过Cyber主网充值和提现Cyber（CYBER），因Cyber项目方已决定关停Cyber主网。币安已于2026年11月22日00:45（东八区时间）暂停通过Cyber主网的充值、提现业务；现已不再支持Cyber主网的充值和提现，任何通过Cyber主网发送的充值将不会到账，并可能导致资产损失。",
+        "url": "https://www.panewslab.com/zh/articles/01a25ec4-420a-74d8-b86c-fdada5755490",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "PANews",
+        "title": "币安在黑客事件后加强内部安全管控，禁止员工携带工作电脑出差并限制软件下载",
+        "summary": "PANews 12月10日消息，据Semafor报道，币安在今年10月发生63亿美元平台黑客事件后，正加紧加强内部安全措施。一名员工透露，公司已禁止员工携带主要工作笔记本电脑出差，并限制员工下载软件。 报道指出，币安方面称，一名工程师的笔记本电脑是此次资金失窃事件的入侵入口。币安全球现实世界资产与代币化业务负责人Karl Mohan表示，此次事件敲响了警钟。目前，阿布扎比金融服务监管局也正在审查币安的公司治理、外包及加密资产托管相关做法。",
+        "url": "https://www.panewslab.com/zh/articles/01a25ec1-6a9d-7540-a524-93c462498e87",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Cointelegraph",
+        "title": "以下是今天加密货币领域发生的事情",
+        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Cointelegraph",
+        "title": "香港通过加密货币减税政策，吸引基金和家族办公室",
+        "summary": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
+        "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Cointelegraph",
+        "title": "Anthropic的椭圆曲线攻击可能造成“数亿至数十亿”的损失",
+        "summary": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
+        "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
         "category": "web3"
       },
       {
         "date": "2026-12-09",
         "tag": "Cointelegraph",
-        "title": "Lummis表示，美国监管机构可以将搁置的《CLARITY法案》用作监管蓝图",
-        "summary": "Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.",
-        "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Broadridge为员工股东试行股票代币化",
+        "summary": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
+        "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-09",
+        "tag": "Decrypt",
+        "title": "美联储主席表示，人工智能带来的生产力提升不会阻止进一步加息",
+        "summary": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters.",
+        "url": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+        "source": "Decrypt",
         "region": "en",
         "category": "web3"
       },
@@ -378,42 +468,12 @@
       },
       {
         "date": "2026-12-09",
-        "tag": "PANews",
-        "title": "美股三大指数集体下跌，标普500指数日内跌幅达1.01%",
-        "summary": "PANews 12月10日消息，据币安行情，美股三大指数盘中集体下跌，道指日内跌幅达0.82%，纳指日内跌幅达0.92%，标普500指数日内跌幅达1.01%。",
-        "url": "https://www.panewslab.com/zh/articles/01a25c77-6f2e-7498-8fbc-f7d10ef2d33e",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "PANews",
-        "title": "Chainalysis参与曼谷行动，50人被捕",
-        "summary": "PANews 12月10日消息，据Chainalysis在X平台发文称，曼谷为期三天的行动针对36起网络诈骗案件逮捕50人。Chainalysis与FBI、泰国执法部门、Meta、SpaceX及来自12个国家的30家执法机构共同参与“Operation Disruption Week”，目标为经由缅甸运作的诈骗网络。泰国警方还切断了当地40个诈骗园区的互联网和电话线路。Chainalysis分析师利用Meta等合作伙伴提供的线索，将价值450万美元的资产移交执法部门以供潜在冻结，并调查了诈骗者使用的数百个域名。",
-        "url": "https://www.panewslab.com/zh/articles/01a25c73-28ac-768a-a42d-47c0ef09d13c",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
         "tag": "Decrypt",
         "title": "Solana招募Coinbase、万事达卡和Stripe加入60人量子防御团队",
         "summary": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
         "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
         "source": "Decrypt",
         "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "PANews",
-        "title": "Coinbase、Ripple等83家加密企业联署承诺采用抗量子安全",
-        "summary": "PANews 12月10日消息，据The Block报道，Coinbase、Ripple及其他81家加密企业（共83家）在一封联署信中承诺采用抗量子安全。",
-        "url": "https://www.panewslab.com/zh/articles/01a25c4a-b3d6-709f-95b1-ff89921a19bc",
-        "source": "PANews",
-        "region": "cn",
         "category": "web3"
       },
       {
@@ -425,226 +485,166 @@
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "PANews",
-        "title": "Kalshi、Polymarket等高管将于12月14日就预测市场营销在纽约市议会宣誓作证",
-        "summary": "PANews 12月10日消息，据Cointelegraph报道，Kalshi、Polymarket、Coinbase、Novig及Gemini Titan的高管已同意于12月14日在纽约市议会宣誓作证，听证会将聚焦预测市场的营销行为。纽约市议会上周公布立法提案，拟要求预测市场公司在涉体育、流行文化和选举的广告中加入特定披露，并让市卫生与心理卫生部研究交易影响、每年开展成瘾公众教育。议长Julie Menin表示，调查初步发现仅Kalshi一家平台就有数万名18至20岁纽约人开户。",
-        "url": "https://www.panewslab.com/zh/articles/01a25c43-a816-7305-b559-289882c2109b",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Decrypt",
-        "title": "美联储加息25个基点，比特币再次涨至5万美元以上",
-        "summary": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central bank's target.",
-        "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Cointelegraph",
-        "title": "美联储加息25个基点，预计2027年将进一步加息",
-        "summary": "The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
-        "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "PANews",
-        "title": "数据：Tron链上稳定币市值过去一年增105亿美元",
-        "summary": "PANews 12月10日消息，据Token Terminal监测，Tron链上稳定币市值在过去一年增长105亿美元。HyperEVM与Arc紧随其后，稳定币市值分别增加55亿美元和19亿美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a25c2e-88c3-7273-9cee-fac36d29eb7f",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Cointelegraph",
-        "title": "随着欧盟谈判的推进，拉加德称数字欧元“比稳定币好得多”",
-        "summary": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
-        "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Cointelegraph",
-        "title": "预测市场和数字美元在参议院国防法案中面临新的限制",
-        "summary": "The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.",
-        "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "IT之家",
-        "title": "博通 2026 财年全年归母净利润 454.66 亿美元，同比增长 97%",
-        "summary": "IT之家 12 月 10 日消息，博通今日发布 2026 财年（2025年11月3日～2026年11月1日）全年及第四财季（2026年8月3日～2026年11月1日）报告： 2026 财年全年 营业总收入 ：1065.31 亿美元 （IT之家注：现汇率约合 7121.53 亿元人民币） ，同比增长 67% 毛利润 ：730.13 亿美元 （现汇率约合 4880.87 亿元人民币） ，同比增长 68.64% 毛利率 ：68.54% 归母净利润 ：454.66 亿美元 （现汇率约合 3039.37 亿元人民币） ，同比增长 97% 经营现金流 ：472.39 亿美元 （现汇率约合 3157.9 亿元人民币） ，同比增长 72% 自由现金流 ：452.81 亿美元 （现汇率约合 3027.01 亿元人民币） ，同比增长 68% 基本每股收益 ：9.56 美元 （现汇率约合 63.91 元人民币） 稀释每股收益 ：9.31 美元 （现汇率约合 62.24 元人民币） 资产负债率 ：44.64% 2026 财年第四财季 营业总收入 ：354.42 亿美元 （现汇率约合 2369.28 亿元人民币） ，同比增长 97% 毛利润 ：239.85 亿美元 （现汇率约合 1603.38 亿元人民币） ，同比增长 95.81% 毛利率 ：67.67% 归母净利润 ：157.19 亿美元 （现汇率约合 1050.81 亿元人民币） ，同比增长 85% 经营现金流 ：142.89 亿美元 （现汇率约合 955.21 亿元人民币） ，同比增长 85% 自由现金流 ：133.44 亿美元 （现汇率约合 892.04 亿元人民币） ，同比增长 79% 基本每股收益 ：3.29 美元 （现汇率约合 21.99 元人民币） 稀释每股收益 ：3.22 美元 （现汇率约合 21.53 元人民币） 资产负债率 ：44.64% AI 解读 博通本次披露的2026财年第四财季及全年业绩，营收、净利润均超出市场机构一致预期，其中第四财季营收略高于市场预期的349亿美元，全年营收规模符合市场前瞻预期区间。 公司与主营业务说明 博通是全球领先的半导体与基础设施解决方案供应商，核心业务分为半导体解决方案（含AI定制芯片、网络芯片等）与基础设施软件两大板块，是当前全球AI数据中心定制加速器芯片的核心供应商之一。 2026财年第四财季亮点汇总 第四财季营收达到354.42 亿美元 （现汇率约合 2369.28 亿元人民币） ，同比增长97%；其中AI半导体营收达223亿美元，同比增长245%，为核心增长引擎。 GAAP营业利润为194.36 亿美元 （现汇率约合 1299.28 亿元人民币） ，GAAP净利润为157.19 亿美元 （现汇率约合 1050.81 亿元人民币） ，同比增长85%；GAAP稀释每股收益为3.22 美元 （现汇率约合 21.53 元人民币） 。 第四财季经营活动现金流净额为142.89 亿美元 （现汇率约合 955.21 亿元人民币） ，同比增长85%；自由现金流为133.44 亿美元 （现汇率约合 892.04 亿元人民币） ，同比增长79%，自由现金流率达38%。 2026财年全年亮点汇总 全年营收达到1065.31 亿美元 （现汇率约合 7121.53 亿元人民币） ，同比增长67%；其中半导体解决方案板块营收748.97亿美元，同比增长103%，基础设施软件板块营收316.34亿美元，同比增长17%。 全年GAAP净利润为454.66 亿美元 （现汇率约合 3039.37 亿元人民币） ，同比增长97%；GAAP稀释每股收益为9.31 美元 （现汇率约合 62.24 元人民币） ，同比增长95%。 全年经营活动现金流净额为472.39 亿美元 （现汇率约合 3157.9 亿元人民币） ，同比增长72%；自由现金流为452.81 亿美元 （现汇率约合 3027.01 亿元人民币） ，同比增长68%。 下季度业绩展望 公司给出2027财年第一财季营收指引约为387亿美元，同比增长100%，AI半导体营收预计达260亿美元；同时预计该季度非GAAP经营利润率约为66%，延续高盈利水平。 股东回报与估值情况 公司季度普通股股息环比提升11%至每股0.72美元，同时董事会授权最高200亿美元的股票回购额度，有效期至2027年12月31日。当前市场对公司长期AI业务增长确定性认可度较高，机构一致目标价对应上行空间充足，但需关注下游大客户资本开支节奏、供应链产能释放进度对业绩的影响。 相关阅读： 《 新思科技 2026 财年全年归母净利润 7.9 亿美元，同比下降 40.88% 》 《 博通 2026 财年第三财季归母净利润 130.88 亿美元，同比增长 216% 》 《 博通 2026 财年第二财季归母净利润 93.10 亿美元，同比增长 87.51% 》 风险提示： 本文内容由 AI 自动分析生成，仅供参考，不代表IT之家观点。如有出入请以证监会指定上市公司信息披露平台为准。本文内容不构成投资建议，如有投资者据此操作，风险自担，IT之家对此不承担任何责任。",
-        "url": "https://www.ithome.com/1/039/576.htm",
+        "title": "联想小新 14 元气版确认搭载 AMD 锐龙 5 216 处理器，12 月 16 日上线",
+        "summary": "IT之家 12 月 10 日消息，联想小新官方今日早些时候确认，将于 12 月 16 日上线的 小新 14 元气版笔记本电脑将搭载 AMD 锐龙 5 216 处理器 ，同时标配 512GB 存储。 这意味着小新 14 元气版的 对应全球型号即 IdeaPad Vibe 14AHP12 。该机型搭载 14\" 1920×1200 显示面板，屏占比达 90%；提供 2 个 DDR5-5600 SO-DIMM 内存插槽、2 个 M.2 2242 (PCIe Gen4 ×4) SSD 插槽。 可以确认的是，小新 14 元气版将提供 2 个 USB-A 5Gbps、2 个 USB-C 5Gbps、HDMI 1.4、二合一音频插孔、microSD 读卡器。屏幕规格、D 面材质、电池容量、无线网卡等的具体参数尚未明确。",
+        "url": "https://www.ithome.com/1/039/891.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-12-09",
-        "tag": "TechCrunch AI",
-        "title": "World Mechanics 成立，并获得3000万美元的资金，用于深入研究为机器人提供动力的AI",
-        "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Ars Technica",
-        "title": "解封的文本显示了黄仁勋涉嫌向中国走私英伟达芯片的所谓角色",
-        "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "IT之家",
-        "title": "Adobe 2026 财年全年归母净利润 72.93 亿美元，同比增长 2.29%",
-        "summary": "IT之家 12 月 10 日消息，Adobe今日发布 2026 财年（2025年11月29日～2026年11月27日）全年及第四财季（2026年8月29日～2026年11月27日）报告： 2026 财年全年 营业总收入 ：266.42 亿美元 （IT之家注：现汇率约合 1781 亿元人民币） ，同比增长 12% 毛利润 ：236.87 亿美元 （现汇率约合 1583.46 亿元人民币） ，同比增长 11.64% 毛利率 ：88.91%，同比下降 0.36 个百分点 归母净利润 ：72.93 亿美元 （现汇率约合 487.53 亿元人民币） ，同比增长 2.29% 经营现金流 ：104.5 亿美元 （现汇率约合 698.58 亿元人民币） 基本每股收益 ：18.29 美元 （现汇率约合 122.27 元人民币） 稀释每股收益 ：18.27 美元 （现汇率约合 122.13 元人民币） 资产负债率 ：60.77%，同比增长 0.18 个百分点 2026 财年第四财季 营业总收入 ：68.66 亿美元 （现汇率约合 458.99 亿元人民币） ，同比增长 11% 毛利润 ：60.53 亿美元 （现汇率约合 404.64 亿元人民币） ，同比增长 9.16% 毛利率 ：88.16%，同比下降 1.36 个百分点 归母净利润 ：18.65 亿美元 （现汇率约合 124.67 亿元人民币） ，同比增长 0.48% 经营现金流 ：28.02 亿美元 （现汇率约合 187.31 亿元人民币） 基本每股收益 ：4.81 美元 （现汇率约合 32.15 元人民币） 稀释每股收益 ：4.8 美元 （现汇率约合 32.09 元人民币） 资产负债率 ：60.77% AI 解读 Adobe FY2026 全年营收与稀释每股收益均达成并超出公司此前给出的官方指引区间，整体业绩符合市场对这家全球创意与生产力软件龙头的稳健增长预期。 公司与主营业务 Adobe 是全球领先的创意、生产力与客户体验管理软件企业，核心产品覆盖 Creative Cloud、Document Cloud 与 Experience Cloud 三大板块，订阅模式贡献绝大部分收入，同时正全面推进面向智能体 AI 时代的产品与商业模式转型。 FY2026 全年财报核心亮点 全年营收创历史新高 ，达到 266.42 亿美元 （现汇率约合 1781 亿元人民币） ，同比增长 12%，固定汇率口径下增长 11%，超出公司年初设定的全年指引。 GAAP 口径净利润为 72.93 亿美元 （现汇率约合 487.53 亿元人民币） ，非 GAAP 口径净利润为 97.88 亿美元 （现汇率约合 654.32 亿元人民币） ；GAAP 稀释每股收益为 18.27 美元 （现汇率约合 122.13 元人民币） ，非 GAAP 稀释每股收益为 24.52 美元 （现汇率约合 163.91 元人民币） ，同样超出指引目标。 全年经营活动现金流达到 104.5 亿美元 （现汇率约合 698.58 亿元人民币） ，创历史纪录。 年末年化经常性收入（ARR）达到 281 亿美元 （现汇率约合 1878.47 亿元人民币） ，同比增长 9.5%。 AI 优先（AI-first）收入同比增长逾两倍，全年突破 4.5 亿美元 （现汇率约合 30.08 亿元人民币） ，成为新的增长引擎。 全年回购约 34.2 百万股普通股，持续回馈股东。 FY2026 第四财季财报亮点 第四财季营收创单季新高，达到 68.66 亿美元 （现汇率约合 458.99 亿元人民币） ，同比增长 11%，固定汇率口径下增长 10%。 GAAP 口径净利润为 18.65 亿美元 （现汇率约合 124.67 亿元人民币） ，非 GAAP 口径净利润为 24.76 亿美元 （现汇率约合 165.52 亿元人民币） ；GAAP 稀释每股收益为 4.8 美元 （现汇率约合 32.09 元人民币） ，非 GAAP 稀释每股收益为 6.38 美元 （现汇率约合 42.65 元人民币） 。 第四财季经营活动现金流为 28.02 亿美元 （现汇率约合 187.31 亿元人民币） ；季末剩余履约义务（RPO）为 233.6 亿美元 （现汇率约合 1561.6 亿元人民币） 。 FY2027 业绩展望 FY2027 为 53 周财年，多出的一周将在第一财季，预计额外贡献约 5.2 亿美元 （现汇率约合 34.76 亿元人民币） 的收入增量。 第一财季收入指引区间为 73 亿美元 （现汇率约合 488 亿元人民币） 至 73.5 亿美元 （现汇率约合 491.34 亿元人民币） ；GAAP 每股收益指引为 5.7 美元 （现汇率约合 38.1 元人民币） 至 5.75 美元 （现汇率约合 38.44 元人民币） ，非 GAAP 每股收益指引为 7.3 美元 （现汇率约合 48.8 元人民币） 至 7.35 美元 （现汇率约合 49.13 元人民币） 。 全年收入指引区间为 279 亿美元 （现汇率约合 1865.1 亿元人民币） 至 281 亿美元 （现汇率约合 1878.47 亿元人民币） ；GAAP 每股收益指引为 21.25 美元 （现汇率约合 142.05 元人民币） 至 21.45 美元 （现汇率约合 143.39 元人民币） ，非 GAAP 每股收益指引为 28 美元 （现汇率约合 187.18 元人民币） 至 28.2 美元 （现汇率约合 188.52 元人民币） 。 全年经营现金流目标约为 110 亿美元 （现汇率约合 735.34 亿元人民币） 。 相关阅读： 《 Adobe 2026 财年第三财季归母净利润 18.27 亿美元，同比增长 3.1% 》 《 Adobe 2026 财年第二财季归母净利润 17.12 亿美元，同比增长 1.24% 》 风险提示： 本文内容由 AI 自动分析生成，仅供参考，不代表IT之家观点。如有出入请以证监会指定上市公司信息披露平台为准。本文内容不构成投资建议，如有投资者据此操作，风险自担，IT之家对此不承担任何责任。",
-        "url": "https://www.ithome.com/1/039/575.htm",
+        "title": "谷歌 Gemini Notebook 升级 Gemini 4 模型，幻觉减少 93%",
+        "summary": "IT之家 12 月 10 日消息，谷歌今日宣布，Gemini Notebook 的 Gemini 4 升级已面向 Google AI 订阅用户开放。 NotebookBench 测评结果显示，在不同任务中，用户近九成时间更倾向于选择 Gemini 4 的输出结果，而非 Gemini 3， 新模型的幻觉减少了 93% 。 IT之家注意到，此次升级还提升了 Notebook 在数学计算和数据检索方面的能力，同时加快了自定义代码的编写与运行速度。即使网络连接中断或关闭浏览器，后台任务也会继续执行。 响应速度方面，本次更新使常见问题的回答速度提升了 13%，复杂问题的处理速度则提升了 33%。",
+        "url": "https://www.ithome.com/1/039/890.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-12-09",
-        "tag": "TechCrunch AI",
-        "title": "霍利参议员提出数据中心暂停令法案，这是共和党人提出的首项此类法案",
-        "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Ars Technica",
-        "title": "谷歌将于2028年在麻省理工学院启动量子计算机",
-        "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-        "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Ars Technica",
-        "title": "最高法院以9-0的裁决结果驳回派拉蒙的上诉，有助于用户对抗侵犯隐私的行为",
-        "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "TechCrunch AI",
-        "title": "人工智能的杰文斯悖论可能正在失去动力",
-        "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-        "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "Ars Technica",
-        "title": "灾难性的新格伦号失败似乎改变了蓝色起源",
-        "summary": "Has the sleeping giant of the US space industry finally awoken?",
-        "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "TechCrunch AI",
-        "title": "Claude 的新“探索”页面将让您找到同事创建的构件",
-        "summary": "Anthropic is also releasing a curated page of public artifacts.",
-        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "The Verge AI",
-        "title": "Matthew Prince的安全警告让X陷入了加密货币与Cloudflare的对峙",
-        "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]",
-        "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "OpenAI",
-        "title": "OpenAI与Moonshot合作，推出早期干预措施，以帮助预防与暴力相关的伤害",
-        "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-        "source": "OpenAI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "The Verge AI",
-        "title": "向后量子密码学的过渡迫在眉睫，但令人困惑",
-        "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some […]",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "OpenAI",
-        "title": "马自达和 OpenAI 如何借助 Astra 重新思考汽车设计",
-        "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-        "source": "OpenAI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "IT之家",
-        "title": "华为 Mate 90 系列手机通过 OpenHarmony 7.0 Release 兼容性测试，有望近期再推“136”版本更新",
-        "summary": "IT之家 12 月 9 日消息，开源鸿蒙官网显示，华为 Mate 90 系列手机通过 OpenHarmony 7.0 Release 兼容性测试。 相关页面显示，此次通过认证的华为 Mate 90 / 90 Pro / 90 Pro Max 典藏版 / 90 RS 手机的软件版本号为“7.0.0.136”， 暗示系列机型下次更新将推送“136”版本 。 据IT之家此前报道， 华为 Mate 90 系列手机已开启鸿蒙 HarmonyOS 7.0.0.130 SP10 版本升级 。系统包大小约 4.75GB，带来了轮班制闹钟、图库图片新增八种字体样式等功能。此次通过 OpenHarmony 7.0 Release 测试认证，或暗示新机将在近期再迎一次大版本升级。",
-        "url": "https://www.ithome.com/1/039/550.htm",
+        "title": "给银河做 CT：我国科学家破解“拉德克利夫波”起源，成果登上《自然》封面",
+        "summary": "IT之家 12 月 10 日消息，中国科学院国家天文台今天（12 月 10 日）发布博文，宣布我国科研团队重构了银河系高精度三维尘埃消光图， 在距太阳 4 千秒差距（kpc）的范围内识别出 30 个突破银盘的开放超泡，成功破解拉德克利夫波起源，相关研究以封面论文形式在《自然》发表。 相关成果 12 月 10 日以封面论文的形式在国际学术期刊《自然》发表。 拉德克利夫波（Radcliffe Wave）是银河系中离太阳最近的大型相干气体结构，由一串相互连接的恒星形成区组成，全长约 8,800 光年 (约 2,700 秒差距)，振幅约 520 光年。 它沿着银河旋臂延伸，最近处是金牛座分子云，距太阳约 400 光年。最远处是天鹅座 X 恒星复合体，距太阳约 5,000 光年。 IT之家注：秒差距（parsec）是天文学中用来测量太阳系以外天体距离的长度单位，1 秒差距约等于 3.26 光年，约为 30.86 万亿千米。研究团队此次扫描的范围是太阳周围 4 千秒差距，约 1.3 万光年，1.23×10^17 千米。 本次研究由中国科学院国家天文台联合北京师范大学等单位，基于郭守敬望远镜（LAMOST）与欧空局盖亚（Gaia）巡天数据，重构了银河系高精度三维尘埃消光图，成功破解“拉德克利夫波”起源。 研究团队利用郭守敬望远镜获取的高精度恒星光谱，并深度融合盖亚测得的上亿颗恒星光谱及精确距离，依据星光穿过尘埃后变暗、偏红的规律，对太阳周边星际空间做了一次三维“CT”扫描。 恒星的消亡与新生，便在这一循环中持续塑造着银河系的尘埃结构。“洞”悉银河图（成果艺术想象图） 高精度三维图景清晰显示，此前教科书中的平滑旋臂不见了，取而代之的是由空腔与致密壳层交错拼接、起伏延展的复杂网状结构。 大质量恒星演化过程中持续释放星风，以及其生命末期超新星的爆发，持续扰动推挤着星际气体与尘埃，吹出一座座连绵的超泡空腔结构。 这些超泡形态结构丰富多样，成为银河系银盘与银晕之间物质交换、能量传输的重要通道。 这些超泡由大质量恒星的星风和超新星爆发吹出。老一代恒星在空腔中走向终点，把气体和尘埃推向边缘。新一代恒星在壳层上诞生，继续吹出新的空腔。 这一过程如同宇宙间的世代接力，上一代大质量恒星在空腔深处走向生命末期，把四周的气体和尘埃推挤至边缘，形成致密壳层，然后新一代恒星在重新聚拢的壳层之上相继形成，并继续通过反馈作用吹出新的空腔，雕琢其周边的星际介质。 研究团队依托全新高精度三维尘埃图谱，厘清“拉德克利夫波”起源成因， 发现其是多个朝向、形态各异的开放超泡交错叠加，共同呈现出的连续波纹视觉形态。 结合年轻星团轨道回溯分析结果，星团运动规律与超泡空间结构、开口方向特征高度匹配，为该结构的形成机制提供了完备的观测佐证，终结了多年学术争议。 参考 中国科学家基于 LAMOST 发现“泡泡星海” 破解“拉德克利夫波”起源 Superbubble breakout shapes the Milky Way and the Radcliffe Wave 三维尘埃消光图链接",
+        "url": "https://www.ithome.com/1/039/889.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "tag": "IT之家",
-        "title": "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI",
-        "summary": "IT之家 12 月 9 日消息，Unity 中国与吉利汽车研究院（宁波）有限公司共建的“ 吉利汽车 | Unity 中国联合研究中心 ”于 12 月 4 日在上海正式签约成立。 研究中心聚焦下一代人机交互范式与空间智能体领域，开展前瞻研究、关键技术攻关与工程验证，设三大合作方向： AI 座舱交互新范式 ：面向 AI 原生座舱（AIOS）演进趋势，围绕“人找服务”到“服务找人”的零层级交互变革，共建空间智能体架构、智能体记忆驱动的千人千面生成式 UI、超级 Launcher 与 AI 3D 空间交互评价体系。 视听感官升维 ：突破传统屏幕媒介的体验边界，攻关新质视觉呈现、2D 结合 3D 的空间渲染、空间音频与多感官联动技术，构建沉浸式智能座舱“第三空间”。 智能关怀主动服务 ：依托空间智能体的多模态交互与记忆管理能力，构建主动感知、主动建议、主动完成的智能关怀服务体系，实现从“应答请求”到“预判需求”的服务升级。 三条主线共同指向下一代座舱的核心命题： 让交互从“人适应界面”，变为“界面适应人” 。 在前瞻实验室的未来合作中，双方给予能够产出三样成果： AI 时代下，重新被定义的全新用户空间感知交互体验 可规模化量化的 3D AI OS 技术标准与技术架构 培养出既懂设计、懂开发、懂 AI、懂造车的六边形人才团队 IT之家从公告获悉，合作期内，双方还将联合推进汽车空间智能体交互相关行业标准制定，联合布局核心专利，联合发布《下一代汽车空间智能体交互白皮书》， 并举办联合技术发布会 ，持续推动行业生态建设。",
-        "url": "https://www.ithome.com/1/039/549.htm",
+        "title": "滴滴自动驾驶启用新品牌“沃芽”，品牌标识将陆续更新",
+        "summary": "IT之家 12 月 10 日消息，今天起，滴滴自动驾驶正式启用新品牌，中文名“沃芽”，英文名“VOYAON”。滴滴 App 自动驾驶入口及车辆上的品牌标识 将陆续更新为“沃芽”品牌标识 。 滴滴自动驾驶官方称：“名称虽有变化，但我们坚持负责任的科技创新、始终将安全放在首位的初心不变。未来，沃芽将继续努力为用户提供安全、可靠的自动驾驶服务。欢迎大家在服务开放区域试乘体验，并向我们提出意见和建议。” IT之家注意到，今年 8 月，滴滴自动驾驶宣布新一代 Robotaxi R2 正式开启 无人载客测试服务 ，新车在自动驾驶性能和座舱体验上全面升级，用户在北京、广州部分示范区域内可呼单体验全新智能出行服务。 R2 作为滴滴自动驾驶与广汽埃安联合打造的 Robotaxi 专属车型，具备全球化适配能力。该车采用滴滴自动驾驶 L4 全栈软硬件方案，搭载 33 个传感器、三域融合计算平台等领先技术，显著提升感知精度与复杂场景应对能力。 车内搭载 17.3 英寸吸顶屏，接入多样化娱乐功能，同时配备 AI 语音交互系统，支持语音验证尾号、开启行程、调节空调、打开车窗、氛围灯等。此外，车辆接驾前会自动开窗通风换气。",
+        "url": "https://www.ithome.com/1/039/885.htm",
         "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "钛媒体",
+        "title": "巨头收权AI：阿里押办公，字节追SOTA",
+        "summary": "AI竞争进入组织效率之争。",
+        "url": "https://www.tmtpost.com/8235580.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "钛媒体",
+        "title": "AI越繁荣，国产手机的日子越难过",
+        "summary": "手机厂商开始为AI产业的繁荣买单了。",
+        "url": "https://www.tmtpost.com/8235183.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "钛媒体",
+        "title": "罗福莉开始为MiMo-V3亮底牌",
+        "summary": "年终大考，轮到小米交成绩了。",
+        "url": "https://www.tmtpost.com/8235612.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "钛媒体",
+        "title": "字节的远虑，阿里的近忧",
+        "summary": "先赚到各自擅长的钱。",
+        "url": "https://www.tmtpost.com/8235109.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Solidot",
+        "title": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
+        "summary": "总部位于上海的能量奇点发表新闻稿称，“全球首台全高温超导托卡马克洪荒70取得重大实验进展，成功实现 1000 万度、11339 秒稳态长脉冲等离子体运行。该结果在洪荒70第 10534 次实验中取得：等离子体连续运行约 3 小时 9 分钟，等离子体电子温度约 0.9keV，相当于 1000 万摄氏度。这是继今年年初实现 1337 秒长脉冲稳态运行之后，洪荒70的又一次重要突破。这也是全球首次，由一家商业公司研发建造的核聚变装置，成功实现万秒级的等离子体稳态运行...本次成果进一步验证了高温超导托卡马克的运行稳定性，推动超导托卡马克的稳态运行时长进入小时级别。未来的聚变电站需要连续数小时甚至更长时间的稳定运行，万秒级运行是迈向这一目标的重要一步。”",
+        "url": "https://www.solidot.org/story?sid=86130",
+        "source": "Solidot",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "爱范儿",
+        "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+        "summary": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "少数派",
+        "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+        "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文",
+        "url": "https://sspai.com/post/117393",
+        "source": "少数派",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "少数派",
+        "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+        "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文",
+        "url": "https://sspai.com/post/93614",
+        "source": "少数派",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "爱范儿",
+        "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+        "summary": "大家好，才是真的好 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "TechCrunch AI",
+        "title": "Carl Pei表示，Nothing计划在人工智能可穿戴设备领域扮演的角色仅限于挑战者。",
+        "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+        "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "TechCrunch AI",
+        "title": "英伟达刚刚发布了一系列有关其业务问题的新警告",
+        "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "少数派",
+        "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+        "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。 查看全文",
+        "url": "https://sspai.com/post/120288",
+        "source": "少数派",
         "region": "cn",
         "category": "科技"
       }
