@@ -1,24 +1,114 @@
 {
-  "updated": "2026-12-11 01:06 UTC",
+  "updated": "2026-12-11 06:01 UTC",
   "categories": {
     "投资": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "Seeking Alpha",
-        "title": "Lakeland 重申 2027 财年收入将实现高个位数增长，同时设定了 2 年内 Watchmen 服务年化营收达到 3000 万至 4000 万美元的目标",
+        "title": "MBX Biosciences以每股76.00美元的价格进行4亿美元的公开募股",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4681457-lakeland-reiterates-high-single-digit-fiscal-2027-revenue-growth-while-targeting-30m-40m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4681474-mbx-biosciences-prices-400m-public-offering-at-7600share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "Seeking Alpha",
-        "title": "Aurora Cannabis收购Organigram获得ISS、Glass Lewis支持",
+        "title": "Dianthus Therapeutics 将 389 万股扩股发行定价为 90.00 美元/股",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4681456-organigram-acquisition-aurora-cannabis-backed-iss-glass-lewis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4681469-dianthus-therapeutics-prices-389m-share-upsized-offering-at-9000share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Financial Times",
+        "title": "亚洲股市因担忧美国进一步加息而下跌",
+        "summary": "Falls follow sharp declines on Wall Street on Thursday, while the yen also struggles",
+        "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "The Block",
+        "title": "第四季度比特币多头清算额接近100亿美元，沉寂15年后比特币大户转移2800万美元，以及更多资讯",
+        "summary": "In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.",
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Seeking Alpha",
+        "title": "Edison 将股息提高 6% 至 0.93 美元",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4681473-edison-lifts-dividend-by-6-to-093?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Financial Times",
+        "title": "日本计划出台税收减免政策，以推动企业整合",
+        "summary": "Move would defer bulk of charges on disposals if those gains are used to make acquisitions",
+        "url": "https://www.ft.com/content/26cd8f63-df47-4e14-81ea-c8e979149bd9?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Financial Times",
+        "title": "内塔尼亚胡能东山再起吗？",
+        "summary": "Few expect the veteran right-winger’s ousting on Thursday to mark the end of his 30-year political career",
+        "url": "https://www.ft.com/content/ca9240ef-d205-48e5-8bbe-20f8b644e54b?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Financial Times",
+        "title": "特朗普在新镀金时代为文化资本而战",
+        "summary": "Whatever you think of his aesthetic, the president has changed the ‘habitus’ of America",
+        "url": "https://www.ft.com/content/f961dfb0-2e86-44e8-af3a-5d3ea2621481?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Seeking Alpha",
+        "title": "周五经济日历",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4681159-fridays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "The Block",
+        "title": "比特币开发者针对涉及Taproot密钥的旧款Ledger设备发布“紧急安全警告”",
+        "summary": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
+        "url": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "CNBC Markets",
+        "title": "随着美国竞争对手在性能上占据主导地位并克服成本差距，中国人工智能模型正在失去优势",
+        "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+        "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+        "source": "CNBC Markets",
         "region": "en",
         "category": "投资"
       },
@@ -33,52 +123,12 @@
         "category": "投资"
       },
       {
-        "date": "2026-12-11",
-        "tag": "Financial Times",
-        "title": "Nscale董事会考虑出售旗舰西弗吉尼亚州站点",
-        "summary": "Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial uncertainty",
-        "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
         "date": "2026-12-10",
         "tag": "MarketWatch",
         "title": "Costco 表示，它正在利用关税退款来降低牛排和咖啡的价格，但这些好处可能即将用尽。",
         "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
         "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Financial Times",
-        "title": "美国监管机构将下调非银行机构的系统性风险评级",
-        "summary": "Trump administration to shift focus from individual institutions to risky practices across markets",
-        "url": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Seeking Alpha",
-        "title": "Live Ventures披露SEC事项已解决，2026财年营业亏损包括1750万美元的商誉减值",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4681455-live-ventures-details-sec-matter-resolved-as-fiscal-2026-operating-loss-includes-17_5m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Seeking Alpha",
-        "title": "Flaherty & Crumrine Dynamic Preferred and Income Fund宣布派发0.1314美元股息",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4681454-flaherty-and-crumrine-dynamic-preferred-and-income-fund-declares-0_1314-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
@@ -104,26 +154,6 @@
       },
       {
         "date": "2026-12-10",
-        "tag": "Financial Times",
-        "title": "艾森科特的下一项考验：“修补”以色列",
-        "summary": "The new prime minister and his unwieldy coalition must now try to unite a divided country and mend ties with the world",
-        "url": "https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Financial Times",
-        "title": "加迪·艾森科特赢得信任投票，将在以色列组建新政府",
-        "summary": "Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu’s grip on power",
-        "url": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-10",
         "tag": "CNBC Markets",
         "title": "在Dario Amodei被揭晓为获奖者后，预测市场对《时代》“年度人物”的预测出现波动",
         "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
@@ -131,39 +161,19 @@
         "source": "CNBC Markets",
         "region": "en",
         "category": "投资"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "The Block",
-        "title": "雀巢证实数据泄露，黑客要求以比特币和门罗币支付8000万美元赎金",
-        "summary": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected.",
-        "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "The Block",
-        "title": "第四季度比特币多头头寸清算额接近100亿美元，创历史第二高",
-        "summary": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
-        "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "The Block",
-        "title": "布特林表示，以太坊搁置非关键升级，以期尽快实现抗量子共识",
-        "summary": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
-        "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
       }
     ],
     "科研": [
+      {
+        "date": "2026-12-11",
+        "tag": "Nature 材料",
+        "title": "壳聚糖改性镍铁氧体纳米复合材料对环丙沙星吸附的实验和密度泛函理论研究",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-83519-x",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
       {
         "date": "2026-12-10",
         "tag": "ScienceDaily 材料",
@@ -171,86 +181,6 @@
         "summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher estimated health risks than a comparable conventional car under specific driving conditions.",
         "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
         "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "arXiv cs.AI",
-        "title": "NeuralSound 和 Moises 的双轨音乐源分离对照基准",
-        "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fr\\'echet Audio Distance (FAD). Statistical comparisons employed paired Wilcoxon signed-rank tests with Holm correction and bootstrap confidence intervals. NeuralSound achieved higher scores on most objective metrics, with median paired SI-SDR improvements of 0.51 dB for vocals (95% CI: [0.31, 0.67]; 39/50 tracks) and 0.96 dB for accompaniment (95% CI: [0.70, 1.31]; 43/50 tracks). BSS Eval SDR and CLAP-FAD also favoured NeuralSound on both stems. However, A-weighted mel-spectral distance and residual levels during vocal-free passages showed no significant differences, while Moises performed better on individual tracks by up to 6.4 dB in vocal SI-SDR. Overall, NeuralSound demonstrated a modest but consistent objective advantage under the tested conditions, although perceptual superiority remains unverified. Disclosure: this comparison was conducted by NeuralSound, which has a commercial interest in the results; independent verification is encouraged.",
-        "url": "https://arxiv.org/abs/2612.13797",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "arXiv cs.AI",
-        "title": "以机器速度实现人类理解：一种具有条件边界和模拟的研究理解决策模型",
-        "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under uncertainty about what a reader knows, with the outcome fixed first: the active time needed to reach a stated quality, unaided, at a delay, on changed problems. Thirteen elementary propositions give conditional bounds. On eight published proof graphs with simulated readers, a system asks ten questions, then teaches or skips each unit. When its model of readers fits, it has about 70 percent of the saving of a tutor who knows the reader's state, 15 points of it from the prior alone. With readers of another kind, whom the model does not fit, it has about 15 percent. Choosing questions by expected saving and by reduction of uncertainty gives similar mean plan times. On small graphs solved exactly, with readers held fixed, a wrong model costs more than looking one step ahead. A scalar reader model trails the graph model at ten questions in every case and catches up with more questions when the graph or state model is wrong. A mixture is the most even in the cases tested. In a time model with assumed constants, five levers give a 2.23-fold paper throughput and a 1.46-fold index of new units retained if returns cost 0.04 of a reading. At the 0.13 we propose the figures are 1.81 and 1.18, and returns then lower throughput while raising the units held. None is an observed human learning gain. We propose a method that keeps unaided, assisted and independent evidence apart, and a protocol to test it with delayed, unaided tasks. The method is not implemented, and we report no experiment with readers.",
-        "url": "https://arxiv.org/abs/2612.13798",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "arXiv cs.AI",
-        "title": "SDGYM 对用于生成合成数据的生成式关系模型进行基准测试",
-        "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.",
-        "url": "https://arxiv.org/abs/2612.13814",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "arXiv cs.AI",
-        "title": "Myla：在资源受限的MoE推理中，通过精简硬件实现收益最大化",
-        "summary": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference. Rather than treating the CPU as a passive offload device, Myla makes it a first-class compute engine, adapting to each platform's GPU memory, CPU throughput, arithmetic support, and PCIe bandwidth. Hardware measurements guide expert-granular GPU residency and phase-specific execution. Reuse-aware prefill decides when to execute experts on the CPU or stream their weights to the GPU, while decode keeps weights stationary to avoid repeated expert-weight transfers. Fused CPU kernels, generation-compatible GPU kernels, and lightweight layer-granular coordination overlap CPU and GPU work. An analytical model predicts unseen-model decode throughput with 4.8% mean error to guide deployment decisions. Across seven lean systems, Myla achieves a 1.35x geometric-mean speedup over tuned llama.cpp. With Myla on both platforms, lean GPUs deliver up to 3.2x the generated tokens/s per GPU acquisition dollar of a consumer-grade RTX3090.",
-        "url": "https://arxiv.org/abs/2612.13878",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "arXiv cs.LG",
-        "title": "基于人口调查数据的亲密伴侣暴力行为预测的监督式机器学习",
-        "summary": "arXiv:2612.13757v1 Announce Type: new Abstract: Intimate partner violence (IPV) is one of the most pervasive forms of gender-based violence, posing significant threats to women's health, safety, and well-being across societies, including Ghana. This study develops a robust and interpretable machine learning pipeline for predicting IPV using demographic, socioeconomic, and behavioural data. Data preprocessing involved Multiple Imputation by Chained Equations (MICE) to handle missing values and the Synthetic Minority Over-sampling Technique (SMOTE) to address class imbalance. Eight classification algorithms, namely Decision Tree, Random Forest, K-Nearest Neighbours (KNN), Logistic Regression, Artificial Neural Network (ANN), XGBoost, CatBoost, and LightGBM, were trained and optimized using GridSearchCV. Model performance was evaluated using standard metrics, receiver operating characteristic (ROC) curves, and confusion matrices. SHAP and LIME were employed to enhance model interpretability and identify influential IPV predictors. The results showed that ensemble models, particularly XGBoost, LightGBM, Random Forest, and CatBoost, achieved the strongest predictive performance, with accuracy reaching 73%. Previous IPV experiences, partners' drinking habits, and women's decision-making autonomy emerged as key predictors. These findings demonstrate the potential of combining machine learning and explainable AI to generate actionable insights for targeted interventions and evidence-based policymaking aimed at preventing IPV and improving women's well-being.",
-        "url": "https://arxiv.org/abs/2612.13757",
-        "source": "arXiv cs.LG",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "arXiv cs.LG",
-        "title": "PIKA：一种用于冰川质量平衡预测的物理信息 Koopman 自动编码器",
-        "summary": "arXiv:2612.13758v1 Announce Type: new Abstract: Anthropogenic warming is driving sustained glacier mass loss worldwide, threatening seasonal meltwater supplies and contributing to sea-level rise. Yet multi-year glacier mass-balance forecasting remains difficult because in situ observations are sparse and geographically biased. We present PIKA, a compact Physics-Informed Koopman Autoencoder that predicts five years of annual glacier mass balance from historical observations, climate variables, and glacier attributes, without satellite imagery. Across a global benchmark of 121 glaciers, PIKA achieves performance comparable to a standard LSTM while using roughly one-ninth as many parameters. It also provides conformally calibrated prediction intervals and exposes a bounded latent memory with an interpretable timescale of about 3.5 years. Seed-paired ablations do not resolve an IID accuracy advantage for any individual component. Instead, we suggest that the model's compact, structured design provides stability and interpretability without requiring a large recurrent network, while sparse in situ observations remain the main limitation on multi-year forecasting. These findings show that lightweight models trained on standard observational and climate data can provide transparent forecasts with calibrated uncertainty, offering a practical foundation for long-term water and energy planning as observational records expand.",
-        "url": "https://arxiv.org/abs/2612.13758",
-        "source": "arXiv cs.LG",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "arXiv cs.LG",
-        "title": "下一代预计到达时间预测：面向按需派送的不确定性感知概率多任务建模",
-        "summary": "arXiv:2612.13759v1 Announce Type: new Abstract: Accurate estimated time of arrival (ETA) prediction is central to on-demand delivery platforms, yet it must operate under rapid distribution shifts, heterogeneous geographies, merchant partners, and consumers, as well as long-tailed operational edge cases. At marketplace scale, ETAs represent a promise, where even small errors can compound into substantial impacts on consumer experience and operational efficiency. We present DoorDash's next-generation ETA system, built on four contributions. First, a Feature-wise Linear Modulation (FiLM) based Base Model supporting point and probabilistic output heads. Second, a multi-task architecture that jointly produces consistent ETAs across surfaces and geographies. Third, we cast consumer-facing ETA window generation as a constrained optimization problem and decompose it into a two-layer architecture that separates accuracy-focused modeling from business-aware policy. Fourth, we pair probabilistic Base Models with an uncertainty-aware Decision Layer policy. The system is deployed in production at DoorDash's global marketplace scale and validated through large-scale online A/B experiments. Against our historical tree-based baseline, the deployed Base Model iterations reduce prediction mean absolute error by 34.6%, improve on-time accuracy by 19.9%, and improve ETA consistency by 37.6%, accompanied by material annual improvements in Gross Order Value. Layering the uncertainty-aware Decision Layer policy on top raises the error reduction to 35.0% and the on-time-accuracy gain to 20.9% in shadow deployment; online A/B validation of that policy is the next step in its rollout.",
-        "url": "https://arxiv.org/abs/2612.13759",
-        "source": "arXiv cs.LG",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "arXiv cs.LG",
-        "title": "SHAPE：用于概率性时间序列预测的移位感知偏好对齐",
-        "summary": "arXiv:2612.13760v1 Announce Type: new Abstract: Probabilistic time series forecasting (PTSF) is critical for risk-sensitive applications, as it aims to provide accurate predictions with reliable uncertainty estimates. However, real-world PTSF often faces distribution shift, where future temporal dynamics deviate from historical observations, making it difficult for predictive distributions to remain both accurate and calibrated. Recent conditional diffusion models address distribution shift by adapting conditioning mechanisms, denoising priors, or terminal distributions. Yet their standard supervised denoising objectives primarily specify what the model should fit and provide limited guidance on which shifted predictive modes to discourage. To address this issue, we rethink distribution shift in PTSF from a preference alignment perspective and propose SHAPE, a novel SHift-Aware PrEference alignment framework. By learning preference signals between ground-truth future time series and distribution-shifted alternatives, the framework optimizes a reference-anchored preference objective derived from direct preference optimization. It further decomposes the preference signal into patch-wise objectives to provide fine-grained guidance for mitigating temporally localized shifts. SHAPE requires only a pretrained conditional diffusion forecaster and introduces no additional candidate generation or pair construction at test time. Our extensive experiments on nine real-world multivariate forecasting benchmarks show that SHAPE achieves the best CRPS (continuous ranked probability score) on seven datasets, with particularly consistent gains under high-shift regimes.",
-        "url": "https://arxiv.org/abs/2612.13760",
-        "source": "arXiv cs.LG",
         "region": "en",
         "category": "科研"
       },
@@ -295,6 +225,76 @@
         "category": "科研"
       },
       {
+        "date": "2026-12-10",
+        "tag": "Nature 材料",
+        "title": "用于多功能触觉系统的仿生液态金属传感器",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41528-026-00665-y",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Nature 材料",
+        "title": "聆听无序：用于音频安全身份验证的声学物理不可克隆函数",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-80173-9",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Nature 材料",
+        "title": "花生壳粉对旋转成型LLDPE复合材料力学和形貌性能的影响",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-83871-y",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Nature 材料",
+        "title": "以生贝壳粉和煅烧贝壳粉替代填料的沥青混合料性能比较",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-83940-2",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Nature 材料",
+        "title": "用于预测多孔材料的结构和传输特性的Transformer增强型3D CNN，用于膜蒸馏",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41545-026-00627-x",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Nature 材料",
+        "title": "利用酸樱桃核制备的低成本磁性活性炭用于高效去除α-萘酚：通过RSM进行工艺优化",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-83502-6",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "Nature 材料",
+        "title": "跨尺度的材料机械互锁",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41578-026-00983-7",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
         "date": "2026-12-09",
         "tag": "ScienceDaily 材料",
         "title": "一块微型芯片创造出新的光色，并解决了长期存在的物理学难题",
@@ -329,9 +329,9 @@
       {
         "date": "2026-12-11",
         "tag": "PANews",
-        "title": "某巨鲸/机构沉寂近11年后转移87293枚ETH，目前价值约1.27亿美元",
-        "summary": "PANews 12月11日消息，据链上分析师余烬监测，一个巨鲸或机构在近11年前（2016年1月）从Poloniex提取87293枚ETH，当时ETH价格1.45美元，价值仅12.7万美元。4小时前，这批近11年未动的ETH被转移，现值1.27亿美元，正好是1000倍。",
-        "url": "https://www.panewslab.com/zh/articles/01a262a1-7708-75ea-8b45-826120905049",
+        "title": "Vitalik：软件安全不应只依赖漏洞排查，还应普及更好的编程方法与形式化验证",
+        "summary": "PANews 12月11日消息，Vitalik Buterin针对开源社区有关如何应对网络攻击的讨论发文称，提升软件安全不能只依赖防御者率先发现所有漏洞，还应通过改进编程语言和开发方法、引入形式化验证等方式，从源头提高软件安全性。他表示，应推动高水平代码安全技术普及，让目前用于航空等领域的安全技术能够应用于更广泛的生产软件。",
+        "url": "https://www.panewslab.com/zh/articles/01a263ad-5911-7466-8314-8137006c56aa",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -339,11 +339,131 @@
       {
         "date": "2026-12-11",
         "tag": "PANews",
-        "title": "Jack Dorsey旗下Block公布长期后量子安全战略，加快推进相关技术准备",
-        "summary": "PANews 12月11日消息，Jack Dorsey旗下Block（XYZ）发布长期后量子安全准备方案，表示已开展多年相关工作，并将加快推进Cash App、Square、Bitkey、Proto及企业内部系统的后量子安全升级。Block称，近期进展尚未对相关密码学构成即时且广泛的威胁，但仍需提前做好准备。目前，公司已在部分场景部署有限范围的后量子技术，包括Square硬件配置流程中的混合后量子密钥交换方案。 Block表示，将优先升级移动应用、CDN及出站流量等与外部网络通信的系统，以降低“先收集、后解密”（HNDL）攻击风险。",
-        "url": "https://www.panewslab.com/zh/articles/01a2629f-132f-777c-a06a-472cade20f1c",
+        "title": "数据：墨西哥比索买盘推动BTC上周五在Bitso的溢价一度达到16.5%",
+        "summary": "PANews 12月11日消息，CryptoQuant创始人Ki Young Ju发文称，上周五墨西哥外汇市场周末休市后，比特币一度跌至4.2万美元，随后墨西哥比索买盘推动Bitso平台上的BTC价格短暂高于全球市场价格。在长达83分钟的时间内，Bitso上的BTC溢价最高达到16.5%，期间套利交易未能消除这一价差。",
+        "url": "https://www.panewslab.com/zh/articles/01a263aa-1eb7-77ab-8ce3-2debd19d2eeb",
         "source": "PANews",
         "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "分析：估计旧版Ledger应用漏洞使1211枚BTC面临潜在风险",
+        "summary": "PANews 12月11日消息，Galaxy Research发文称，研究人员发现旧版本Ledger比特币应用存在漏洞，可能导致大量重复使用Taproot（bc1p）地址的私钥泄露。研究人员估算，约5.2万个地址面临潜在风险，涉及1211枚BTC，占比特币供应量的0.006%。相关风险似乎需要同一地址签署55笔以上交易输入才会触发，且不限于Ledger签名设备，其他签名者也可能受到影响。 Galaxy Research表示，截至目前已发现12月1日至10日期间有22个Taproot地址被清空，涉及约1.1枚BTC，相关资金被盗后尚未转移。",
+        "url": "https://www.panewslab.com/zh/articles/01a263a1-c38a-706a-94cf-ef990ea76b4b",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "一沉寂11.4年的预挖地址被激活，内含3000枚ETH",
+        "summary": "PANews 12月11日消息，据Whale Alert监测，一个沉寂11.4年的预挖地址被刚刚激活，内含3000枚ETH（434.5292万美元）。该地址在2015年时仅价值930美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a2639a-a617-70b7-a2e0-fa18dd8aa55f",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "Sonic发布后量子安全路线图：2027年Q1引入后量子验证者密钥",
+        "summary": "PANews 12月11日消息，Sonic官方发布后量子安全路线图，计划于2027年第一季度通过网络升级引入后量子验证者密钥，验证者无需重新注册或转移质押资产即可更换密钥。过渡宽限期内，网络将同时接受现有及后量子验证者签名，宽限期结束后将不再接受旧签名参与共识。 此外，Sonic计划在后续网络升级中支持用户将现有账户升级为智能账户，在保留原有地址的同时启用后量子签名，并允许撤销原有签名密钥，具体时间尚未公布。项目还计划于2027年第一季度推出基准测试网，评估后量子签名对网络性能及交易最终确认的影响。上述升级仍处于规划阶段，后续设计和时间安排可能调整。",
+        "url": "https://www.panewslab.com/zh/articles/01a26399-387e-71cf-8a4b-feb585cf26e0",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "美国议员拟为NSA增加20亿美元拨款，以应对AI带来的加密安全威胁",
+        "summary": "PANews 12月11日消息，据POLITICO报道，美国国会议员在听取有关人工智能破解加密技术的机密简报后，推动为国家安全局（NSA）增加20亿美元拨款，以应对AI带来的加密安全威胁。美国众议院已通过一项临时拨款法案，其中包含向国防部拨款20亿美元用于网络安全和人工智能，目前仍待参议院批准。 报道称，美国情报部门近日持续向国会议员通报AI在密码学领域的研究进展。Anthropic和OpenAI近期披露，其未发布模型发现了现有加密方法中的缺陷。NSA已建议国家安全系统运营方加快向后量子加密迁移。",
+        "url": "https://www.panewslab.com/zh/articles/01a26396-18a3-721c-a216-88a54b8cb193",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "灰度2027年展望：数字资产告别炒作，4大结构性趋势指引未来",
+        "summary": "灰度报告称代币化或掀起数十年来金融基础设施最重要变革，2027年将是加速落地关键节点。报告指出加密板块较高点跌约55%估值具吸引力，并梳理数字价值存储、AI与区块链共振、代币化与链上现金流定价四条主线。",
+        "url": "https://www.panewslab.com/zh/articles/01a2636b-e29c-7166-91f9-45b19c3c36b2",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "数据：Gate 24 小时现货交易量达 18.01 亿美元，位居全球第三",
+        "summary": "PANews 12月11日消息，据 DefiLlama 数据显示，过去24 小时，Gate 现货交易量达 18.01 亿美元，位居全球交易平台第三。",
+        "url": "https://www.panewslab.com/zh/articles/01a26382-97a1-767e-8974-9e1938653649",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "以太坊现货 ETF 昨日总净流入 1904.49 万美元，贝莱德ETHA净流入8641.81 万美元居首",
+        "summary": "PANews 12月11日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 10 日）以太坊现货 ETF 总净流入 1904.49 万美元。 昨日单日净流入最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ETHA，单日净流入为 8641.81 万美元，目前 ETHA 历史总净流入达 106.57 亿美元。 昨日单日净流出最多的以太坊现货 ETF 为富达（Fidelity） ETF FETH，单日净流出为 4839.39 万美元，目前 FETH 历史总净流入达 22.75 亿美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a26382-095f-76e5-9941-91064a76fa08",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "比特币现货 ETF 昨日总净流出 4105.16 万美元，过去 3 日净流入后首次净流出",
+        "summary": "PANews 12月11日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 10 日）比特币现货 ETF 总净流出 4105.16 万美元。 昨日单日净流入最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF IBIT，单日净流入为 4079.83 万美元，目前 IBIT 历史总净流入达 600.66 亿美元。 其次为 Franklin 比特币 ETF EZBC，单日净流入为 547.79 万美元，目前 EZBC 历史总净流入达 3.08 亿美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a26381-c4ba-7153-8683-5eb07f187bbb",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "标普道琼斯指数将于12月18日收盘后停用多项比特币及加密资产指数",
+        "summary": "PANews 12月11日消息，标普道琼斯指数公司公告称，将于12月18日收盘后停止计算多项标普比特币指标指数、标普全球广泛市场指数（BMI）及加密资产广泛数字资产指数的实时和日终数值，并正式停用相关指数。公告称，此次停用是由于指数受损，公司将无法在12月18日后继续计算这些指数。届时，部分日终文件将受到影响，其他相关文件也将停止发布至其SFTP（EDX）平台。此次调整还包括适用情况下的NC、NCS和NS版本文件。",
+        "url": "https://www.panewslab.com/zh/articles/01a26377-f21b-7517-9780-6c9d69428a6f",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "Zcash测试网NU8升级已确定，预计在区块高度4,726,000激活",
+        "summary": "PANews 12月11日消息，Zcash全节点项目Zakura发文称，Zcash官方测试网NU8升级已确定并准备就绪，升级将在区块高度4,726,000进行，Zakura 1.9.2版本将提供支持。",
+        "url": "https://www.panewslab.com/zh/articles/01a26376-5b91-7701-bed0-9dfb07bbcf6b",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Cointelegraph",
+        "title": "Anthropic警告称，其可能无法阻止人工智能自行部署",
+        "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
+        "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Cointelegraph",
+        "title": "Tezos联合创始人提出在后量子升级中采用紧急“救援密钥”",
+        "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
+        "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
         "category": "web3"
       },
       {
@@ -358,66 +478,6 @@
       },
       {
         "date": "2026-12-11",
-        "tag": "PANews",
-        "title": "AI 掀起密码学「海啸」，Crypto 行业如何应对后量子挑战？",
-        "summary": "AI 正在压缩旧有数学假设的安全缓冲期，也迫使加密行业重新审视底层防线与升级时间表。",
-        "url": "https://www.panewslab.com/zh/articles/01a25ef0-250c-7074-b961-49fa811fda4d",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "PANews",
-        "title": "Anthropic上调AI目标错位与自动化研发风险评级",
-        "summary": "PANews 12月11日消息，据新浪财经报道，Anthropic将AI目标错位（misalignment）的灾难性风险评级从“非常低”上调至“低”，理由是其最新内部模型Model 7的能力更强。Anthropic还将自动化AI研发的风险评级从“低”上调至“不确定”。Anthropic表示，部分模型现在能够独立完成从开始到结束的生产级改进开发。Anthropic已开发受限计算集群，使模型权重更难以被窃取。Anthropic正在试行一项规定：在将新的前沿模型用于能力研究前，需设置14天的等待期。",
-        "url": "https://www.panewslab.com/zh/articles/01a26293-dc0c-7503-ae36-7c19707badfe",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "PANews",
-        "title": "旧版Ledger设备被指存在Taproot私钥泄露风险，建议用户立即更新并转移资产",
-        "summary": "PANews 12月11日消息，Satflow联合创始人Robert Clarke发文警告，运行低于Ledger OS 2.6.0版本固件的设备，在特定条件下可能导致Taproot地址（bc1p…）的私钥泄露。他表示，过去几天已协助多名Taproot地址中的比特币被清空的用户进行调查，相关案例中，同一助记词下其他地址的余额均未受影响。 Robert Clarke称，该问题可能危及Taproot私钥，但不会影响Ledger助记词。他已向Ledger安全团队提交完整技术细节及证明，建议受影响用户立即更新设备固件和比特币应用，并将Taproot资产转移至设备生成的全新地址，最好使用新生成的助记词。",
-        "url": "https://www.panewslab.com/zh/articles/01a26290-6ffd-756d-ba00-19d79a5c2309",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "PANews",
-        "title": "OpenAI扩充IPO团队，部分岗位年薪高达32.5万美元",
-        "summary": "PANews 12月11日消息，据《商业内幕》报道，OpenAI已开始扩充IPO筹备团队，为预计明年启动的上市计划铺路。当地时间12月9日，OpenAI在招聘页面发布了两个投资者关系岗位，分别负责个人投资者关系，以及机构投资者和华尔街其他人士的沟通工作。 这两个岗位的基本薪酬最高均为32.5万美元，另有股权激励，上任后将直接投入高压的IPO筹备工作，向投资者关系主管简·彭纳汇报。OpenAI计划于2027年上市，总裁Greg Brockman曾表示2027年是最有可能的上市年份。目前，OpenAI估值达1.25万亿美元，而竞争对手Anthropic在完成IPO后估值约为1.5万亿美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a2628a-d953-72da-844a-7b894e4f360d",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "PANews",
-        "title": "Anthropic开放主动式AI智能体Claude Duet",
-        "summary": "PANews 12月11日消息，据IT之家报道，Anthropic宣布主动式AI工作智能体Claude Duet结束研究预览，并取消等候名单，面向全球150多个国家和地区开放。Claude Pro、Max、Ultra及Team订阅用户无需额外付费即可使用；企业版仍通过销售团队进行私测，欧洲经济区、英国和瑞士暂未开放。 与被动应答的聊天机器人不同，Duet以独立应用形式登陆iOS、Android、Mac及网页端，会主动检查用户连接的邮箱、日历和Slack等工作工具，识别待办事项并直接推进任务。",
-        "url": "https://www.panewslab.com/zh/articles/01a26288-1007-74c0-90a5-607e0f31c557",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "PANews",
-        "title": "数据：NSA警报发布后至少有60万枚比特币被转入未暴露公钥的地址",
-        "summary": "PANews 12月11日消息，Galaxy Research发文称，自12月2日美国国家安全局（NSA）发布警报以来，至少有60万枚比特币被转入尚未暴露公钥的地址。其中，币安于12月6日转入340,526枚比特币，Upbit于12月10日转入200,940枚，River于12月5日转入32,232枚；此外，标记为“OG Miner (Anti-CSW Signer)”的地址群于12月2日至9日转入19,850枚，Boerse Stuttgart Digital于12月3日至8日转入10,884枚。",
-        "url": "https://www.panewslab.com/zh/articles/01a26284-bfd1-733a-8d70-921a17d841b6",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
         "tag": "Cointelegraph",
         "title": "Ledger用户被警告存在潜在的比特币Taproot安全漏洞",
         "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
@@ -425,85 +485,15 @@
         "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Cointelegraph",
-        "title": "香港的量子警告：7条区块链已实现PQAI：亚洲快讯",
-        "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
-        "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Decrypt",
-        "title": "CrowdStrike表示，一款免费的AI工具让中国黑客攻击了全球290个目标",
-        "summary": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator's prompts.",
-        "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Cointelegraph",
-        "title": "以下是今天加密货币领域发生的事情",
-        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Decrypt",
-        "title": "随着黄仁勋因向中国走私人工智能芯片而面临新的审查，英伟达股价下跌",
-        "summary": "Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments to a customer in Taiwan.",
-        "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Decrypt",
-        "title": "Coinbase的目标是在1月前使其所有储存的比特币都具备抗量子攻击能力",
-        "summary": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
-        "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Decrypt",
-        "title": "Anthropic发现，即使安全培训尚未开始，人工智能模型也能学会不良行为",
-        "summary": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall.",
-        "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
       {
         "date": "2026-12-11",
-        "tag": "TechCrunch AI",
-        "title": "英伟达的股价完全回吐了黄仁勋效应带来的涨幅",
-        "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
         "tag": "IT之家",
-        "title": "索尼第一方游戏《漫威金刚狼》获 TGA 2026“无障碍创新”奖项",
-        "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，索尼旗下第一方游戏《漫威金刚狼》获得本届“无障碍创新”奖项。 公开信息显示，《漫威金刚狼》在发售时提供了超过 100 项无障碍辅助设定，覆盖视觉、听觉、运动及认知等不同玩家需求，并支持预设方案与自定义调节。游戏可单独调慢全局速度或战斗速度，争取更充裕的反应时间，同时不会影响对话和过场动画节奏。 同时，本作支持屏幕阅读器、导航辅助、视觉滤镜，以及关闭或屏蔽血腥特效等选项；部分解谜环节也加入了触觉反馈提示，提升视障玩家的游玩体验。",
-        "url": "https://www.ithome.com/1/040/238.htm",
+        "title": "快舟航天：全国首个大尺寸碳陶喷管真空型液氧甲烷发动机顺利完成长程试车考核",
+        "summary": "IT之家 12 月 11 日消息，快舟航天今日宣布，近期，快舟航天自主研制的“鸣凤”系列 80 吨级液氧甲烷发动机真空版顺利完成多轮次热试车考核， 单次最长试车时长 200s ，试车均取得圆满成功。 官方表示，该发动机作为 快舟六号可重复使用液体火箭二级发动机 ，采用了公司创新研发的大尺寸碳陶喷管技术，相对传统金属喷管方案可大幅提高真空型发动机推重比，提升火箭运载能力，后续将进一步开展可靠性考核，加快交付火箭飞行应用工作。 延伸阅读 快舟六号是快舟航天正在研制的可重复使用液体火箭，运载能力可达 20 吨级，预计 2027 年完成首飞入轨及一子级回收；到“十五五”中期，该火箭还将完成 140 吨级液体发动机换装并大规模投入市场。 按照快舟航天液体发动机“三步走”战略，2027 年将完成 80 吨级液氧甲烷发动机累积 15000 秒试车考核并交付应用，同步完成 140 吨级液氧甲烷发动机方案验证试车，2030 年前完成 200-300 吨级液氧甲烷发动机方案试车。 碳陶喷管采用炭陶复合材料，相比传统金属喷管具有耐高温、抗氧化、密度低等特点，有利于减轻发动机结构质量。快舟航天是快舟十一号等火箭的研制方，2026 年 9 月已用快舟十一号遥三运载火箭成功发射天仪 51、52 星。",
+        "url": "https://www.ithome.com/1/040/422.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -511,9 +501,9 @@
       {
         "date": "2026-12-11",
         "tag": "IT之家",
-        "title": "小鹏汽车 XOS 6.4.0 开启推送，首批双 Orin 车型升级第二代 VLA Lite 蒸馏版",
-        "summary": "IT之家 12 月 11 日消息，小鹏汽车今日宣布，XOS 6.4.0 开启推送， 首批双 Orin 车型升级第二代 VLA Lite 蒸馏版 。 据介绍，2024 款小鹏 P7+、2025 款小鹏 G6 / G7 / G9 / X9、小鹏 MONA M03 的 Max 版本车主将陆续升级。 IT之家附完整更新内容如下： 图灵 VLA 2.0 Lite 模型 座舱体验焕新 新增动态壁纸 Apple CarPlay 上线 新增全域超感车道级导航 新增小鹏音乐-汽水音乐 新增 Dock 栏歌词模式 红绿灯体验优化",
-        "url": "https://www.ithome.com/1/040/236.htm",
+        "title": "报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金",
+        "summary": "IT之家 12 月 11 日消息，科技媒体 The Information 昨日（12 月 10 日）发布博文，报道称英伟达计划调整商业模式， 不再向“区域云服务商”直接出售芯片，改为出租算力，意味着从“卖铲子”转向“收租金”。 IT之家援引博文介绍，本次商业模式转型的背后，是新云厂商（Neocloud，指专门出租 GPU 算力的云服务商）正面临融资压力。由英伟达支持的英国新云公司 Nscale 已宣布暂停建设位于西弗吉尼亚州的 Monarch 计算园区。 该园区原本用于为 Anthropic 提供算力，Nscale 表示公司没有出售该地块，只是在敲定整体项目融资期间暂时停工。 Monarch 园区计划投资超过 690 亿美元 （IT之家注：现汇率约合 4,614.86 亿元人民币） ，是 Nscale 与 Anthropic 达成的 450 亿美元 （现汇率约合 3,009.69 亿元人民币） 算力协议的核心。此前《金融时报》报道称，Nscale 曾考虑出售该地块以筹集资金。 Nscale 的资金压力正在加剧。上周三，公司取消了以 16.5 亿美元 （现汇率约合 110.36 亿元人民币） 收购 AI 软件初创公司 Anyscale 的交易，今年早些时候还推迟了美国上市计划，英国和得克萨斯州的数据中心项目也接连受挫。 消息传出后，CoreWeave、Nebius 和 Iren 周四股价下跌 3% 至 4%，Nscale 的支持方 Aker 下跌 5%。 英伟达在延迟提交的 10-Q 文件中警告，新云企业的资金限制、建设延误和电力短缺，可能拖慢基础设施落地并影响其未来收入增长。",
+        "url": "https://www.ithome.com/1/040/421.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -521,9 +511,9 @@
       {
         "date": "2026-12-11",
         "tag": "IT之家",
-        "title": "《英雄联盟》获 TGA 2026“最佳电竞游戏”奖项",
-        "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，《英雄联盟》获得“最佳电竞游戏”，官方同时宣布 YATORO 获得“最佳电竞选手”奖。TEAM VITALITY 获得“最佳电竞队伍”奖。 公开信息显示，《英雄联盟》（英语：League of Legends，简称 LoL）是拳头游戏开发及发行的一款 5v5 多人在线战斗技术型（MOBA）游戏，游戏为免费模式进行并提供付费道具服务。该游戏是受到《魔兽争霸 III：冰封王座》中一个名为 DotA 的第三方自定义地图启发而诞生，且至今仍不断定期更新。",
-        "url": "https://www.ithome.com/1/040/235.htm",
+        "title": "吉利汽车将正式进入加拿大市场：首款车型 Geely E5 发布，2027 年上市",
+        "summary": "IT之家 12 月 11 日消息，当地时间 12 月 10 日，吉利汽车加拿大子公司正式宣布，2027 款 Geely E5（吉利银河 E5）将作为品牌在加拿大推出的首款车型， 标志着吉利汽车正式进入加拿大市场 。 目前，Geely E5 入加筹备已迈出实质性一步， 计划于 2027 年上市 。2026 年 11 月，吉利相关生产工厂获得加拿大交通部附录 G（Appendix G）项下车辆商业进口预核准，并完成加拿大环境与气候变化部（ECCC）相关认证要求，为车型正式上市奠定基础。 吉利汽车加拿大子公司总经理吴洪伟表示，2027 年将公布加拿大经销商网络，让消费者放心选择吉利，并在日常用车中获得持续的服务支持。 IT之家获悉，截至 2026 年 11 月，吉利银河 E5 全球累计销量突破 35 万辆，远销全球超 80 个国家和地区。",
+        "url": "https://www.ithome.com/1/040/420.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -531,29 +521,19 @@
       {
         "date": "2026-12-11",
         "tag": "IT之家",
-        "title": "《星球大战：银河赛车手》获 TGA 2026 “最佳运动 / 竞速游戏”奖项",
-        "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，由 Fuse Games 开发、Secret Mode 发行的《星球大战：银河赛车手》获得“最佳运动 / 竞速游戏”奖项。 《星球大战：银河赛车手》是一款以竞速为核心的惊险赛车游戏，重新定义了赛车游戏的概念，以星球大战™星系的法外之地外环星域为游戏背景。 帝国对银河系的统治终于瓦解，对速度的迷恋也随之诞生。在新共和国艰难重建之际，赌博、娱乐和荣耀催生了一个日渐壮大的地下世界。在这种混乱局面中，银河联赛诞生了：这是一个未经官方认可的赛车联盟，由各大财团赞助飞行员。短短几秒钟就能决定你会赚得盆满钵满，还是输得倾家荡产，只有勇敢者才能生存。没有原力，没有预言，只有技巧、策略和崛起的意志。",
-        "url": "https://www.ithome.com/1/040/234.htm",
+        "title": "英伟达股价承压：黄仁勋回归行情落幕，近 1 万亿美元市值涨幅已回吐",
+        "summary": "IT之家 12 月 11 日消息，科技媒体 TechCrunch 今天（12 月 11 日）发布博文，报道称英伟达股价周四收于 125.57 美元 （现汇率约合 839.8 元人民币） ，单日下跌 5.5%，已吐出黄仁勋复职后的近 1 万亿美元 （现汇率约合 6.69 万亿元人民币） 市值涨幅。 IT之家此前报道， 英伟达公司股价于当地时间 11 月 23 日盘中上涨 34.3% ，创下自 2003 年 5 月以来最大单日增幅，带动黄仁勋个人财富单日增加约 330 亿美元 （IT之家注：现汇率约合 2,203.8 亿元人民币） ， 并为英伟达新增近 1 万亿美元 （现汇率约合 6.69 万亿元人民币） 市值。 11 月 23 日英伟达美股股价创 23 年最大单日涨幅 截至美国东部时间 12 月 10 日 16 点（北京时间 12 月 11 日凌晨 5 点）美股收盘，英伟达股价为 125.57 美元 （现汇率约合 839.8 元人民币） ，单日下跌 5.46%，仅比黄仁勋 11 月 23 日重返 CEO 职位前的收盘价高出 4 美分 （现汇率约合 0.27 元人民币） 。 被称为“新云”的算力租赁合作伙伴融资遇阻。英国开发商 Nscale 表示，将有序缩减西弗吉尼亚州 Monarch 算力园区的施工，待融资问题解决后再恢复。 该园区规划容量为 8 吉瓦，Anthropic 承诺最高投入 450 亿美元 （现汇率约合 3,009.69 亿元人民币） 使用部署于此的英伟达芯片。Nscale 希望在第一季度完成新融资，但称当前市场环境使进程变慢。",
+        "url": "https://www.ithome.com/1/040/418.htm",
         "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "钛媒体",
-        "title": "Edge AI Daily 早报（12月11日）",
-        "summary": "英伟达黄仁勋赴国会就AI芯片出口管制与供应链追踪作证，合规从交付前延伸至出货后。博通Q4营收354亿美元，AI营收目标上调至1250亿美元。谷歌将Gemini 4接入Notebook与第三方智能体，企业控制层竞争升温；Anthropic与OpenAI提出WAG数字身份，Anthropic Explore、OpenAI Dots外呼与暴力风险干预、AWS AgentCore payments推进代理执行与治理。谷歌三星智能眼镜上市，ChatGPT与Gemini居苹果应用榜前二。深圳9810打通跨境电商数据，高盛看多中国股市，Meta Muse在香港接入本地平台。",
-        "url": "https://www.tmtpost.com/8236601.html",
-        "source": "钛媒体",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-11",
         "tag": "爱范儿",
-        "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
-        "summary": "· 三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书 · 小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大 · Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign",
+        "title": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
+        "summary": "诸神之战 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign",
         "source": "爱范儿",
         "region": "cn",
         "category": "科技"
@@ -561,90 +541,110 @@
       {
         "date": "2026-12-11",
         "tag": "钛媒体",
-        "title": "【钛晨报】事关增收、消费！中央经济工作会议重磅部署，释放九大信号；DeepSeek计划明年2月初前提交IPO文件；百度宣布上市以来首次现金分红，拟派发约1.5亿美元",
-        "summary": "玛莎拉蒂官宣与尊界合作；芯片元器件迎来新一轮涨价；小米18起售价5499元起；迅策决定启动深交所上市计划；OPPO将推出独立相机；世界黄金协会：2027年金价上行潜力大于下行风险；美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本，商务部回应。",
-        "url": "https://www.tmtpost.com/8236461.html",
+        "title": "「年度全球化公司」榜单正式揭晓 | 2026 EDGE AWARDS",
+        "summary": "2026 EDGE AWARDS全球创新评选之「年度全球化公司」榜正式揭晓。",
+        "url": "https://www.tmtpost.com/8234484.html",
         "source": "钛媒体",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-12-10",
-        "tag": "Ars Technica",
-        "title": "美国国立卫生研究院院长表示，“哈瓦那综合征”研究存在操纵行为，不符合伦理",
-        "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
-        "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-        "source": "Ars Technica",
-        "region": "en",
+        "date": "2026-12-11",
+        "tag": "钛媒体",
+        "title": "谁在贩卖雪山“有腿就能登顶”？",
+        "summary": "当“小白可冲”成为一门生意。",
+        "url": "https://www.tmtpost.com/8236200.html",
+        "source": "钛媒体",
+        "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-12-10",
-        "tag": "The Verge AI",
-        "title": "HomeView 的首次重大更新让您能够与 ChatGPT 和 Claude 等 AI 助手聊天",
-        "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
-        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-        "source": "The Verge AI",
-        "region": "en",
+        "date": "2026-12-11",
+        "tag": "钛媒体",
+        "title": "260天市值缩水3500亿，MiniMax败给了自己的毛利率？",
+        "summary": "更大的Token吞吐量，能不能转化为更厚的利润？",
+        "url": "https://www.tmtpost.com/8236907.html",
+        "source": "钛媒体",
+        "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-12-10",
-        "tag": "The Verge AI",
-        "title": "Jensen Huang表示，Nvidia将“保留”人工智能云系统的所有权，以打击芯片走私",
-        "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
-        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-        "source": "The Verge AI",
-        "region": "en",
+        "date": "2026-12-11",
+        "tag": "钛媒体",
+        "title": "独家｜千台新能源重卡大单开标，陕汽、远程等4家车企中标",
+        "summary": "AI物流平台易达宝2000辆新能源卡车集采收官。12月11日，产联社从物流业内人士处获悉，继千台轻卡签约后，易达宝新能源重卡集采项目已完成磋商评审，陕西重型汽车有限公司、东风柳州汽车有限公司、浙江远程智通科技有限公司、上汽红岩汽车有限公司在内的4家主机厂与易达宝完成签约。",
+        "url": "https://www.tmtpost.com/8236922.html",
+        "source": "钛媒体",
+        "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
+        "tag": "爱范儿",
+        "title": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
+        "summary": "技术之外，智己也在研究怎么做好一辆家用车 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "量子位",
+        "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+        "summary": "接入1.5万插件",
+        "url": "https://www.qbitai.com/2026/12/516515.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "少数派",
+        "title": "AI 时代，孩子还需要培养阅读能力吗？",
+        "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
+        "url": "https://sspai.com/post/118462",
+        "source": "少数派",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "量子位",
+        "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+        "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+        "url": "https://www.qbitai.com/2026/12/516501.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "量子位",
+        "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+        "summary": "全系标配3颗激光雷达+英伟达Thor",
+        "url": "https://www.qbitai.com/2026/12/516470.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "量子位",
+        "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+        "summary": "通用智能正在从屏幕走向物理世界",
+        "url": "https://www.qbitai.com/2026/12/516452.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
         "tag": "TechCrunch AI",
-        "title": "这是黄仁勋阻止Nvidia芯片转售的计划",
-        "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-        "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+        "title": "英伟达的股价完全回吐了黄仁勋效应带来的涨幅",
+        "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
         "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "TechCrunch AI",
-        "title": "谷歌工程师因“人工智能发展的鲁莽步伐”而辞职",
-        "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Ars Technica",
-        "title": "一个严重的Windows漏洞正被黑客大规模利用",
-        "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "Ars Technica",
-        "title": "亚马逊将于2027年推出移动人工智能设备。帕纳伊表示，顾客“想要这样的产品”。",
-        "summary": "Panos Panay hints at smart glasses and various form factors.",
-        "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "The Verge AI",
-        "title": "Google 的全新 Gemini 转录模型已直接内置于应用中",
-        "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
-        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-        "source": "The Verge AI",
         "region": "en",
         "category": "科技"
       }
