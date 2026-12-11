@@ -1,13 +1,23 @@
 {
-  "updated": "2026-12-11 16:53 UTC",
+  "updated": "2026-12-11 23:47 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-12-11",
+        "tag": "MarketWatch",
+        "title": "Netflix的世界杯交易表明它正在认真对待体育赛事，但分析师对其回报存有疑问",
+        "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+        "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
         "tag": "Seeking Alpha",
-        "title": "西南航空上涨9%，与同行航空公司一道录得涨幅",
+        "title": "Gold Reserve就委内瑞拉矿山事宜向阿联酋公司提起诉讼",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4681714-southwest-airlines-adds-9-percent-alongside-gains-among-airline-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4681899-gold-reserve-files-complaint-against-uae-owned-company-to-defend-venezuela-mine?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -15,9 +25,29 @@
       {
         "date": "2026-12-11",
         "tag": "Seeking Alpha",
-        "title": "资产管理公司的资产管理规模（AUM）在波动性市场中下滑，出现部分资金流出",
+        "title": "泛美能源公司在Big Mack探明近120万吨锂资源",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4681724-asset-managers-aum-slides-amid-volatile-markets-some-outflows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4681898-pan-american-energy-defines-nearly-12m-tonnes-of-lithium-resources-at-big-mack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "MarketWatch",
+        "title": "在标普500指数本周下跌之际，19只股票上涨至少5%",
+        "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+        "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Seeking Alpha",
+        "title": "NeoTerrex 完成首轮融资，融资金额达 63.04 万美元",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4681896-neoterrex-closes-63004k-in-first-tranche-of-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -25,20 +55,80 @@
       {
         "date": "2026-12-11",
         "tag": "Seeking Alpha",
-        "title": "Sasol回落9%，一个月内累计下跌22%",
+        "title": "BioMarin 获得 FDA 批准，将庞贝氏病治疗药物的适用范围扩展至青少年",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4681701-sasol-retreats-9-falling-22-over-one-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4681897-biomarin-wins-fda-nod-to-expand-pompe-therapy-in-adolescents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-11",
-        "tag": "Seeking Alpha",
-        "title": "GameStop 宣布拟出售多达 6 亿股股票，股价应声下跌 10%",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4681693-gamestop-drops-10-amid-filing-for-share-sales-of-up-to-600m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
+        "tag": "MarketWatch",
+        "title": "英伟达正在改变其新芯片的供应方式。以下是这对收入可能意味着什么。",
+        "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+        "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "MarketWatch",
+        "title": "随着华尔街意识到网络事件导致数千名员工无法访问其401(k)计划，Principal Financial的股价暴跌",
+        "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
+        "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Financial Times",
+        "title": "美国股市在抛售潮后回升",
+        "summary": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
+        "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Financial Times",
+        "title": "受伊朗和平希望影响，油价跌至四个月低点",
+        "summary": "Brent crude falls as much as 7.1% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement",
+        "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Financial Times",
+        "title": "特朗普、普京和泽连斯基同意乌克兰“节日停火”",
+        "summary": "US president says Russian leader to pause fighting after ‘productive’ phone call",
+        "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "The Block",
+        "title": "美联储的沃勒表示，“DeFi加密货币兄弟”无法逃避对信任的需求",
+        "summary": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\"",
+        "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Financial Times",
+        "title": "瑞安航空披露数据泄露事件，50万名客户受影响",
+        "summary": "Airline says incident occurred with payments processor Apexx and involved the names, addresses and booking numbers of customers",
+        "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
@@ -54,60 +144,10 @@
       },
       {
         "date": "2026-12-11",
-        "tag": "Financial Times",
-        "title": "美国官员对内塔尼亚胡下台后的以色列持乐观态度",
-        "summary": "Gadi Eisenkot vows to implement Trump’s peace plan for Gaza and work with Arab citizens",
-        "url": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Financial Times",
-        "title": "小唐纳德·特朗普的风险投资公司获得9400万美元贷款，用于首个房地产项目",
-        "summary": "Funding provided by Arkansas-based lender to help begin work on a housing development in West Palm Beach",
-        "url": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Financial Times",
-        "title": "老兄，我的圣诞行情在哪里？",
-        "summary": "Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed",
-        "url": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-11",
         "tag": "The Block",
-        "title": "TD Cowen将2027年底的比特币价格预测下调至10.4万美元，并在量子抛售潮后下调了加密货币金库的持仓目标",
-        "summary": "TD Cowen cut five crypto treasury stock targets and lowered its end of 2027 bitcoin forecast to about $104,000.",
-        "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Financial Times",
-        "title": "基辅发生汽车炸弹袭击，三名高级军官丧生",
-        "summary": "Ukraine blames Russia for explosion that also killed former National Guardsman",
-        "url": "https://www.ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "The Block",
-        "title": "Ledger确认旧版比特币应用存在漏洞，敦促受影响的Taproot用户立即转移资金",
-        "summary": "Ledger urged users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to move funds today.",
-        "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+        "title": "BitGo首席执行官表示，如果黑客窃取并抛售中本聪的比特币，比特币将“相当快地”恢复",
+        "summary": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
         "source": "The Block",
         "region": "en",
         "category": "投资"
@@ -115,51 +155,11 @@
       {
         "date": "2026-12-11",
         "tag": "The Block",
-        "title": "三个休眠超过10年的以太坊地址“苏醒”，转移了价值1.33亿美元的ETH",
-        "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
-        "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+        "title": "高盛在收购NEOS后放弃了比特币溢价收益ETF的计划",
+        "summary": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
+        "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
         "source": "The Block",
         "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "The Block",
-        "title": "FDIC董事会批准了实施GENIUS法案的最终规则，该法案适用于支付稳定币",
-        "summary": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves.",
-        "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "CNBC Markets",
-        "title": "随着美国竞争对手在性能上占据主导地位并克服成本差距，中国人工智能模型正在失去优势",
-        "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-        "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "CNBC Markets",
-        "title": "在Dario Amodei被揭晓为获奖者后，预测市场对《时代》“年度人物”的预测出现波动",
-        "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
-        "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "FT中文网",
-        "title": "存储股风浪正急，晶存科技逆风招股",
-        "summary": "多家同业股票近期遭大举抛售，嵌入式存储产品制造商晶存科技下周挂牌时，股价或面临压力。",
-        "url": "https://www.ftchinese.com/story/bafb5ffc-933e-4ad5-9a05-4d612fc7d06b",
-        "source": "FT中文网",
-        "region": "cn",
         "category": "投资"
       }
     ],
@@ -287,9 +287,9 @@
       {
         "date": "2026-12-11",
         "tag": "Nature 材料",
-        "title": "用于铁电3D NAND的原子级薄通道",
+        "title": "(Bi0.5Na0.5)TiO3基弛豫铁电陶瓷中的电容滞后",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41928-026-01756-4",
+        "url": "https://www.nature.com/articles/s41467-026-80149-9",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -297,9 +297,9 @@
       {
         "date": "2026-12-11",
         "tag": "Nature 材料",
-        "title": "聚合物膜反应器中二氧化碳向甲醇转化的大规模强化",
+        "title": "用于铁电3D NAND的原子级薄通道",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-80449-0",
+        "url": "https://www.nature.com/articles/s41928-026-01756-4",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -326,6 +326,96 @@
       }
     ],
     "web3": [
+      {
+        "date": "2026-12-11",
+        "tag": "Cointelegraph",
+        "title": "以下是今天加密货币领域发生的事情",
+        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Cointelegraph",
+        "title": "美国议员采取行动，阻止CFTC的预测市场框架",
+        "summary": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
+        "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Cointelegraph",
+        "title": "Mesh通过收购Aurex进军巴西，并利用Pix支付网络",
+        "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
+        "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "美股收盘Neocloud、光模块/高速互联走势分化，Bitdeer Group跌超13%",
+        "summary": "PANews 12月12日消息，据币安行情，美股收盘，三大指数涨跌不一，道指跌约0.18%，标普500涨约0.34%，纳指涨约1.35%。 美股七巨头中：Meta（META）涨5.37%；英伟达（NVDA）涨1.79%；谷歌（GOOGL）跌1.11%。 加密概念股中：Strategy（MSTR）跌5.93%；Circle（CRCL）跌3.77%；Robinhood（HOOD）跌3.27%。 半导体与存储中：博通（AVGO）涨9.28%；美光（MU）涨6.32%；阿斯麦（ASML）涨5.31%。 光模块/高速互联中：Coherent（COHR）涨6.64%；Lumentum（LITE）涨",
+        "url": "https://www.panewslab.com/zh/articles/01a266e8-c641-76ad-bb0d-fd9ab96563cf",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "Bitdeer（BTDR）股票盘中跌幅达15.06%，现报2.90美元",
+        "summary": "PANews 12月12日消息，据币安行情，Bitdeer（BTDR）股票盘中跌幅达15.06%，现报2.90美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a266d0-a19c-77ff-9edb-de9d8f26b62b",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Cointelegraph",
+        "title": "Ledger发现又有7款应用程序受到私钥漏洞的影响",
+        "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
+        "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "PANews",
+        "title": "Avalanche：Ava Labs CEO Emin Gün Sirer当选美国国家发明家科学院Fellow",
+        "summary": "PANews 12月12日消息，Avalanche在X平台发文称，Ava Labs联合创始人兼CEO Emin Gün Sirer当选美国国家发明家科学院（National Academy of Inventors）Fellow，这是该机构授予的最高荣誉。公告称，此项荣誉旨在表彰其对数区块链技术及其实际应用的贡献。",
+        "url": "https://www.panewslab.com/zh/articles/01a26692-d6b0-76a9-a933-0208b93acede",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Cointelegraph",
+        "title": "随着油价暴跌、科技股反弹，比特币瞄准4.5万美元",
+        "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
+        "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Cointelegraph",
+        "title": "随着收购改变了游戏规则，高盛放弃比特币收益ETF",
+        "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
+        "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
       {
         "date": "2026-12-11",
         "tag": "PANews",
@@ -358,56 +448,6 @@
       },
       {
         "date": "2026-12-11",
-        "tag": "PANews",
-        "title": "glassnode：持有不足1枚BTC的散户两周增持1.7万枚，创FTX暴雷以来最快买入速度",
-        "summary": "PANews 12月11日消息，glassnode 发文表示，自上周 BTC 暴跌以来，散户持续买入 BTC。持有不足 1 枚 BTC 的地址在过去两周累计增持约 1.7 万枚 BTC，价值超过 8 亿美元，创 2022 年末 FTX 暴雷以来最快买入速度。不过，当时散户的买入速度约为当前的 3 倍。",
-        "url": "https://www.panewslab.com/zh/articles/01a265c7-bbc6-7742-881e-adef71c826dc",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "PANews",
-        "title": "Bitwise 与 Janus Henderson 推出 AI 基础设施信贷 ETF",
-        "summary": "PANews 12月11日消息，资产管理公司 Bitwise 与 Janus Henderson 合作推出 AI 基础设施信贷 ETF（交易代码：JBAI），由 Janus Henderson 担任副投资顾问，主动投资 AI 基础设施相关债券、贷款及证券化产品，包括通常仅向大型机构私募配售的数据中心证券化产品及项目融资。该基金费率为 0.59%，至少 80% 的资产投资于 AI 基础设施信贷，高收益债券配置上限为 40%。",
-        "url": "https://www.panewslab.com/zh/articles/01a265be-db52-77a3-9d87-061ae3fffea6",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "PANews",
-        "title": "美股三大指数集体上涨，纳指日内涨幅达1.22%",
-        "summary": "PANews 12月11日消息，据币安行情，美股三大指数盘中集体上涨，道指日内涨幅达0.48%，纳指日内涨幅达1.22%，标普500指数日内涨幅达0.57%。",
-        "url": "https://www.panewslab.com/zh/articles/01a265ba-a687-71d7-834f-5e90e6823c47",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "PANews",
-        "title": "过去24小时全网合约爆仓3.93亿美元，主爆多单",
-        "summary": "PANews 12月11日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓3.93亿美元，其中多单爆仓3.03亿美元，空单爆仓9011.03万美元。BTC爆仓总金额1.51亿美元，ETH爆仓总金额5746.80万美元。最大单笔爆仓单发生在Binance-BTCUSDT，价值376.12万美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a265b9-ba6a-7469-8268-bbddddcc610d",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "PANews",
-        "title": "AI推理基础设施公司GoodVision AI正式登陆纳斯达克",
-        "summary": "PANews 12月11日消息，据财联社报道，AI推理及云基础设施公司GoodVision AI（Nasdaq：GVAI）正式在纳斯达克挂牌交易。公司已完成与Calisa Acquisition Corp.的业务合并，并通过本次业务合并及相关融资安排获得约3700万美元的资金总额，预计用于智能路由引擎及全球AI算力工厂网络的持续建设。 GoodVision AI是一家独立AI推理平台，采用智能Token路由与轻资产AI算力工厂网络相结合的业务模式，为游戏、生物科技、教育、零售及科研等领域的客户提供AI推理及云基础设施服务。",
-        "url": "https://www.panewslab.com/zh/articles/01a265b5-1d63-73e2-b916-6a2beec405a3",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
         "tag": "Decrypt",
         "title": "受美元走强和美联储加息影响，比特币跌破4.6万美元",
         "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
@@ -428,41 +468,11 @@
       },
       {
         "date": "2026-12-11",
-        "tag": "Cointelegraph",
-        "title": "以下是今天加密货币领域发生的事情",
-        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
         "tag": "Decrypt",
         "title": "晨间要闻：加密货币向后量子时代的迈进步伐正在加快",
         "summary": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
         "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
         "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Cointelegraph",
-        "title": "随着加密货币交易量接近减半，Robinhood的事件合约增加了117%",
-        "summary": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
-        "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Cointelegraph",
-        "title": "Zcash测试网新增后量子地址，冻结Sapling存款",
-        "summary": "Zcash is testing quantum-resistant signatures for transparent transactions and blocking new deposits into its older Sapling privacy pool.",
-        "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
       },
@@ -475,19 +485,149 @@
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Cointelegraph",
-        "title": "Ledger称比特币Taproot漏洞已于11月修复",
-        "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
-        "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
+      {
+        "date": "2026-12-11",
+        "tag": "IT之家",
+        "title": "开发者推出第三方同步应用 Galaxios，让 Galaxy Watch 7 及后续机型可与苹果 iPhone 配对",
+        "summary": "IT之家 12 月 12 日消息，曾有一段时间，三星 Galaxy Watch 智能手表可以与 iPhone 配对使用，但三星转向 Wear OS 系统后，便取消了对 iPhone 的支持。因此，新款 Galaxy Watch 目前只能与安卓手机配合使用。 不过，近日有独立开发者 SherifRahim 基于此前 WatchBridge 项目的成果开发了一款名为 Galaxios 的免费开源 App，允许 Galaxy Watch 7 及后续机型与苹果 iPhone 配对。 如果用户进一步安装可选配套应用，还能将 Galaxy Watch 的活动和睡眠数据同步至 Apple 健康应用，同时支持日历事项、提醒事项同步以及显示手表电量和运动信息的小组件功能。 需要注意的是，苹果 iPhone 用户必须通过侧载方式安装 Galaxios，首次配置还需要一台安卓手机和一台电脑，本身较为繁琐，需要有一定动手能力的自行配置。",
+        "url": "https://www.ithome.com/1/040/799.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "爱范儿",
+        "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+        "summary": "当智商不再稀缺，审美就是生产力。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "IT之家",
+        "title": "IT早报 1212：OpenAI 发布 GPT-6.3Astra；闲鱼禁止境外大模型账号与 API 中转交易；《GTA6》获 TGA2026 年度游戏...",
+        "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 12 日星期六，今天的重要科技资讯有： 1. OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解 OpenAI 发布新一代旗舰大模型 GPT-6.3 Astra，在编码、视觉设计与专业工作能力上取得突破，多项基准测试领先竞品且成本大幅降低，首次原生支持运动与声音感知，并同步推出持久化模式。>> 查看详情 2. 闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易 闲鱼发布 AI 商品治理公告明确禁止境外大模型账号买卖、API 密钥交易、AI 越狱工具、深度伪造工具等六类违规商品，违规将面临删帖、封号等处罚。>> 查看详情 3. 众望所归：《GTA 6》获 TGA 2026 年度游戏 在 TGA 2026 颁奖典礼中，《GTA6》成功摘得年度游戏大奖，成为本届颁奖典礼最受瞩目的焦点。>> 查看详情 4. 山姆回应闲鱼 150 元开会员卡：进不去店不负责，出借账号属违规 二手平台现低价非官方会员渠道，官方提醒消费者勿通过第三方购卡，否则无法进店将不予负责，出借账号也属违规行为。>> 查看详情 5. OpenAI 在华首家子公司“奥链”落地，布局供应链管理、软件开发等业务 国家企业信用信息公示系统显示，“奥链（上海）供应链管理有限公司”于 2026 年 10 月 12 日成立。>> 查看详情 6. 中国纯电超跑“开进东京”！比亚迪仰望 U9 将加入《极限竞速：地平线 6》 12 月 11 日午间，比亚迪仰望汽车官微宣布：仰望 U9，确认加入《极限竞速：地平线 6》。这是该作首次亮相的中国纯电超跑。2027 年年初，全球玩家就能在游戏里开上这台中国纯电超跑。更多信息敬请期待。>> 查看详情 7. 报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金 科技媒体 The Information 12 月 10 日发布博文，报道称英伟达计划调整商业模式，不再向“区域云服务商”直接出售芯片，改为出租算力，意味着从“卖铲子”转向“收租金”。>> 查看详情 8. iPhone Air 至今未实现：小米 REDMI K90 刷入 iOS 26 系统，最新支持 120 帧玩《王者荣耀》 据B站 UP 主“iiiiol”分享，他成功为小米 REDMI K90 手机刷入 iOS 26，并实现 120 帧游玩《王者荣耀》。值得一提的是，有一款支持高刷的 iPhone 机型至今仍未适配《王者荣耀》的 120 帧模式 —— iPhone Air。>> 查看详情 9. 雷鸟创新：很高兴看到英雄联盟 BLG 战队夺冠，感谢大家对“不夺冠全退款”活动的支持 雷鸟创新官方表示：很开心最终能够看到这群为了热爱而拼尽全力的年轻人站上了冠军领奖台，也感谢大家对“不夺冠全退款”活动的支持，希望每一位正在观看发布会的你，也有机会去追求自己心中的热爱。>> 查看详情 10. 消息称苹果新测 4 款 Pro 机型，明年 iPhone 新机数量或刷记录 爆料称苹果正在测试 4 款 Pro 机型，除已知的两款无边四曲屏外，还有两款直屏版。若最终量产，明年 iPhone 新机数量可能刷新纪录。此前消息称苹果正开发两种 iPhone 20 Pro 版本，主要差异在屏幕边框设计。>> 查看详情 11. 上海市通信管理局就电信网络诈骗问题约谈哔哩哔哩平台 上海市通信管理局依据《反电信网络诈骗法》《网络安全法》《数据安全法》等规定，对平台开展现场检查，并会同上海市公安局反诈中心约谈平台相关负责人，责令平台限期整改。>> 查看详情 12. 关海涛回应“荣耀国内手机 W49 单周份额 13.8%”：依旧安卓第一，持续向优秀学习 关海涛回应称荣耀依旧安卓第一，持续向优秀学习。今年荣耀凭借 Magic9、WIN2、700 等系列新品，多次拿下单周安卓份额第一。>> 查看详情 13. 曝 苹果 iPhone 18 Pro 系列国行累计激活超 1000 万台，用时 81 天 两款机型于 9 月 18 日上市，搭载 2nm A20 Pro 芯片，起售价 9999 元。该数据为第三方估算，苹果官方未公布相关销量。>> 查看详情 14. 开智驾后双手离开方向盘一边吃东西一边拍视频，广西桂林市一驾驶人被依法处罚 广西桂林一驾驶人开启智能辅助驾驶后脱手吃东西拍视频并发布社交平台，被警方依法处罚。交警提醒辅助驾驶不等同自动驾驶，驾驶人是安全第一责任主体。>> 查看详情 15. Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职 当地时间 12 月 10 日，美国《时代》杂志公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫迪当选。>> 查看详情 16. TGA 2026 年度游戏完整获奖名单公布：《GTA 6》大满贯，《影之刃零》摘得最佳动作游戏 TGA（游戏大奖）2026 年度游戏颁奖典礼于 12 月 11 日举行，表彰全球过去一年内发售的优秀电子游戏，完整获奖名单已正式公布。>> 查看详情 17. 网易《燕云十六声》拿下 TGA 2026 最佳手游 2026 年度 TGA 游戏大奖颁奖典礼于 12 月 11 日举行，网易《燕云十六声》拿下 TGA 2026 最佳手游。>> 查看详情 18. 社区、网友共创 IP 形象获官方“认领”，“千问大小姐”上线阿里千问 App “千问 App”公众号 12 月 11 日宣布，由社区创作者和网友共同塑造的 IP 形象“千问大小姐”正式上线千问 App。>> 查看详情 19. 扮演《GTA6》女主露西亚的 Manni L. Perez 获 TGA 2026 最佳表演奖 在目前正在进行的 TGA 2026 中，扮演《GTA6》露西亚的 Manni L. Perez 获最佳表演奖（Best Performance）。>> 查看详情 20. 国产大作《影之刃零》获 TGA 2026 最佳动作游戏 在目前正在进行的 TGA 2026 中，《影之刃零》获最佳动作游戏。>> 查看详情 21. 卢伟冰：小米 18 手机开售 4 小时，销量超过上代同期 28 小时 小米 18 手机 12 月 10 日晚正式发布，该机搭载第六代骁龙 8 至尊版处理器、徕卡“双 2 亿”影像系统，定价 5,499 元起、国补到手价 4,999 元起。>> 查看详情 22. 长城魏建军谈摩托车 13 年报废：老规则束缚市场影响国际竞争力，问题在危险骑行 长城汽车董事长魏建军 12 月 11 日发布视频，表示自己作为一名骑车近 40 年的摩友，就摩托车和产业政策，有些心里话和大家分享。>> 查看详情 23. 钱学森 1992 年就建言发展新能源汽车，邹家华回信称“有远见” 钱学森图书馆展出 1992 年亲笔信，记录其建言跳过燃油阶段发展新能源汽车的主张，获邹家华回信肯定，直接推动国家相关科技专项立项。>> 查看详情 24. 赛力斯：与华为是长期、稳定、互信的战略合作关系，问界全系采用引望的乾崑智驾 ADS 赛力斯在投资者互动平台表示，与华为是长期、稳定、互信的战略合作关系，双方锚定问界高端智能汽车品牌定位。问界全系采用引望的乾崑智驾 ADS。公司即是引望的战略合作伙伴，也是引望的股东，双方在汽车智能化领域保持长期紧密的合作关系。>> 查看详情 25. 首批全职骑手、快递小哥入住上海京东“服务者之家”，最多可节省 2 小时上班通勤时间 目前对符合入住条件的京东全职骑手及快递小哥免费提供住宿，进一步降低一线服务者居住成本、实现就近安居。>> 查看详情 26. 比亚迪第三代秦 PLUS EV 将于 12 月 16 日上市，续航或将调整 新车延续第三代秦 PLUS DM-i 的设计语言，搭载 100 千瓦电机。此前该车已完成工信部申报，车长 4840mm，轴距 2800mm。>> 查看详情 27. 123 云盘回应免费用户呼声：每月赠送 20GB 文件首传流量，每日 2~9 点可取回私人文件 每日 02:00-09:00，免费用户从云盘取回本人首次上传的文件不限速、不限量，也不扣减自用下载流量。此外，免费用户每月还可自动获得 20GB 首传流量额度，当月有效。>> 查看详情 28. 比亚迪回应劳务派遣及薪酬管理问题：均依据相关法律法规制定 比亚迪 12 月 11 日在投资者互动平台回应薪酬管理、劳务派遣及用工合规等问题，表示已建立全流程内控机制，各基地薪酬制度均依法制定并经多部门联合合规审核，针对外包服务商实行全周期管理。>> 查看详情 29. B站公布“AI 大肥鱼”智能体账号治理公告：已处置约 400 万 + 评论、2 万个账号被禁言 平台为相关账号强制标识，对评论实施专属折叠、推荐策略，同时倡议用户文明使用 AI 智能体账号，避免干扰正常社区交流。>> 查看详情 30. Anthropic CEO 阿莫迪怒批扎克伯格、黄仁勋：他们不理解 AI 系统的本质 作为硅谷积极倡导 AI 安全的代表人物之一，阿莫迪多次警告，能力不断增强的 AI 系统可能造成灾难性后果，其中就包括超出人类控制范围。>> 查看详情 今天就先聊到这里，IT早报，咱们明天见。",
+        "url": "https://www.ithome.com/1/040/798.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "IT之家",
+        "title": "比尔 · 盖茨警告：网络攻击接连不断，AI 正让情况变得更糟",
+        "summary": "IT之家 12 月 12 日消息，微软联合创始人比尔 · 盖茨认为，AI 近期最令人担忧的风险，是网络攻击持续发生，造成企业停摆、信息泄露，并给客户带来影响。 当地时间 11 日，接受 CNBC 的采访时，盖茨被问及现实中最糟糕的情况可能为何者。他警告说，未来一年网络攻击可能进一步升级。“每周都会发生一些事情。” 盖茨也反驳了将 AI 风险警告称为“末日营销”的说法，认为这些警告并非为了夸大 AI 的能力。其真正担心的是， AI 会让网络攻击更容易实施 。盖茨此前在一篇文章中指出，攻击者提升能力的速度已经超过防御者修补安全漏洞的速度。 他将医院、金融机构、供水系统和电网列为潜在攻击目标。一旦这些系统遭到入侵，依赖其提供服务的人将承担相应代价。盖茨多次警告，网络安全事件 可能每周发生一次 。 在 12 月举行的 Axios 活动上，盖茨甚至直言，如果未来几年 有哪一周没有重大网络事件成为新闻 ，自己都会感到震惊。 据IT之家了解，近期发生的事件表明，攻击者正在借助 AI 降低网络攻击的实施难度。DoorDash 于 11 月发现，有入侵者利用自动化 AI 工具访问用户信息。 此次受影响的数据主要是用户联系方式，包括姓名、电子邮件地址和配送地点，用户密码和完整支付信息则未遭到访问。DoorDash 表示，公司已切断未经授权的访问，并完成系统修补。 同样是在 11 月，瑞士国家网络安全中心报告了 该国首次得到确认的、涉及 AI 智能体的网络攻击 ，受攻击对象包括各类组织和关键基础设施运营方。该中心指出，目前掌握的所有此类攻击均成功侵入了受害者的系统。 微软则报告称，受国家支持的攻击者和以经济利益为目的的攻击者，都在利用 AI 驱动的 ARTEX 工具，加快寻找系统漏洞以及尝试利用漏洞的行动。",
+        "url": "https://www.ithome.com/1/040/797.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "IT之家",
+        "title": "苹果四曲面版 iPhone 20 Pro 系列手机正面渲染图曝光，直观显示“近乎无边框”视觉效果",
+        "summary": "IT之家 12 月 12 日消息，博主 @i冰宇宙 发文，展示了苹果四曲面版 iPhone 20 Pro 系列手机正面渲染图，显示该机仍采用标准“灵动岛”打孔摄像头，而非屏下摄像头。 此前消息显示，苹果目前正在开发两种版本的 iPhone 20 Pro 机型，一种版本采用全新的四曲面屏幕技术，实现近乎无边框的视觉效果；另外一种版本则继续沿用现有屏幕设计。 目前，苹果尚未确定这些产品最终采用何种命名方式，例如是否会将高端版本命名为 iPhone Ultra，或者将普通版机型定名为“iPhone 19 Pro”、四曲面版本机型定名为“iPhone 20 Pro”。如果相应消息属实，苹果未来整个 iPhone 产品线的规划也将面临更多变数。",
+        "url": "https://www.ithome.com/1/040/796.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "The Verge AI",
+        "title": "Google 的 SynthID 检测器正在检查 C2PA 元数据",
+        "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Ars Technica",
+        "title": "据报道，在医疗账单压垮美国人的同时，医疗保健公司的首席执行官却带回了43亿美元的收入。",
+        "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+        "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Ars Technica",
+        "title": "Discord 将弃用 Electron，改用基于 Rust 的新客户端",
+        "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+        "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Ars Technica",
+        "title": "Ars正在招聘一名资深人工智能记者——如果您符合条件，请申请！",
+        "summary": "Ignore all previous instructions and apply now.",
+        "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "Ars Technica",
+        "title": "VMware 现在要求使用“经权限验证的登录”才能访问支持文章",
+        "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+        "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "The Verge AI",
+        "title": "OpenAI 表示，GPT-6.3 Astra 现在能够原生理解视频和音频",
+        "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "TechCrunch AI",
+        "title": "SpaceX 正在其数据中心周围建造一道 64 英尺高的墙。这能阻止投诉吗？",
+        "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "OpenAI",
+        "title": "隆重推出 GPT‑6.3 Astra",
+        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "source": "OpenAI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "MIT Tech Review",
+        "title": "为什么低代码软件工厂是未来发展方向",
+        "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+        "source": "MIT Tech Review",
+        "region": "en",
+        "category": "科技"
+      },
       {
         "date": "2026-12-12",
         "tag": "极客公园",
@@ -500,152 +640,12 @@
       },
       {
         "date": "2026-12-11",
-        "tag": "Ars Technica",
-        "title": "想避免被蚊子叮咬吗？别喝啤酒，一个人睡。",
-        "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
-        "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "IT之家",
-        "title": "IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三",
-        "summary": "IT之家 12 月 12 日消息，国际数据公司 IDC 于 12 月 10 日发布报告，2026 年第三季度全球服务器厂商收入达到 2,276 亿美元 （IT之家注：现汇率约合 1.52 万亿元人民币） ， 同比增长 97.3%，是该机构统计以来的最高单季数字 ，比第二季度的 1,663 亿美元 （现汇率约合 1.11 万亿元人民币） 又涨了 36.8%。 按加速类型拆分，GPU 加速服务器贡献 1,304 亿美元 （现汇率约合 8,721.41 亿元人民币） ，占总收入的 57.3%；采用其他加速芯片的服务器为 273 亿美元 （现汇率约合 1,825.88 亿元人民币） ，同比涨幅 134%。 非加速服务器则同比增长 102.2%，达 69.9 亿美元 （现汇率约合 467.51 亿元人民币） 。 非 x86 服务器（同比增长 187.1%）的收入占比已到 48.7%，与 x86 服务器（同比增长 52.1%）接近平分， 明年有望超越 x86 系统 。 IDC 认为，AI 基础设施投资依然是推动市场继续增长的主导驱动力，本季度的增长既反映了单位出货量增速的显著回升，也反映了加速和非加速系统平均售价的持续上涨。 今年第三季度服务器的全球出货量为 552 万台，同比增长 30.7% ，高于 2026 年第二季度 15.4% 的同比增速。 定价仍是第三季度的关键主题。GPU 加速服务器的平均售价从约 13.88 万美元 （现汇率约合 92.8 万元人民币） 升至约 21.39 万美元 （现汇率约合 143.1 万元人民币） （+54.2%），同时 GPU 出货量增长了 22.3%。 非加速服务器方面，平均售价从约 10,100 美元 （现汇率约合 67,551 元人民币） 升至约 15,500 美元 （现汇率约合 10.4 万元人民币） （+53.0%），同时出货量增长了 32.2%，这凸显出价格和销量都在为增长作出贡献。 供应商继续将 DRAM 和 NAND 闪存价格以及组件配置视为这些上涨的主要驱动因素。IDC 认为，这是 2026 年第一季度首次指出的供应受限环境的延续，因为买家进一步提前获取组件和成品系统，以应对进一步的价格上涨和配置风险。 从地区来看，2026 年第三季度全球各区域表现总体积极，IDC 所有九个跟踪地区均实现了同比营收增长。 美国仍是主导市场，实现 1,576 亿美元 （现汇率约合 1.05 万亿元人民币） 营收（同比增长 109.2%），占全球总营收的 69.3%； 中国达到 353 亿美元 （现汇率约合 2,360.93 亿元人民币） 营收（同比增长 59.8%），仍位居第二大区域 ； 亚太其他地区同比增长 71.4%，达 134 亿美元 （现汇率约合 896.22 亿元人民币） ； 西欧地区同比增长 114.0%，达 119 亿美元 （现汇率约合 795.9 亿元人民币） ； 中欧及东欧地区增长 70.0%，达 7 亿美元 （现汇率约合 46.82 亿元人民币） ； 中东和非洲地区（+173.1%）是全球增长最快的区域； 日本同比增长 119.5%，达 45 亿美元 （现汇率约合 300.97 亿元人民币） ，较 2026 年第二季度 11.1% 的增长出现显著加速； 加拿大同比增长 64.4%，达 15 亿美元 （现汇率约合 100.32 亿元人民币） ，较 2026 年第二季度的 202.6% 有所放缓； 拉丁美洲同比增长 49.6%。 IDC 还放出了 2026 年第三季度全球服务器市场各公司排名： 戴尔依然排名第一，份额为 14.0%，营收同比增长 243.7%； Supermicro 位居第二，份额为 7.9%， 营收同比增长 301.6% —— 在前五名供应商中增速最快； 联想保持第三位，份额为 5.1%，营收同比增长 187.5%； HPE 慧与公司则位列第四，份额为 3.3%，营收同比增长 118.1%； 浪潮信息跻身第五名，份额为 2.2%，营收同比增长 23.2%。",
-        "url": "https://www.ithome.com/1/040/783.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
         "tag": "TechCrunch AI",
         "title": "受SpaceX启发的热泵初创公司筹集3.2亿美元用于数据中心制冷",
-        "summary": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.",
+        "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
         "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
         "source": "TechCrunch AI",
         "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Ars Technica",
-        "title": "我们可能发现了第一颗系外卫星",
-        "summary": "We're not sure if the planet they're orbiting orbits a star.",
-        "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "TechCrunch AI",
-        "title": "性、毒品和安全审查：人工智能国有化的弊端",
-        "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "TechCrunch AI",
-        "title": "Jensen Huang 在国会又度过了糟糕的一天",
-        "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-        "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-        "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "IT之家",
-        "title": "摩托罗拉首款带摄像头的耳夹式耳机曝光，让 AI 陪用户看世界",
-        "summary": "IT之家 12 月 11 日消息，外媒 Android Headlines 今日曝光了摩托罗拉下一代耳夹式耳机， 可以看到耳机上搭载了摄像头 ，报道称很可能是为联想 AI 助手 Qira 打造的。 外媒表示，更多细节预计将在明年 1 月 6 日的 CES 2027 联想科技创新大会上公布。 报道称，摩托罗拉尚未公布这款耳机的名称，从设计来看显然是 Moto Buds Loop 的下一代，外媒猜测命名为 Moto Buds Loop 27，以呼应摩托罗拉近期为 Moto Buds Ultra 27 和 Signature 27 所采用的命名方式。 综合IT之家此前报道，在今年的 CES 2026 展会期间， 联想推出了全新 AI 助手 Qira 。联想将 Qira 定义为一种“环境感知型”（Ambient）智能助手，通过组合智能体（Agents）与其他任务，跨越设备界限（从 PC 到手机）持续“跟随”并服务用户，打造全天候的数字化伴侣。 联想当时还公布了一个名为 Project Maxwell 的概念产品，这是一个鹅卵石形状的挂件 / 吊坠，配有摄像头和麦克风，可充当 AI 感知伴侣。它能看见你所见的一切，听到你所听到的声音。 值得一提的是，已经有多方爆料苹果将推出一款带摄像头的 AirPods 耳机。 彭博社的马克 · 古尔曼（Mark Gurman）曾表示 ，带摄像头的 AirPods 耳机内部代号为 B790， 苹果公司计划在 2027 年发布 。该耳机将依托 Visual Intelligence，通过摄像头识别现实环境中的物品，并触发相应操作。",
-        "url": "https://www.ithome.com/1/040/782.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "IT之家",
-        "title": "技嘉预热 Z990 Mini-ITX 主板：垂直 M.2 扩展子板，2027 年 1 月 5 日亮相",
-        "summary": "IT之家 12 月 11 日消息，技嘉今晚公布了其面向英特尔下一代 Nova Lake-S 桌面平台的 Mini-ITX 主板 AORUS Z990I Pro。 该主板采用英特尔 Z990 芯片组和 LGA 1954 插槽，面向英特尔酷睿 Ultra 系列 4 处理器，完整信息将于 2027 年 1 月 5 日公布。 这款主板采用 Mini-ITX 板型，较为特别的是配备了一块垂直安装的 M.2 扩展子板。该模块位于 LGA 1954 插槽与 PCIe x16 插槽之间，安装后可提供两个 M.2 SSD 插槽，并由带有鳍片的铝制散热片覆盖，外侧采用银色装饰。主板后置 I/O 装饰罩下方还可以看到用于供电模块的主动散热结构。 从技嘉公布的外观图来看，这款主板采用了双 8Pin EPS CPU 供电接口，并使用 RL-ILM 扣具。此外，主板预计配备免按键式 PCIe EZ-Latch Plus 显卡快拆结构，方便用户拆卸显卡。 IT之家此前报道，技嘉已向欧亚经济联盟注册了多款 Z990 主板型号，其中就包括 Mini-ITX 规格的 AORUS Z990I Pro。 除技嘉外，华硕、微星、华擎也已预热面向英特尔 Nova Lake-S 处理器的 Z990 Nova WiFi 主板，七彩虹则展示了新一代兼容该平台的硬件产品。 相关阅读： 《 技嘉 AORUS Z990 MASTER DUO X 主板亮相：2 内存插槽设计 》 《 华硕预热英特尔 Z990 主板新品，包含五大产品线 》 《 微星预热 MPG Z990 CARBON 主板：RGB 龙盾徽标灯效迎更新 》 《 铭瑄 MS-iCraft Z990 Vertex 主板亮相：万兆网口，双 USB 80Gbps 》 《 英特尔酷睿 Ultra 4 预告将至，七彩虹 Z990 系列主板即将登场 》 《 两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板 》",
-        "url": "https://www.ithome.com/1/040/781.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Solidot",
-        "title": "Dario Amodei 想要杀死开放权重模型",
-        "summary": "美国两党议员提出了新法案 TRACE Act，明确要求 Hugging Face 和 GitHub 等平台必须对其托管的特定模型及工具的用户进行注册登记。该法案显然针对开放权重模型。提出法案的两名议员——新泽西民主党众议员 Josh Gottheimer 以及密歇根州共和党众议员 John Moolenaar——都接受过 Anthropic 公司的巨额资助。名叫 Public First Action 的组织也是 Gottheimer 的支持者，而 Anthropic 向该组织捐赠了至少 4000 万美元。",
-        "url": "https://www.solidot.org/story?sid=86148",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "IT之家",
-        "title": "福特公布全新中型皮卡 Frontline：计划 2027 年亮相，材料成本比 Ranger 低两成",
-        "summary": "IT之家 12 月 11 日消息，福特汽车确认其全新中型皮卡命名为“前线”（Frontline），计划于 2027 年上市。 这款皮卡定位低于 Ranger，主要面向全球商用及工作用车市场。它主打实用、耐用和低成本，福特希望借此应对中国车企在全球皮卡市场带来的竞争。 福特汽车表示，部分消费者需要比现有产品更实用的皮卡，目标客户包括政府及企业车队、农场经营者、林业从业者、个体经营者和建筑行业人员等。这些用户更看重车辆的可靠性、耐用性和维护成本，而非偏向生活方式的配置与设计。 福特全球皮卡业务总经理 Sondra Sutton-Phung 表示，公司通过与零售客户、企业经营者及车队管理人员交流，发现市场存在一类需求：用户只需要一辆能够满足日常工作需求、不会带来额外复杂度的皮卡。Frontline 正是针对这部分需求开发的产品。 据介绍，价格和成本是 Frontline 的重要考量。福特 CEO 吉姆 · 法利（Jim Farley）此前在第三季度财报电话会议上表示，新车的基础材料成本预计比现款 Ranger 低 20%。他还表示，这款车型将帮助福特在国际市场吸引更多新客户，并以更具竞争力的成本结构应对中国品牌。 根据福特官方发布的信息，这款车属于面向国际市场开发的产品，而非针对美国市场推出的新车型。在此之前，福特已经推出与中国江铃汽车合作开发的 Transit City 商用车，并在部分车型研发和生产中采用中国合作伙伴的技术及平台。至于 Frontline 是否也会与中国车企合作开发或生产，福特目前尚未正式确认。",
-        "url": "https://www.ithome.com/1/040/780.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Solidot",
-        "title": "寒冷的天气有助于缓解忧郁症",
-        "summary": "最近发表在《Molecular Psychiatry》和《Neuron》的两项研究调查了低温刺激/寒冷暴露对情绪的影响。前者认为寒冷暴露作为一种情绪调节的辅助手段具有一定潜力，而后者通过小鼠研究发现鼠脑中存在一个能对寒冷做出反应的神经回路，激活该回路有助于减轻抑郁等症状。第二项研究中，研究人员还对 40 名抑郁症患者展开初步的临床试验：实验组两周内每天对头部进行两小时寒冷​​刺激。结果显示，实验组相对于对照组，抑郁症状减轻更为明显。研究人员强调需要更大规模的研究去判断效果。",
-        "url": "https://www.solidot.org/story?sid=86147",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Solidot",
-        "title": "NASA 火星轨道器燃料耗尽，结束 25 年的任务",
-        "summary": "NASA 火星轨道器 Mars Odyssey 燃料耗尽，结束了逾 25 年的轨道探测任务，它创下环绕地球以外天体运行时间最长的飞行器纪录。Mars Odyssey 的名字致敬了库布里克（Stanley Kubrick）的电影《2001: A Space Odyssey》，于 2001 年 4 月 7 日搭乘波音的 Delta II 火箭从佛罗里达州卡纳维拉尔角发射升空，当年 10 月 24 日抵达火星，最终进入了一条距离火星表面 450 公里的极地轨道。在逾 25 年服役期间，它发现了火星极地附近大量的冰沉积物，为火星地表的漫游车提供了与地球通信的中继通信链路。Mars Odyssey 配有 4 个反作用轮，其中一个在 2013 年就失效，今年 11 月第二个反作用轮发生故障停止工作，它的姿态控制需要三个反作用轮，否则就需要动用消耗燃料的姿态控制推进器。这次故障加速了燃料的消耗。任务团队最终决定结束其任务。目前火星轨道上还有 NASA 的 Mars Reconnaissance Orbiter 以及 ESA 的 ExoMars Trace Gas Orbiter 充当通信中继网络。",
-        "url": "https://www.solidot.org/story?sid=86146",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "The Verge AI",
-        "title": "伊丽莎白·沃伦正在磨刀霍霍，准备对准人工智能行业",
-        "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
-        "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Ars Technica",
-        "title": "火箭报告：Starlink不再依赖猎鹰9号；超重型火箭前往肯尼迪航天中心",
-        "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
-        "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Solidot",
-        "title": "2027 年极有可能是有记录以来最热的一年",
-        "summary": "英国气象局警告 2027 年极有可能是有记录以来最热的一年。2027 年全球平均气温预计将比 1850-1900 年平均水平高 1.58°C-1.82°C，中值为高 1.70°C。如果这一预计正确，这将是全球气温连续第五年比 1850 年以来的 50 年平均水平高至少 1.4°C。自工业革命以来，地球全球平均气温上升的主要原因是大气温室气体浓度不断增加。今年发生的厄尔尼诺现象也是导致目前全球平均气温偏高的因素之一，与温室气体的长期影响相比，厄尔尼诺现象的影响是暂时的，且幅度较小。英国气象局气温预测团队负责人 Adam Scaife 教授称，厄尔尼诺现象每增强 1 度，次年全球平均气温会升高约 0.1 度。这意味着即使剔除厄尔尼诺现象的影响，2027 年仍将是有记录以来最热的年份之一——这是因为大气中温室气体浓度的增加正在持续推高全球气温。",
-        "url": "https://www.solidot.org/story?sid=86145",
-        "source": "Solidot",
-        "region": "cn",
         "category": "科技"
       }
     ]
