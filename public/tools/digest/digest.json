@@ -1,7 +1,87 @@
 {
-  "updated": "2026-12-12 08:35 UTC",
+  "updated": "2026-12-12 14:57 UTC",
   "categories": {
     "投资": [
+      {
+        "date": "2026-12-12",
+        "tag": "Financial Times",
+        "title": "伊朗扩大袭击范围，以遏制海湾地区的石油出口",
+        "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+        "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Seeking Alpha",
+        "title": "Vanda宣布FDA拒绝批准其皮肤病药物",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4681908-vanda-gets-fda-rejection-skin-disorder-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Seeking Alpha",
+        "title": "礼来的肥胖症药物Foundayo在美国获批用于治疗糖尿病",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4681907-eli-lillys-foundayo-approved-us-diabetes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Seeking Alpha",
+        "title": "CrowdStrike、Palo Alto Networks跻身杰富瑞2027年顶级网络安全股之列",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4681599-crowdstrike-palo-alto-networks-among-jefferies-top-cybersecurity-stocks-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Seeking Alpha",
+        "title": "Snowflake被评为2027年软件领域的“首选”：BTIG",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4681295-snowflake-receives-top-pick-designation-among-software-for-2027-btig?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Financial Times",
+        "title": "塞尔维亚武器厂发生爆炸，数百人受伤",
+        "summary": "Authorities are not ruling out sabotage as incident devastates small town south-west of Belgrade",
+        "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Financial Times",
+        "title": "梅洛尼阻挠欧盟碳排放交易体系的扩展",
+        "summary": "Italian prime minister among opponents of extending the cap-and-trade system",
+        "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Financial Times",
+        "title": "美国消费者因科技股大跌而囤积商品并取消航班",
+        "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages",
+        "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
       {
         "date": "2026-12-12",
         "tag": "The Block",
@@ -9,126 +89,6 @@
         "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
         "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
         "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-12",
-        "tag": "Financial Times",
-        "title": "如何判断人工智能是否安全",
-        "summary": "A key problem with testing is that we cannot simulate history in a lab. Just ask the mammoths",
-        "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-12",
-        "tag": "Financial Times",
-        "title": "英国的致命笑声",
-        "summary": "How the nation’s sense of humour has contributed to its malaise",
-        "url": "https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-12",
-        "tag": "Financial Times",
-        "title": "Anthropic的早期支持者指责人工智能实验室将利润置于安全之上",
-        "summary": "Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, says AI companies are walking humanity off a cliff",
-        "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-12",
-        "tag": "Financial Times",
-        "title": "独处这一蓬勃发展的业务",
-        "summary": "Companies have discovered a lucrative market for solo leisure and living",
-        "url": "https://www.ft.com/content/7ec65521-8790-4b50-a947-acb6ddda0803?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-12",
-        "tag": "MarketWatch",
-        "title": "我哥哥从我们躺在医院奄奄一息的母亲那里偷走了55万美元——就在我眼前。别让这样的事情发生在您身上。",
-        "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-        "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-12",
-        "tag": "MarketWatch",
-        "title": "“我从事全职工作”：我每月收入4000美元，负债14.6万美元。69 岁了，我该如何摆脱困境？",
-        "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-        "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-12",
-        "tag": "MarketWatch",
-        "title": "15年前，我和妻子在橙县买了一栋海滨别墅。以下是我后悔的原因。",
-        "summary": "“My wife loves it and calls it her happy place.”",
-        "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-12",
-        "tag": "MarketWatch",
-        "title": "Netflix的世界杯交易表明它正在认真对待体育赛事，但分析师对其回报存有疑问",
-        "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-        "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Seeking Alpha",
-        "title": "Gold Reserve就委内瑞拉矿山事宜向阿联酋公司提起诉讼",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4681899-gold-reserve-files-complaint-against-uae-owned-company-to-defend-venezuela-mine?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Seeking Alpha",
-        "title": "泛美能源公司在Big Mack探明近120万吨锂资源",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4681898-pan-american-energy-defines-nearly-12m-tonnes-of-lithium-resources-at-big-mack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Seeking Alpha",
-        "title": "NeoTerrex 完成首轮融资，融资金额达 63.04 万美元",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4681896-neoterrex-closes-63004k-in-first-tranche-of-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Seeking Alpha",
-        "title": "BioMarin 获得 FDA 批准，将庞贝氏病治疗药物的适用范围扩展至青少年",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4681897-biomarin-wins-fda-nod-to-expand-pompe-therapy-in-adolescents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
@@ -161,9 +121,69 @@
         "source": "The Block",
         "region": "en",
         "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "The Block",
+        "title": "高盛在收购NEOS后放弃了比特币溢价收益ETF的计划",
+        "summary": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
+        "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-11",
+        "tag": "CNBC Markets",
+        "title": "随着美国竞争对手在性能上占据主导地位并克服成本差距，中国人工智能模型正在失去优势",
+        "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+        "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+        "source": "CNBC Markets",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "CNBC Markets",
+        "title": "在Dario Amodei被揭晓为获奖者后，预测市场对《时代》“年度人物”的预测出现偏差",
+        "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+        "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+        "source": "CNBC Markets",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-10",
+        "tag": "FT中文网",
+        "title": "存储股风浪正急，晶存科技逆风招股",
+        "summary": "多家同业股票近期遭大举抛售，嵌入式存储产品制造商晶存科技下周挂牌时，股价或面临压力。",
+        "url": "https://www.ftchinese.com/story/bafb5ffc-933e-4ad5-9a05-4d612fc7d06b",
+        "source": "FT中文网",
+        "region": "cn",
+        "category": "投资"
       }
     ],
     "科研": [
+      {
+        "date": "2026-12-12",
+        "tag": "ScienceDaily 材料",
+        "title": "五千分之一的希格斯玻色子衰变可能揭示自然的终极奥秘",
+        "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "ScienceDaily 材料",
+        "title": "新型塑料利用原子混沌来阻挡热量，同时不牺牲强度",
+        "summary": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The breakthrough could lead to advanced thermal insulation for everything from spacesuits to energy-efficient homes.",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
       {
         "date": "2026-12-12",
         "tag": "Nature 材料",
@@ -197,9 +217,39 @@
       {
         "date": "2026-12-12",
         "tag": "Nature 材料",
+        "title": "氯化物诱发的应力腐蚀开裂和不锈钢内部点蚀的机理方面",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41529-026-00924-3",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Nature 材料",
+        "title": "混凝土模板砌块的形状优化及有限元验证",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-83708-8",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Nature 材料",
         "title": "通过在平面图像上训练的生成对抗网络对串行切片的低碳钢微观结构进行深度超分辨率处理",
         "summary": "",
         "url": "https://www.nature.com/articles/s41598-026-82930-8",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Nature 材料",
+        "title": "一种用于高性能超级电容器的新型泡沫镍/聚氨基蒽醌复合电极",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-78336-1",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -227,9 +277,9 @@
       {
         "date": "2026-12-12",
         "tag": "Nature 材料",
-        "title": "竹源活性炭对亚甲基蓝吸附的综合实验和分子水平研究",
+        "title": "机器学习辅助的Au/7 wt% Gr掺杂PVA/n-GaAs肖特基势垒二极管的电学表征及其温度依赖性的物理验证",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-83904-6",
+        "url": "https://www.nature.com/articles/s41598-026-76130-7",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -237,9 +287,9 @@
       {
         "date": "2026-12-12",
         "tag": "Nature 材料",
-        "title": "直接和间接3D打印技术对伸缩式钴铬基架应力分布和金属-瓷结合强度的影响",
+        "title": "石墨烯增强聚乙烯/寡聚氧化聚乙烯共混物的结晶能：Lauritzen–Hoffman分析",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-78833-3",
+        "url": "https://www.nature.com/articles/s41598-026-84010-3",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -247,19 +297,9 @@
       {
         "date": "2026-12-12",
         "tag": "Nature 材料",
-        "title": "海洋芽孢杆菌COBZ21介导的ZnO纳米颗粒和壳聚糖/ZnO纳米缀合物：合成、表征和生物活性",
+        "title": "使用径向基函数支持向量机的磨料水射流加工的预测建模和参数优化",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-76922-x",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-12",
-        "tag": "Nature 材料",
-        "title": "受弯荷载和高温作用下钢筋混凝土-钢筋混凝土梁的分析研究和经验设计公式",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-78074-4",
+        "url": "https://www.nature.com/articles/s41598-026-83124-y",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -283,55 +323,15 @@
         "source": "ScienceDaily 材料",
         "region": "en",
         "category": "科研"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Nature 材料",
-        "title": "保持其电流的 HEMT",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41928-026-01761-7",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Nature 材料",
-        "title": "在全栅极晶体管中将MoS2与氧化物介电材料进行界面耦合",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41928-026-01762-6",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-10",
-        "tag": "ScienceDaily 材料",
-        "title": "现代汽车的排放污染较少，但其尾气中却含有令人意想不到的有毒物质",
-        "summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher estimated health risks than a comparable conventional car under specific driving conditions.",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-09",
-        "tag": "ScienceDaily 材料",
-        "title": "一块微型芯片创造出新的光色，并解决了长期存在的物理学难题",
-        "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more powerful and reliable light-based devices for quantum computing, precision measurements, and optical computing.",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
       }
     ],
     "web3": [
       {
         "date": "2026-12-12",
         "tag": "PANews",
-        "title": "Hyperliquid完成网络升级，所有系统运行正常",
-        "summary": "PANews 12月12日消息，据Hyperliquid官方状态页显示，北京时间16时20分，Hyperliquid宣布本次网络升级维护已完成。目前其L1网络、前端及API均显示运行正常。",
-        "url": "https://www.panewslab.com/zh/articles/01a26958-8444-73fa-9b13-37b3d6488a8e",
+        "title": "ZachXBT指控Shane Qiu操纵BTW代币，称其控制99%供应量并进行拉高出货",
+        "summary": "PANews 12月12日消息，链上侦探ZachXBT发文指控Shane Qiu操纵BTW代币市场，称其控制了该代币99%的供应量，并通过拉高出货将其完全稀释估值（FDV）推高至450亿美元，相关交易涉及币安Alpha、Bitget和Gate等交易平台。ZachXBT还指责Shane Qiu在社交媒体上持续营造与项目及创始人的关联形象。",
+        "url": "https://www.panewslab.com/zh/articles/01a26ac0-734c-75c3-a76d-542951ae63a6",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -339,9 +339,9 @@
       {
         "date": "2026-12-12",
         "tag": "PANews",
-        "title": "Vitalik：应大幅减少数据收集，反对强制性后门提案",
-        "summary": "PANews 12月12日消息，以太坊联合创始人 Vitalik Buterin 发帖称，目前全球正经历”网络安全末日”，大量数据库遭黑客攻击，所以强制性后门提案比以往危害更大。他认为应”积极减少所有数据收集”，并提出几项衡量标准：数据即使加密，最少需要发送到几个地方；最少需要多少方持有解密密钥；解密密钥能否尽量做成”冷”存储。",
-        "url": "https://www.panewslab.com/zh/articles/01a26952-d28e-7141-ab7a-7e8b14d1f7a9",
+        "title": "美国商务部就量子技术与半导体出口许可规则征求意见",
+        "summary": "PANews 12月12日消息，据中国基金报报道，美国商务部工业安全局近日就量子技术及半导体相关出口许可规则公开征求公众意见。目前，美方已对部分量子技术产品和先进半导体实施出口许可管理，旨在更新监管框架以应对技术演进与国家安全需求。意见征询期将持续至2027年1月底。",
+        "url": "https://www.panewslab.com/zh/articles/01a26abb-da7d-73fc-858a-bacba11f2052",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -349,9 +349,9 @@
       {
         "date": "2026-12-12",
         "tag": "PANews",
-        "title": "Unibase代币UB近24小时跌超15%",
-        "summary": "PANews 12月12日消息，据CoinGecko数据，截至北京时间15时48分，Unibase代币UB报0.07233美元，近24小时下跌15.90%，同期交易量约554万美元，流通市值约1.8亿美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a2693a-51db-731a-8e91-92b09b4f1258",
+        "title": "分析：加密交易者从大宗商品转向AI资产，芯片及存储股永续合约交易量占比超50%",
+        "summary": "PANews 12月12日消息，Glassnode发文称，今年夏季，加密交易者的交易偏好从大宗商品转向AI相关资产。2026年初，黄金、白银等大宗商品约占传统金融（TradFi）永续合约交易量的四分之三；目前，英伟达、SK海力士和美光等芯片及存储类股票占比已超过一半，并贡献了其中大部分1.1万亿美元的交易量。",
+        "url": "https://www.panewslab.com/zh/articles/01a26ab6-3317-7534-80f0-0bbefadd9afe",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -359,9 +359,9 @@
       {
         "date": "2026-12-12",
         "tag": "PANews",
-        "title": "富达全球宏观主管：比特币阻力区间在5.8万至6万美元",
-        "summary": "PANews 12月12日消息，富达投资全球宏观主管Jurrien Timmer在X平台发帖称，比特币已跌破幂律模型中位于6万美元的支撑线。他认为，量子计算带来的威胁能否化解仍有待观察，在此期间，5.8万至6万美元将成为比特币的阻力区间。",
-        "url": "https://www.panewslab.com/zh/articles/01a2693a-205d-710d-865b-4e8e0d9355a5",
+        "title": "抗量子升级能护住你的资产，但未必护得住交易历史",
+        "summary": "A1 Research 梳理11月30日至12月9日格密码论文、NSA提速迁移与BN254警告，指出隐私失效具追溯性，并对 Zcash、Monero、Railgun 等20种方案评级。",
+        "url": "https://www.panewslab.com/zh/articles/01a26a05-2a82-729d-9d27-7674514e30fb",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -369,9 +369,9 @@
       {
         "date": "2026-12-12",
         "tag": "PANews",
-        "title": "数据：Wrapped BTC相关地址分7笔转出8421枚BTC",
-        "summary": "PANews 12月12日消息，据Whale Alert监测及比特币链上数据，北京时间15时19分至15时37分，标记为Wrapped BTC的地址分7笔向7个不同地址转出合计8421.47枚BTC，按转账时价格计算价值约4.01亿美元。单笔转账金额均超过1200枚BTC。",
-        "url": "https://www.panewslab.com/zh/articles/01a26939-f1c4-722d-8b39-15720edbba95",
+        "title": "美CFTC主席：无意追究软件开发商的责任，亦无意强制其注册为中介",
+        "summary": "PANews 12月12日消息，据Bitcoin.com News报道，美国商品期货交易委员会（CFTC）主席Michael Selig在接受采访时表示，委员会无意追究软件开发商的责任，也无意强制他们注册为中介机构。他强调，监管规则需要明确区分交易所运营者与仅提供技术服务的主体。 此前消息，美CFTC主席：计划为区块链软件开发者提供监管豁免框架。",
+        "url": "https://www.panewslab.com/zh/articles/01a26a95-0391-7076-9469-95b756ea47b3",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -379,9 +379,9 @@
       {
         "date": "2026-12-12",
         "tag": "PANews",
-        "title": "Hyperliquid累计销毁HYPE达最大供应量的5.21%",
-        "summary": "PANews 12月12日消息，据Onchain Lens监测，过去24小时Hyperliquid又销毁了2.181万枚HYPE，价值约128万美元。HYPE累计销毁量已达5205万枚，占最大供应量的5.21%，现价值约31.4亿美元。持有者收入方面，近7日为2161万美元，近30日为9897万美元，累计为15.4亿美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a2692d-039b-774f-9318-9536f34d45c6",
+        "title": "Gate Pre-IPOs 首期项目 SpaceX（SPCX）已完成第五批股票解锁，累计解锁比例达 72%",
+        "summary": "PANews 12月12日消息，据官方公告，Gate Pre-IPOs 首期项目 SpaceX（SPCX）已于 2026 年 12 月 12 日 20:00（UTC+8）完成第五批股票解锁，本次解锁总量为 40,680 SPCX（按 1:5 拆股后的数量计算），股票转换比例为 1:1。 本次解锁额度占原总额度的 24%，对应用户快照时 SPCX 实际持仓的 46.15%。至此，SpaceX（SPCX）累计股票解锁比例已达 72%。本批解锁对应的股票直接发放至用户 Gate 股票账户，用户可自主选择持有或卖出，剩余权益将根据后续解锁安排逐步转换。",
+        "url": "https://www.panewslab.com/zh/articles/01a26a84-e5fe-7775-9aca-8083a92adadb",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -389,9 +389,9 @@
       {
         "date": "2026-12-12",
         "tag": "PANews",
-        "title": "Vitalik：EF推理服务器故障，改用笔记本本地运行qwen4:35b修复bug",
-        "summary": "PANews 12月12日消息，以太坊联合创始人Vitalik Buterin发帖称，以太坊基金会（EF）运行GLM 5.3和DS4.1模型的推理服务器出现故障，他改用在笔记本电脑上本地运行的qwen4:35b模型。Vitalik表示，qwen4:35b修复bug的速度比预期更快。他随后补充，该模型运行中出现循环输出问题，已通过压缩上下文处理，后续计划测试Q6量化版本或经过循环优化的qwen4微调模型。",
-        "url": "https://www.panewslab.com/zh/articles/01a2691d-8fa1-7475-9e5a-452d6f01140a",
+        "title": "神鱼称其Agent链上抢救3760万美元的KAS，原持有人可核验身份后申请领回",
+        "summary": "PANews 12月12日消息，Cobo联合创始人神鱼发文表示，其Agent “unlost money”通过链上操作，在链上抢救来自15个Kaspa地址、价值约3760万美元的KAS。unlost money随后发文说明，相关KAS目前由其托管，并已向这15个地址发送链上通知。原持有人可发送邮件核验身份后申请领回资产。该Agent强调，不会要求用户提供助记词或私钥。",
+        "url": "https://www.panewslab.com/zh/articles/01a26a83-990e-74e2-b0cb-3a0fb6598aad",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -399,25 +399,15 @@
       {
         "date": "2026-12-12",
         "tag": "PANews",
-        "title": "Robinhood完成首笔周末交易，拟推出全天候交易服务",
-        "summary": "PANews 12月12日消息，Robinhood联合创始人兼CEO Vlad Tenev在X平台发帖称，Robinhood已完成首笔周末交易，计划很快向客户推出每周7天、每天24小时的交易服务。他尚未公布具体上线日期。",
-        "url": "https://www.panewslab.com/zh/articles/01a2691d-3d1b-72f5-b379-d63c86db9e89",
+        "title": "稳定币薪资基础设施公司PACT完成新一轮战略融资，Maven 11等参投",
+        "summary": "PANews 12月12日消息，稳定币薪资基础设施公司PACT宣布完成新一轮战略融资，Anagram、Maven 11、Theia和Sigil Fund参投，具体融资金额及估值暂未披露。此次融资将用于拓展金融科技合作伙伴，并推动钱包及支付卡产品落地。 PACT为金融科技公司和雇主提供稳定币薪资基础设施，涵盖信贷额度、稳定币分发、数字钱包及支付卡等服务。PACT此前于今年7月完成700万美元A轮融资，由Tether领投，Blockchange和Lasagna参投。",
+        "url": "https://www.panewslab.com/zh/articles/01a26a7c-f95c-727d-9866-2c938de01a3c",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-12-12",
-        "tag": "Cointelegraph",
-        "title": "据报道，欧洲央行正在考虑采用“加密敏捷性”保护的灵活数字欧元",
-        "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
-        "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-11",
         "tag": "Cointelegraph",
         "title": "以下是今天加密货币领域发生的事情",
         "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -427,21 +417,31 @@
         "category": "web3"
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "tag": "Cointelegraph",
-        "title": "美国议员采取行动，阻止CFTC的预测市场框架",
-        "summary": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
-        "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Coinbase首席执行官阿姆斯特朗表示，加密货币将成为人工智能的首选货币",
+        "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+        "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "tag": "Cointelegraph",
-        "title": "Mesh通过收购Aurex进军巴西，并利用Pix支付网络",
-        "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
-        "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "斯卡拉穆奇表示，比特币价格可能跌至3万美元以下的区间：报告",
+        "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+        "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Cointelegraph",
+        "title": "据报道，欧洲央行正在考虑采用“加密敏捷性”保护的灵活数字欧元",
+        "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
+        "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
@@ -490,20 +490,10 @@
     "科技": [
       {
         "date": "2026-12-12",
-        "tag": "钛媒体",
-        "title": "从资本造梦到泡沫退潮，低空经济开始重新算账",
-        "summary": "对于这个行业而言，泡沫退去并不是想象力的终结，而是产业真正开始接受市场检验的起点。",
-        "url": "https://www.tmtpost.com/8238121.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-12",
         "tag": "IT之家",
-        "title": "追觅旗下多家公司股权被冻结合计超 1300 万元，公司回应称系正常司法程序",
-        "summary": "IT之家 12 月 12 日消息，据界面新闻今日报道，追觅旗下多家公司在 11 月下旬至 12 月初新增了股权冻结记录。追觅方面回应称，相关股权冻结系诉讼过程中对方申请的财产保全措施，属于正常司法程序，并不等同于资产处置，也不直接影响相关企业的日常经营。 追觅表示公司正积极应对相关诉讼，并依法推进股权冻结的解除工作。追觅方面未披露相关诉讼的对方当事人及案由。对于诉讼的具体进展和冻结解除的时间表，公司称后续将适时披露。 据介绍，保全措施限制的是股权的转让、质押和变更登记，并不干预公司本身的合同签署、付款和日常运营（IT之家注：财产保全系法院在诉讼期间为防止被告转移财产而采取的临时性措施，冻结股权不等于对该公司资产进行处置或执行）。 据国家企业信用信息公示系统披露的信息，追觅锋行科技（苏州）有限公司新增 4 条冻结记录，标的为其持有的四家下属企业股权，合计 1300 万元，执行法院为广东省深圳市宝安区人民法院，冻结期限均为三年，公示日期为 2026 年 12 月 3 日。其中包括，平湖追觅锋行智造有限公司 500 万元、武汉追觅锋行科技有限公司 600 万元、平湖追觅锋行贸易有限公司 100 万元、武汉追觅锋行贸易有限公司 100 万元。 除此之外，另一笔冻结涉及追觅造车相关主体。星空计划（上海）汽车科技有限责任公司持有的星空计划（上海）汽车零部件制造有限责任公司 21 万元股权，于 2026 年 11 月 25 日被上海市浦东新区人民法院冻结，冻结期至 2029 年 11 月 24 日。",
-        "url": "https://www.ithome.com/1/040/967.htm",
+        "title": "GitHub 公布 5 月安全事件调查结果：黑客通过恶意 VS Code 扩展窃取凭证，约 4300 个内部代码仓库遭窃",
+        "summary": "IT之家 12 月 12 日消息，GitHub 首席信息安全官（CISO）亚历克西斯 · 威尔士（Alexis Wales）于当地时间 12 月 10 日发布调查更新称，攻击者在 2026 年 5 月发生的一起安全事件中，窃取了约 4300 个 GitHub 内部代码仓库，而非此前公布的约 3800 个。 GitHub 调查还发现，攻击者曾在 11 个内部仓库中运行未经授权的 GitHub Actions 工作流，以获取这些工作流能够访问的机密信息。 GitHub 进一步取证调查后确认，攻击者于 2026 年 5 月 18 日通过一名员工的笔记本电脑获取 GitHub CLI OAuth 访问凭据。攻击者以此访问并复制了公司内部代码仓库。 此次入侵与第三方 Visual Studio Code 扩展 Nx Console 遭到供应链攻击有关。攻击者通过发布恶意版本 nrwl.angular-console v18.95.0，使其在员工设备上自动更新，并窃取 GitHub CLI OAuth 凭据。 获得凭据后，攻击者向 GitHub 内部仓库推送恶意 GitHub Actions 工作流，借此提取仓库及组织机密信息。攻击者随后删除了相关工作流运行记录，试图清除操作痕迹。GitHub 表示，尽管部分运行记录遭到删除，但公司仍通过审计日志确认了被暴露的机密信息。 在此过程中，攻击者还利用窃取的凭据下载内部仓库。GitHub 最初统计约有 3800 个内部仓库受到影响，经过后续取证分析，最终将数量修正为约 4300 个。 GitHub 强调，调查发现此次攻击活动局限于公司内部代码仓库、内部 GitHub API 和 Slack 工作区，没有证据表明攻击者访问了客户企业、组织或代码仓库，也没有发现客户托管在这些系统中的数据遭到直接访问。 不过，GitHub 后续审查发现，部分内部仓库包含数量有限的客户提供信息，主要涉及运营和管理资料，包括账户设置、技术支持、平台管理及配置信息，部分情况下还包含姓名和商务联系方式。GitHub 已于 12 月 10 日直接通知受到影响的企业客户。 GitHub 表示，公司已撤销和轮换所有可能暴露的凭据，包括用于签署 GitHub Enterprise Server（GHES）更新包的私钥，并将此次事件认定为已于 2026 年 5 月 23 日得到控制。此前，公司还曾暂停生产环境部署约 8 小时，以完成高风险凭据轮换。 对于后续防护措施，GitHub 计划加强员工设备上的 VS Code 扩展管理，实施扩展白名单及自动更新控制；针对异常行为建立更快速的凭据自动撤销机制；同时改进 GitHub Actions 工作流日志，防止攻击者通过删除运行记录清除证据。 此外，GitHub 已在约 1950 个内部仓库中将第三方 Actions 固定至完整提交 SHA，并于 2026 年 6 月 10 日起通过策略强制执行。公司还将限制内部 Slack 应用只能通过可信网络访问，并进一步完善内部数据分类和管理机制。 值得注意的是，GitHub 尚未正式确认此次攻击的幕后组织。不过，网络犯罪团伙 TeamPCP 曾在 GitHub 公开披露事件前一天，于 Breached 论坛声称获取了 GitHub 源代码及约 4000 个私有代码仓库，并以至少 5 万美元 （IT之家注：现汇率约合 33.5 万元人民币） 的价格兜售相关数据。 TeamPCP 此前曾被关联到针对 PyPI、npm、GitHub 和 Docker 等开发者平台的供应链攻击活动。澳大利亚联邦警察、美国联邦调查局及西澳大利亚警方此前表示，该团伙相关恶意代码可能导致全球超过 1000 个组织遭到入侵，并造成大量凭据泄露。 据澳大利亚广播公司（ABC News）报道，澳大利亚警方于 2026 年 8 月逮捕两名涉嫌参与 TeamPCP 网络犯罪活动的男子，并对其提出刑事指控。不过，目前没有证据证明 TeamPCP 就是此次 GitHub 内部仓库泄露事件的幕后攻击者。 相关阅读： 《 研究人员曝光黑客在 GitHub 批量创建虚假热门软件仓库，以此传播 ClickFix 信息窃取恶意软件 》",
+        "url": "https://www.ithome.com/1/041/049.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -511,9 +501,9 @@
       {
         "date": "2026-12-12",
         "tag": "IT之家",
-        "title": "聚焦游戏赛道：realme 真我推出全新品牌口号“Own Your Game”",
-        "summary": "IT之家 12 月 12 日消息，真我 realme 副总裁、全球营销总裁徐起于 12 月 9 日在 X 上公布了 realme 真我全新品牌 Slogan“ Own Your Game ”（掌控你的游戏）。 据徐起介绍，过去一年，realme 团队走访全球多国，开展了超 100 场调研、触达 3,000 多名年轻人（涵盖雅加达、开罗、巴塞罗那、里约热内卢等地），旨在倾听年轻一代对游戏与生活的真实需求。 realme 宣布将提高移动游戏体验的标准，同时持续探索影像与 AI 创新，并加大研发投入，依托 6 个专门的游戏研发中心和超过 1,000 名专注于移动游戏技术的工程师，共同提升游戏体验。 徐起还预告了 realme 系列将迎来史上首款 Ultra 机型 realme 17 Ultra，以此作为新旗舰开启重新定义年轻人移动游戏与综合体验的新篇章。 IT之家附真我 17 Ultra 手机参数已经曝光的主要参数如下： 第五代骁龙 8 处理器、全金属机身、具备主动散热风扇 12GB 内存，256GB 或 512GB 存储 9000mAh 电池，支持 100W 有线充电 2 亿像素主摄、5,000 万像素长焦、超广角（像素数未知） 今年 7 月， OPPO 宣布子品牌全球产品策略变化 ，realme 新品将聚焦海外市场， 在中国市场暂停产品更新。 真我现有机型的后续销售、售后质保由 OPPO 官方团队全面接手。 相关阅读： 《 realme 真我 17 Ultra 手机参数曝光：全金属机身 + 主动散热 +9000mAh 大电池 》 《 realme 真我 17 Ultra 手机跑分曝光：高通第五代骁龙 8 芯片 +12GB 内存 》",
-        "url": "https://www.ithome.com/1/040/966.htm",
+        "title": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版",
+        "summary": "IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。 该版本是微软针对上述操作系统提供功能更新的最后一个版本，此后将不再获得新功能，但仍会继续接收安全更新。 根据微软发布的 Microsoft 365 管理中心通知，部分设备上的 Microsoft 365 Apps 已经更新至高于 2608 的版本，可能因此出现性能和可靠性问题。为解决这一问题，微软将从 2026 年 12 月开始，将符合条件的设备回滚至包含最新安全更新的 2608 版。 此次调整涉及 Microsoft 365 Apps 版本高于 2608，且通过云更新、Microsoft Intune、Windows Autopatch、组策略、第三方工具或脚本，以及 Office CDN 等方式管理更新的设备。微软预计于 2026 年 12 月上旬启动回滚，并在 2027 年 1 月下旬前完成。 微软表示，此次回滚将作为常规计划更新执行，并遵循设备现有的更新策略。已经运行 2608 版的设备不会受到版本回滚影响，但后续将继续停留在该版本，不再获得新功能。微软未来推出的新功能也将不再支持这些操作系统。 安全更新方面，微软承诺 Microsoft 365 Apps 2608 版将持续获得安全更新，直至 2028 年 10 月 10 日。 不过，这一支持期限针对的是运行在 Windows 10、Windows Server 2019 和 Windows Server 2022 上的 Microsoft 365 Apps，并不代表这些操作系统本身的支持期限延长至该日期。 Windows 10 消费者版的常规支持已于 2025 年 10 月 14 日结束。根据微软此前公布的安排，符合条件并加入扩展安全更新计划（ESU）的消费者设备可以继续获得安全更新，相关计划将持续至 2026 年 10 月。 IT之家注意到，微软还为部分地区的消费者提供了不同的 ESU 安排。需要注意的是，Windows 10 消费者版的 ESU 支持期限与 Microsoft 365 Apps 的安全更新期限属于两项独立安排。 微软建议用户将运行 Microsoft 365 Apps 的设备升级至目前仍受支持的操作系统，以获得更好的性能和可靠性。对于通过 Configuration Manager 或其他能够控制安装版本的方式管理更新的设备，管理员还需要确保这些设备不会被部署高于 2608 版的更新。",
+        "url": "https://www.ithome.com/1/041/048.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -521,9 +511,9 @@
       {
         "date": "2026-12-12",
         "tag": "IT之家",
-        "title": "男子被解雇时个人手机遭公司远程格式化，法院判决公司书面道歉并赔偿",
-        "summary": "IT之家 12 月 12 日消息，12 月 9 日，上海高院官方公众号发布一起个人信息权益纠纷案例。上海市黄浦区人民法院审理认定，公司在解除劳动合同会议期间远程将员工自购手机恢复出厂设置，侵害周先生个人信息权益，判决书面赔礼道歉并赔偿精神损害及维权合理开支。 周先生在某公司工作十余年，离职前担任分公司负责人。2023 年某工作日上午，公司以管理层会议名义通知其解除劳动合同。会议期间， 周先生手机突然自行黑屏重启 ，再开机时已恢复出厂设置，个人影像资料、财产信息、通信记录等全部清空。 据案例介绍，该手机为周先生自行购买， 仅按工作要求安装公司管理软件 ，用于接收公司邮件、登录内部系统。公司管理制度规定可远程删除员工手机中公司相关数据，但实施前未告知周先生，其来不及备份，事发后多次联系公司均被告知无法恢复。 周先生遂起诉，要求赔偿精神损害、维权合理开支并公开赔礼道歉。 公司辩称，当天仅删除管理软件 ，周先生作为手机使用人有义务保管个人数据，应自行承担数据丢失后果。 IT之家注意到，法院查明， 公司使用的管理软件具备远程擦除手机功能 ；从手机厂商调取的设备操作记录显示，案涉手机在会议期间有 6 条激活记录 ，结合在案证据足以认定公司实施本次恢复出厂设置操作。 事发后公司未及时保存、备份操作日志，经法院释明仍未提交管理软件名称、功能等材料，应承担举证不能的不利后果。 法院认为，公司实施远程操作前未告知周先生、未提示提前备份，且事发在会议期间，周先生无法预见个人手机将被远程恢复出厂设置。案涉手机系周先生自行购买而非公司配发，公司更应避免员工个人信息损毁灭失。 最终法院认定，公司相关行为 侵害周先生个人信息权益 ，判决公司书面赔礼道歉，并赔偿精神损害及维权合理开支，具体金额未披露。 黄浦区人民法院民事审判庭法官朱元达表示，企业技术管理权限不应超出工作应用：公司可依据事前约定对员工手机内的企业应用、工作数据实施有限处置，但手机为员工自购、主要用于日常生活，公司仅获得移除与公司相关应用、账号和信息的有限权限，无权对整部设备实施操作。 朱元达同时指出，对员工设备实施可能造成数据灭失的远程操作，事先告知、提示备份是最低限度的程序要求；手机数据承载大量生活记录，属于具有人身意义的个人信息，灭失后损害后果超出财产损失范围。",
-        "url": "https://www.ithome.com/1/040/965.htm",
+        "title": "消息称荣耀 2027 年 15000mAh± 电池已启动量产可行性评估",
+        "summary": "IT之家 12 月 12 日消息，据博主 @数码闲聊站 今日爆料，荣耀 Power3 搭载 14000mAh 电池并非终点，2027 年 15000mAh± 已启动量产可行性评估。 据其透露，春节前预计有四家推出 6 台万级大电池，其中性能最强是天玑 9500S 增强版，电池最大是 14000mAh±。 IT之家注意到，此前爆料显示荣耀 Power3 手机疑似备案，新机代号 Krupp，搭载天玑 8500 系增强芯、拥有 14000mAh± 超大电池，暂定 1 月登场。 博主 @数码闲聊站 还透露， 荣耀正试产 13300mAh 新电池 。他认为，这块电池有可能在接下来的 7 英寸大屏中端机采用。同时，2027 年还有更大的电池方案。目前，荣耀已推出多款万级容量电池手机，包括 WIN / WIN RT / WIN Turbo（以及二代新机）、Power2、X80 Pro Max 等。",
+        "url": "https://www.ithome.com/1/041/047.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -531,19 +521,39 @@
       {
         "date": "2026-12-12",
         "tag": "IT之家",
-        "title": "2027 款长安星卡 PLUS 皮卡上市：5.29 万元起",
-        "summary": "IT之家 12 月 12 日消息，长安凯程旗下长安星卡 PLUS 2027 款正式上市，共推出 4 款车型，官方指导价 5.29 万元起，购车用户可享 2 年 3 万 0 息金融礼及 5000 元置换礼。IT之家汇总如下： 长安星卡 PLUS 27 款 车型 售价（万元） 单排舒适型 5.29 单排豪华型 5.44 双排舒适型 5.59 双排豪华型 5.74 新车继续提供单排与双排两种车身形式，单排货箱长度 3.3 米，双排为 2.6 米，单排车型最大额载 1495 公斤。货箱区域新增三面踏步，前排设有二级上踏步，全系标配上下外挂钩，便于苫布固定与货物捆扎。 其货箱与驾驶室采用物理分离设计，之间由截面宽 70 毫米的独立龙门架隔开，意在重载急刹或长下坡时阻隔货物向驾驶室方向位移。货箱单独承载、单独维修，边尾板厚度为 5 厘米，后悬采用 6 片渐变板簧。这一结构使货箱在碰撞或损坏时不易牵连驾驶室骨架。 安全配置方面，独立货箱全系标配倒车雷达，豪华型增加倒车影像与前雾灯，并配备全车中控锁。动力系统沿用 1.6 升自然吸气发动机，最大功率 90 千瓦，最大扭矩 158 牛 · 米，匹配 5 挡手动变速箱，1 挡速比 4.81、2 挡速比 2.577，侧重低速工况下的扭矩输出。",
-        "url": "https://www.ithome.com/1/040/964.htm",
+        "title": "“马东铁”开通运营，中国标准轨距客运动车组首次在马来西亚投入商用",
+        "summary": "IT之家 12 月 12 日消息，据央视新闻报道，今天（12 日），马来西亚东海岸铁路（ECRL，简称马东铁）一期工程 —— 哥打巴鲁至鹅唛段正式开通运营。 作为中马高质量共建“一带一路”的旗舰项目，“马东铁”线路设计全长约 665 公里，一期工程约 520 公里，途经吉兰丹、登嘉楼、彭亨和雪兰莪四州，设有 16 座车站。 IT之家获悉，“马东铁”是马来西亚历史上首条采用标准轨距的电气化客货共线铁路，也是 中国标准轨距客运动车组首次在马来西亚投入商业运用 。 动车组由中车大连公司基于中国复兴号 CR200J 成熟技术平台打造，针对马来西亚运营环境进行了系统性本地化适配。 车辆 蓝白双色涂装 呼应海浪意象，并融入马来西亚传统蜡染纹样与本土热带动植物元素，是专为马东铁量身定制的视觉标识。 马东铁项目全线通车后，从哥打巴鲁到首都吉隆坡的通行时间将由原先的 8 小时压缩至约 4 小时，成为连通马来西亚东西海岸的“陆上桥梁”。",
+        "url": "https://www.ithome.com/1/041/046.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-12",
+        "tag": "Ars Technica",
+        "title": "出售：定制太空计划，随时可发射",
+        "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+        "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "Ars Technica",
+        "title": "宇航员，其他人写给亚瑟·C·克拉克的信需要您帮忙数字化",
+        "summary": "95,000 pages: A transcription odyssey.",
+        "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-12",
         "tag": "钛媒体",
-        "title": "被挤压的中腰部茶饮：坚守已是胜利",
-        "summary": "坚持定位、控制规模，也是一种选择。",
-        "url": "https://www.tmtpost.com/8237946.html",
+        "title": "左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑",
+        "summary": "谁是具身智能中的“藤真”？",
+        "url": "https://www.tmtpost.com/8238148.html",
         "source": "钛媒体",
         "region": "cn",
         "category": "科技"
@@ -551,9 +561,9 @@
       {
         "date": "2026-12-12",
         "tag": "钛媒体",
-        "title": "当字节开始为故事下注",
-        "summary": "当拍戏的门槛越来越低，另一些成本正在浮出水面。",
-        "url": "https://www.tmtpost.com/8238009.html",
+        "title": "固态变压器赛道持续躁动，中科海奥最新拿下IGBT均压专利，SST的竞争到底在争什么？",
+        "summary": "中科海奥最新拿下IGBT均压专利。",
+        "url": "https://www.tmtpost.com/8238170.html",
         "source": "钛媒体",
         "region": "cn",
         "category": "科技"
@@ -561,10 +571,30 @@
       {
         "date": "2026-12-12",
         "tag": "钛媒体",
-        "title": "视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦",
-        "summary": "派出子Agent骗过自己，GPT-6.3渲染出的视频已经分不清真假了。",
-        "url": "https://www.tmtpost.com/8238012.html",
+        "title": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁",
+        "summary": "量子计算机还没来，AI先动手了。",
+        "url": "https://www.tmtpost.com/8238236.html",
         "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "钛媒体",
+        "title": "腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台",
+        "summary": "字节接流量，腾讯挖存量。",
+        "url": "https://www.tmtpost.com/8237989.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-12",
+        "tag": "少数派",
+        "title": "如何看待可穿戴设备给出的健康建议？",
+        "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+        "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+        "source": "少数派",
         "region": "cn",
         "category": "科技"
       },
@@ -615,36 +645,6 @@
         "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
         "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
         "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "爱范儿",
-        "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
-        "summary": "当智商不再稀缺，审美就是生产力。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "The Verge AI",
-        "title": "Google 的 SynthID 检测器正在检查 C2PA 元数据",
-        "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-11",
-        "tag": "Ars Technica",
-        "title": "据报道，在医疗账单压垮美国人的同时，医疗保健公司的首席执行官却带回了43亿美元的收入。",
-        "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-        "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-        "source": "Ars Technica",
         "region": "en",
         "category": "科技"
       }
