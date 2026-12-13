@@ -54,6 +54,43 @@ if _INSECURE_SSL:
 # 信息源（想增删源，直接改这里；type 支持 rss / atom / hn / arxiv / xueqiu）
 # ---------------------------------------------------------------------------
 SOURCES = [
+    {"name": "美联储", "category": "投资", "region": "en", "type": "rss",
+     "url": "https://www.federalreserve.gov/feeds/press_monetary.xml"},
+    {"name": "欧洲央行", "category": "投资", "region": "en", "type": "rss",
+     "url": "https://www.ecb.europa.eu/rss/press.html"},
+    {"name": "美国 SEC", "category": "投资", "region": "en", "type": "rss",
+     "url": "https://www.sec.gov/news/pressreleases.rss"},
+    {"name": "BBC Business", "category": "投资", "region": "en", "type": "rss",
+     "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
+    {"name": "Investing.com", "category": "投资", "region": "en", "type": "rss",
+     "url": "https://www.investing.com/rss/news_25.rss"},
+    {"name": "Bitcoin Magazine", "category": "web3", "region": "en", "type": "rss",
+     "url": "https://bitcoinmagazine.com/feed"},
+    {"name": "CryptoSlate", "category": "web3", "region": "en", "type": "rss",
+     "url": "https://cryptoslate.com/feed/"},
+    {"name": "Ethereum Foundation", "category": "web3", "region": "en", "type": "rss",
+     "url": "https://blog.ethereum.org/feed.xml"},
+    {"name": "动区动趋", "category": "web3", "region": "cn", "type": "rss",
+     "url": "https://www.blocktempo.com/feed/"},
+    {"name": "开源中国", "category": "科技", "region": "cn", "type": "rss",
+     "url": "https://www.oschina.net/news/rss"},
+    {"name": "小众软件", "category": "科技", "region": "cn", "type": "rss",
+     "url": "https://www.appinn.com/feed/"},
+    {"name": "阮一峰的网络日志", "category": "科技", "region": "cn", "type": "rss",
+     "url": "https://www.ruanyifeng.com/blog/atom.xml"},
+    {"name": "雷峰网", "category": "科技", "region": "cn", "type": "rss",
+     "url": "https://www.leiphone.com/feed"},
+    {"name": "GitHub Blog", "category": "科技", "region": "en", "type": "rss",
+     "url": "https://github.blog/feed/"},
+    {"name": "Cloudflare Blog", "category": "科技", "region": "en", "type": "rss",
+     "url": "https://blog.cloudflare.com/rss/"},
+    {"name": "Google Blog", "category": "科技", "region": "en", "type": "rss",
+     "url": "https://blog.google/rss/"},
+    {"name": "Microsoft Blog", "category": "科技", "region": "en", "type": "rss",
+     "url": "https://blogs.microsoft.com/feed/"},
+    {"name": "Engadget", "category": "科技", "region": "en", "type": "rss",
+     "url": "https://www.engadget.com/rss.xml"},
+
     # ---------------- 投资 · 国内 ----------------
     {"name": "雪球·今日话题", "category": "投资", "region": "cn", "type": "xueqiu",
      "url": "https://xueqiu.com/statuses/hot/listV2.json?since_id=-1&size=20"},
@@ -167,6 +204,14 @@ def clean_title(s):
 def parse_date(s):
     if not s:
         return None
+    if isinstance(s, (int, float)) or (isinstance(s, str) and s.isdigit()):
+        try:
+            value = float(s)
+            if value >= 1e12:
+                value /= 1000  # 雪球的 created_at 为毫秒时间戳
+            return datetime.fromtimestamp(value, timezone.utc)
+        except (ValueError, OverflowError, OSError):
+            return None
     s = s.strip()
     try:
         dt = parsedate_to_datetime(s)
@@ -177,7 +222,8 @@ def parse_date(s):
         pass
     s2 = s.replace("Z", "+00:00")
     try:
-        return datetime.fromisoformat(s2)
+        dt = datetime.fromisoformat(s2)
+        return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
     except Exception:
         pass
     for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
@@ -197,10 +243,11 @@ def atom_link(entry, ns):
 
 
 def mk_item(title, link, summ, date, src):
+    summary = strip_html(summ)
     return {
         "title": clean_title(title),
         "url": (link or "").strip(),
-        "summary": strip_html(summ),
+        "summary": summary if len(summary) <= 240 else summary[:239].rstrip() + "…",
         "date": date,
         "source": src["name"],
         "tag": src["name"],
@@ -311,13 +358,18 @@ def parse_xueqiu(raw, src):
         if not title:
             continue
         target = st.get("target") or ""
+        if not target:
+            continue
         if target.startswith("/"):
             url = "https://xueqiu.com" + target
         else:
-            url = target or "https://xueqiu.com/"
+            url = target
         summ = st.get("description") or ""
         ca = st.get("created_at")
         date = parse_date(ca) if ca else None
+        if not st.get("title") and not st.get("rawTitle"):
+            title = title[:75] + ("…" if len(title) > 75 else "")
+            summ = ""
         out.append(mk_item(title, url, summ, date, src))
     return out
 
@@ -326,8 +378,7 @@ def parse_xueqiu(raw, src):
 # 抓取 / 分组 / 去重 / 筛选
 # ---------------------------------------------------------------------------
 def collect():
-    all_items = []
-    for src in SOURCES:
+    def fetch_source(src):
         try:
             if src["type"] == "xueqiu":
                 items = fetch_xueqiu(src)
@@ -336,10 +387,14 @@ def collect():
             else:
                 items = parse_feed(fetch(src["url"]), src)
             print(f"  [OK]   {src['category']:<4} {src['name']:<18} 抓到 {len(items)} 条")
-            all_items.extend(items)
+            return items
         except Exception as e:
             print(f"  [跳过] {src['category']:<4} {src['name']:<18} 失败：{e}")
-    return all_items
+            return []
+
+    # map 保留来源配置顺序，避免并发完成时间影响同一条新闻的归属。
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        return [item for group in pool.map(fetch_source, SOURCES) for item in group]
 
 
 def norm(s):
@@ -351,6 +406,8 @@ def build(all_items):
     seen_url, seen_title = set(), set()
     merged = []
     for it in all_items:
+        if not re.match(r"^https?://", it["url"], re.I):
+            continue
         u, t = norm(it["url"]), norm(it["title"])
         if u and u in seen_url:
             continue
@@ -364,39 +421,26 @@ def build(all_items):
     merged.sort(key=lambda m: m["date"] or datetime.min.replace(tzinfo=timezone.utc),
                 reverse=True)
 
-    # 每类：先按来源分散（每源最多 PER_SOURCE），再封顶 PER_CATEGORY
-    result = {c: [] for c in CATEGORIES}
-    by_src = {}
-    picked_ids = set()
-    for m in merged:
-        c = m["category"]
-        if c not in result:
-            continue
-        s = m["source"]
-        by_src.setdefault((c, s), 0)
-        if by_src[(c, s)] >= PER_SOURCE:
-            continue
-        by_src[(c, s)] += 1
-        result[c].append(m)
-        picked_ids.add(id(m))
+    # 在同一新鲜度范围内轮流选取各来源的文章，避免高频站点占满首页。
+    result = {}
+    for category in CATEGORIES:
+        limit = {"投资": 20, "科技": 24}.get(category, PER_CATEGORY)
+        candidates = [m for m in merged if m["category"] == category]
+        counts = {}
+        def priority(item):
+            name = item["source"]
+            counts[name] = counts.get(name, 0) + 1
+            rank = counts[name]
+            if category == "科研":
+                return (rank > PER_SOURCE, 0)
+            date = item["date"]
+            age = (now - date).days if date else 999
+            return (rank > PER_SOURCE, 0 if age < 2 else 1 if age < 7 else 2, rank)
 
-    # 若某类不足 PER_CATEGORY，放开每源上限补满
-    for c in CATEGORIES:
-        if len(result[c]) >= PER_CATEGORY:
-            continue
-        for m in merged:
-            if id(m) in picked_ids or m["category"] != c:
-                continue
-            result[c].append(m)
-            picked_ids.add(id(m))
-            if len(result[c]) >= PER_CATEGORY:
-                break
-
-    # 最终每类按日期倒序
-    for c in CATEGORIES:
-        result[c].sort(key=lambda m: m["date"] or datetime.min.replace(tzinfo=timezone.utc),
-                       reverse=True)
-        result[c] = result[c][:PER_CATEGORY]
+        selected = sorted(candidates, key=priority)[:limit]
+        selected.sort(key=lambda m: m["date"] or datetime.min.replace(tzinfo=timezone.utc),
+                      reverse=True)
+        result[category] = selected
     return result
 
 

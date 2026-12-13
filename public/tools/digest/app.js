@@ -25,29 +25,110 @@
 
   function regionLabel(r) { return r === "cn" ? "国内" : (r === "en" ? "国际" : ""); }
 
-  function allItems() {
-    if (!DATA || !DATA.categories) return [];
-    var out = [];
-    var keys = Object.keys(DATA.categories);
-    for (var i = 0; i < keys.length; i++) {
-      var arr = DATA.categories[keys[i]] || [];
-      for (var j = 0; j < arr.length; j++) out.push(arr[j]);
-    }
-    return out;
-  }
 
-  function filterItems() {
-    var q = state.q.trim().toLowerCase();
-    return allItems().filter(function (it) {
-      if (state.cat !== "全部" && it.category !== state.cat) return false;
-      if (state.region !== "全部" && it.region !== state.region) return false;
-      if (q) {
-        var hay = (it.title + " " + it.summary + " " + it.source).toLowerCase();
-        if (hay.indexOf(q) === -1) return false;
-      }
+  function read(key) {
+    try {
+      const value=JSON.parse(localStorage.getItem('lw.'+key)||'[]');
+      return Array.isArray(value)?value:[];
+    } catch { return []; }
+  }
+  function save(key,value){
+    try { localStorage.setItem('lw.'+key,JSON.stringify(value)); }
+    catch { $('notice').textContent='浏览器存储不可用或已满，部分更改仅在本页有效。'; }
+  }
+  const seen=new Set(read('read'));
+  let saved=read('saved'), history=read('history'), visible=[];
+  let follow=read('follow'), mute=read('mute');
+  state.view='all';
+  function updatedDay(raw){
+    const stamp=Date.parse(raw.replace(' ','T').replace(' UTC','Z'));
+    return Number.isFinite(stamp)?new Date(stamp+28800000).toISOString().slice(0,10):'';
+  }
+  function snapshot(json){
+    const day=updatedDay(json.updated||'');
+    if(day){
+      history=[json,...history.filter(h=>updatedDay(h.updated)!==day)].slice(0,7);
+      save('history',history);
+    }
+    $('history').replaceChildren(...history.map((h,i)=>new Option(updatedDay(h.updated),String(i))));
+  }
+  function source(){
+    return state.view==='history'?history[$('history').selectedIndex]:DATA;
+  }
+  function matches(it,words){
+    const hay=[it.title,it.summary,it.source].join(' ').toLowerCase();
+    return words.some(w=>hay.includes(w));
+  }
+  function filterItems(){
+    const items=state.view==='saved'?saved:Object.values(source()?.categories||{}).flat();
+    const picker=$('sourceFilter');
+    const names=[...new Set(items.filter(it=>
+      (state.cat==='全部'||it.category===state.cat) &&
+      (state.region==='全部'||it.region===state.region)
+    ).map(it=>it.source))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
+    const current=picker.value;
+    picker.replaceChildren(new Option('全部来源 · '+names.length,''),...names.map(n=>new Option(n,n)));
+    if(names.includes(current)) picker.value=current;
+    const urls=new Set(),titles=new Set();
+    return items.filter(it=>{
+      if(safeUrl(it.url)==='#') return false;
+      if(picker.value && picker.value!==it.source) return false;
+      if(state.cat!=='全部'&&it.category!==state.cat) return false;
+      if(state.region!=='全部'&&it.region!==state.region) return false;
+      if(state.view==='unread'&&seen.has(it.url)) return false;
+      if(state.view==='follow'&&!matches(it,follow)) return false;
+      if(state.view!=='saved'&&matches(it,mute)) return false;
+      if(!matches(it,[state.q.trim().toLowerCase()])) return false;
+      const title=it.title.toLowerCase().replace(/[\s，。！？、：；]/g,'');
+      if(state.view!=='saved'&&(urls.has(it.url)||titles.has(title))) return false;
+      urls.add(it.url);
+      titles.add(title);
       return true;
     });
   }
+  function words(id){
+    return [...new Set($(id).value.toLowerCase().split(/[,，\n]/).map(w=>w.trim()).filter(Boolean))];
+  }
+  $('follow').value=follow.join('，');
+  $('mute').value=mute.join('，');
+  $('apply').onclick=()=>{
+    follow=words('follow');
+    mute=words('mute');
+    $('notice').textContent='已保存到本机。';
+    save('follow',follow);
+    save('mute',mute);
+    render();
+  };
+  $('history').onchange=render;
+  $('sourceFilter').onchange=render;
+  function updateRead(item,on){
+    if(on) seen.add(item.url); else seen.delete(item.url);
+    save('read',[...seen].slice(-1500));
+  }
+  function handleCard(e){
+    const target=e.target.closest('a,button');
+    if(!target) return;
+    const item=visible[target.closest('article').dataset.index];
+    if(target.matches('a')){
+      updateRead(item,true);
+      setTimeout(render,0);
+    }else if(target.dataset.action==='save'){
+      if(saved.some(s=>s.url===item.url)) saved=saved.filter(s=>s.url!==item.url);
+      else saved.unshift(item);
+      save('saved',saved);
+      render();
+    }else{
+      updateRead(item,!seen.has(item.url));
+      render();
+    }
+  }
+  $('grid').onclick=handleCard;
+  $('grid').onauxclick=e=>{if(e.button===1) handleCard(e)};
+  window.addEventListener('storage',e=>{
+    if(e.key==='lw.read'){seen.clear();read('read').forEach(url=>seen.add(url))}
+    if(e.key==='lw.saved') saved=read('saved');
+    render();
+  });
 
 function pad(n) { return String(n).padStart(2, "0"); }
 
@@ -79,16 +160,16 @@ function dateAttrs(d) {
     var meta = $("meta");
     var items = filterItems();
 
-    if (!DATA) {
-      meta.textContent = "加载中…";
-      return;
-    }
 
-    if (DATA.updated) {
-      meta.textContent = "更新于 " + formatUpdated(DATA.updated) +
-        " · 共 " + allItems().length + " 条 · 当前筛选 " + items.length + " 条";
-    }
-
+    visible=items;
+    $('history').hidden=state.view!=='history'||!history.length;
+    const stamp=source()?.updated;
+    const prefix=state.view==='saved'?'本机收藏':stamp?'更新于 '+formatUpdated(stamp):DATA?'暂无简报':'加载中…';
+    const stale=state.view!=='history' && state.view!=='saved' && stamp &&
+      Date.now()-Date.parse(stamp.replace(' ','T').replace(' UTC','Z'))>86400000;
+    meta.textContent=prefix+' · '+items.length+' 条'+(stale?' · 内容已超过一天未更新':'');
+    $('why').textContent=state.view==='saved'&&!saved.length?'点击新闻下方的收藏，稍后即可在这里阅读。':
+      state.view==='follow'&&!follow.length?'请先展开关注与屏蔽设置，添加关注词。':'暂无匹配内容。';
     if (!items.length) {
       grid.innerHTML = "";
       empty.hidden = false;
@@ -101,7 +182,7 @@ function dateAttrs(d) {
     var html = "";
     for (var i = 0; i < items.length; i++) {
       var it = items[i];
-      var catClass = "cat-" + it.category;
+      var catClass = "cat-" + esc(it.category);
       var rLabel = regionLabel(it.region);
       var rClass = it.region === "cn" ? "cn" : (it.region === "en" ? "en" : "");
       var url = safeUrl(it.url);
@@ -109,15 +190,18 @@ function dateAttrs(d) {
       var isNew = it.date === todayStr;
       var cardCls = it.summary ? "dcard" : "dcard dcard-compact";
       html +=
-        '<article class="' + cardCls + '">' +
+        '<article data-index="'+i+'" class="' + cardCls + (seen.has(it.url)?' seen':'')+'">' +
           '<div class="dcard-top">' +
             '<span class="tag ' + catClass + '">' + esc(it.source) + '</span>' +
             (rLabel ? '<span class="region-badge ' + rClass + '">' + rLabel + '</span>' : '') +
+            (matches(it,follow)?'<span class="followed">关注</span>':'') +
             (isNew ? '<span class="badge-new">新</span>' : '') +
           '</div>' +
           '<h3><a href="' + esc(url) + '"' + rel + '>' + esc(it.title) + '</a></h3>' +
           (it.summary ? '<p class="sum">' + esc(it.summary) + '</p>' : '') +
-          '<div class="date"><time' + dateAttrs(it.date) + '>' + esc(it.date) + '</time></div>' +
+          '<div class="date"><time' + dateAttrs(it.date) + '>' + esc(it.date) + '</time>' +
+          '<button data-action="read">'+(seen.has(it.url)?'标为未读':'标为已读')+'</button>'+
+          '<button data-action="save" aria-pressed="'+saved.some(s=>s.url===it.url)+'">'+(saved.some(s=>s.url===it.url)?'★ 已收藏':'☆ 收藏')+'</button></div>' +
         '</article>';
     }
     grid.innerHTML = html;
@@ -146,14 +230,15 @@ function dateAttrs(d) {
       })
       .then(function (json) {
         DATA = json;
+        snapshot(json);
         render();
       })
       .catch(function (err) {
         console.warn("digest.json 加载失败：", err);
-        var meta = $("meta");
-        if (meta) meta.textContent = "简报数据暂未生成（等待每日自动抓取）。";
-        var empty = $("empty");
-        if (empty) empty.hidden = false;
+        DATA=history[0]||{};
+        if(history.length) snapshot(DATA);
+        $('notice').textContent='无法读取最新简报。'+(history.length?'暂时展示本机历史。':'仍可查看本机收藏。');
+        render();
       });
   }
 
@@ -161,7 +246,7 @@ function dateAttrs(d) {
   (function initFromQuery() {
     var p = new URLSearchParams(location.search);
     var c = p.get("cat");
-    if (c) {
+    if (["全部","投资","科研","科技","web3"].includes(c)) {
       var btn = document.querySelector('#catSeg button[data-cat="' + c + '"]');
       if (btn) {
         var btns = document.querySelectorAll("#catSeg button");
@@ -172,6 +257,7 @@ function dateAttrs(d) {
     }
   })();
 
+  bindSeg("viewSeg","view");
   bindSeg("catSeg", "cat");
   bindSeg("regionSeg", "region");
   var q = $("q");
@@ -215,6 +301,7 @@ function dateAttrs(d) {
   if (resetBtn) {
     resetBtn.addEventListener("click", function () {
       state.cat = "全部";
+      $('sourceFilter').value='';
       state.region = "全部";
       state.q = "";
       if (q) q.value = "";

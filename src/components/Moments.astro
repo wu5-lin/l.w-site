@@ -1,0 +1,17 @@
+---
+import { entries } from '../lib/moments.json';
+const { limit = entries.length } = Astro.props;
+---
+<div class="timeline">
+  {entries.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,limit).map(item =>
+    <article><time datetime={item.date}>{item.date}</time><p>{item.text}</p></article>
+  )}
+  {!entries.length && <p>还没有动态。</p>}
+</div>
+<style>
+  .timeline { margin: 24px 0 0 5px; border-left:1px solid var(--line) }
+  article { position:relative; padding:0 0 22px 21px }
+  article::before { content:'';position:absolute;left:-4px;top:9px;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px var(--pill) }
+  time { font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums }
+  p { line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0 0;font-size:15px }
+</style>

@@ -1,0 +1,119 @@
+import { PDFDocument } from 'pdf-lib';
+import { pageRange } from './page-range';
+import worker from 'pdfjs-dist/build/pdf.worker.min.mjs?worker&url';
+
+const files=document.querySelector<HTMLInputElement>('#files')!;
+const area=document.querySelector<HTMLFieldSetElement>('.pdf fieldset')!;
+const list=document.querySelector('#docs')!;
+const submit=document.querySelector<HTMLButtonElement>('#export')!;
+const status=document.querySelector('#result')!;
+const docs:{file:File,doc:PDFDocument,range:string}[]=[];
+
+function display(){
+  submit.disabled=!docs.length;
+  list.replaceChildren();
+  docs.forEach((entry,i)=>{
+    const row=document.createElement('article');
+    const title=document.createElement('strong');
+    title.textContent=entry.file.name+' · '+entry.doc.getPageCount()+' 页';
+    const input=document.createElement('input');
+    input.placeholder='全部页';
+    input.setAttribute('aria-label',entry.file.name+' 的页码');
+    input.value=entry.range;
+    input.oninput=()=>entry.range=input.value;
+    row.append(title,input);
+    ['上移','下移','移除'].forEach((name,j)=>{
+      const button=document.createElement('button');
+      button.textContent=name;
+      const target=i+(j===0?-1:1);
+      button.disabled=j!==2 && !docs[target];
+      button.onclick=()=>{
+        docs.splice(i,1);
+        if(j!==2) docs.splice(target,0,entry);
+        display();
+        status.textContent='';
+      };
+      row.append(button);
+    });
+    list.append(row);
+  });
+}
+files.disabled=false;
+files.onchange=async()=>{
+  area.disabled=true;
+  status.textContent='正在读取…';
+  const errors=[];
+  for(const file of Array.from(files.files||[])){
+    try{
+      const doc=await PDFDocument.load(await file.arrayBuffer());
+      if(!doc.getPageCount()) throw Error();
+      docs.push({file,doc,range:''});
+    }catch{errors.push(file.name+' 无法读取，可能已加密、损坏或没有页面。')}
+  }
+  files.value='';
+  display();
+  status.textContent=errors.join(' ');
+  area.disabled=false;
+};
+
+async function pngPages(file:File,pages:number[],append:(data:Uint8Array)=>void){
+  const pdfjs=await import('pdfjs-dist');
+  pdfjs.GlobalWorkerOptions.workerSrc=worker;
+  const task=pdfjs.getDocument({data:await file.arrayBuffer(),useSystemFonts:true});
+  try{
+    const pdf=await task.promise;
+    const canvas=document.createElement('canvas');
+    for(const index of pages){
+      const page=await pdf.getPage(index+1);
+      const size=page.getViewport({scale:1});
+      const viewport=page.getViewport({scale:Math.min(2,4096/Math.max(size.width,size.height))});
+      canvas.width=Math.ceil(viewport.width);
+      canvas.height=Math.ceil(viewport.height);
+      await page.render({canvas,viewport}).promise;
+      const blob=await new Promise<Blob|null>(resolve=>canvas.toBlob(resolve));
+      if(!blob) throw Error('图片转换失败，请减少导出页数。');
+      append(new Uint8Array(await blob.arrayBuffer()));
+      page.cleanup();
+    }
+  }finally{await task.destroy()}
+}
+
+submit.onclick=async()=>{
+  area.disabled=true;
+  const mode=document.querySelector<HTMLSelectElement>('#mode')!.value;
+  try {
+    const jobs=docs.map(({doc,file,range})=>{
+      try{return {doc,file,pages:pageRange(range,doc.getPageCount())}}
+      catch(e){throw Error(file.name+' · '+(e as Error).message)}
+    });
+    const total=jobs.reduce((sum,j)=>sum+j.pages.length,0);
+    status.textContent='正在处理 '+total+' 页…';
+    const result=await PDFDocument.create();
+    const parts:Record<string,Uint8Array>={};
+    let n=0;
+    function append(data:Uint8Array){
+      parts[String(++n).padStart(4,'0')+(mode==='png'?'.png':'.pdf')]=data;
+      status.textContent='已处理 '+n+' / '+total+' 页';
+    }
+    for(const {doc,file,pages} of jobs){
+      if(mode==='png') await pngPages(file,pages,append);
+      else if(mode==='split'){
+        for(const index of pages){
+          const out=await PDFDocument.create();
+          out.addPage((await out.copyPages(doc,[index]))[0]);
+          append(await out.save());
+        }
+      }else{
+        for(const page of await result.copyPages(doc,pages)) result.addPage(page);
+      }
+    }
+    const data=mode==='pdf'?await result.save():(await import('fflate')).zipSync(parts,{level:0});
+    const link=document.createElement('a');
+    link.href=URL.createObjectURL(new Blob([new Uint8Array(data)],{type:mode==='pdf'?'application/pdf':'application/zip'}));
+    link.download=mode==='pdf'?'整理文档.pdf':mode==='png'?'页面图片.zip':'拆分文档.zip';
+    link.click();
+    setTimeout(()=>URL.revokeObjectURL(link.href),60000);
+    status.textContent='已生成 '+total+' 页，已请求下载。';
+  }catch(e){status.textContent='未能导出 · '+(e as Error).message}
+  finally{area.disabled=false}
+};

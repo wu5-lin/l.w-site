@@ -12,7 +12,7 @@ const csp = [
   `script-src 'self' https://static.cloudflareinsights.com ${inlineScriptCsp}`,
   "connect-src 'self' https://cloudflareinsights.com",
   "form-action 'self'",
-].join('; ');
+].join('; ') + ';';
 ---
 
 <Base title="资讯简报" description="每天自动收一轮公开的投资、科研、web3 与科技来源，给自己看。">
@@ -40,15 +40,32 @@ const csp = [
           <button type="button" data-region="en">国际</button>
         </div>
       </div>
+      <select id="sourceFilter" aria-label="按来源筛选"><option value="">全部来源</option></select>
       <div class="search">
         <input type="text" id="q" placeholder="搜索标题 / 摘要 / 来源（按 / 聚焦）" aria-label="搜索简报" />
         <button type="button" id="qClear" class="search-clear" aria-label="清空搜索" hidden>×</button>
       </div>
     </div>
+    <div class="seg" id="viewSeg">
+      <button data-view="all" class="active">最新</button>
+      <button data-view="unread">未读</button>
+      <button data-view="follow">关注</button>
+      <button data-view="saved">收藏</button>
+      <button data-view="history">历史</button>
+    </div>
+    <select id="history" aria-label="历史简报版本" hidden></select>
+    <details class="prefs">
+      <summary>关注与屏蔽设置</summary>
+      <p>多个词用逗号分隔。关注词匹配标题、摘要或来源。屏蔽不影响收藏。历史仅保留本机最近访问的 7 个更新日，均按北京时间记录。</p>
+      <label>关注词 <input id="follow" placeholder="例如 人工智能，芯片" /></label>
+      <label>屏蔽词 <input id="mute" placeholder="输入不想看到的词" /></label>
+      <button id="apply">保存设置</button>
+    </details>
+    <p role="status" id="notice"></p>
     <p class="meta" id="meta">加载中…</p>
     <div class="news-grid" id="grid"></div>
     <div class="empty" id="empty" hidden>
-      暂无匹配内容。<br />简报由 GitHub Actions 每 2 小时自动写入 digest.json，构建网站时带上。
+      <span id="why">暂无匹配内容。</span>
       <div class="empty-actions">
         <button type="button" id="resetFilters" class="reset-btn">重设筛选</button>
       </div>

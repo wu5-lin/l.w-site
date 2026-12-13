@@ -88,3 +88,15 @@
     });
   }
 })();
+
+const siteIcon = document.createElement('link');
+siteIcon.rel = 'icon';
+siteIcon.href = '/favicon-32.png';
+document.head.append(siteIcon);
+const commandStyles = document.createElement('link');
+commandStyles.rel='stylesheet';
+commandStyles.href='/commands.css';
+document.head.append(commandStyles);
+const commandScript = document.createElement('script');
+commandScript.src='/commands.js';
+document.head.append(commandScript);
