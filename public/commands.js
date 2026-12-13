@@ -12,6 +12,9 @@
     const hint=footer.textContent;
     const commands=[
       ['PDF 工具 · 合并 / 拆分 / 转图片','/tools/pdf/'],
+      ['图片工具箱 · 压缩 / 裁剪 / 转换','/tools/images/'],
+      ['番茄钟 · 专注 / 休息 / 白噪音','/tools/focus/'],
+      ['收藏导航 · 网站与开源项目','/links/'],
       ['资讯简报','/tools/digest/'],['碎碎念 · 个人动态','/moments/'],
       ['三级网络技术备考','/tools/ncre3/'],['全部工具','/tools/'],
       ['首页','/'],['文章归档','/archive/'],['标签','/tags/'],['现在','/now/'],

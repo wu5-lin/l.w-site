@@ -272,3 +272,12 @@
 .digest .followed {font-size:12px}
 .digest .dcard {min-width:0;overflow-wrap:anywhere}
 .digest #sourceFilter {max-width:100%;min-height:36px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;color:var(--ink);background:var(--card);font:14px var(--font)}
+#insights {background:var(--note);padding:14px 16px;margin:14px 0;border-radius:16px}
+#basis,#timeline {font-size:14px;color:var(--muted);line-height:1.65;margin:0}
+#timeline:not([hidden]) {display:block;margin-top:12px;cursor:pointer}
+#topics:not(:empty){margin-top:10px}
+#topics button{overflow-wrap:anywhere;max-width:100%}
+#topic-actions[hidden]{display:none}
+#topic-actions{margin-top:12px}
+#topic-actions button{background:var(--card);color:var(--accent)}
+#grid.expanded .sum{display:block;overflow:visible;-webkit-line-clamp:unset}

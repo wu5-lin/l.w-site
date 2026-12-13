@@ -7,6 +7,7 @@
 <title>三级网络技术 · 备考训练中心</title>
 <link rel="stylesheet" href="common.css">
 <script src="common.js"></script>
+<script src="practice.js"></script>
 <style>
   :root {
     --blue: #185FA5; --blue-bg: #E6F1FB; --blue-deep: #0C447C;
@@ -300,6 +301,10 @@
   </div>
 </header>
 
+<section id="study-actions">
+  <div><button id="quick" disabled>速练 10 题</button><button id="all-errors" disabled>全部错题</button><button id="resume" hidden disabled>继续上次</button></div>
+  <small id="study-note">到期复习优先，再练错题和新题。开始新练习会替换本库上次的断点。</small>
+</section>
 <div class="tabs" id="tabs" data-page-node-id="tdSre19k1vuGcxyqVUbD4j">
   <button class="tab-btn on" data-tab="bank" onclick="showTab('bank')" data-page-node-id="jnv6vgfSLVExo8SHokkZGU">刷题库<small data-page-node-id="FCQfYlVYGanLROZvmjuTDo">选择 + 填空特训</small></button>
   <button class="tab-btn" data-tab="real" onclick="showTab('real')" data-page-node-id="m3cGUNKz370iGt7hhzsaIO">真题库<small data-page-node-id="1uqzdW3kQGMNM0GsZ8W6zB">60 题 · 三套卷</small></button>
@@ -425,6 +430,11 @@
     <span data-page-node-id="gCDjW9DOjOe3440NCcswJY"><span class="pill g" id="p-right" data-page-node-id="k6Dm0fGhRIsGchWC4qRyEw">对 0</span> <span class="pill r" id="p-wrong" data-page-node-id="A4A23scy5K4WehvJDAqjKW">错 0</span></span>
   </div>
   <div class="bar" data-page-node-id="oAHmHADzINTDA8r0NbCNJZ"><i id="bar-fill" style="width:0%" data-page-node-id="Ilb38DZj6eXAEbpfDAbrOu"></i></div>
+  <div class="practice-tools">
+    <button id="pause-round">保存并返回</button>
+    <label><input type="checkbox" id="auto"> 答对自动下一题</label>
+    <span role="status" id="feedback"></span>
+  </div>
   <div data-page-node-id="EQLsNtYEY1XV3m3pBdSctm">
     <span class="q-tag" id="q-ch" data-page-node-id="i2zAD5Vo6pswoOQsPFvfcH"></span>
     <div class="q-text" id="q-text" data-page-node-id="34UVAvVswQoGWOOPw9ZaQe"></div>
@@ -474,6 +484,7 @@
   <div class="sec-line hide" id="res-sec" data-page-node-id="RS0000000000000001"></div>
   <div class="verdict hide" id="res-verdict" data-page-node-id="RV0000000000000001"></div>
   <div class="center" data-page-node-id="YPCwYKPprg5FODPhq3psVV">
+    <button type="button" class="btn" hidden id="retry-skipped"></button>
     <button class="btn hide" id="res-redo" onclick="redoSessionWrong()" data-page-node-id="iEh2vtALZfQFpDRmRWvV5U">重练本轮错题</button>
     <button class="btn ghost" onclick="goHome()" data-page-node-id="qKyVrkprs6nz1VsT8XFFPA">返回</button>
   </div>
@@ -926,6 +937,7 @@ function importState(input) {
   r.onload = function () {
     try {
       var p = JSON.parse(r.result);
+      if (p.app && p.app !== "ncre3-quiz") throw new Error("请选择对应题库的备份文件");
       var st = p && p.state ? p.state : p;
       if (!st || typeof st !== "object" || !st.done) throw new Error("不是有效的进度备份文件");
       if (!confirm("导入会把备份文件里的学习记录合并到当前进度（做题记录、错题本、复习排期、收藏、背诵进度、模考成绩、打卡记录）。确定继续？")) { input.value = ""; return; }
@@ -1024,6 +1036,9 @@ function showTab(name) {
   renderAll();
 }
 function showView(v) {
+  $("study-actions").classList.toggle("hide",v!=="home");
+  window.scrollTo(0,0);
+
   ["tab-bank", "tab-real", "tab-card", "tab-exam", "quiz", "flash", "result"].forEach(function (id) { $(id).classList.add("hide"); });
   $("tabs").classList.toggle("hide", v !== "home");
   if (v === "home") { showTab(currentTab); } else { $(v).classList.remove("hide"); }
@@ -1165,6 +1180,7 @@ function begin(list, label, pool, examMin) {
     isExam: !!examMin, examMin: examMin || 0,
     sec: { sel: { r: 0, t: 0 }, blank: { r: 0, t: 0 }, apply: { r: 0, t: 0 } }
   };
+  session.skipped=[];
   showView("quiz");
   if (session.isExam) startTimer(examMin); else $("timer").classList.add("hide");
   renderQ();
@@ -1261,11 +1277,12 @@ function startTimer(minutes) {
     el.className = "pill t" + (remain <= 300 ? " urgent" : "");
     if (session) session.examLeft = remain;
   }
+  var deadline=Date.now()+remain*1000;
   paint();
   examTimer = setInterval(function () {
-    remain--;
+    remain=Math.max(0,Math.ceil((deadline-Date.now())/1000));
     paint();
-    if (remain <= 0) { clearInterval(examTimer); examTimer = null; alert("考试时间到，自动交卷。"); endSession(true); }
+    if (remain <= 0) { clearInterval(examTimer); examTimer = null; endSession(false); alert("考试时间到，已自动交卷。"); }
   }, 1000);
 }
 function examScore() {
@@ -1287,7 +1304,7 @@ function examScore() {
   return { score: score, raw: Math.round(total), parts: parts, avail: avail };
 }
 function saveExamRecord(score, mins) {
-  state.exams.push({ d: new Date().toLocaleDateString("zh-CN"), s: score });
+  state.exams.push({ d: new Date().toLocaleDateString("zh-CN"), s: score, at: Date.now() });
   if (state.exams.length > 10) state.exams = state.exams.slice(-10);
   save();
 }
@@ -1339,6 +1356,7 @@ function renderQ() {
     $("opt-area").innerHTML = html2;
   }
   updateFavBtn(q.id);
+  practice.showQuestion();
 }
 
 function grade(ok, q) {
@@ -1373,6 +1391,7 @@ function pick(i) {
   opts[rightPos].classList.add("right");
   if (!ok) opts[i].classList.add("wrong");
   grade(ok, q);
+  practice.graded(ok);
   var ex = $("exp");
   ex.innerHTML = "<b>解析：</b>" + esc(q.e);
   ex.classList.add("show");
@@ -1392,6 +1411,7 @@ function submitBlank() {
   inp.classList.add(ok ? "right" : "wrong");
   $("blank-submit").disabled = true;
   grade(ok, q);
+  practice.graded(ok);
   var ex = $("exp");
   ex.innerHTML = (ok ? "" : "<b>正确答案：" + esc(q.ans) + "</b><br>")
     + "<b>解析：</b>" + esc(q.e)
@@ -1403,6 +1423,7 @@ function selfJudge() {
   if (!lastBlank || lastBlank.judged || lastBlank.ok) return;
   var q = lastBlank.q;
   lastBlank.judged = true;
+  $("blank-in").classList.replace("wrong","right");
   session.wrong = Math.max(0, session.wrong - 1);
   session.right++;
   for (var i = session.sessionWrong.length - 1; i >= 0; i--) {
@@ -1416,12 +1437,13 @@ function selfJudge() {
   save();
   $("p-right").textContent = "对 " + session.right;
   $("p-wrong").textContent = "错 " + session.wrong;
+  practice.graded(true);
   var b = $("selfok");
   if (b) { b.textContent = "√ 已按答对计入"; b.disabled = true; }
 }
 
 function skipQ() {
-  if (session.answered) return;
+  if (session.answered) return; session.skipped.push(session.list[session.i]);
   if (session.i < session.list.length - 1) { session.i++; renderQ(); }
   else endSession(false);
 }
@@ -1449,6 +1471,7 @@ function endSession(aborted) {
   if (!session) { showView("home"); return; }
   var answered = session.right + session.wrong;
   var lastWrong = session.sessionWrong.slice();
+  practice.finish();
   showView("result");
 
   /* 模考：按卷面权重折算得分并给出分板块明细 */
@@ -1527,10 +1550,10 @@ function redoSessionWrong() {
 function goHome() { showView("home"); renderAll(); }
 function resetSeq() {
   if (!confirm("确定重置顺序刷题进度？将回到第 1 题。")) return;
-  state.seqBank = 0; save(); renderAll();
+  state.seqBank = 0; practice.clear(); save(); renderAll();
 }
 function resetAll() {
-  if (!confirm("确定清空全部刷题记录？（做题记录、错题本、复习排期、收藏、背诵进度、打卡记录全部清零，不可恢复）")) return;
+  if (!confirm("确定清空全部刷题记录？（做题记录、错题本、复习排期、收藏、背诵进度、打卡记录全部清零，不可恢复）")) return; practice.clear();
   state = { done: {}, wrong: [], fav: [], seqBank: 0, cards: {}, exams: [], daily: { goal: 20, log: {} }, rev: {} };
   save(); renderAll();
 }
@@ -1595,7 +1618,7 @@ function resetCardsProgress() {
 
 /* ===== 键盘快捷键 ===== */
 document.addEventListener("keydown", function (e) {
-  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.isComposing || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
   if (!$("quiz").classList.contains("hide")) {
     var q = session && session.list[session.i];
     if (!q) return;
@@ -1731,6 +1754,8 @@ window.addEventListener("hashchange", syncTabFromHash);
 syncTabFromHash();
 renderAll();
 renderDaily();
+practice.init();
+practice.ready();
 </script>
 </body>
 </html>

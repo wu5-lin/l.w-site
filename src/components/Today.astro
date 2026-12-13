@@ -7,10 +7,24 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
 }
 ---
 <section class="verse" aria-label="每日一言">
-  <header><span>每日一言</span><time></time></header>
-  <blockquote dir="auto"></blockquote>
-  <p lang="zh-CN"></p>
-  <cite><a target="_blank" rel="noopener noreferrer" title="查看原文出处"></a></cite>
+  <header>
+    <span>每日一言</span>
+    <button type="button" class="shuffle">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 5v5h-5M4 19v-5h5M20 10a8.2 8.2 0 0 0-14.8-3M4 14a8.2 8.2 0 0 0 14.8 3"/>
+      </svg>
+      换一句
+    </button>
+    <time></time>
+  </header>
+  <div aria-live="polite" aria-atomic="true">
+    <blockquote dir="auto"></blockquote>
+    <p lang="zh-CN"></p>
+  </div>
+  <div class="credit">
+    <button type="button" class="reset" hidden>回到今日</button>
+    <cite><a target="_blank" rel="noopener noreferrer" title="查看原文出处"></a></cite>
+  </div>
 </section>
 
 <script>
@@ -23,14 +37,15 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
     timeZone: 'Asia/Shanghai', month: 'long', day: 'numeric', weekday: 'long',
   });
   let timer: number;
-  function refresh() {
-    window.clearTimeout(timer);
-    const now = Date.now();
-    const day = Math.floor((now + offset) / dayLength);
-    const quote = quotes[day % quotes.length];
-    const date = card.querySelector('time')!;
-    date.dateTime = new Date(now + offset).toISOString().slice(0, 10);
-    date.textContent = format.format(now);
+  let currentDay = -1;
+  let shown = -1;
+  let remaining: number[] = [];
+  const shuffle = card.querySelector<HTMLButtonElement>('.shuffle')!;
+  const reset = card.querySelector<HTMLButtonElement>('.reset')!;
+  function show(index: number) {
+    shown = index;
+    reset.hidden = index === currentDay % quotes.length;
+    const quote = quotes[index];
     const original = card.querySelector('blockquote')!;
     original.lang = quote.lang;
     original.textContent = quote.original;
@@ -38,6 +53,31 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
     const link = card.querySelector('a')!;
     link.href = quote.url;
     link.textContent = quote.author + ' · ' + quote.source + ' ↗';
+  }
+  shuffle.addEventListener('click', () => {
+    if (!remaining.length) {
+      remaining = quotes.map((_, i) => i).filter(i => i !== currentDay % quotes.length);
+    }
+    let pick = Math.floor(Math.random() * remaining.length);
+    if (remaining[pick] === shown) pick = (pick + 1) % remaining.length;
+    show(remaining.splice(pick, 1)[0]);
+  });
+  reset.addEventListener('click', () => {
+    show(currentDay % quotes.length);
+    shuffle.focus({ preventScroll: true });
+  });
+  function refresh() {
+    window.clearTimeout(timer);
+    const now = Date.now();
+    const day = Math.floor((now + offset) / dayLength);
+    if (day !== currentDay) {
+      currentDay = day;
+      remaining = [];
+      const date = card.querySelector('time')!;
+      date.dateTime = new Date(now + offset).toISOString().slice(0, 10);
+      date.textContent = format.format(now);
+      show(day % quotes.length);
+    }
     timer = window.setTimeout(refresh, (day + 1) * dayLength - offset - now + 100);
   }
   refresh();
@@ -52,7 +92,14 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
 .verse {min-width:0; overflow-wrap:anywhere}
 .verse header, cite {font:13px/1.6 var(--font);color:var(--muted)}
 .verse header span {color:var(--accent);font-weight:600}
-time {margin-left:12px}
+.verse header, .credit {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.verse header {justify-content:flex-start}
+time, cite {margin-left:auto}
+button {font:13px var(--font);color:var(--muted);cursor:pointer;background:transparent;border:0;border-radius:18px;padding:6px 8px;min-height:32px}
+.shuffle {display:inline-flex;align-items:center;gap:5px;background:var(--pill);color:var(--accent);padding-inline:11px}
+button:hover {background:var(--pill-hover);color:var(--accent)}
+.reset {padding-inline:0;white-space:nowrap}
+.reset:hover {background:transparent;text-decoration:underline}
 blockquote {margin:12px 0 6px;font:italic 500 clamp(20px,2vw,24px)/1.35 Georgia,'Times New Roman',serif;text-wrap:balance}
 blockquote:lang(ja),blockquote:lang(lzh) {font-style:normal;font-size:19px}
 p {margin:0 0 10px;font:15px/1.65 var(--font);text-wrap:pretty}

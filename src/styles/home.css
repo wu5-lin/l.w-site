@@ -22,6 +22,9 @@ body:has(.desk) .nav-bar,.desk {width:min(1030px,100%)}
 .quick svg {background:#ffe4d6;color:#b43819;border-radius:10px;padding:6px;margin-bottom:4px}
 .quick a:nth-child(2) svg {background:#def2ec;color:#13695d}
 .quick a:nth-child(3) svg {background:#e3e6ff;color:#494f9d}
+.quick a:nth-child(4) svg {background:#dff1ff;color:#255d91}
+.quick a:nth-child(5) svg {background:#ffe2e3;color:#a9334a}
+.quick a:nth-child(6) svg {background:#f7edc9;color:#82510d}
 .quick strong {font-size:15px}
 .desk .post p {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}
 .headlines>a {display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}

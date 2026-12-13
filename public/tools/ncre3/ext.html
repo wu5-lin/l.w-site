@@ -7,6 +7,7 @@
 <title>三级网络技术 · 扩展真题库（1666 题）</title>
 <link rel="stylesheet" href="common.css">
 <script src="common.js"></script>
+<script src="practice.js"></script>
 <style>
 :root{--blue:#185FA5;--blue-bg:#E6F1FB;--blue-deep:#0C447C;--teal:#0F6E56;--teal-bg:#E1F5EE;--green:#3B6D11;--green-bg:#EAF3DE;--amber:#854F0B;--amber-bg:#FAEEDA;--red:#A32D2D;--red-bg:#FCEBEB;--ink:#26262A;--muted:#5F5E5A;--line:#E4E2DC;--card:#FFF;--page:#F7F6F2}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -139,7 +140,7 @@ h3{font-size:14px;font-weight:700;margin:16px 0 8px}
 </nav>
 <header>
   <h1>三级网络技术 · 扩展真题库</h1>
-  <div class="sub">选择题 1471 道（1348 道可练，123 道依赖原图已自动排除） + 综合题与应用题原题 195 道（12 道含原图、132 道缺图已标注，全部含详解，可自评掌握度）</div>
+  <div class="sub">选择题 1471 道（<span id="usable-count">正在核对题目</span>） + 综合题与应用题原题 195 道（12 道含原图、132 道缺图已标注，全部含详解，可自评掌握度）</div>
   <div class="stats">
     <div class="stat"><b id="st-done">0</b><span>已练题数</span></div>
     <div class="stat"><b id="st-acc">–</b><span>正确率</span></div>
@@ -154,6 +155,10 @@ h3{font-size:14px;font-weight:700;margin:16px 0 8px}
   </div>
 </header>
 
+<section id="study-actions">
+  <div><button id="quick" disabled>速练 10 题</button><button id="all-errors" disabled>全部错题</button><button id="resume" hidden disabled>继续上次</button></div>
+  <small id="study-note">到期复习优先，再练错题和新题。开始新练习会替换本库上次的断点。</small>
+</section>
 <div class="tabs" id="tabs">
   <button class="tab-btn on" data-tab="q" onclick="showTab('q')">选择题</button>
   <button class="tab-btn" data-tab="r" onclick="showTab('r')">综合题·应用题原题</button>
@@ -199,7 +204,7 @@ h3{font-size:14px;font-weight:700;margin:16px 0 8px}
   <div class="filter" id="ref-mark-filter"></div>
   <div class="filter" id="ref-nofig"></div>
   <div id="ref-list"></div>
-  <p class="hint">「只看未掌握」会把不会 / 半会的题筛出来，适合二轮专项。自评可以随时改，点同一个按钮可取消。「只看缺图」里的题请对照纸质原卷或原题库软件作答。</p>
+  <p class="hint">填空草稿仅在当前页面保留，刷新后清除。掌握度保存在本机。自评可以随时改，点同一个按钮可取消。「只看缺图」里的题请对照纸质原卷或原题库软件作答。</p>
 </section>
 
 <section id="tab-x" class="hide">
@@ -221,6 +226,11 @@ h3{font-size:14px;font-weight:700;margin:16px 0 8px}
     <span><span class="pill g" id="p-right">对 0</span> <span class="pill r" id="p-wrong">错 0</span></span>
   </div>
   <div class="bar"><i id="bar-fill" style="width:0%"></i></div>
+  <div class="practice-tools">
+    <button id="pause-round">保存并返回</button>
+    <label><input type="checkbox" id="auto"> 答对自动下一题</label>
+    <span role="status" id="feedback"></span>
+  </div>
   <span class="q-tag" id="q-ch"></span>
   <div class="q-text" id="q-text"></div>
   <div id="opt-area"></div>
@@ -238,6 +248,7 @@ h3{font-size:14px;font-weight:700;margin:16px 0 8px}
   <div class="center"><span class="pill g" id="res-right"></span> <span class="pill r" id="res-wrong"></span></div>
   <ul class="wrong-list" id="res-wronglist"></ul>
   <div class="center" style="margin-top:12px">
+    <button type="button" class="btn" hidden id="retry-skipped"></button>
     <button class="btn hide" id="res-redo" onclick="redoWrong()">重练本轮错题</button>
     <button class="btn ghost" onclick="goHome()">返回</button>
   </div>
@@ -256,7 +267,7 @@ var CHOICE=[], REF=[], REF_TOTAL=195, _refLoaded=false, _refLoading=null;
 
 var KEY="ncre3-ext-v1";
 var state={done:{},wrong:[],fav:[],seq:0,refRead:{},refMark:{},exams:[],rev:{}};
-try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);state.done=p.done||{};state.wrong=p.wrong||[];state.fav=p.fav||[];state.seq=p.seq||0;state.refRead=p.refRead||{};state.refMark=p.refMark||{};state.exams=p.exams||[];state.rev=p.rev||{};}}catch(e){}
+try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);state.poolVersion=p.poolVersion;state.done=p.done||{};state.wrong=p.wrong||[];state.fav=p.fav||[];state.seq=p.seq||0;state.refRead=p.refRead||{};state.refMark=p.refMark||{};state.exams=p.exams||[];state.rev=p.rev||{};}}catch(e){}
 if(!state.rev)state.rev={};
 state.wrong.forEach(function(id){if(!state.rev[id])state.rev[id]={s:0,due:dayKey(),last:""};});
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
@@ -278,6 +289,8 @@ function importState(input){
   r.onload=function(){
     try{
       var p=JSON.parse(r.result);
+      if (p.app && p.app !== "ncre3-ext") throw new Error("请选择对应题库的备份文件");
+      if(!POOL.length)throw new Error("请等待选择题库加载完成");
       var st=p&&p.state?p.state:p;
       if(!st||typeof st!=="object"||!st.done)throw new Error("不是有效的进度备份文件");
       if(!confirm("导入会把备份文件里的学习记录合并到当前进度（做题记录、错题本、收藏、大题自评、原题已读、模考成绩、复习排期）。确定继续？")){input.value="";return;}
@@ -290,7 +303,10 @@ function importState(input){
       if(st.rev)for(var rid in st.rev){var ar=state.rev[rid],br=st.rev[rid];if(!ar||((br&&br.s||0)>(ar&&ar.s||0)))state.rev[rid]=br;}
       state.wrong.forEach(function(id){if(!state.rev[id])state.rev[id]={s:0,due:dayKey(),last:""};});
       if(st.exams)state.exams=state.exams.concat(st.exams);
-      if(typeof st.seq==="number")state.seq=Math.max(state.seq,st.seq);
+      if(typeof st.seq==="number"){
+        const pos=st.poolVersion?st.seq:usable(CHOICE.filter(q=>!isNoFig(q)).slice(0,st.seq)).length;
+        state.seq=Math.min(POOL.length,Math.max(state.seq,pos));
+      }
       save();renderAll();
       alert("导入完成，已合并 "+n+" 条做题记录。");
     }catch(e){alert("导入失败："+e.message);}
@@ -306,7 +322,10 @@ function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()
 /* ===== 缺图识别：题干依赖原图、源库却没有图的题 ===== */
 var NOFIG_RE=/(下图|如图|图中|上图|下图所示|如下图所示)/;
 function isNoFig(q){return !!(q&&q.q&&!/<img/i.test(q.q)&&(q.q.indexOf("原题此处为图示")>=0||NOFIG_RE.test(q.q)));}
-function usable(list){return list.filter(function(q){return !isNoFig(q);});}
+function missingOutput(q){
+  return /能够得到下面信息的DOS命令|如下信息[：:]?\s*分析以上信息/.test(q.q);
+}
+function usable(list){return list.filter(function(q){return !isNoFig(q)&&!missingOutput(q);});}
 var POOL=[], REF_NOFIG=132;
 
 /* ===== 错题到期复习（与主库同一套间隔）===== */
@@ -323,7 +342,7 @@ function bumpReview(id,ok){
 }
 function reviewDueIds(){var today=dayKey(),ids=[];for(var id in state.rev)if(state.rev[id]&&state.rev[id].due<=today)ids.push(id);return ids;}
 function startTodayReview(){
-  var map={};CHOICE.forEach(function(q){map[q.id]=q;});
+  var map={};POOL.forEach(function(q){map[q.id]=q;});
   var ids=reviewDueIds().filter(function(id){return map[id];});
   ids.sort(function(a,b){return state.rev[a].due<state.rev[b].due?-1:1;});
   var list=ids.slice(0,30).map(function(id){return map[id];});
@@ -331,30 +350,53 @@ function startTodayReview(){
 }
 var CHS=["网络结构与设计基础","局域网技术基础","路由器及其配置","网络总体规划","网络管理与服务器","IP地址规划","Internet基本协议","交换机及其配置","其他综合考点","无线局域网设备","网络安全技术"];
 var REFCHS=["应用题·地址聚合与划分","综合题·原题"];
-var session=null,currentTab="q",refFilter="全部",refMarkFilter="all",refNoFigOnly=false,refSearch="",refLimit=30,examTimer=null;
+const drafts=new Map();
+const refText=new Map();
+$("ref-list").addEventListener("input",function(e){
+  if(e.target.matches("[data-answer]")) drafts.set(e.target.dataset.answer,e.target.value);
+});
+function refBody(q){
+  // 原题保留文本、答题框和内嵌图片，不直接加载原库链接或样式。
+  let n=0;
+  return q.q.split(/(<[^>]+>)/g).map(function(part){
+    if(/^<input\b/i.test(part)){
+      const key=q.id+"-"+(++n);
+      return '<input type="text" autocomplete="off" class="ref-answer" data-answer="'+esc(key)+'" aria-label="第 '+n+' 空" placeholder="第 '+n+' 空" value="'+esc(drafts.get(key)||"")+'">';
+    }
+    if(/^<img class="refimg" src="data:image\/(?:png|jpg);base64,[A-Za-z0-9+/=]+"\s*\/?>$/.test(part))
+      return part.replace("<img ","<img loading=\"lazy\" alt=\"题目附图\" ");
+    if(/^<br\b/i.test(part))return "<br>";
+    if(/^<.*>$/.test(part))return "";
+    return esc(part);
+  }).join("");
+}
+var session=null,currentTab="q",refFilter="全部",refMarkFilter="all",refNoFigOnly=0,refSearch="",refLimit=30,examTimer=null;
 function fetchJsonRetry(url,tries){return fetch(url).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).catch(function(err){if(tries<=1)throw err;return new Promise(function(res){setTimeout(res,900);}).then(function(){return fetchJsonRetry(url,tries-1);});});}
-function ensureRef(){if(_refLoaded)return;if(_refLoading)return;var rl=$("ref-list");if(rl)rl.innerHTML="<p class=\"hint\">正在加载 195 道综合与应用题原题…</p>";_refLoading=fetchJsonRetry("ext-ref.json",3).then(function(d){REF=d;REF_TOTAL=d.length;REF_NOFIG=REF.filter(isNoFig).length;_refLoaded=true;renderAll();}).catch(function(){_refLoading=null;if(rl)rl.innerHTML="<p class=\"hint\">大题数据加载失败，<button class=\"link-btn\" type=\"button\" onclick=\"ensureRef()\">点击重试</button></p>";});}
+function ensureRef(){if(_refLoaded)return;if(_refLoading)return;var rl=$("ref-list");if(rl)rl.innerHTML="<p class=\"hint\">正在加载 195 道综合与应用题原题…</p>";_refLoading=fetchJsonRetry("ext-ref.json",3).then(function(d){REF=d;REF_TOTAL=d.length;REF.forEach(q=>refText.set(q.id,(q.ch+" "+q.q.replace(/<[^>]*>/g,"")+" "+q.e).toLowerCase()));REF_NOFIG=REF.filter(isNoFig).length;_refLoaded=true;renderAll();}).catch(function(){_refLoading=null;if(rl)rl.innerHTML="<p class=\"hint\">大题数据加载失败，<button class=\"link-btn\" type=\"button\" onclick=\"ensureRef()\">点击重试</button></p>";});}
 function showTab(n){if(["q","r","x"].indexOf(n)<0)n="q";currentTab=n;["q","r","x"].forEach(function(t){$("tab-"+t).classList.toggle("hide",t!==n);});
   var bs=document.querySelectorAll(".tab-btn");for(var i=0;i<bs.length;i++)bs[i].classList.toggle("on",bs[i].getAttribute("data-tab")===n);
   if(location.hash!=="#"+n&&history.replaceState){try{history.replaceState(null,"","#"+n);}catch(e){}}
   renderAll();}
-function showView(v){["tab-q","tab-r","tab-x","quiz","result"].forEach(function(id){$(id).classList.add("hide");});
+function showView(v){
+  $("study-actions").classList.toggle("hide",v!=="home");
+  window.scrollTo(0,0);
+  ["tab-q","tab-r","tab-x","quiz","result"].forEach(function(id){$(id).classList.add("hide");});
   $("tabs").classList.toggle("hide",v!=="home");if(v==="home"){showTab(currentTab);}else{$(v).classList.remove("hide");}}
 function renderAll(){
-  var done=0,right=0,poolDone=0;for(var k in state.done){done++;if(state.done[k]===1)right++;}
-  POOL.forEach(function(q){if(state.done[q.id]!==undefined)poolDone++;});
+  var right=0,poolDone=0;
+  POOL.forEach(function(q){if(state.done[q.id]!==undefined)poolDone++;if(state.done[q.id]===1)right++;});
   var rs=refStats();
   $("st-done").textContent=POOL.length?(poolDone+"/"+POOL.length):"…";
-  $("st-acc").textContent=fmtPct(right,done);
-  $("st-wrong").textContent=state.wrong.length;
+  $("st-acc").textContent=fmtPct(right,poolDone);
+  $("st-wrong").textContent=POOL.filter(q=>state.wrong.includes(q.id)).length;
   $("st-fav").textContent=state.fav.length;
   $("st-ref").textContent=rs.rated+"/"+(REF.length||REF_TOTAL);
   $("seq-sub").textContent=!POOL.length?"正在加载题库…":(state.seq>=POOL.length?"已完成一轮，点击重新开始":"从第 "+(Math.min(state.seq+1,POOL.length))+" 题继续");
   var undoneN=POOL.filter(function(q){return state.done[q.id]===undefined;}).length;
-  $("undone-count").textContent=!POOL.length?"正在加载题库…":(undoneN===0?"1348 题已全部做过 ✓":"还剩 "+undoneN+" 道未做题");
-  $("wrong-count").textContent=state.wrong.length===0?"错题本已清空":"消灭错题本（"+state.wrong.length+" 题）";
+  $("undone-count").textContent=!POOL.length?"正在加载题库…":(undoneN===0?"可练题已全部做过 ✓":"还剩 "+undoneN+" 道未做题");
+  $("wrong-count").textContent=Number($("st-wrong").textContent)===0?"没有可练错题":"可练错题 "+$("st-wrong").textContent+" 题";
   $("fav-count").textContent=state.fav.length===0?"还没有收藏题":"重做标星题（"+state.fav.length+" 题）";
-  var dueN=reviewDueIds().length;
+  var eligible=new Set(POOL.map(q=>q.id));var dueN=reviewDueIds().filter(id=>eligible.has(id)).length;
   $("rev-title").textContent=dueN?"今日待复习 "+dueN+" 题":"今天没有到期复习";
   $("rev-sub").textContent=dueN?"按 1 / 3 / 7 / 14 / 30 天排期 · 逾期的先复习（单次最多 30 题）":"错题会在 1 / 3 / 7 / 14 / 30 天后自动回到这里";
   $("rev-btn").disabled=dueN===0;
@@ -362,6 +404,13 @@ function renderAll(){
   var h="";CHS.forEach(function(ch){var t=0,g=0;POOL.forEach(function(q){if(q.ch===ch){t++;if(state.done[q.id]===1)g++;}});
     h+='<button class="ch-btn" onclick="startChapter(\''+ch+'\')"><span>'+ch+'</span><span class="cnt">'+g+"/"+t+'</span></button>';});
   $("chapters").innerHTML=h;
+  var eh="";if(!state.exams.length)eh='<p class="hint">还没有模考记录。</p>';
+  else{var last=state.exams[state.exams.length-1];
+    eh='<p class="hint">最近一次：<b>'+last.s+' 分</b>（'+last.d+'）'+(state.exams.length>1?"　较上次："+(last.s>=state.exams[state.exams.length-2].s?"↑ +":"↓ −")+Math.abs(last.s-state.exams[state.exams.length-2].s)+" 分":"")+'</p>';
+    state.exams.slice().reverse().forEach(function(e){eh+='<span class="pill '+(e.s>=60?"g":"r")+'" style="display:inline-block;margin:4px 5px 0 0">'+e.d+" · "+e.s+' 分</span>';});}
+  $("exam-hist").innerHTML=eh;
+  if(currentTab!=="r")return;
+  if(!_refLoaded){ensureRef();return;}
   var sh='<div class="ref-sum">'
     +'<div class="card"><b>'+rs.rated+'/'+REF.length+'</b><span>已自评</span></div>'
     +'<div class="card ok"><b>'+rs.n2+'</b><span>会</span></div>'
@@ -390,7 +439,8 @@ function renderAll(){
     +'<button class="fbtn'+(refMarkFilter==="1"?" on":"")+'" onclick="setRefMarkFilter(\'1\')">半会 '+rs.n1+'</button>'
     +'<button class="fbtn'+(refMarkFilter==="2"?" on":"")+'" onclick="setRefMarkFilter(\'2\')">会 '+rs.n2+'</button>';
   $("ref-mark-filter").innerHTML=mf;
-  $("ref-nofig").innerHTML='<button class="fbtn'+(refNoFigOnly?" on":"")+'" onclick="setRefNoFig()">只看缺图 '+REF_NOFIG+'</button>';
+  $("ref-nofig").innerHTML=[ "全部题面", "只看缺图 "+REF_NOFIG, "题面完整 "+(REF.length-REF_NOFIG) ].map((name,i)=>
+    '<button class="fbtn'+(refNoFigOnly===i?' on':'')+'" onclick="setRefNoFig('+i+')">'+name+'</button>').join("");
 
   if(!$("tab-r").classList.contains("hide")){
     var openIds={};
@@ -402,8 +452,8 @@ function renderAll(){
     var kw=refSearch.trim().toLowerCase();
     var list=REF.filter(function(q){
       if(refFilter!=="全部"&&q.ch!==refFilter)return false;
-      if(refNoFigOnly&&!isNoFig(q))return false;
-      if(kw&&(q.ch+" "+q.q+" "+(q.e||"")).toLowerCase().indexOf(kw)<0)return false;
+      if(refNoFigOnly===1&&!isNoFig(q)||refNoFigOnly===2&&isNoFig(q))return false;
+      if(kw&&!refText.get(q.id).includes(kw))return false;
       var v=state.refMark[q.id];
       if(refMarkFilter==="all")return true;
       if(refMarkFilter==="none")return v===undefined;
@@ -415,7 +465,7 @@ function renderAll(){
       var op=!!state.refRead[q.id],mv=state.refMark[q.id],has=(mv===0||mv===1||mv===2);
       var stTxt=has?(mv===0?"不会":mv===1?"半会":"会"):(op?"已读·未评":"未评");
       var isOpen=!!openIds[q.id];
-      rl+='<div class="ref-item" data-rid="'+q.id+'"><div class="ref-q">'+q.q+'</div><div class="ref-n">'+q.ch+' · '+stTxt+(isNoFig(q)?" · 缺图":"")+'</div>'
+      rl+='<div class="ref-item" data-rid="'+q.id+'"><div class="ref-q">'+refBody(q)+'</div><div class="ref-n">'+q.ch+' · '+stTxt+(isNoFig(q)?" · 缺图":"")+'</div>'
         +'<div class="mark-row">'
         +'<button class="mark-btn'+(mv===0?" on-0":"")+'" onclick="setRefMark(\''+q.id+'\',0)">不会</button>'
         +'<button class="mark-btn'+(mv===1?" on-1":"")+'" onclick="setRefMark(\''+q.id+'\',1)">半会</button>'
@@ -429,21 +479,18 @@ function renderAll(){
     }
     $("ref-list").innerHTML=rl||'<p class="hint">当前筛选下没有题目，换一个筛选条件试试。</p>';
   }
-  var eh="";if(!state.exams.length)eh='<p class="hint">还没有模考记录。</p>';
-  else{var last=state.exams[state.exams.length-1];
-    eh='<p class="hint">最近一次：<b>'+last.s+' 分</b>（'+last.d+'）'+(state.exams.length>1?"　较上次："+(last.s>=state.exams[state.exams.length-2].s?"↑ +":"↓ −")+Math.abs(last.s-state.exams[state.exams.length-2].s)+" 分":"")+'</p>';
-    state.exams.slice().reverse().forEach(function(e){eh+='<span class="pill '+(e.s>=60?"g":"r")+'" style="display:inline-block;margin:4px 5px 0 0">'+e.d+" · "+e.s+' 分</span>';});}
-  $("exam-hist").innerHTML=eh;
+
 }
 function refStats(){
   var rated=0,n0=0,n1=0,n2=0;
+  if(!_refLoaded) return {rated:Object.keys(state.refMark).length};
   REF.forEach(function(q){var v=state.refMark[q.id];if(v===0||v===1||v===2){rated++;if(v===0)n0++;else if(v===1)n1++;else n2++;}});
   return {rated:rated,n0:n0,n1:n1,n2:n2,rate:rated?Math.round((n2+0.5*n1)/rated*100):0};
 }
 function setRefFilter(f){refFilter=f;refLimit=30;renderAll();}
 function setRefMarkFilter(f){refMarkFilter=f;refLimit=30;renderAll();}
-function setRefNoFig(){refNoFigOnly=!refNoFigOnly;refLimit=30;renderAll();}
-function setRefSearch(v){refSearch=v||"";refLimit=30;renderAll();}
+function setRefNoFig(i){refNoFigOnly=i;refLimit=30;renderAll();}
+var refTimer;function setRefSearch(v){refSearch=v||"";refLimit=30;clearTimeout(refTimer);refTimer=setTimeout(renderAll,180);}
 function loadMoreRef(){refLimit+=30;renderAll();}
 function setRefMark(id,m){
   if(state.refMark[id]===m){delete state.refMark[id];}
@@ -463,24 +510,26 @@ function begin(list,label,isExam,mins){if(!list.length){alert("没有可用题�
   if(label==="顺序刷题")seqBase=POOL.length-list.length;
   session={list:list,i:0,right:0,wrong:0,label:label,answered:false,isExam:!!isExam,mins:mins||0,
     sw:[],redo:null,isSeq:label==="顺序刷题"};
+  session.skipped=[];
   showView("quiz");if(isExam)startTimer(mins);else $("timer").classList.add("hide");renderQ();}
 function startSeq(){if(state.seq>=POOL.length)state.seq=0;begin(POOL.slice(state.seq),"顺序刷题");}
-function startRandom(n){begin(shuffle(POOL.slice()).slice(0,n),"随机 "+n+" 题");}
+function startRandom(n){begin(practice.distinct(shuffle(POOL.slice())).slice(0,n),"随机 "+n+" 题");}
 function startUndone(n){var list=POOL.filter(function(q){return state.done[q.id]===undefined;});
-  if(!list.length){alert("1348 道可用选择题已全部做过啦！");return;}
-  begin(shuffle(list).slice(0,Math.min(n,list.length)),"未做题随机");}
+  if(!list.length){alert("可用选择题已全部做过啦！");return;}
+  begin(practice.distinct(shuffle(list)).slice(0,n),"未做题随机");}
 function startChapter(ch){begin(usable(CHOICE.filter(function(q){return q.ch===ch;})),ch+" 专项");}
-function startWrong(){begin(CHOICE.filter(function(q){return state.wrong.indexOf(q.id)>=0;}),"错题重做");}
-function startFav(){begin(CHOICE.filter(function(q){return state.fav.indexOf(q.id)>=0;}),"收藏复习");}
-function startExam(n,mins){begin(shuffle(POOL.slice()).slice(0,n),"套卷模考（"+n+" 题）",true,mins);}
+function startWrong(){begin(POOL.filter(function(q){return state.wrong.indexOf(q.id)>=0;}),"错题重做");}
+function startFav(){begin(POOL.filter(function(q){return state.fav.indexOf(q.id)>=0;}),"收藏复习");}
+function startExam(n,mins){begin(practice.distinct(shuffle(POOL.slice())).slice(0,n),"套卷模考（"+n+" 题）",true,mins);}
 function startTimer(mins){var remain=mins*60,el=$("timer");el.classList.remove("hide");
   function paint(){var m=Math.floor(remain/60),s=remain%60;
     el.textContent="⏱ "+(m<10?"0":"")+m+":"+(s<10?"0":"")+s;
     el.className="pill t"+(remain<=300?" urgent":"");
     if(session)session.left=remain;}
+  var deadline=Date.now()+remain*1000;
   paint();
-  examTimer=setInterval(function(){remain--;paint();
-    if(remain<=0){clearInterval(examTimer);examTimer=null;alert("时间到，自动交卷。");endSession();}},1000);}
+  examTimer=setInterval(function(){remain=Math.max(0,Math.ceil((deadline-Date.now())/1000));paint();
+    if(remain<=0){clearInterval(examTimer);examTimer=null;endSession();alert("时间到，已自动交卷。");}},1000);}
 function renderQ(){var q=session.list[session.i];session.answered=false;
   $("prog").textContent="第 "+(session.i+1)+" / "+session.list.length+" 题 · "+session.label;
   $("bar-fill").style.width=(session.i/session.list.length*100)+"%";
@@ -489,14 +538,14 @@ function renderQ(){var q=session.list[session.i];session.answered=false;
   $("q-text").textContent=q.q;
   var ex=$("exp");ex.className="exp";ex.innerHTML="";
   $("next").classList.remove("show");$("skip").style.visibility="visible";
-  var L=["A","B","C","D"],h=isNoFig(q)?'<div class="nofig-tip">⚠ 本题依赖原图，源题库缺图，建议直接跳过；详解仍可阅读。</div>':"";
+  var L=["A","B","C","D"],h="";
   q.o.forEach(function(o,i){h+='<button class="opt" onclick="pick('+i+')"><b>'+L[i]+'.</b> '+esc(o)+'</button>';});
-  $("opt-area").innerHTML=h;updateFav(q.id);}
+  $("opt-area").innerHTML=h;updateFav(q.id);practice.showQuestion();}
 function pick(i){if(session.answered)return;session.answered=true;
   var q=session.list[session.i],opts=$("opt-area").children;
   for(var j=0;j<opts.length;j++)opts[j].disabled=true;
   var ok=(i===q.a);opts[q.a].classList.add("right");if(!ok)opts[i].classList.add("wrong");
-  grade(ok);
+  grade(ok);practice.graded(ok);
   var ex=$("exp");ex.innerHTML="<b>解析：</b>"+esc(q.e);ex.classList.add("show");}
 function grade(ok){var q=session.list[session.i];
   if(ok)session.right++;else{session.wrong++;session.sw.push(q);}
@@ -510,7 +559,7 @@ function grade(ok){var q=session.list[session.i];
   $("p-right").textContent="对 "+session.right;$("p-wrong").textContent="错 "+session.wrong;
   $("next").textContent=session.i===session.list.length-1?"查看成绩":"下一题";
   $("next").classList.add("show");$("skip").style.visibility="hidden";}
-function skipQ(){if(session.answered)return;if(session.i<session.list.length-1){session.i++;renderQ();}else endSession();}
+function skipQ(){if(session.answered)return; session.skipped.push(session.list[session.i]);if(session.i<session.list.length-1){session.i++;renderQ();}else endSession();}
 function nextQ(){if(!session.answered)return;if(session.i<session.list.length-1){session.i++;renderQ();}else endSession();}
 function toggleFav(){var id=session.list[session.i].id,fi=state.fav.indexOf(id);
   if(fi>=0)state.fav.splice(fi,1);else state.fav.push(id);save();updateFav(id);}
@@ -521,13 +570,14 @@ function endSession(aborted){
   if(examTimer){clearInterval(examTimer);examTimer=null;}
   if(!session)return;
   var tot=session.list.length,ans=session.right+session.wrong,sw=session.sw.slice();
+  practice.finish();
   showView("result");
   if(session.isExam){
     var score=Math.round(100*session.right/Math.max(tot,1));
     var used=(session.mins*60-(session.left!==undefined?session.left:0));
     $("res-score").textContent=score+" 分";
     $("res-detail").textContent="套卷模考 · "+tot+" 题 · 用时 "+Math.floor(used/60)+" 分 "+(used%60)+" 秒";
-    state.exams.push({d:new Date().toLocaleDateString("zh-CN"),s:score});
+    state.exams.push({d:new Date().toLocaleDateString("zh-CN"),s:score,at:Date.now()});
     if(state.exams.length>10)state.exams=state.exams.slice(-10);
     save();
     $("res-tip").textContent=score>=90?"优秀：这个状态上考场很稳。":score>=60?"已过合格线，保持手感。":"还没过线：把错题重练一遍，再按章节专项突破。";
@@ -546,7 +596,7 @@ function endSession(aborted){
   renderAll();}
 function redoWrong(){if(session&&session.redo&&session.redo.length)begin(session.redo.slice(),"重练本轮错题");}
 function goHome(){showView("home");renderAll();}
-function resetAll(){if(!confirm("确定清空全部记录？不可恢复。"))return;state={done:{},wrong:[],fav:[],seq:0,refRead:{},refMark:{},exams:[],rev:{}};save();renderAll();}
+function resetAll(){if(!confirm("确定清空全部记录？不可恢复。"))return; practice.clear();drafts.clear();state={done:{},wrong:[],fav:[],seq:0,refRead:{},refMark:{},exams:[],rev:{}};save();renderAll();}
 function searchChoice(){
   var kw=($("ext-search-in").value||"").trim().toLowerCase(),out=$("ext-search-res");
   if(kw.length<2){out.innerHTML='<p class="hint">输入至少 2 个字符开始检索。</p>';return;}
@@ -555,13 +605,13 @@ function searchChoice(){
     if((q.ch+" "+q.q+" "+q.e+" "+q.o.join(" ")).toLowerCase().indexOf(kw)>=0){hits.push(q);if(hits.length>=30)break;}}
   if(!hits.length){out.innerHTML='<p class="hint">没有找到包含「'+esc(kw)+'」的选择题。</p>';return;}
   var h="";hits.forEach(function(q){
-    h+='<div class="search-item"><div class="s-ch">'+esc(q.ch)+'</div><div>'+esc(q.q)+'</div>'
+    h+='<div class="search-item"><div class="s-ch">'+esc(q.ch)+(isNoFig(q)||missingOutput(q)?' · 题面不完整，仅供查阅':'')+'</div><div>'+esc(q.q)+'</div>'
       +'<div class="s-ans">答案：'+L[q.a]+'. '+esc(q.o[q.a]||"")+'</div>'
       +'<div class="s-exp">解析：'+esc(q.e)+'</div></div>';});
   out.innerHTML=h;
 }
 document.addEventListener("keydown",function(e){
-  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.isComposing||e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;
   if($("quiz").classList.contains("hide")||!session)return;
   var q=session.list[session.i];
   if(!session.answered){var m={"1":0,"2":1,"3":2,"4":3,"a":0,"b":1,"c":2,"d":3},k=e.key.toLowerCase();
@@ -572,7 +622,17 @@ function syncTabFromHash(){var h=(location.hash||"").replace(/^#/,"");if(["q","r
 window.addEventListener("hashchange",syncTabFromHash);
 syncTabFromHash();
 renderAll();
-function loadChoice(){$("seq-sub").textContent="正在加载题库…";$("undone-count").textContent="正在加载题库…";fetchJsonRetry("ext-choice.json",3).then(function(d){CHOICE=d;POOL=usable(CHOICE);renderAll();}).catch(function(){$("seq-sub").textContent="题库加载较慢，点击上方或刷新重试";$("undone-count").textContent="加载失败，请刷新页面重试";var ch=$("chapters");if(ch)ch.innerHTML="<p class=\"hint\">选择题库加载失败，<button class=\"link-btn\" type=\"button\" onclick=\"loadChoice()\">点击重新加载</button></p>";});}
+function loadChoice(){$("seq-sub").textContent="正在加载题库…";$("undone-count").textContent="正在加载题库…";fetchJsonRetry("ext-choice.json",3).then(function(d){CHOICE=d;
+    var oldPool=CHOICE.filter(function(q){return !isNoFig(q);});
+    POOL=usable(CHOICE);
+    if(!state.poolVersion){
+      state.seq=usable(oldPool.slice(0,state.seq)).length;
+      state.poolVersion=2;
+      save();
+    }
+    $("usable-count").textContent=POOL.length+" 道可练，已排除 "+(CHOICE.length-POOL.length)+" 道缺图或缺少输出的题";
+    renderAll();practice.ready();}).catch(function(){$("seq-sub").textContent="题库加载较慢，点击上方或刷新重试";$("undone-count").textContent="加载失败，请刷新页面重试";var ch=$("chapters");if(ch)ch.innerHTML="<p class=\"hint\">选择题库加载失败，<button class=\"link-btn\" type=\"button\" onclick=\"loadChoice()\">点击重新加载</button></p>";});}
+practice.init();
 loadChoice();
 </script>
 </body>

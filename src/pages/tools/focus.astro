@@ -1,0 +1,63 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/utility.css';
+---
+<Base title="番茄钟" description="专注计时、休息提醒、白噪音与本机记录。">
+  <section class="utility timer">
+    <a class="back" href="/tools/">← 全部工具</a>
+    <h1>番茄钟</h1>
+    <p>完成一轮专注后切换到休息，每四轮安排一次长休息。下一轮由你开始。</p>
+    <div class="panel">
+      <div class="row modes">
+        <button>专注</button><button>短休息</button><button>长休息</button>
+      </div>
+      <div class="dial">
+        <svg viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="102" />
+          <circle class="progress" cx="110" cy="110" r="102" pathLength="100" stroke-dasharray="100"/></svg>
+        <div><time role="timer">25:00</time><span id="phase">准备专注</span></div>
+      </div>
+      <div class="row"><button id="start" class="primary">开始</button><button id="reset">重置</button></div>
+      <p id="message" role="status"></p>
+      <div class="row">
+        <label><input type="checkbox" id="noise"/> 白噪音</label>
+        <label><input type="checkbox" id="chime" checked/> 结束提示音</label>
+      </div>
+      <details>
+        <summary>调整时长（分钟）</summary>
+        <p>切换模式、重置或应用时长会放弃当前未完成的计时。</p>
+        <div class="row durations">
+          {['专注','短休息','长休息'].map((name,i)=><label>{name}<input type="number" min="1" max="120" required value={[25,5,15][i]}/></label>)}
+          <button id="apply">应用</button>
+        </div>
+      </details>
+    </div>
+    <div class="panel stats">
+      <h2>今日专注</h2><strong id="total"></strong>
+      <p>按本机日期统计完成的专注轮次。浏览器休眠时声音可能延迟，关闭页面后不会响铃。</p>
+      <div id="week"></div>
+      <small id="storage">仅保存在当前浏览器，展示最近七天。</small>
+    </div>
+  </section>
+</Base>
+<script>
+  import '../../lib/focus';
+</script>
+<style is:global>
+.timer{max-width:620px}
+.timer .row{justify-content:center}
+.timer .dial{width:min(250px,100%);aspect-ratio:1;margin:24px auto;position:relative;display:grid;place-items:center;text-align:center}
+.timer svg{position:absolute;inset:0;transform:rotate(-90deg);fill:none;stroke:var(--line);stroke-width:6}
+.timer .progress{stroke:var(--accent);stroke-linecap:round}
+.timer time{display:block;font-size:clamp(42px,12vw,58px);line-height:1.35;letter-spacing:-.05em;font-variant-numeric:tabular-nums;font-weight:600}
+.timer #phase,.timer #message{font-size:14px;color:var(--muted)}
+.timer #message{text-align:center}
+.timer .primary{min-width:120px}
+.timer details{margin-top:22px;border-top:1px solid var(--line);padding-top:15px}
+.timer summary{cursor:pointer;color:var(--muted);font-size:14px}
+.timer .durations{align-items:flex-end;justify-content:start}
+.timer .durations input{display:block;margin-top:6px;width:84px}
+.stats h2{font-size:16px;margin:0 0 6px}
+.stats strong{font-size:23px}
+#week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin:12px 0;text-align:center;color:var(--muted);font-size:12px;gap:3px}
+#week span{border-radius:9px;background:var(--note);padding:8px 0;white-space:pre-line}
+</style>
