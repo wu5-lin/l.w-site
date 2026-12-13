@@ -8,8 +8,11 @@ import Moments from '../components/Moments.astro';
 import '../styles/home.css';
 const links = [
   ['PDF 工具','合并 · 拆分 · 转图片','pdf','M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6 M9 17h4'],
-  ['资讯简报','筛选 · 关注 · 收藏','digest','M3 4h18v16H3z M7 8h10 M7 12h4 M7 16h4 M15 12h2v4h-2z'],
+  ['资讯简报','精选 · 热点 · 关注','digest','M3 4h18v16H3z M7 8h10 M7 12h4 M7 16h4 M15 12h2v4h-2z'],
   ['三级网络技术','题库 · 模考 · 手册','ncre3','M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14'],
+  ['图片工具箱','压缩 · 裁剪 · 转换','images','M3 4h18v16H3z M3 17l6-6 4 4 3-3 5 5 M16 8h.1'],
+  ['番茄钟','专注 · 休息 · 白噪音','focus','M12 5a8 8 0 1 0 .01 0 M10 2h4 M12 9v4l3 2'],
+  ['收藏导航','常用网站 · 开源项目','links','M6 4h12v17l-6-4-6 4z'],
 ];
 const posts = await getPosts();
 ---
@@ -45,7 +48,7 @@ const posts = await getPosts();
   <section class="box quick">
     <header><h2>常用工具</h2><a href="/tools/">全部工具 →</a></header>
     <div>{links.map(([name,desc,path,icon])=>
-      <a href={'/tools/'+path+'/'}>
+      <a href={path==='links'?'/links/':'/tools/'+path+'/'}>
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d={icon}/></svg>
         <strong>{name}</strong><small>{desc}</small>
       </a>)}</div>

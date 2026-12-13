@@ -20,7 +20,7 @@ const csp = [
   <link slot="head" rel="stylesheet" href="/tools/digest/styles.css" />
   <div class="digest">
     <h1>资讯简报</h1>
-    <p class="lead">每天把公开来源收成一页。投资、科研、web3、科技，可以按地区和关键词筛。</p>
+    <p class="lead">浏览最新报道，按关注词挑选，或对照多家媒体的报道。</p>
     <div class="controls">
       <div class="ctl">
         <span class="ctl-label">类别</span>
@@ -48,11 +48,22 @@ const csp = [
     </div>
     <div class="seg" id="viewSeg">
       <button data-view="all" class="active">最新</button>
+      <button data-view="picks">每日精选</button>
+      <button data-view="topics">多源热点</button>
       <button data-view="unread">未读</button>
       <button data-view="follow">关注</button>
       <button data-view="saved">收藏</button>
       <button data-view="history">历史</button>
     </div>
+    <section id="insights" hidden>
+      <p id="basis"></p>
+      <div class="seg" id="topics"></div>
+      <div class="seg" id="topic-actions" hidden>
+        <button id="track-topic" type="button">关注该主题</button>
+        <button id="compare" type="button" aria-pressed="false">展开摘要对照</button>
+      </div>
+      <label id="timeline" hidden><input type="checkbox" id="past" /> 加入本机历史，按日期回顾</label>
+    </section>
     <select id="history" aria-label="历史简报版本" hidden></select>
     <details class="prefs">
       <summary>关注与屏蔽设置</summary>

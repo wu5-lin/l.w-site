@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import { directory, publicUrl } from '../lib/directory';
+---
+<Base title="收藏导航" description="精选公开网站和开源项目。">
+  <section class="shelf">
+    <a class="back" href="/">← 首页</a>
+    <h1>收藏导航</h1>
+    <input id="link-search" type="search" placeholder="搜索名称、网址或用途" aria-label="搜索网站" autocomplete="off" />
+    <div class="chips" aria-label="导航分类">
+      {['全部', ...directory.map(([group])=>group)].map((name,i)=>
+        <button aria-pressed={i===0} type="button">{name}</button>)}
+    </div>
+    <p class="none" hidden>没有匹配的网站，试试别的关键词。</p>
+    {directory.map(([group,links])=><section data-group={group}>
+      <h2>{group}</h2>
+      <div class="sites">
+        {links.map(([name,host,note])=><a href={publicUrl(host)} target="_blank" rel="noopener noreferrer">
+          <strong>{name} <span aria-hidden="true">↗</span></strong>
+          <small>{note}</small><small>{host}</small>
+        </a>)}
+      </div>
+    </section>)}
+  </section>
+</Base>
+<script>
+  const input=document.querySelector<HTMLInputElement>('#link-search')!;
+  const buttons=document.querySelectorAll<HTMLButtonElement>('.chips button');
+  let group='';
+  function filter(){
+    const q=input.value.trim().toLowerCase();
+    let count=0;
+    for(const section of document.querySelectorAll<HTMLElement>('[data-group]')){
+      let matches=0;
+      for(const link of section.querySelectorAll('a')){
+        link.hidden=!!(group && section.dataset.group!==group)||!link.textContent?.toLowerCase().includes(q);
+        if(!link.hidden) matches++;
+      }
+      section.hidden=!matches;
+      count+=matches;
+    }
+    document.querySelector<HTMLElement>('.none')!.hidden=count>0;
+  }
+  buttons.forEach((button,i)=>button.onclick=()=>{
+    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+    group=i?button.textContent!:'';
+    filter();
+  });
+  input.oninput=filter;
+</script>
+<style>
+.shelf{width:min(940px,calc(100% - 32px));margin:30px auto}
+h1{margin:14px 0}h2{font-size:18px;margin:25px 0 12px}
+input,button,.sites a{background:var(--glass);color:var(--ink);border:1px solid var(--line);border-radius:16px;font:inherit}
+input{width:100%;padding:14px 18px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}
+button{font-size:14px;padding:7px 12px;cursor:pointer}
+button[aria-pressed=true],button:hover,.sites a:hover{color:var(--accent);background:var(--pill)}
+.sites{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,254px),1fr))}
+.sites a:not([hidden]){display:grid;gap:5px;padding:18px;text-decoration:none;overflow-wrap:anywhere}
+span{float:right;color:var(--accent)}small{color:var(--muted)}small:last-child{font-size:12px;color:var(--faint)}
+</style>

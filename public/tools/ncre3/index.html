@@ -97,30 +97,22 @@
   footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 30px; }
 </style>
 </head>
-<body>
+<body class="study-hub">
 <div class="wrap">
 
 <header>
-  <h1>计算机三级网络技术 · 备考总入口</h1>
-  <div class="sub">NCRE 三级网络技术（科目代码 35）· 目标 2027 年 3 月批次</div>
-  <div class="facts">
-    <div class="fact"><b>40 + 40 + 20</b><span>单选 / 综合填空 / 应用题</span></div>
-    <div class="fact"><b>120 分钟</b><span>考试时长</span></div>
-    <div class="fact"><b>60 分</b><span>合格线 · 90 分优秀</span></div>
-    <div class="fact"><b>90 元</b><span>报名费 / 科</span></div>
+  <div class="hub-intro">
+    <div><div class="eyebrow">NCRE · 科目 35</div><h1>三级网络技术</h1></div>
+    <a class="focus-link" href="/tools/focus/" target="_blank" rel="noopener">打开番茄钟 ↗</a>
   </div>
-  <div class="cd-row">
-    <div class="cd" id="cd-signup">
-      <div class="lbl">报名开放（预计）</div>
-      <div class="num" id="cd-signup-num">计算中…</div>
-      <div class="dt">预计 2026-12-26 前后开放 · 窗口约 10 天 · 以本省考试院公告为准</div>
-    </div>
-    <div class="cd exam" id="cd-exam">
-      <div class="lbl">正式考试（预计）</div>
-      <div class="num" id="cd-exam-num">计算中…</div>
-      <div class="dt">预计 2027-03-28 前后 · 以准考证为准</div>
-    </div>
+  <div class="launch">
+    <a id="primary" href="quiz.html?run=smart">开始今日练习</a>
+    <a href="quiz.html?run=wrong" id="errors">主库错题</a>
+    <a href="ext.html?run=smart" id="more">扩展练习</a>
+    <a href="quiz.html#exam">模考</a>
   </div>
+  <div id="resume-links"></div>
+  <small>速练每轮最多 10 题，优先到期题和错题。到期复习每轮最多 30 题。</small>
 </header>
 
 <div class="panel dash" id="study-dash">
@@ -140,36 +132,38 @@
   </div>
 </div>
 
-<div class="panel prep" id="signup-prep">
-  <h2>报名准备 · 现在就能做 <span class="deadline" id="prep-deadline">计算中…</span></h2>
-  <div class="prep-sub">报名窗口只有约 10 天、机位先报先得。账号和照片是唯一能提前消除的失败点，别等到开放当天才发现。</div>
+<details class="panel prep" id="signup-prep">
+  <summary>报名准备与考试日程</summary>
+  <div class="prep-sub">按所在省考试院公告和准考证填写日期，仅保存到本机。</div>
+  <div class="date-settings">
+    <label>报名开始 <input type="date" id="signup-date"><span></span></label>
+    <label>考试日期 <input type="date" id="exam-date"><span></span></label>
+  </div>
   <div class="prep-progress"><i id="prep-bar"></i></div>
   <div class="prep-count" id="prep-count">0 / 4 已就绪</div>
   <label class="prep-item"><input type="checkbox" data-prep="etest"><span><b>① 注册 ETEST 通行证，并确认能登录</b><small>passport.neea.cn，用手机号或邮箱注册；该账号在教育部各类考试系统通用。</small></span></label>
-  <label class="prep-item"><input type="checkbox" data-prep="photo"><span><b>② 备好证件照（最常翻车的一项）</b><small>近期正面免冠彩色照，白/浅色背景，JPEG，20–200KB，最小 192×144（高×宽）。不要生活照、美颜照；照片会用于准考证和证书。</small></span></label>
+  <label class="prep-item"><input type="checkbox" data-prep="photo"><span><b>② 备好近期证件照</b><small>背景、尺寸和文件大小按当次报名系统要求核对。</small></span></label>
   <label class="prep-item"><input type="checkbox" data-prep="info"><span><b>③ 核对报名信息</b><small>姓名、身份证号、手机号、邮箱；目标考点；科目 35 网络技术。缴费后不可修改。</small></span></label>
-  <label class="prep-item"><input type="checkbox" data-prep="pay"><span><b>④ 确认网上支付方式可用</b><small>报名费 90 元/科；缴费成功即报名完成，之后不能改信息、不能退费。</small></span></label>
+  <label class="prep-item"><input type="checkbox" data-prep="pay"><span><b>④ 确认支付方式及费用</b><small>以本次报名系统显示的金额和缴费规则为准。</small></span></label>
   <div class="prep-links">
     <a href="https://passport.neea.cn" target="_blank" rel="noopener">打开 ETEST 注册</a>
     <a href="https://ncre-bm.neea.edu.cn" target="_blank" rel="noopener">打开报名入口</a>
     <a href="https://ncre.neea.edu.cn" target="_blank" rel="noopener">NCRE 官网</a>
-    <a href="schedule.ics" download>导入手机日历（.ics）</a>
   </div>
-  <div class="prep-note"><b>时间校准：</b>往年 3 月批次部分省份窗口约在 <b>12 月下旬至 1 月初</b>；2027 年 3 月公告尚未发布，倒计时按 12 月下旬预计，最终以本省教育考试院公告为准。日历文件含 5 个提醒节点，日期同样为预计值，导入后请按官方公告调整。</div>
   <details>
     <summary>报名当天 6 步操作卡（点开）</summary>
     <ol>
-      <li>9:00 前登录 ncre-bm.neea.edu.cn，选择所在省份考生入口。</li>
+      <li>按公告时间登录报名网站，选择所在省份考生入口。</li>
       <li>选择目标考点——机位先报先得。</li>
       <li>科目选「35 网络技术」。</li>
       <li>逐字核对姓名、身份证号、照片。</li>
-      <li>网上缴费 90 元，返回系统确认支付状态为「已支付」。</li>
-      <li>截图保存报名号/订单，并在 3 月下旬打印准考证。</li>
+      <li>网上缴费，返回系统确认支付状态为「已支付」。</li>
+      <li>截图保存报名号/订单，并按公告时间打印准考证。</li>
     </ol>
   </details>
-</div>
+</details>
 
-<h2>五个工具，按顺序用</h2>
+<h2>练习与资料</h2>
 <div class="grid">
   <a class="card" href="guide.html">
     <span class="tag t-blue">作战地图</span>
@@ -184,7 +178,7 @@
   <a class="card" href="ext.html">
     <span class="tag t-amber">题量担当</span>
     <h3>③ 扩展真题库 1666 题</h3>
-    <p><b>1471 道选择题</b>（1348 道可练，123 道依赖原图已自动排除）+ <b>195 道综合题与应用题原题</b>（12 道含原图、132 道缺图已标注，全部含详解，不判分）。题量扩充 8 倍，按章节专项或随机刷。</p>
+    <p><b>1471 道选择题</b>（自动排除缺图和缺少输出的题目）+ <b>195 道综合题与应用题原题</b>（12 道含原图、132 道缺图已标注，全部含详解，不判分）。按章节专项或随机刷。</p>
   </a>
   <a class="card" href="tips.html">
     <span class="tag t-teal">技巧汇总</span>
@@ -203,33 +197,10 @@
   </a>
 </div>
 
-<h2>备考路线（从现在到拿证）</h2>
-<div class="panel">
-  <div class="step">
-    <div class="n">1</div>
-    <div class="t"><b>现在 – 11 月 · 打基础</b><span>手册过一遍教材重点（IP 子网、交换机/路由器配置），刷题库顺序刷 + 每天随机 30 题。错题本保持清空。</span></div>
-  </div>
-  <div class="step">
-    <div class="n">2</div>
-    <div class="t"><b>12 月 · 报名（最关键的一步）</b><span><b>12/20 前</b>把上方准备卡的 4 项做完；预计 12 月 26 日前后开放、只开约 10 天、机位先报先得。开放当天 9:00 前登录，别拖到最后两天。</span></div>
-  </div>
-  <div class="step">
-    <div class="n">3</div>
-    <div class="t"><b>12 月 – 1 月 · 攻综合题</b><span>每天 5 道填空特训：IP 子网计算 + 配置命令必须能手写。抓包题用「Sniffer 抓包专项」单独攻。</span></div>
-  </div>
-  <div class="step">
-    <div class="n">4</div>
-    <div class="t"><b>1 月 – 2 月 · 真题 + 模考</b><span>真题三套卷轮刷，加应用题专项。每两周做一次全真模考，看趋势是否稳定在 70 分以上。</span></div>
-  </div>
-  <div class="step">
-    <div class="n">5</div>
-    <div class="t"><b>考前一周 · 收口</b><span>只刷「错题本」和「未掌握卡片」，配置命令打印一页纸反复默写。考前 3 天做最后一次模考找手感。</span></div>
-  </div>
-  <div class="step">
-    <div class="n">6</div>
-    <div class="t"><b>考后 · 查分</b><span>约考后 1 个月出成绩（预计 2027 年 5 月），到 ncre-bm.neea.edu.cn 查询并下载电子证书。</span></div>
-  </div>
-</div>
+<details class="panel"><summary>建议学习顺序</summary>
+  <p>先按章节做选择题，标记陌生概念。每天从今日练习开始，再用填空题和子网练习检查是否能独立写出答案。</p>
+  <p>完成一轮后做限时模考，根据分项得分回到对应章节。考前集中复习错题和未掌握的记忆卡。</p>
+</details>
 
 <div class="warn">
   <b>三个诚实提醒：</b><br>
@@ -243,36 +214,25 @@
 </div>
 <script>
 (function () {
-  function dayDiff(target) {
-    var t = new Date(target); var n = new Date();
-    t.setHours(0, 0, 0, 0); n.setHours(0, 0, 0, 0);
-    return Math.round((t - n) / 86400000);
-  }
   function $(id) { return document.getElementById(id); }
-  // 报名：2026-12-26 开放，窗口约 10 天（至 2027-01-04）
-  var dSign = dayDiff("2026-12-26");
-  var dEnd = dayDiff("2027-01-04");
-  var box = $("cd-signup"), num = $("cd-signup-num");
-  if (dSign > 0) {
-    num.innerHTML = "还有 <b>" + dSign + "</b> 天 <small>开放报名</small>";
-  } else if (dEnd >= 0) {
-    box.classList.add("open");
-    num.innerHTML = "<b>报名进行中</b> <small>窗口约剩 " + (dEnd + 1) + " 天</small>";
-  } else {
-    box.classList.add("done");
-    num.innerHTML = "<b>报名已截止</b> <small>以官方公告为准</small>";
-  }
-  // 考试：2027-03-28（预计第 79 次，3 月 28–30 日）
-  var dExam = dayDiff("2027-03-28");
-  var ebox = $("cd-exam"), enum_ = $("cd-exam-num");
-  if (dExam > 0) {
-    enum_.innerHTML = "还有 <b>" + dExam + "</b> 天 <small>上考场</small>";
-  } else {
-    ebox.classList.add("done");
-    enum_.innerHTML = "<b>已考完</b> <small>坐等出成绩</small>";
-  }
+  document.querySelectorAll(".date-settings input").forEach(function (el) {
+    var key = "ncre3-" + el.id;
+    try { el.value = localStorage.getItem(key) || ""; } catch {}
+    function paint() {
+      var now = new Date();
+      var days = (el.valueAsNumber - Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000;
+      el.nextElementSibling.textContent = !el.value ? "未设置" : days === 0 ? "今天" : days > 0 ? "还有 " + days + " 天" : "日期已过";
+    }
+    el.onchange = function () {
+      try { localStorage.setItem(key, el.value); } catch {}
+      paint();
+    };
+    paint();
+  });
+  window.addEventListener("pageshow", function (event) { if(event.persisted) location.reload(); });
 
   /* ===== 报名准备卡：勾选状态本地保存 ===== */
+  if (location.hash === "#signup-prep") document.getElementById("signup-prep").open = true;
   var PREP_KEY = "ncre3-signup-prep-v1";
   var boxes = [].slice.call(document.querySelectorAll("[data-prep]"));
   var pstate = {};
@@ -302,14 +262,6 @@
   });
   renderPrep();
 
-  /* 建议完成日：2026-12-20 */
-  var dl = $("prep-deadline");
-  if (dl) {
-    var dDl = dayDiff("2026-12-20");
-    if (dDl > 0) dl.textContent = "距 12/20 还有 " + dDl + " 天";
-    else if (dDl === 0) { dl.textContent = "今天到期：把 4 项过一遍"; dl.style.background = "var(--red-bg)"; dl.style.color = "var(--red)"; }
-    else { dl.textContent = "已过建议完成日，尽快补齐"; dl.style.background = "var(--red-bg)"; dl.style.color = "var(--red)"; }
-  }
 
   /* ===== 本机备考进度总览（读取主库与扩展库 localStorage）===== */
   function dayKey(d) {
@@ -342,6 +294,31 @@
   var qDone = Object.keys(qState.done || {}).length;
   var eDone = Object.keys(eState.done || {}).length;
   var allExams = [].concat(qState.exams || [], eState.exams || []);
+  allExams.sort(function(a,b) {
+    function time(e) { return e.at || Date.parse(String(e.d).replace(/[年月]/g,"/").replace("日","")) || 0; }
+    return time(a)-time(b);
+  });
+  $("primary").textContent=dueMain ? "复习到期 " + Math.min(30, dueMain) + " 题" : "主库速练 10 题";
+  if(dueMain) $("primary").href="quiz.html?run=due";
+  $("errors").textContent="主库错题 · "+(qState.wrong||[]).length;
+  if(dueExt){ $("more").textContent="扩展复习 · "+dueExt; $("more").href="ext.html?run=due"; }
+  if((eState.wrong||[]).length){
+    var extWrong=document.createElement("a");
+    extWrong.href="ext.html?run=wrong";
+    extWrong.textContent="扩展错题 · "+eState.wrong.length;
+    $("resume-links").append(extWrong);
+  }
+  [["quiz","主库"],["ext","扩展库"]].forEach(function(pair){
+    try {
+      var progress=JSON.parse(localStorage.getItem("ncre3-round-"+pair[0]));
+      if(progress && progress.ids.length>progress.i){
+        var link=document.createElement("a");
+        link.textContent="继续"+pair[1]+" · 第 "+(progress.i+1)+" / "+progress.ids.length+" 题 →";
+        link.href=pair[0]+".html?run=resume";
+        $("resume-links").append(link);
+      }
+    } catch {}
+  });
   var lastExam = allExams.length ? allExams[allExams.length - 1] : null;
 
   $("dash-today").textContent = dToday + " / " + dGoal;
@@ -354,8 +331,8 @@
   if (dueAll > 0) {
     $("dash-sub").textContent = "主库到期 " + dueMain + " 题 · 扩展库到期 " + dueExt + " 题，建议优先清掉到期复习。";
     $("dash-act").innerHTML = dueMain > 0
-      ? '<a href="quiz.html">去主库复习 →</a>'
-      : '<a href="ext.html">去扩展库复习 →</a>';
+      ? '<a href="quiz.html?run=due">去主库复习 →</a>'
+      : '<a href="ext.html?run=due">去扩展库复习 →</a>';
   } else if (qDone + eDone > 0) {
     var wrongAll = (qState.wrong ? qState.wrong.length : 0) + (eState.wrong ? eState.wrong.length : 0);
     $("dash-sub").textContent = "当前错题本待消灭：" + wrongAll + " 题 · 今日无到期复习。";

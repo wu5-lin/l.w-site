@@ -57,10 +57,13 @@
   }
   function matches(it,words){
     const hay=[it.title,it.summary,it.source].join(' ').toLowerCase();
-    return words.some(w=>hay.includes(w));
+    return words.some(w=>hay.includes(w)||topicRules.some(([label,re])=>label===w && re.test(it.title)));
   }
   function filterItems(){
-    const items=state.view==='saved'?saved:Object.values(source()?.categories||{}).flat();
+    const items=state.view==='saved'?saved.slice():Object.values(source()?.categories||{}).flat();
+    if(state.view==='topics' && $('past').checked){
+      for(const snapshot of history) items.push(...Object.values(snapshot.categories||{}).flat());
+    }
     const picker=$('sourceFilter');
     const names=[...new Set(items.filter(it=>
       (state.cat==='全部'||it.category===state.cat) &&
@@ -79,7 +82,7 @@
       if(state.view==='follow'&&!matches(it,follow)) return false;
       if(state.view!=='saved'&&matches(it,mute)) return false;
       if(!matches(it,[state.q.trim().toLowerCase()])) return false;
-      const title=it.title.toLowerCase().replace(/[\s，。！？、：；]/g,'');
+      const title=it.source+'|'+it.title.toLowerCase().replace(/[\s，。！？、：；]/g,'');
       if(state.view!=='saved'&&(urls.has(it.url)||titles.has(title))) return false;
       urls.add(it.url);
       titles.add(title);
@@ -101,6 +104,7 @@
   };
   $('history').onchange=render;
   $('sourceFilter').onchange=render;
+  $('past').onchange=render;
   function updateRead(item,on){
     if(on) seen.add(item.url); else seen.delete(item.url);
     save('read',[...seen].slice(-1500));
@@ -154,11 +158,108 @@ function dateAttrs(d) {
   return /^\d{4}-\d{2}-\d{2}$/.test(s) ? ' datetime="' + esc(s) + '"' : "";
 }
 
+  const topicRules = [
+    ['人工智能',/人工智能|人工智慧|大模型|生成式|\bAI\b|OpenAI|GPT[-\d]|Gemini|Claude|Anthropic|DeepSeek/i],
+    ['芯片',/芯片|晶片|半导体|半導體|英伟达|輝達|台积电|台積電|\b(GPU|Nvidia|AMD|TSMC)\b/i],
+    ['比特币',/比特[币幣]|\b(BTC|bitcoin)\b/i],
+    ['以太坊',/以太坊|以太幣|\b(ETH|ethereum)\b/i],
+    ['稳定币',/稳定币|穩定幣|\b(USDC|USDT|Tether|stablecoins?)\b/i],
+    ['利率',/利率|降息|加息|美联储|聯準會|\bFed\b|interest rates?/i],
+    ['黄金',/黄金|黃金|金价|金價|\bgold\b/i],
+    ['汽车',/汽车|汽車|电动车|特斯拉|无人驾驶|自动驾驶|\bTesla\b/i],
+    ['网络安全',/漏洞|黑客|資安|网络安全|数据泄露|勒索软件|cybersecurity/i],
+    ['机器人',/机器人|機器人|robotics?/i],
+    ['手机',/手机|手機|iPhone|Android|智能机/i],
+  ];
+  let selectedTopic='';
+  $('track-topic').onclick=()=>{
+    if(!selectedTopic) return;
+    follow=follow.includes(selectedTopic)?follow.filter(w=>w!==selectedTopic):[...follow,selectedTopic];
+    $('follow').value=follow.join('，');
+    save('follow',follow);
+    render();
+  };
+  $('compare').onclick=()=>{
+    const open=$('grid').classList.toggle('expanded');
+    $('compare').setAttribute('aria-pressed',String(open));
+    $('compare').textContent=open?'收起摘要':'展开摘要对照';
+  };
+  const byDate=(a,b)=>(b.date||'').localeCompare(a.date||'');
+  function groupTopics(items){
+    const groups=new Map();
+    for(const item of items){
+      const tags=new Set();
+      for(const [label,re] of topicRules) if(re.test(item.title)) tags.add(label);
+      // 自动发现标题中反复出现的英文专名，另纳入读者关注的词。
+      for(const word of item.title.match(/[a-zA-Z][a-zA-Z0-9.-]{2,}/g)||[]){
+        if(!/^(the|for|with|this|and|from|what|how|new|why|are|that|has|its|will|more|than)$/i.test(word))
+          tags.add(word.toLowerCase().replace(/[.-]+$/,''));
+      }
+      for(const word of follow) if(item.title.toLowerCase().includes(word)) tags.add(word);
+      for(const tag of tags){
+        if(!groups.has(tag)) groups.set(tag,[]);
+        groups.get(tag).push(item);
+      }
+    }
+    return [...groups].map(([label,articles])=>({
+      label,articles,count:new Set(articles.map(a=>a.source)).size
+    })).filter(g=>g.count>=2).sort((a,b)=>b.count-a.count||b.articles.length-a.articles.length);
+  }
+
+  function curate(items){
+    const isTopics=state.view==='topics', picks=state.view==='picks';
+    $('insights').hidden=!isTopics&&!picks;
+    $('timeline').hidden=!isTopics;
+    $('topics').replaceChildren();
+    $('topic-actions').hidden=true;
+    if(!isTopics){
+      $('grid').classList.remove('expanded');
+      $('compare').textContent='展开摘要对照';
+      $('compare').setAttribute('aria-pressed','false');
+    }
+    if(!isTopics&&!picks) return items;
+    const groups=groupTopics(items);
+    if(isTopics){
+      $('basis').textContent='按标题中的主题或关键词聚合，数字为不同来源数。相关报道可能涉及不同事件。';
+      const current=groups.find(g=>g.label===selectedTopic)||groups[0];
+      if(current){
+        selectedTopic=current.label;
+        $('topic-actions').hidden=false;
+        $('track-topic').textContent=follow.includes(selectedTopic)?'取消关注该主题':'关注该主题';
+      }
+      for(const group of groups){
+        const button=document.createElement('button');
+        button.textContent=group.label+' · '+group.count+' 家';
+        button.classList.toggle('active',group===current);
+        button.setAttribute('aria-pressed',String(group===current));
+        button.onclick=()=>{selectedTopic=group.label;render()};
+        $('topics').append(button);
+      }
+      return current?current.articles.sort(byDate):[];
+    }
+    $('basis').textContent='从当前简报中优先选取关注词命中和多家报道的主题，同等条件下按日期排序。每家最多一条，共选至多八条。';
+    const coverage=new Map();
+    for(const g of groups) for(const item of g.articles){
+      if(!coverage.has(item)) coverage.set(item,g.count);
+    }
+    items.sort((a,b)=>Number(matches(b,follow))-Number(matches(a,follow))||
+      (coverage.get(b)||1)-(coverage.get(a)||1)||byDate(a,b));
+    const outlets=new Set(),titles=new Set(),chosen=[];
+    for(const item of items){
+      if(outlets.has(item.source)||titles.has(item.title)) continue;
+      outlets.add(item.source);
+      titles.add(item.title);
+      chosen.push(item);
+      if(chosen.length===8) break;
+    }
+    return chosen;
+  }
+
   function render() {
     var grid = $("grid");
     var empty = $("empty");
     var meta = $("meta");
-    var items = filterItems();
+    var items = curate(filterItems());
 
 
     visible=items;
@@ -170,6 +271,7 @@ function dateAttrs(d) {
     meta.textContent=prefix+' · '+items.length+' 条'+(stale?' · 内容已超过一天未更新':'');
     $('why').textContent=state.view==='saved'&&!saved.length?'点击新闻下方的收藏，稍后即可在这里阅读。':
       state.view==='follow'&&!follow.length?'请先展开关注与屏蔽设置，添加关注词。':'暂无匹配内容。';
+    if(state.view==='topics'&&!items.length) $('why').textContent='当前范围内没有两家以上来源报道的共同主题。请放宽筛选或加入本机历史。';
     if (!items.length) {
       grid.innerHTML = "";
       empty.hidden = false;
@@ -300,6 +402,8 @@ function dateAttrs(d) {
   var resetBtn = $("resetFilters");
   if (resetBtn) {
     resetBtn.addEventListener("click", function () {
+      if(state.view==='topics') $('past').checked=false;
+      selectedTopic='';
       state.cat = "全部";
       $('sourceFilter').value='';
       state.region = "全部";

@@ -17,12 +17,18 @@ const APP_PAGES = [
   '/search/',
   '/tools/',
   '/tools/digest/',
+  '/tools/images/',
+  '/tools/focus/',
+  '/links/',
+  '/moments/',
   '/tools/particle/',
   '/tools/ncre3/',
 ];
 const STATIC_EXTRAS = [
   '/tools/ncre3/common.css',
   '/tools/ncre3/common.js',
+  '/tools/ncre3/practice.js',
+  '/tools/ncre3/ext-choice.json',
   '/tools/ncre3/quiz.html',
   '/tools/ncre3/ext.html',
   '/tools/ncre3/guide.html',
