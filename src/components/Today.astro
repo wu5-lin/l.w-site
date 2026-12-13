@@ -1,0 +1,63 @@
+---
+import entries from '../lib/quotes.json';
+if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !== entries.length ||
+    entries.some(q => !q.author.trim() || !q.source.trim() || !q.translation.trim() ||
+      !q.original.trim() || !q.lang || !q.url.startsWith('https://'))) {
+  throw new Error('每日一言需要至少 365 条不重复的原文，并附语言、译文、作者及 HTTPS 出处。');
+}
+---
+<section class="verse" aria-label="每日一言">
+  <header><span>每日一言</span><time></time></header>
+  <blockquote dir="auto"></blockquote>
+  <p lang="zh-CN"></p>
+  <cite><a target="_blank" rel="noopener noreferrer" title="查看原文出处"></a></cite>
+</section>
+
+<script>
+  import quotes from '../lib/quotes.json';
+
+  const card = document.querySelector<HTMLElement>('.verse')!;
+  const offset = 8 * 3600000;
+  const dayLength = 86400000;
+  const format = new Intl.DateTimeFormat('zh-CN', {
+    timeZone: 'Asia/Shanghai', month: 'long', day: 'numeric', weekday: 'long',
+  });
+  let timer: number;
+  function refresh() {
+    window.clearTimeout(timer);
+    const now = Date.now();
+    const day = Math.floor((now + offset) / dayLength);
+    const quote = quotes[day % quotes.length];
+    const date = card.querySelector('time')!;
+    date.dateTime = new Date(now + offset).toISOString().slice(0, 10);
+    date.textContent = format.format(now);
+    const original = card.querySelector('blockquote')!;
+    original.lang = quote.lang;
+    original.textContent = quote.original;
+    card.querySelector('p')!.textContent = quote.translation;
+    const link = card.querySelector('a')!;
+    link.href = quote.url;
+    link.textContent = quote.author + ' · ' + quote.source + ' ↗';
+    timer = window.setTimeout(refresh, (day + 1) * dayLength - offset - now + 100);
+  }
+  refresh();
+  window.addEventListener('pageshow', refresh);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) refresh();
+  });
+</script>
+
+<style>
+.verse {background:linear-gradient(115deg,var(--glass-solid),transparent),radial-gradient(circle at 90% 30%,#ffac5270 0 36px,transparent 37px),linear-gradient(155deg,transparent 65%,#ba704528 65% 77%,transparent 77%),linear-gradient(205deg,transparent 58%,#99765624 58%),var(--note);padding:22px 26px;border-radius:24px;border:1px solid var(--line)}
+.verse {min-width:0; overflow-wrap:anywhere}
+.verse header, cite {font:13px/1.6 var(--font);color:var(--muted)}
+.verse header span {color:var(--accent);font-weight:600}
+time {margin-left:12px}
+blockquote {margin:12px 0 6px;font:italic 500 clamp(20px,2vw,24px)/1.35 Georgia,'Times New Roman',serif;text-wrap:balance}
+blockquote:lang(ja),blockquote:lang(lzh) {font-style:normal;font-size:19px}
+p {margin:0 0 10px;font:15px/1.65 var(--font);text-wrap:pretty}
+cite {display:block;text-align:right}
+a {text-decoration:none}
+a:hover {text-decoration:underline}
+@media(max-width:540px){.verse {padding:18px} blockquote {font-size:19px} p {font-size:14px}}
+</style>

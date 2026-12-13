@@ -62,6 +62,8 @@ const year = new Date().getFullYear();
     <link rel="alternate" type="application/rss+xml" title="lw" href="/rss.xml" />
     <script is:inline set:html={themeBootSource}></script>
     <slot name="head" />
+    <link rel="stylesheet" href="/commands.css" />
+    <script is:inline defer src="/commands.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">跳到正文</a>
@@ -69,7 +71,7 @@ const year = new Date().getFullYear();
       <div class="nav-bar glass">
         <a class="brand" href="/" aria-current={path === '/' ? 'page' : undefined}>lw</a>
         <a class="nav-link" href="/now/" aria-current={path.startsWith('/now') ? 'page' : undefined}>现在</a>
-        <a class="nav-link" href="/tags/" aria-current={path.startsWith('/tags') ? 'page' : undefined}>标签</a>
+        <a class="nav-link" href="/moments/" aria-current={path.startsWith('/moments') ? 'page' : undefined}>动态</a>
         <a class="nav-link nav-tools" href="/tools/" aria-current={path.startsWith('/tools') ? 'page' : undefined}>工具</a>
         <a class="nav-icon" href="/search/" aria-current={path.startsWith('/search') ? 'page' : undefined} aria-label="站内搜索" title="站内搜索">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -90,7 +92,7 @@ const year = new Date().getFullYear();
           <a href="/archive/">归档</a>
           <a href="/tools/digest/">简报</a>
           <a href="/rss.xml">RSS</a>
-          <a class="footer-edit" href="https://app.pagescms.org/github/wu5-lin/l.w-site/main" rel="noreferrer">编辑</a>
+          <a href="/tags/">标签</a>
         </nav>
       </footer>
     )}

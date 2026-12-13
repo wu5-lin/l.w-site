@@ -114,3 +114,17 @@ content:
         options:
           format: markdown
           media: images
+
+  - name: moments
+    label: 碎碎念
+    type: file
+    path: src/lib/moments.json
+    format: json
+    fields:
+      - name: entries
+        label: 动态
+        type: object
+        list: true
+        fields:
+          - {name: date, label: "日期（YYYY-MM-DD 或 YYYY-MM）", type: string, required: true}
+          - {name: text, label: 内容, type: text, required: true}

@@ -3,21 +3,20 @@ import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import { getPosts } from '../lib/posts';
 
+import Today from '../components/Today.astro';
+import Moments from '../components/Moments.astro';
+import '../styles/home.css';
+const links = [
+  ['PDF 工具','合并 · 拆分 · 转图片','pdf','M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6 M9 17h4'],
+  ['资讯简报','筛选 · 关注 · 收藏','digest','M3 4h18v16H3z M7 8h10 M7 12h4 M7 16h4 M15 12h2v4h-2z'],
+  ['三级网络技术','题库 · 模考 · 手册','ncre3','M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14'],
+];
 const posts = await getPosts();
 ---
 
 <Base>
   <link slot="head" rel="preload" as="image" href="/avatar.webp" type="image/webp" />
-  <section class="stage hero-stage">
-    <div class="blobs" aria-hidden="true">
-      <span class="blob blob-a"></span>
-      <span class="blob blob-b"></span>
-      <span class="blob blob-c"></span>
-      <span class="blob blob-d"></span>
-    </div>
-    <div class="stage-content">
-      <div class="glass hero-card">
-        <div class="rise">
+<div class="desk"><div class="welcome"><section class="profile">
           <div class="avatar-ring">
             <img
               class="avatar"
@@ -27,7 +26,7 @@ const posts = await getPosts();
               alt="像素画：一只小狗抱着太阳"
             />
           </div>
-          <h1>lw</h1>
+          <h1>lw</h1><p>记录生活，折腾网站和小工具。</p>
           <p class="tagline">Stay hungry, stay foolish.</p>
           <div class="social">
             <a href="https://github.com/wu5-lin" rel="me noreferrer" target="_blank" aria-label="GitHub">
@@ -40,36 +39,59 @@ const posts = await getPosts();
               <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
             </a>
           </div>
-        </div>
-      </div>
-    </div>
+    <a class="about" href="/now/">最近在忙什么 ↗</a>
   </section>
-
-  <section class="posts" aria-labelledby="posts-heading">
-    <div class="posts-head-row">
-      <h2 id="posts-heading" class="posts-label">最近</h2>
-      <a class="posts-more" href="/archive/">归档 →</a>
-    </div>
-    <PostList posts={posts} animate />
-  </section>
-
-  <section class="posts home-tools" aria-labelledby="home-tools-heading">
-    <h2 id="home-tools-heading" class="posts-label">小工具</h2>
-    <div class="home-tool-row">
-      <a class="home-tool" href="/tools/particle/">
-        <strong>SEM 粒径分析</strong>
-        <span>浏览器端电镜颗粒分割与 D10/D50/D90 统计</span>
-      </a>
-      <a class="home-tool" href="/tools/digest/">
-        <strong>资讯简报</strong>
-        <span>投资、科研、web3 与科技每日中文标题聚合</span>
-      </a>
-      <a class="home-tool" href="/tools/ncre3/">
-        <strong>三级网络技术备考</strong>
-        <span>主刷题库 + 1666 扩展真题 + 备考手册与技巧</span>
-      </a>
-    </div>
-  </section>
+  <Today />
+  <section class="box quick">
+    <header><h2>常用工具</h2><a href="/tools/">全部工具 →</a></header>
+    <div>{links.map(([name,desc,path,icon])=>
+      <a href={'/tools/'+path+'/'}>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d={icon}/></svg>
+        <strong>{name}</strong><small>{desc}</small>
+      </a>)}</div>
+  </section></div>
+  <div class="reading">
+    <section class="box"><header><h2>最近文章</h2><a href="/archive/">归档 →</a></header>
+      <PostList posts={posts.slice(0,3)} />
+    </section>
+    <section class="box"><header><h2>碎碎念</h2><a href="/moments/">全部动态 →</a></header>
+      <Moments limit={3} />
+    </section>
+  </div>
+  <section class="box headlines" hidden>
+    <header><h2>最新简报</h2><a href="/tools/digest/">查看简报 →</a></header>
+  </section></div>
+  <script>
+    fetch('/tools/digest/digest.json').then(r=>r.json()).then(data=>{
+      const panel=document.querySelector<HTMLElement>('.headlines')!;
+      const items = Object.values<any[]>(data.categories).flat().sort((a,b)=>b.date.localeCompare(a.date));
+      const seen=new Set();
+      let mute:string[]=[];
+      try { mute=JSON.parse(localStorage.getItem('lw.mute')||'[]') } catch {}
+      for(const item of items){
+        if(!/^https?:\/\//i.test(item.url)||seen.has(item.title)||mute.some(k=>(item.title+' '+item.summary+' '+item.source).toLowerCase().includes(k))) continue;
+        seen.add(item.title);
+        const a=document.createElement('a');
+        a.href=item.url;
+        a.target='_blank';
+        a.rel='noopener';
+        a.textContent=item.title;
+        const label=document.createElement('small');
+        label.textContent=item.date+' · '+item.source;
+        a.append(label);
+        a.onclick=()=>{
+          try {
+            const read=new Set<string>(JSON.parse(localStorage.getItem('lw.read')||'[]'));
+            read.add(item.url);
+            localStorage.setItem('lw.read',JSON.stringify([...read].slice(-1500)));
+          } catch {}
+        };
+        panel.append(a);
+        panel.hidden=false;
+        if(seen.size===4) break;
+      }
+    }).catch(()=>{ /* 简报不可用时隐藏该模块 */ });
+  </script>
   <script is:inline>
     (function () {
       var el = document.getElementById('mail-link');

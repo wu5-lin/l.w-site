@@ -259,3 +259,16 @@
   color: var(--accent);
   transform: translateY(-2px);
 }
+
+.digest .prefs {margin:16px 0;font-size:14px;color:var(--muted)}
+.prefs summary,.digest button {cursor:pointer}
+.digest .prefs input,.digest .prefs button,.digest #history,.digest .date button {color:var(--ink);background:var(--card);border:1px solid var(--line);padding:8px;border-radius:10px;font:inherit;max-width:100%}
+.digest .prefs label {display:inline-block;margin:6px 10px 6px 0}
+.digest #history {margin-top:12px}
+.digest .date {display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.digest .date time {margin-right:auto}
+.digest .date button[aria-pressed=true],.digest .date button:hover,#notice,.digest .followed {color:var(--accent)}
+.digest .seen h3 a {color:var(--faint)}
+.digest .followed {font-size:12px}
+.digest .dcard {min-width:0;overflow-wrap:anywhere}
+.digest #sourceFilter {max-width:100%;min-height:36px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;color:var(--ink);background:var(--card);font:14px var(--font)}
