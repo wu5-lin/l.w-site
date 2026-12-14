@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import { getPosts } from '../lib/posts';
 
+import FileDesk from '../components/FileDesk.astro';
 import Today from '../components/Today.astro';
 import Moments from '../components/Moments.astro';
 import '../styles/home.css';
@@ -46,12 +47,13 @@ const posts = await getPosts();
   </section>
   <Today />
   <section class="box quick">
-    <header><h2>常用工具</h2><a href="/tools/">全部工具 →</a></header>
+    <header><h2>常用工具</h2><button id="pick-files"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 14v6h18v-6"/></svg><span>拖入图片或 PDF · 可粘贴截图</span><b>选文件</b></button><a href="/tools/">全部工具 →</a></header>
     <div>{links.map(([name,desc,path,icon])=>
       <a href={path==='links'?'/links/':'/tools/'+path+'/'}>
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d={icon}/></svg>
         <strong>{name}</strong><small>{desc}</small>
       </a>)}</div>
+    <nav id="resume-tools" aria-label="接着上次" hidden></nav>
   </section></div>
   <div class="reading">
     <section class="box"><header><h2>最近文章</h2><a href="/archive/">归档 →</a></header>
@@ -64,7 +66,9 @@ const posts = await getPosts();
   <section class="box headlines" hidden>
     <header><h2>最新简报</h2><a href="/tools/digest/">查看简报 →</a></header>
   </section></div>
+  <FileDesk />
   <script>
+    import '../lib/resume';
     fetch('/tools/digest/digest.json').then(r=>r.json()).then(data=>{
       const panel=document.querySelector<HTMLElement>('.headlines')!;
       const items = Object.values<any[]>(data.categories).flat().sort((a,b)=>b.date.localeCompare(a.date));

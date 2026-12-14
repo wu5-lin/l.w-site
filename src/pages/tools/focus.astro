@@ -1,4 +1,5 @@
 ---
+import FocusView from '../../components/FocusView.astro';
 import Base from '../../layouts/Base.astro';
 import '../../styles/utility.css';
 ---
@@ -16,7 +17,7 @@ import '../../styles/utility.css';
           <circle class="progress" cx="110" cy="110" r="102" pathLength="100" stroke-dasharray="100"/></svg>
         <div><time role="timer">25:00</time><span id="phase">准备专注</span></div>
       </div>
-      <div class="row"><button id="start" class="primary">开始</button><button id="reset">重置</button></div>
+      <div class="row"><button id="start" class="primary">开始</button><button id="reset">重置</button><FocusView /></div>
       <p id="message" role="status"></p>
       <div class="row">
         <label><input type="checkbox" id="noise"/> 白噪音</label>

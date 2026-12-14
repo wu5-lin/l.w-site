@@ -1,3 +1,4 @@
+import {backdrop,sceneIndex,sceneNames,saveScene} from './landscape';
 const get = <T extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as T;
 const modes=Array.from(document.querySelectorAll<HTMLButtonElement>('.modes button'));
 const fields=Array.from(document.querySelectorAll<HTMLInputElement>('.durations input'));
@@ -95,6 +96,32 @@ function finish(){
   message.textContent=names[finished]+'已完成，下一轮为'+names[next]+'。';
   ring();
 }
+const view=document.querySelector<HTMLDialogElement>('.horizon')!;
+const viewButton=view.querySelector<HTMLButtonElement>('.action')!;
+const landscape=view.querySelector<HTMLButtonElement>('.land')!;
+const draw=backdrop(view.querySelector('canvas')!);
+let scene=sceneIndex();
+function updateScene(){
+  landscape.textContent=sceneNames[scene]+'  ↻';
+  draw(scene);
+}
+landscape.onclick=()=>{
+  scene=(scene+1)%sceneNames.length;
+  saveScene(scene);
+  updateScene();
+};
+view.querySelector<HTMLButtonElement>('.exit')!.onclick=()=>view.close();
+view.onclose=()=>{
+  if(location.hash==='#immersive') history.replaceState(null,'',location.pathname+location.search);
+};
+viewButton.onclick=()=>start.click();
+get('focus-view').onclick=()=>{
+  scene=sceneIndex();
+  view.showModal();
+  updateScene();
+  viewButton.focus();
+  tick();
+};
 function tick(){
   if(shownDate!==dateKey(new Date())) stats();
   const remaining=state.end?state.end-Date.now():state.left;
@@ -111,7 +138,22 @@ function tick(){
   if(start.textContent!==action) start.textContent=action;
   const phase=state.end?names[state.mode]+'中':paused?'已暂停':'准备'+names[state.mode];
   if(get('phase').textContent!==phase) get('phase').textContent=phase;
-  modes.forEach((b,i)=>{b.disabled=i===state.mode;b.setAttribute('aria-pressed',String(i===state.mode))});
+  if(view.open){
+    const text=view.querySelector('time')!;
+    if(text.textContent!==clock) text.textContent=clock;
+    if(viewButton.textContent!==action) viewButton.textContent=action;
+    const label=view.querySelector('span')!;
+    if(label.textContent!==phase) label.textContent=phase;
+    const info=view.querySelector('output')!;
+    if(info.value!==message.textContent) info.value=message.textContent||'';
+    view.querySelector<HTMLElement>('.track div')!.style.width=(100-remaining/duration()*100)+'%';
+  }
+  modes.forEach((b,i)=>{
+    if(b.getAttribute('aria-pressed')!==String(i===state.mode)){
+      b.disabled=i===state.mode;
+      b.setAttribute('aria-pressed',String(i===state.mode));
+    }
+  });
 }
 start.onclick=()=>{
   message.textContent='';
@@ -147,5 +189,10 @@ window.addEventListener('storage',e=>{if(e.key===key) restore()});
 document.addEventListener('visibilitychange',tick);
 window.addEventListener('pageshow',e=>{if(e.persisted) restore()});
 restore();
+function openView(){
+  if(location.hash==='#immersive'&&!view.open) get('focus-view').click();
+}
+window.addEventListener('hashchange',openView);
+openView();
 setInterval(tick,500);
 export {};

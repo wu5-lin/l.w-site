@@ -1,0 +1,97 @@
+---
+import ImageForm from './ImageForm.astro';
+import PdfForm from './PdfForm.astro';
+import '../styles/utility.css';
+---
+<input type="file" id="quick-input" multiple hidden accept="image/png,image/jpeg,image/webp,application/pdf,.pdf" />
+<div id="drop-hint" hidden>松开即可在本机处理</div>
+<dialog class="file-desk" aria-labelledby="file-title" data-pagefind-ignore>
+  <header><h2 id="file-title"></h2><button aria-label="关闭并清空文件">×</button></header>
+  <p role="status">文件只在当前页面处理，关闭面板后清空。</p>
+  <div id="workspace"></div>
+</dialog>
+<template id="image-form"><section class="pictures utility"><ImageForm /></section></template>
+<template id="pdf-form"><section class="pdf"><PdfForm /></section></template>
+<script>
+  const picker=document.querySelector<HTMLInputElement>('#quick-input')!;
+  const hint=document.getElementById('drop-hint')!;
+  const dialog=document.querySelector<HTMLDialogElement>('.file-desk')!;
+  const close=dialog.querySelector('button')!;
+  const title=dialog.querySelector('h2')!;
+  const notice=dialog.querySelector('p')!;
+  const area=document.getElementById('workspace')!;
+  let dispose:(()=>void)|undefined;
+  let version=0;
+  function busy(){return area.querySelector('fieldset:disabled')}
+  dialog.oncancel=e=>{if(busy()) e.preventDefault()};
+  close.onclick=()=>{if(!busy()) dialog.close()};
+  dialog.onclose=()=>{
+    ++version;
+    dispose?.();
+    dispose=undefined;
+    area.replaceChildren();
+  };
+  async function openFiles(files:File[]){
+    if(!files.length||document.querySelector('dialog[open]')) return;
+    const current=++version;
+    const images=files.every(f=>['image/jpeg','image/webp','image/png'].includes(f.type));
+    const pdf=files.every(f=>f.type==='application/pdf'||(!f.type&&/\.pdf$/i.test(f.name)));
+    title.textContent=images?'图片工具箱':pdf?'PDF 工具':'无法处理这组文件';
+    dialog.showModal();
+    if(!images&&!pdf){
+      notice.textContent='请单独选择一批图片（JPG、PNG、WebP）或一批 PDF。';
+      return;
+    }
+    notice.textContent='正在加载工具…';
+    try{
+      const tool=images?await import('../lib/images'):await import('../lib/pdf');
+      if(!dialog.open||current!==version) return;
+      const form=document.querySelector<HTMLTemplateElement>(images?'#image-form':'#pdf-form')!;
+      area.replaceChildren(form.content.cloneNode(true));
+      dispose=tool.mount(area,files)||undefined;
+      notice.textContent='文件只在当前页面处理，关闭面板后清空。';
+    }catch{
+      if(current===version) notice.textContent='无法加载工具，请重新联网后再试。';
+    }
+  }
+  document.getElementById('pick-files')!.onclick=()=>picker.click();
+  picker.onchange=()=>{
+    void openFiles(Array.from(picker.files||[]));
+    picker.value='';
+  };
+  document.addEventListener('paste',e=>{
+    if(document.querySelector('dialog[open]')||(e.target as Element)?.closest?.('input,textarea,[contenteditable]')) return;
+    const files=Array.from(e.clipboardData?.files||[]);
+    if(files.length){
+      e.preventDefault();
+      void openFiles(files);
+    }
+  });
+  let hide=0;
+  window.addEventListener('dragover',e=>{
+    if(!e.dataTransfer?.types.includes('Files')||document.querySelector('dialog[open]')) return;
+    e.preventDefault();
+    hint.hidden=false;
+    clearTimeout(hide);
+    hide=window.setTimeout(()=>hint.hidden=true,500);
+  });
+  window.addEventListener('drop',e=>{
+    hint.hidden=true;
+    if(!e.dataTransfer?.types.includes('Files')||(e.target as Element)?.matches?.('input[type=file]')) return;
+    e.preventDefault();
+    void openFiles(Array.from(e.dataTransfer.files));
+  });
+</script>
+<style>
+  #drop-hint:not([hidden]) {position:fixed;inset:14px;display:grid;place-items:center;background:var(--glass-solid);color:var(--accent);z-index:100;pointer-events:none;border:2px dashed;border-radius:24px;font-size:22px}
+  .file-desk {width:min(94vw,790px);border:0;border-radius:22px;background:var(--bg);color:var(--ink);padding:clamp(14px,3vw,28px);overscroll-behavior:contain}
+  .file-desk::backdrop {background:#070b1c99;backdrop-filter:blur(10px)}
+  .file-desk header {display:flex;justify-content:space-between;align-items:center}
+  .file-desk h2 {margin:0;font-size:21px}
+  .file-desk header button {font:22px/1 var(--font);border-radius:50%;color:var(--ink);background:var(--code);border:0;width:36px;height:36px;cursor:pointer}
+  .file-desk p {font-size:14px;color:var(--muted)}
+  .file-desk :global(.utility) {width:100%;margin:0}
+  .file-desk :global(.pictures fieldset) {padding:0;border:none;background:none;box-shadow:none}
+  .file-desk :global(.pictures .upload),.file-desk :global(.pdf .drop) {padding:20px 10px}
+  .file-desk:has(:global(fieldset:disabled)) header button {opacity:.45;cursor:wait}
+</style>

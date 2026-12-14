@@ -7,30 +7,156 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
 }
 ---
 <section class="verse" aria-label="每日一言">
+  <canvas class="view" aria-hidden="true"></canvas>
+  <span class="star" aria-hidden="true"></span>
   <header>
-    <span>每日一言</span>
+    <span>每日一言</span><time></time>
     <button type="button" class="shuffle">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M20 5v5h-5M4 19v-5h5M20 10a8.2 8.2 0 0 0-14.8-3M4 14a8.2 8.2 0 0 0 14.8 3"/>
       </svg>
       换一句
     </button>
-    <time></time>
+
   </header>
   <div aria-live="polite" aria-atomic="true">
     <blockquote dir="auto"></blockquote>
     <p lang="zh-CN"></p>
-  </div>
-  <div class="credit">
-    <button type="button" class="reset" hidden>回到今日</button>
     <cite><a target="_blank" rel="noopener noreferrer" title="查看原文出处"></a></cite>
   </div>
+  <div class="controls">
+    <button class="scenery" title="切换风景">
+      <svg viewBox="0 0 24 24"><path d="M2 19 9 6l4 7 3-5 6 11Z"/><circle cx="18" cy="4" r="1.5"/></svg>
+      <span>星夜灯塔</span>
+    </button>
+    <button type="button" class="reset" hidden>回到今日</button>
+    <button class="copy" aria-label="复制原文、翻译和出处" title="复制原文、翻译和出处">
+      <svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg>
+    </button>
+    <button class="poster">
+      <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+      做壁纸
+    </button>
+  </div>
+  <output></output>
 </section>
+<dialog class="studio" aria-label="制作壁纸" data-pagefind-ignore>
+  <header><h2>制作壁纸</h2><button class="close" aria-label="关闭">×</button></header>
+  <div class="preview"><canvas aria-label="壁纸预览"></canvas></div>
+  <div class="settings">
+    <select aria-label="选择风景"></select>
+    <select aria-label="壁纸尺寸">
+      <option>手机 · 1440 × 3120</option>
+      <option>电脑 · 2560 × 1440</option>
+    </select>
+    <select aria-label="壁纸文字">
+      <option>每日一言</option><option>自己写</option><option>纯风景</option>
+    </select>
+    <a class="save" download>下载 PNG</a>
+  </div>
+  <div class="dedication" hidden>
+    <input type="text" maxlength="80" placeholder="写一句喜欢的话" aria-label="自定义文字" autocomplete="off"/>
+    <input type="text" maxlength="16" placeholder="署名（可选）" aria-label="署名" autocomplete="off"/>
+    <small>仅用于本次制图，关闭后清空。</small>
+  </div>
+  <output role="status"></output>
+</dialog>
 
 <script>
   import quotes from '../lib/quotes.json';
 
+  import {backdrop,sceneIndex,sceneNames,saveScene} from '../lib/landscape';
+  import {postcard} from '../lib/postcard';
   const card = document.querySelector<HTMLElement>('.verse')!;
+  let scene=sceneIndex();
+  const draw=backdrop(card.querySelector('canvas')!);
+  const name=card.querySelector('.scenery span')!;
+  name.textContent=sceneNames[scene];
+  card.querySelector('.scenery')!.addEventListener('click',()=>{
+    scene=(scene+1)%sceneNames.length;
+    saveScene(scene);
+    draw(scene);
+    name.textContent=sceneNames[scene];
+  });
+  const studio=document.querySelector<HTMLDialogElement>('.studio')!;
+  const preview=studio.querySelector('canvas')!;
+  const [art,formatSize,content]=studio.querySelectorAll('select');
+  sceneNames.forEach(name=>art.add(new Option(name)));
+  const custom=studio.querySelector<HTMLElement>('.dedication')!;
+  const [sentence,signature]=custom.querySelectorAll('input');
+  const status=studio.querySelector('output')!;
+  const save=studio.querySelector<HTMLAnchorElement>('.save')!;
+  let selected=0;
+  let version=0;
+  function release(){
+    version++;
+    if(save.href) URL.revokeObjectURL(save.href);
+    save.removeAttribute('href');
+  }
+  let pending=0;
+  function render(){
+    clearTimeout(pending);
+    release();
+    const request=version;
+    status.textContent='';
+    save.textContent='生成中…';
+    custom.hidden=content.selectedIndex!==1;
+    const text=content.selectedIndex===0?quotes[selected]:content.selectedIndex===1?{
+      original:sentence.value.trim(),translation:'',author:signature.value.trim(),source:''
+    }:undefined;
+    postcard(preview,art.selectedIndex,formatSize.selectedIndex===0,text?.original?text:undefined);
+    save.download=sceneNames[art.selectedIndex]+'-'+preview.width+'x'+preview.height+'.png';
+    preview.toBlob(blob=>{
+      if(request!==version) return;
+      if(!blob){
+        save.textContent='生成失败';
+        status.textContent='请重新选择壁纸尺寸后再试。';
+        return;
+      }
+      save.href=URL.createObjectURL(blob);
+      save.textContent='下载 PNG';
+    });
+  }
+  for(const select of [art,formatSize,content]) select.onchange=render;
+  custom.oninput=()=>{
+    clearTimeout(pending);
+    release();
+    save.textContent='生成中…';
+    pending=window.setTimeout(render,300);
+  };
+  studio.onclose=()=>{
+    clearTimeout(pending);
+    release();
+    sentence.value=signature.value='';
+    content.selectedIndex=0;
+    preview.width=preview.height=0;
+  };
+  studio.querySelector('.close')!.addEventListener('click',()=>studio.close());
+  card.querySelector('.poster')!.addEventListener('click',()=>{
+    selected=shown;
+    art.selectedIndex=scene;
+    render();
+    studio.showModal();
+  });
+  let timeout=0;
+  card.querySelector('.copy')!.addEventListener('click',async()=>{
+    const q=quotes[shown];
+    const feedback=card.querySelector('output')!;
+    try{
+      await navigator.clipboard.writeText([q.original,q.translation,'— '+q.author+' · '+q.source,q.url].join('\n'));
+      feedback.value='已复制名言和出处';
+    } catch {feedback.value='无法访问剪贴板，请手动复制'}
+    clearTimeout(timeout);
+    timeout=window.setTimeout(()=>feedback.value='',1900);
+  });
+  function syncScene(){
+    if(scene===sceneIndex()) return;
+    scene=sceneIndex();
+    draw(scene);
+    name.textContent=sceneNames[scene];
+  }
+  window.addEventListener('pageshow',syncScene);
+  window.addEventListener('storage',e=>{if(e.key==='lw.landscape') syncScene()});
   const offset = 8 * 3600000;
   const dayLength = 86400000;
   const format = new Intl.DateTimeFormat('zh-CN', {
@@ -43,6 +169,13 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
   const shuffle = card.querySelector<HTMLButtonElement>('.shuffle')!;
   const reset = card.querySelector<HTMLButtonElement>('.reset')!;
   function show(index: number) {
+    if(shown!==-1 && scene===0 && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+      card.querySelector('.star')!.animate([
+        {opacity:0,transform:'translate(0,0) rotate(-31deg)'},
+        {opacity:1,offset:.24},
+        {opacity:0,transform:'translate(-165px,100px) rotate(-31deg)'}
+      ],{duration:1050,easing:'ease-out'});
+    }
     shown = index;
     reset.hidden = index === currentDay % quotes.length;
     const quote = quotes[index];
@@ -52,7 +185,7 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
     card.querySelector('p')!.textContent = quote.translation;
     const link = card.querySelector('a')!;
     link.href = quote.url;
-    link.textContent = quote.author + ' · ' + quote.source + ' ↗';
+    link.textContent = quote.author + ' · ' + quote.source + '\u00a0↗';
   }
   shuffle.addEventListener('click', () => {
     if (!remaining.length) {
@@ -88,23 +221,62 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
 </script>
 
 <style>
-.verse {background:linear-gradient(115deg,var(--glass-solid),transparent),radial-gradient(circle at 90% 30%,#ffac5270 0 36px,transparent 37px),linear-gradient(155deg,transparent 65%,#ba704528 65% 77%,transparent 77%),linear-gradient(205deg,transparent 58%,#99765624 58%),var(--note);padding:22px 26px;border-radius:24px;border:1px solid var(--line)}
-.verse {min-width:0; overflow-wrap:anywhere}
-.verse header, cite {font:13px/1.6 var(--font);color:var(--muted)}
-.verse header span {color:var(--accent);font-weight:600}
-.verse header, .credit {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.verse header {justify-content:flex-start}
-time, cite {margin-left:auto}
-button {font:13px var(--font);color:var(--muted);cursor:pointer;background:transparent;border:0;border-radius:18px;padding:6px 8px;min-height:32px}
-.shuffle {display:inline-flex;align-items:center;gap:5px;background:var(--pill);color:var(--accent);padding-inline:11px}
-button:hover {background:var(--pill-hover);color:var(--accent)}
-.reset {padding-inline:0;white-space:nowrap}
-.reset:hover {background:transparent;text-decoration:underline}
-blockquote {margin:12px 0 6px;font:italic 500 clamp(20px,2vw,24px)/1.35 Georgia,'Times New Roman',serif;text-wrap:balance}
-blockquote:lang(ja),blockquote:lang(lzh) {font-style:normal;font-size:19px}
-p {margin:0 0 10px;font:15px/1.65 var(--font);text-wrap:pretty}
-cite {display:block;text-align:right}
-a {text-decoration:none}
-a:hover {text-decoration:underline}
-@media(max-width:540px){.verse {padding:18px} blockquote {font-size:19px} p {font-size:14px}}
+.verse {position:relative;isolation:isolate;overflow:hidden;background:#172751;color:#fffdf3;display:flex;flex-direction:column;justify-content:space-between;min-width:0;border-radius:24px;box-shadow:var(--shadow);padding:20px 26px;gap:16px;min-height:320px}
+.view,.verse::before {position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.verse::before {content:'';z-index:-1;background:linear-gradient(90deg,#050d25bd,#07142c77 44%,transparent 72%)}
+.star {position:absolute;top:4%;right:0;width:100px;height:2px;border-radius:100%;background:linear-gradient(90deg,#fff,transparent);box-shadow:0 0 5px #bbdeff55;opacity:0;pointer-events:none}
+.verse header,.controls {display:flex;align-items:center;gap:9px;flex-wrap:wrap;justify-content:flex-start}
+.verse header {font-size:13px;letter-spacing:.06em}
+.verse header span {font-weight:bold}
+time {font-size:12px;color:#f1f0ff;border-left:1px solid #ffffff6b;padding-left:10px;letter-spacing:0}
+.verse button,.studio button,.studio select {border:1px solid #ffffff30;border-radius:24px;background:#07152d66;color:inherit;cursor:pointer;font:13px var(--font);padding:7px 12px;min-height:34px}
+.verse button:not([hidden]) {display:inline-flex;align-items:center;gap:6px;backdrop-filter:blur(8px)}
+.verse button:hover,.verse button:focus-visible {background:#ffffff35;outline-color:white}
+.verse .copy,.verse .shuffle {margin-left:auto}
+.verse .copy {padding:8px}
+.verse .reset {background:transparent;border:0;padding:4px}
+.verse svg {width:16px;height:16px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.verse [aria-live] {width:64%;text-shadow:0 1px 9px #030e1c88;overflow-wrap:anywhere}
+blockquote {margin:0;font:italic 500 clamp(22px,2.25vw,30px)/1.22 Georgia,serif;text-wrap:balance}
+blockquote:lang(ja),blockquote:lang(lzh) {font-style:normal;font-size:21px}
+p {margin:12px 0 10px;font:15px/1.65 var(--font);text-wrap:pretty}
+cite {text-wrap:balance;display:block;font:13px/1.5 var(--font);color:#f5f1e9}
+cite::before {content:'— ';opacity:.8}
+.verse cite a:hover {color:white;text-decoration:underline}
+.verse output:empty {display:none}
+.verse output:not(:empty) {position:absolute;bottom:62px;right:18px;padding:6px 12px;background:#061021e6;font-size:13px;border-radius:12px}
+.studio {width:min(740px,94vw);margin:auto;border:none;color:var(--ink);background:var(--bg);border-radius:24px;padding:18px}
+.studio::backdrop {background:#070b1cb3;backdrop-filter:blur(12px)}
+.studio header,.settings {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.studio button,.studio select {background:var(--code);border-color:var(--line);color:var(--ink)}
+.studio option {background:var(--bg)}
+.studio .close {font:22px/1 var(--font);padding:6px 11px}
+.preview {display:grid;place-items:center;background:var(--code);padding:12px;border-radius:16px;margin:14px 0}
+.preview canvas {max-height:58dvh;max-width:100%;border-radius:10px;box-shadow:0 8px 20px #060b2122}
+.settings {font-size:14px}
+.dedication:not([hidden]) {display:grid;grid-template-columns:2fr 1fr;gap:8px;margin-top:12px}
+.dedication input {min-width:0;border:1px solid var(--line);border-radius:12px;background:var(--code);font:15px var(--font);color:var(--ink);padding:10px 12px}
+.dedication small {grid-column:1/-1;color:var(--muted)}
+.studio:has(.dedication:not([hidden])) canvas {max-height:44dvh}
+@media(max-width:485px) {
+  .settings {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:7px}
+  .studio select {min-width:0;font-size:12px;padding:8px 4px}
+  .studio .save {margin:0;text-align:center}
+  .dedication:not([hidden]) {grid-template-columns:1fr}
+}
+.studio .save:not([href]) {opacity:.55;pointer-events:none}
+.studio .save {padding:8px 14px;border-radius:24px;background:var(--accent);color:var(--bg);margin-left:auto}
+@media(max-width:760px){
+  .verse {padding:15px;min-height:310px;gap:12px}
+  .verse [aria-live] {width:74%}
+  blockquote {font-size:21px}
+  p {font-size:14px;line-height:1.55}
+  .controls,.verse header {gap:5px}
+  .verse button {padding:6px 9px;font-size:12px}
+  .verse::before {background:linear-gradient(92deg,#040f26cd,#0d153166 60%,transparent 91%)}
+  .verse header {letter-spacing:0}
+  time {padding-left:6px}
+  .studio {padding:12px}
+}
+@media(max-width:365px){.verse {padding:12px}.verse button {padding-inline:7px}.scenery svg {display:none}}
 </style>
