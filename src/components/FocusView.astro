@@ -1,0 +1,38 @@
+<button id="focus-view" aria-haspopup="dialog">沉浸模式</button>
+<dialog class="horizon" aria-label="沉浸专注" data-pagefind-ignore>
+  <canvas aria-hidden="true"></canvas>
+  <div class="sky-controls">
+    <button class="land" title="切换风景"></button>
+    <button class="exit">退出沉浸</button>
+  </div>
+  <div class="count">
+    <span></span>
+    <time role="timer"></time>
+    <button class="action"></button>
+    <output role="status"></output>
+  </div>
+  <div class="track"><div></div></div>
+</dialog>
+<style>
+  :global(html:has(.horizon[open])) {overflow:hidden}
+  dialog.horizon {margin:0;padding:0;width:100%;height:100%;max-width:none;max-height:none;overflow:auto;color:white;background:#101d32;border:0;isolation:isolate}
+  .horizon canvas,.horizon::before {position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+  .horizon::before {content:'';background:linear-gradient(#050d2144,#0813274d 40%,transparent 75%);z-index:-1}
+  .horizon .sky-controls {display:flex;justify-content:space-between;padding:clamp(14px,3.5vw,50px)}
+  .horizon button {background:#09132f66;color:#fff;font-size:14px;border-radius:30px;border:1px solid #ffffff55;backdrop-filter:blur(10px);padding:10px 18px}
+  .horizon button:hover {background:#0b132faa;color:#fff}
+  .horizon button:focus-visible {outline-color:white}
+  .count {position:absolute;top:38%;width:100%;text-align:center;transform:translateY(-50%);text-shadow:0 2px 22px #00103344}
+  .horizon .count time {font:300 clamp(60px,min(20vw,21vh),202px)/1.2 var(--font);font-variant-numeric:tabular-nums;letter-spacing:-.055em;margin:1vh 0 3vh}
+  .count span {letter-spacing:.25em;font-size:clamp(15px,2vw,22px)}
+  .count .action {min-width:124px;font-size:17px;background:#fff;color:#182438}
+  .count output {position:absolute;display:block;width:100%;margin-top:16px;font-size:14px;text-shadow:0 1px 5px #000}
+  .track {position:absolute;bottom:0;width:100%;height:4px;background:#ffffff28}
+  .track div {height:100%;background:#fff4d3}
+  @media(max-aspect-ratio:1/1){.count {top:30%}}
+  @media(max-height:480px){
+    .horizon .sky-controls {padding:10px}
+    .count {top:46%}
+    .count output {margin-top:4px}
+  }
+</style>

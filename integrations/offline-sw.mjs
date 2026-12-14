@@ -18,6 +18,7 @@ const APP_PAGES = [
   '/tools/',
   '/tools/digest/',
   '/tools/images/',
+  '/tools/pdf/',
   '/tools/focus/',
   '/links/',
   '/moments/',
@@ -79,7 +80,17 @@ export async function writeServiceWorker(root) {
     icons.push(...assets.icons);
   }
 
-  const shell = unique([OFFLINE_URL, '/avatar.webp', ...stylesheets, ...scripts]);
+  // Astro shares static imports between entry points. Include those chunks even
+  // before the first visit to a tool, but keep on-demand imports (PDF.js etc.) lazy.
+  const modules = new Set(scripts);
+  for (const src of modules) {
+    if (!src.startsWith('/_astro/')) continue;
+    const code = readFileSync(urlToFile(root, src), 'utf8');
+    for (const match of code.matchAll(/\b(?:from|import)\s*["'](\.\/[\w.-]+\.js)["']/g)) {
+      modules.add('/_astro/' + match[1].slice(2));
+    }
+  }
+  const shell = unique([OFFLINE_URL, '/avatar.webp', ...stylesheets, ...modules]);
   for (const url of shell) {
     const file = urlToFile(root, url);
     if (!existsSync(file)) throw new Error(`Missing shell asset ${url} (${file})`);
@@ -334,7 +345,8 @@ function extractAssets(html) {
     const rel = (/rel="([^"]+)"/i.exec(text)?.[1] ?? '').toLowerCase().split(/\s+/);
     const path = normalizePath(href);
     if (!path || path.endsWith('/')) continue;
-    if (rel.includes('stylesheet')) stylesheets.push(path);
+    if (rel.includes('modulepreload')) scripts.push(path);
+    else if (rel.includes('stylesheet')) stylesheets.push(path);
     else if (rel.includes('icon') || rel.includes('apple-touch-icon')) icons.push(path);
   }
   for (const match of html.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*>/gi)) {

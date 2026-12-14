@@ -1,4 +1,5 @@
 ---
+import PdfForm from '../../../components/PdfForm.astro';
 import Base from '../../../layouts/Base.astro';
 ---
 <Base title="PDF 工具" description="在本机合并、拆分、重排 PDF 或导出 PNG。">
@@ -6,39 +7,10 @@ import Base from '../../../layouts/Base.astro';
     <a class="back" href="/tools/">← 全部工具</a>
     <h1>PDF 工具</h1>
     <p>只在浏览器内处理，文件不会上传。请先解密受保护的文档。</p>
-    <fieldset>
-      <label class="drop">＋ 选择或拖入 PDF 文件
-        <input id="files" disabled type="file" multiple accept=".pdf,application/pdf" />
-      </label>
-      <p>留空保留全部页。输入 3,1,5-7 可重排或提取页面，5-1 可倒序。</p>
-      <div id="docs"></div>
-      <label>输出方式
-        <select id="mode">
-          <option value="pdf">合并 / 提取为一个 PDF</option>
-          <option value="split">每页一个 PDF · ZIP</option>
-          <option value="png">每页一张 PNG · ZIP</option>
-        </select>
-      </label>
-      <button id="export" disabled>生成并下载</button>
-    </fieldset>
-    <p id="result" role="status"></p>
-    <small>适合普通文档。表单、书签和数字签名可能无法保留。大文件建议分批处理。</small>
+    <PdfForm />
   </section>
 </Base>
 <script>
-  import '../../../lib/pdf';
+  import { mount } from '../../../lib/pdf';
+  mount(document);
 </script>
-<style is:global>
-.pdf fieldset {padding:0;border:none;min-width:0}
-.pdf p,.pdf small {font-size:14px;color:var(--muted);line-height:1.8}
-.pdf .drop {position:relative;display:block;text-align:center;border:1px dashed var(--accent);background:var(--note);color:var(--accent);padding:42px 0;border-radius:18px;font-weight:600}
-.pdf .drop:focus-within {outline:2px solid}
-.pdf .drop input {opacity:0;position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
-.pdf button,.pdf select,.pdf #docs input {font:inherit;padding:9px 12px;border-radius:10px;border:1px solid var(--line);color:var(--ink);background:var(--glass-solid);max-width:100%;cursor:pointer}
-.pdf #docs article {padding:16px;background:var(--code);margin:16px 0;border-radius:16px;display:flex;gap:6px;flex-wrap:wrap}
-.pdf #docs strong {width:100%;overflow-wrap:anywhere}
-.pdf #docs input {flex:1;min-width:120px;cursor:text}
-.pdf #export {display:block;margin:20px 0 0;background:var(--accent);color:var(--bg);width:100%;padding:14px}
-.pdf button:disabled {opacity:.45;cursor:default}
-.pdf #result {color:var(--accent)}
-</style>
