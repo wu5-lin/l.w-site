@@ -5,9 +5,9 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="tzbJiAsp8Qta2Y1MQHxXM2">
 <title>三级网络技术 · 备考训练中心</title>
-<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="common.css?v=2">
 <script src="common.js"></script>
-<script src="practice.js"></script>
+<script src="practice.js?v=2"></script>
 <style>
   :root {
     --blue: #185FA5; --blue-bg: #E6F1FB; --blue-deep: #0C447C;
@@ -286,17 +286,19 @@
 <header data-page-node-id="svJ4vtuvdJwRJaMyJVAg23">
   <h1 data-page-node-id="6sbqTCk2DML8UVRKpBuPVm">三级网络技术 · 备考训练中心</h1>
   <div class="sub" data-page-node-id="iNcHiWPy9GKVlQn8aYbBPT">选择题 106 + 真题 60 + 填空特训 115 + 应用题 36 + 背诵卡 80 · 题型结构：单选 40 分 / 综合填空 40 分 / 应用题 20 分</div>
+  <div id="coverage"></div>
   <div class="stats" data-page-node-id="3SG9pIUxK9lOvDazkTyVbH">
     <div class="stat" data-page-node-id="f9SkoFH5bI7ue5LsFOlMCZ"><b id="st-done" data-page-node-id="1bq7AOP87DHVkQrzkJ710t">0</b><span data-page-node-id="rgDHWl6YlgStgUHSZ4QEAT">刷题进度</span></div>
     <div class="stat" data-page-node-id="jOW61lKDZisbKFQewv3PDe"><b id="st-acc" data-page-node-id="cWasgzVjjiDVJ5FKrhZdHm">–</b><span data-page-node-id="8XxCEIl6sWIlbzHlMYw6um">刷题正确率</span></div>
     <div class="stat" data-page-node-id="tkUAgxBN12Q1vJSsvtrgpA"><b id="st-blank" data-page-node-id="28QRXg2wmDDLkm5ECBhx1A">0/115</b><span data-page-node-id="XCDnKMQTXUD27p6ZYkwr8n">填空特训</span></div>
-    <div class="stat" data-page-node-id="5GKeCMBFlhB0V19CiBgtgv"><b id="st-wrong" data-page-node-id="apt6iPE3JTqIx8mslhQjXd">0</b><span data-page-node-id="DucWaLxO1qXNBSs2xh5ZPl">待消灭错题</span></div>
+    <div class="stat" data-page-node-id="5GKeCMBFlhB0V19CiBgtgv"><b id="st-wrong" data-page-node-id="apt6iPE3JTqIx8mslhQjXd">0</b><span data-page-node-id="DucWaLxO1qXNBSs2xh5ZPl">待复习错题</span></div>
     <div class="stat" data-page-node-id="8qhkpwb1bFSZbwqNdXqYHw"><b id="st-real" data-page-node-id="gNdyuDbF5LDiEbkQn8Ggjj">0/60</b><span data-page-node-id="erzRS5Hs4BktTPlwI2elm0">真题进度</span></div>
     <div class="stat" data-page-node-id="h8qMpPr3zQeg7vg4JAR8pr"><b id="st-card" data-page-node-id="yB35fD8ViewlRYaXJ4CgxY">0/80</b><span data-page-node-id="624DcUICwTNyscsx4F8JnP">背卡已掌握</span></div>
   </div>
+  <div id="weak-topics" hidden></div>
   <div class="backup-row">
-    <button class="link-btn" onclick="exportState()">⬇ 导出进度备份</button>
-    <button class="link-btn" onclick="pickBackup()">⬆ 导入进度备份</button>
+    <button class="link-btn" onclick="exportState()">导出备份</button>
+    <button class="link-btn" onclick="pickBackup()">导入备份</button>
     <input type="file" id="import-file" accept=".json,application/json" style="display:none" onchange="importState(this)">
   </div>
 </header>
@@ -1045,6 +1047,7 @@ function showView(v) {
 }
 
 function renderAll() {
+  practice.progress();
   var bDone = 0, bRight = 0, rDone = 0, fDone = 0, aDone = 0, wBank = 0, wReal = 0, wBlank = 0, wApply = 0;
   for (var k in state.done) {
     if (isReal(k)) { rDone++; }
@@ -1391,7 +1394,7 @@ function pick(i) {
   opts[rightPos].classList.add("right");
   if (!ok) opts[i].classList.add("wrong");
   grade(ok, q);
-  practice.graded(ok);
+  practice.graded(ok, picked);
   var ex = $("exp");
   ex.innerHTML = "<b>解析：</b>" + esc(q.e);
   ex.classList.add("show");
@@ -1618,7 +1621,7 @@ function resetCardsProgress() {
 
 /* ===== 键盘快捷键 ===== */
 document.addEventListener("keydown", function (e) {
-  if (e.isComposing || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (document.querySelector("dialog[open]") || e.isComposing || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
   if (!$("quiz").classList.contains("hide")) {
     var q = session && session.list[session.i];
     if (!q) return;

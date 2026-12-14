@@ -5,9 +5,9 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>三级网络技术 · 扩展真题库（1666 题）</title>
-<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="common.css?v=2">
 <script src="common.js"></script>
-<script src="practice.js"></script>
+<script src="practice.js?v=2"></script>
 <style>
 :root{--blue:#185FA5;--blue-bg:#E6F1FB;--blue-deep:#0C447C;--teal:#0F6E56;--teal-bg:#E1F5EE;--green:#3B6D11;--green-bg:#EAF3DE;--amber:#854F0B;--amber-bg:#FAEEDA;--red:#A32D2D;--red-bg:#FCEBEB;--ink:#26262A;--muted:#5F5E5A;--line:#E4E2DC;--card:#FFF;--page:#F7F6F2}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -141,16 +141,18 @@ h3{font-size:14px;font-weight:700;margin:16px 0 8px}
 <header>
   <h1>三级网络技术 · 扩展真题库</h1>
   <div class="sub">选择题 1471 道（<span id="usable-count">正在核对题目</span>） + 综合题与应用题原题 195 道（12 道含原图、132 道缺图已标注，全部含详解，可自评掌握度）</div>
+  <div id="coverage"></div>
   <div class="stats">
     <div class="stat"><b id="st-done">0</b><span>已练题数</span></div>
     <div class="stat"><b id="st-acc">–</b><span>正确率</span></div>
-    <div class="stat"><b id="st-wrong">0</b><span>待消灭错题</span></div>
+    <div class="stat"><b id="st-wrong">0</b><span>待复习错题</span></div>
     <div class="stat"><b id="st-fav">0</b><span>收藏</span></div>
     <div class="stat"><b id="st-ref">0/195</b><span>大题已评</span></div>
   </div>
+  <div id="weak-topics" hidden></div>
   <div class="backup-row">
-    <button class="link-btn" onclick="exportState()">⬇ 导出进度备份</button>
-    <button class="link-btn" onclick="pickBackup()">⬆ 导入进度备份</button>
+    <button class="link-btn" onclick="exportState()">导出备份</button>
+    <button class="link-btn" onclick="pickBackup()">导入备份</button>
     <input type="file" id="import-file" accept=".json,application/json" style="display:none" onchange="importState(this)">
   </div>
 </header>
@@ -383,6 +385,7 @@ function showView(v){
   ["tab-q","tab-r","tab-x","quiz","result"].forEach(function(id){$(id).classList.add("hide");});
   $("tabs").classList.toggle("hide",v!=="home");if(v==="home"){showTab(currentTab);}else{$(v).classList.remove("hide");}}
 function renderAll(){
+  practice.progress();
   var right=0,poolDone=0;
   POOL.forEach(function(q){if(state.done[q.id]!==undefined)poolDone++;if(state.done[q.id]===1)right++;});
   var rs=refStats();
@@ -545,7 +548,7 @@ function pick(i){if(session.answered)return;session.answered=true;
   var q=session.list[session.i],opts=$("opt-area").children;
   for(var j=0;j<opts.length;j++)opts[j].disabled=true;
   var ok=(i===q.a);opts[q.a].classList.add("right");if(!ok)opts[i].classList.add("wrong");
-  grade(ok);practice.graded(ok);
+  grade(ok);practice.graded(ok, i);
   var ex=$("exp");ex.innerHTML="<b>解析：</b>"+esc(q.e);ex.classList.add("show");}
 function grade(ok){var q=session.list[session.i];
   if(ok)session.right++;else{session.wrong++;session.sw.push(q);}
@@ -611,7 +614,7 @@ function searchChoice(){
   out.innerHTML=h;
 }
 document.addEventListener("keydown",function(e){
-  if(e.isComposing||e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(document.querySelector("dialog[open]")||e.isComposing||e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;
   if($("quiz").classList.contains("hide")||!session)return;
   var q=session.list[session.i];
   if(!session.answered){var m={"1":0,"2":1,"3":2,"4":3,"a":0,"b":1,"c":2,"d":3},k=e.key.toLowerCase();

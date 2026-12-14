@@ -14,6 +14,7 @@ let dstCanvas = $("dst");
 // 注意: 同一画布的 2D 上下文属性只在第一次 getContext 时生效, 所以要在这里先取。
 const srcCtx = srcCanvas.getContext("2d", { willReadFrequently: true });
 let imgLoaded = false;
+let isSample = false;
 let srcScale = 1;                 // 工作分辨率 / 原图分辨率
 let srcOrigSize = null;           // { w, h } 原图尺寸
 let lastResults = null; // { diameters:[], unit, rows:[], stats:{}, fit:{} }
@@ -93,19 +94,50 @@ function drawToSrc(img) {
       + `（已降采样至 ${(r * 100).toFixed(0)}%；晶界很细的样品建议先裁剪 ROI 再分析，否则可能漏检小晶粒）`;
     $("imgMeta").classList.add("meta-warn");
   }
-  $("run").disabled = false;
-  $("status").textContent = "";
-  // 清空上次结果
-  $("stats").hidden = true;
-  $("chartBlock").hidden = true;
-  $("tableBlock").hidden = true;
-  $("previewBadge").hidden = true;
-  $("fitInfo").hidden = true;
-  // 新图重置标尺线
-  scaleLine = null; drawEnd = null;
-  figureGray = null; figurePanels = null; lastBatch = null;
-  $("batchBlock").hidden = true;
-  detectFigureIfComposite();
+  resetWorkspace(false);
+}
+
+function step(id){
+  document.querySelectorAll("[data-step]").forEach(btn=>{
+    const active = btn.dataset.step === id;
+    btn.setAttribute("aria-pressed",String(active));
+    $(btn.dataset.step).hidden = !active;
+  });
+  document.querySelector(".step-body").scrollTop=0;
+  if(id!=="scaleStep" && scaleMode) toggleScale();
+}
+
+function clearBatch(){
+  lastBatch=null;
+  $("batchBlock").hidden=true;
+}
+
+function invalidate(){
+  if(lastResults) $("status").textContent="参数或子图已更改，请重新分析。";
+  lastResults=null;
+  for(const id of ["stats","chartBlock","fitInfo","tableBlock","labLinks","previewBadge"]) $(id).hidden=true;
+  $("annotated").disabled=$("compare").disabled=true;
+  if(imgLoaded) dstCanvas.getContext("2d").clearRect(0,0,dstCanvas.width,dstCanvas.height);
+}
+
+function resetWorkspace(sample){
+  isSample=sample;
+  if(figureGray) figureGray.delete();
+  figureGray=figurePanels=null;
+  clearBatch();
+  invalidate();
+  if(scaleMode) toggleScale();
+  scaleLine=drawEnd=null;
+  drawing=false;
+  $("calLen").value=$("calpx").value=$("barUm").value="";
+  $("figureBlock").hidden=true;
+  $("blankStage").hidden=true;
+  $("frames").hidden=false;
+  $("run").disabled=false;
+  $("status").textContent=sample?"模拟图仅用于测试操作。":"";
+  if(!sample) detectFigureIfComposite();
+  step(sample?"tuneStep":"scaleStep");
+  updateScaleInfo();
   syncOverlay();
   schedulePreview();
 }
@@ -156,33 +188,44 @@ function renderPanelChips() {
     const mean = ws.reduce((s, v) => s + v, 0) / ws.length;
     const sd = Math.sqrt(ws.reduce((s, v) => s + (v - mean) ** 2, 0) / ws.length);
     info += ` ${figurePanels.length} 个子图都找到了比例尺白板，平均 ${mean.toFixed(1)} px`
-      + `（子图间离散 ${(100 * sd / mean).toFixed(1)}% → 标定不确定度约 ±${(50 * sd / mean).toFixed(1)}%）。`;
+      + `（子图间离散 ${(100 * sd / mean).toFixed(1)}% ，请对照原图核实）。`;
   } else {
     info += ` 仅在 ${found.length} 个子图里找到比例尺白板，未找到的子图需要手动标定。`;
   }
-  info += " 顶部文字带与右下角标尺已自动屏蔽，不参与分割。";
+  info += " 顶部文字带与检出的右下角标尺已屏蔽，不参与分割。";
   $("figureInfo").textContent = info;
   $("figureBlock").hidden = false;
 }
 
 function selectPanel(i) {
+  if(i===panelIndex) return;
   panelIndex = i;
+  $("calpx").value=$("calLen").value="";
+  scaleLine=drawEnd=null;
   renderPanelChips();
+  drawScaleOverlay();
+  updateScaleInfo();
   $("previewBadge").hidden = true;
-  schedulePreviewImmediate();
+  schedulePreviewImmediate(true);
 }
 
 
 /* ---------- 载入本地图片 ---------- */
+let imageRequest=0;
 function loadFile(file) {
-  if (!file || !file.type.startsWith("image/")) return;
-  const reader = new FileReader();
-  reader.onload = (e) => {
-    const img = new Image();
-    img.onload = () => drawToSrc(img);
-    img.src = e.target.result;
+  if(!file) return;
+  const id=++imageRequest;
+  const img=new Image();
+  const url=URL.createObjectURL(file);
+  img.onload=()=>{
+    URL.revokeObjectURL(url);
+    if(id===imageRequest) drawToSrc(img);
   };
-  reader.readAsDataURL(file);
+  img.onerror=()=>{
+    URL.revokeObjectURL(url);
+    if(id===imageRequest) $("status").textContent="图像无法解码，请更换文件。工作区未改变。";
+  };
+  img.src=url;
 }
 
 /* ---------- 生成示例图（无需准备图片即可体验） ----------
@@ -207,19 +250,7 @@ function drawSampleCanvas(w, h, paint, note) {
   srcOrigSize = { w, h };
   $("imgMeta").classList.remove("meta-warn");
   $("imgMeta").textContent = `示例图像 ${w} × ${h} px（${note}）`;
-  $("run").disabled = false;
-  $("status").textContent = "";
-  $("stats").hidden = true;
-  $("chartBlock").hidden = true;
-  $("tableBlock").hidden = true;
-  $("previewBadge").hidden = true;
-  $("fitInfo").hidden = true;
-  scaleLine = null; drawEnd = null;
-  figureGray = null; figurePanels = null; lastBatch = null;
-  $("batchBlock").hidden = true;
-  $("figureBlock").hidden = true;
-  syncOverlay();
-  schedulePreview();
+  resetWorkspace(true);
 }
 
 /* 固定种子的伪随机：保证每次载入的示例图完全一致，便于对照与复现 */
@@ -351,7 +382,7 @@ function colorForRank(t) {
   return hslToScalar(hue, 0.85, 0.6);
 }
 function hslToScalar(h, s, l) {
-  // h:0-360 -> opencv Scalar(b,g,r)
+  // h:0-360 -> Canvas RGBA，显式写入不透明的 Alpha 通道
   const c = (1 - Math.abs(2 * l - 1)) * s;
   const x = c * (1 - Math.abs(((h / 60) % 2) - 1));
   const m = l - c / 2;
@@ -362,7 +393,7 @@ function hslToScalar(h, s, l) {
   else if (h < 240) { g = x; b = c; }
   else if (h < 300) { r = x; b = c; }
   else { r = c; b = x; }
-  return new cv.Scalar((b + m) * 255, (g + m) * 255, (r + m) * 255);
+  return new cv.Scalar((r + m) * 255, (g + m) * 255, (b + m) * 255, 255);
 }
 
 /* 多色区分: 黄金角色相, 同一图中每颗颗粒颜色各不相同 (五彩标注) */
@@ -1007,6 +1038,7 @@ async function segment(p, srcIn, validMask) {
           solidity: m.solidity, edgeGrain: m.touchesEdge,
         });
         labels.push(lab);
+        c.delete();
         keptIdx.push(i);
         if (m.dPx < out.dMin) out.dMin = m.dPx;
         if (m.dPx > out.dMax) out.dMax = m.dPx;
@@ -1103,7 +1135,7 @@ function renderStats(stats, unit) {
   $("sD90").textContent = `${fmt(stats.d90)} ${unit}`;
   $("sCu").textContent = stats.cu ? stats.cu.toFixed(2) : "–";
   $("sCc").textContent = stats.cc ? stats.cc.toFixed(2) : "–";
-  $("sSpan").textContent = stats.span ? stats.span.toFixed(2) : "–";
+  $("sSpan").textContent = stats.span.toFixed(2);
   $("sStd").textContent = stats.n >= 2 ? `${fmt(stats.std)} ${unit}` : "–";
   $("sCv").textContent = stats.n >= 2 ? `${stats.cv.toFixed(1)} %` : "–";
   $("sCi").textContent = stats.n >= 2 ? `± ${fmt(stats.ci95)} ${unit}` : "–";
@@ -1112,7 +1144,11 @@ function renderStats(stats, unit) {
 
 /* ---------- 主分析 ---------- */
 async function analyze() {
-  if (!imgLoaded) return;
+  if (!imgLoaded || $("run").disabled) return;
+  const request=imageRequest;
+  clearTimeout(previewTimer);
+  invalidate();
+  $("run").disabled=true;
   const status = $("status");
   status.style.color = "var(--warn)";
   status.textContent = "正在加载 OpenCV…";
@@ -1122,8 +1158,10 @@ async function analyze() {
   } catch (e) {
     status.style.color = "var(--bad)";
     status.textContent = e.message;
+    $("run").disabled=false;
     return;
   }
+  if(request!==imageRequest){ $("run").disabled=false; return; }
   status.textContent = "分析中…";
   const p = readParams();
   let s = null, dst = null;
@@ -1186,27 +1224,29 @@ async function analyze() {
     renderTable(rowsUnit, p.unitLabel);
 
     status.style.color = "var(--good)";
+    $("compare").disabled=$("annotated").disabled=false;
+    $("previewBadge").hidden=true;
+    $("labLinks").hidden=false;
+    if(matchMedia("(max-width: 980px)").matches) $("frames").scrollIntoView({block:"start"});
     const edgeN = s.rows.filter((r) => r.edgeGrain).length;
     status.textContent = p.keepEdge
       ? `分析完成：共 ${stats.n} 个${noun}（含 ${edgeN} 个接触边界，其尺寸不完整）`
-      : `分析完成：共 ${stats.n} 个${noun}（已排除 ${edgeN} 个接触边界的）`;
+      : `分析完成：共 ${stats.n} 个${noun}（未保留接触边界的对象）`;
   } catch (e) {
     status.style.color = "var(--bad)";
     const msg = (e && e.message) ? e.message : String(e);
+    invalidate();
     status.textContent = "分析出错：" + msg;
   } finally {
-    if (s) {
-      try { if (dst) dst.delete(); } catch (_) {}
-      try { s.src.delete(); } catch (_) {}
-      try { s.gray.delete(); } catch (_) {}
-      try { s.thresh.delete(); } catch (_) {}
-      try { if (s.kernel) s.kernel.delete(); } catch (_) {}
-      try { if (s.regionMask && s.regionMask !== s.thresh) s.regionMask.delete(); } catch (_) {}
-      try { if (s.markers) s.markers.delete(); } catch (_) {}
-      try { for (const idx of s.keptIdx) { try { s.contours.get(idx).delete(); } catch (_) {} } } catch (_) {}
-      try { s.contours.delete(); } catch (_) {}
-      try { s.hierarchy.delete(); } catch (_) {}
-    }
+    $("run").disabled=false;
+    disposeSegment(s,dst);
+  }
+}
+
+function disposeSegment(s,dst){
+  if(!s) return;
+  for(const mat of new Set([dst,s.src,s.gray,s.thresh,s.kernel,s.regionMask,s.markers,s.contours,s.hierarchy])){
+    if(mat && !mat.isDeleted()) mat.delete();
   }
 }
 
@@ -1221,6 +1261,7 @@ function renderHistogram(canvas, o) {
   canvas.height = cssH;
   const ctx = canvas.getContext("2d");
   ctx.clearRect(0, 0, cssW, cssH);
+  if(o.print){ctx.fillStyle="white";ctx.fillRect(0,0,cssW,cssH)}
 
   const padL = 52 * fontScale, padR = 16 * fontScale, padT = 16 * fontScale, padB = 42 * fontScale;
   const plotW = cssW - padL - padR;
@@ -1286,7 +1327,7 @@ function renderHistogram(canvas, o) {
   }
 
   // 刻度 + 标签 (Arial, 内向刻度)
-  ctx.fillStyle = "#b0b9c6";
+  ctx.fillStyle = o.print?"#263349":"#b0b9c6";
   ctx.font = `${11 * fontScale}px Arial, sans-serif`;
   ctx.strokeStyle = "#38414f";
   ctx.textAlign = "center"; ctx.textBaseline = "top";
@@ -1305,7 +1346,7 @@ function renderHistogram(canvas, o) {
   }
 
   // 轴标题
-  ctx.fillStyle = "#c7d0e0";
+  ctx.fillStyle = o.print?"#263349":"#c7d0e0";
   ctx.textAlign = "center"; ctx.textBaseline = "alphabetic";
   ctx.font = `${12 * fontScale}px Arial, sans-serif`;
   ctx.fillText(`Diameter (${unit})`, padL + plotW / 2, cssH - 3 * fontScale);
@@ -1328,9 +1369,9 @@ function renderHistogram(canvas, o) {
     ctx.textAlign = "center"; ctx.textBaseline = "alphabetic";
     ctx.fillText(label, x, padT + 10 * fontScale);
   };
-  mark(marks.d10, "#4ade80", "D10");
-  mark(marks.d50, "#d7a24a", "D50");
-  mark(marks.d90, "#d4736f", "D90");
+  mark(marks.d10, o.print?"#087b45":"#4ade80", "D10");
+  mark(marks.d50, o.print?"#9d570d":"#d7a24a", "D50");
+  mark(marks.d90, o.print?"#a62d45":"#d4736f", "D90");
 
   // 图例
   if (curve) {
@@ -1384,7 +1425,19 @@ function exportCsv() {
   const noun = isGrain ? "晶粒" : "颗粒";
   const fmt = (v) => (v >= 100 ? v.toFixed(1) : v.toFixed(3));
   let csv = "SEM 颗粒粒径分析结果\n";
+  const params=readParams();
   csv += "指标,值\n";
+  csv += `图像来源,${isSample?"内置模拟图":"本地导入"}\n`;
+  csv += `原图分辨率(px),${srcOrigSize.w} × ${srcOrigSize.h}\n`;
+  csv += `分析分辨率(px),${srcCanvas.width} × ${srcCanvas.height}\n`;
+  csv += `子图,${currentPanel()?PANEL_NAMES[panelIndex]||panelIndex+1:"整图"}\n`;
+  csv += `标定方式,${panelUmPerPx()?"共用标尺":params.calibrated?"手动":"未换算"}\n`;
+  csv += `每像素长度(${unit}),${params.unitPerPx}\n`;
+  for(const key of ["mode","minArea","keepEdge","blur","colorMode","fill",...(params.isGrain ?
+    ["edgePct","dilateW","grainMinSeed","grainBlur","gradK","closeW"] :
+    ["polar","minCirc","kern","ws",...({manual:["thr"],percentile:["thrPct"],adaptive:["block"]}[params.mode]||[])])]){
+    csv += key+","+params[key]+"\n";
+  }
   csv += `${noun}数,${stats.n}\n`;
   csv += `平均直径(${unit}),${fmt(stats.mean)}\n`;
   csv += `中位直径(${unit}),${fmt(stats.median)}\n`;
@@ -1419,7 +1472,7 @@ function exportCsv() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = "particle_size_result.csv";
+  a.download = isSample?"sample_particle_size_result.csv":"particle_size_result.csv";
   a.click();
   URL.revokeObjectURL(url);
   if (window.__ding) {
@@ -1435,33 +1488,43 @@ async function runBatch() {
   try { await waitCv(); } catch (e) { status.style.color = "var(--bad)"; status.textContent = e.message; return; }
   const barUm = +$("barUm").value;
   if (!(barUm > 0)) { status.textContent = "请先填写比例尺代表的真实长度。"; return; }
+  if(figurePanels.some(r=>!r.bar)){
+    status.textContent="有子图未检出标尺，请逐张手动标定分析，避免混用像素和物理单位。";
+    return;
+  }
+  clearBatch();
   const saved = panelIndex;
   const out = [];
-  for (let i = 0; i < figurePanels.length; i++) {
-    panelIndex = i;
-    const rect = figurePanels[i];
-    status.textContent = `正在测量子图 ${PANEL_NAMES[i] || (i + 1)} / ${figurePanels.length}…`;
-    const p = readParams();               // 内部按当前子图的标尺自动标定
-    let src = null;
-    if (rect.bar) src = panelMat(rect, buildValidMask(rect, rect.bar));
-    const s = src ? await segment(p, src, null) : await segment(p);
-    const diam = s.diametersPx.map((d) => d * p.unitPerPx);
-    const stats = computeStats(diam);
-    const sol = s.rows.map((r) => r.solidity).filter((v) => typeof v === "number");
-    out.push({
-      name: PANEL_NAMES[i] || String(i + 1),
-      barPx: rect.bar ? rect.bar.widthPx : null,
-      umPerPx: p.unitPerPx,
-      unit: p.unitLabel,
-      n: s.diametersPx.length,
-      stats,
-      solidity: sol.length ? sol.reduce((a, b) => a + b, 0) / sol.length : null,
-    });
-  }
-  panelIndex = saved;
+  try {
+    for (let i = 0; i < figurePanels.length; i++) {
+      panelIndex = i;
+      const rect = figurePanels[i];
+      status.textContent = `正在测量子图 ${PANEL_NAMES[i] || (i + 1)} / ${figurePanels.length}…`;
+      const p = readParams();
+      const s = await segment(p, panelMat(rect, buildValidMask(rect, rect.bar)),null);
+      try {
+        const diam = s.diametersPx.map((d) => d * p.unitPerPx);
+        const stats = computeStats(diam);
+        const sol = s.rows.map((r) => r.solidity).filter((v) => typeof v === "number");
+        out.push({
+          name: PANEL_NAMES[i] || String(i + 1),
+          barPx: rect.bar ? rect.bar.widthPx : null,
+          umPerPx: p.unitPerPx,
+          unit: p.unitLabel,
+          n: s.diametersPx.length,
+          stats,
+          solidity: sol.length ? sol.reduce((a, b) => a + b, 0) / sol.length : null,
+        });
+      } finally {disposeSegment(s)}
+    }
+  } catch(e){
+    status.textContent="批量分析失败，请核对子图。";
+    return;
+  } finally {panelIndex=saved}
   lastBatch = out;
   renderBatchTable(out);
   $("batchBlock").hidden = false;
+  $("batchBlock").scrollIntoView({block:"start"});
   status.style.color = "var(--good)";
   status.textContent = `批量测量完成：${out.length} 个子图。`;
 }
@@ -1520,6 +1583,7 @@ function exportHistPng() {
     unit: lastResults.unit,
     marks: { d10: lastResults.stats.d10, d50: lastResults.stats.d50, d90: lastResults.stats.d90 },
     fit: lastResults.fit,
+    print: true,
     width: 2100,   // 7 inch @ 300 DPI
     height: 900,   // 3 inch @ 300 DPI
     fontScale: 2.6,
@@ -1537,7 +1601,9 @@ function exportReport() {
   const { diameters, unit, rows, stats, fit, isGrain } = lastResults;
   const noun = isGrain ? "晶粒" : "颗粒";
   const fmt = (v) => (v >= 100 ? v.toFixed(1) : v.toFixed(3));
-  const histData = $("hist").toDataURL("image/png");
+  const chart = document.createElement("canvas");
+  renderHistogram(chart,{values:diameters,unit,marks:stats,fit,width:1500,height:630,fontScale:1.9,print:true});
+  const histData=chart.toDataURL("image/png");
   const p = readParams();
   const now = new Date().toLocaleString();
   const rowsSorted = rows.slice().sort((a, b) => b.d - a.d).slice(0, 50);
@@ -1571,7 +1637,7 @@ function exportReport() {
 </style></head>
 <body>
   <h1>${isGrain ? "SEM 晶粒尺寸分析报告" : "SEM 颗粒粒径分析报告"}</h1>
-  <div class="sub">生成时间：${now} ｜ ${noun}数：${stats.n} ｜ 单位：${unit} ｜ 分割方式：${isGrain ? "晶粒模式(梯度晶界+分水岭)" : "阈值分割"} ｜ 标尺校准：${p.calibrated ? "已标定" : "未标定(像素)"} ｜ 分析分辨率：${srcOrigSize ? srcOrigSize.w + "×" + srcOrigSize.h + (srcScale < 0.999 ? "（已降采样至 " + (srcScale * 100).toFixed(0) + "%）" : "（未降采样）") : "–"}</div>
+  <div class="sub">${isSample?"内置模拟图 · 仅供演示 ｜ ":""}生成时间：${now} ｜ ${noun}数：${stats.n} ｜ 单位：${unit} ｜ 分割方式：${isGrain ? "晶粒模式(梯度晶界+分水岭)" : "阈值分割"} ｜ 标尺校准：${p.calibrated ? "已标定" : "未标定(像素)"} ｜ 分析分辨率：${srcOrigSize ? srcCanvas.width + "×" + srcCanvas.height + (srcScale < 0.999 ? "（已降采样至 " + (srcScale * 100).toFixed(0) + "%）" : "（未降采样）") : "–"}</div>
   <div class="card">
     <p class="sec-title">统计汇总</p>
     <div class="kv">
@@ -1642,11 +1708,15 @@ function sendToChart() {
 /* ---------- 实时预览 (拖动参数时彩色高亮被选中晶粒) ---------- */
 function schedulePreview() {
   if (!imgLoaded) return;
+  invalidate();
+  clearBatch();
   if (previewTimer) clearTimeout(previewTimer);
-  previewTimer = setTimeout(runPreview, 50);
+  previewTimer = setTimeout(runPreview, 160);
 }
-function schedulePreviewImmediate() {
+function schedulePreviewImmediate(onlyPanel) {
   if (!imgLoaded) return;
+  invalidate();
+  if(onlyPanel!==true) clearBatch();
   if (previewTimer) clearTimeout(previewTimer);
   previewTimer = setTimeout(runPreview, 0);
 }
@@ -1658,6 +1728,7 @@ async function runPreview() {
   let s = null, dst = null;
   try {
     await waitCv();
+    if(lastResults || $("run").disabled) return;
     const p = readParams();
     const rect = currentPanel();
     s = rect ? await segment(p, panelMat(rect, buildValidMask(rect, rect.bar)), null)
@@ -1667,6 +1738,7 @@ async function runPreview() {
       dst = s.src.clone();
       drawContoursColored(dst, s.contours, s.keptIdx, s.diametersPx, s.dMin, s.dMax, p.colorMode, s.labels, p.fill, s.src);
       cv.imshow(dstCanvas, dst);
+      $("compare").disabled=false;
       $("previewBadge").textContent = `预览 ${s.diametersPx.length} 颗`;
       $("previewBadge").hidden = false;
     } else {
@@ -1680,29 +1752,19 @@ async function runPreview() {
       ctx.font = `${fs}px Arial, sans-serif`;
       ctx.textAlign = "center"; ctx.textBaseline = "middle";
       ctx.fillText("未检测到颗粒", dstCanvas.width / 2, dstCanvas.height / 2 - fs * 0.6);
-      ctx.fillStyle = "#b0b9c6";
+      ctx.fillStyle = o.print?"#263349":"#b0b9c6";
       ctx.font = `${Math.max(12, Math.floor(fs * 0.75))}px Arial, sans-serif`;
       ctx.fillText("请调低 最小颗粒面积 / 最小圆度，或切换颗粒明暗", dstCanvas.width / 2, dstCanvas.height / 2 + fs * 0.8);
       $("previewBadge").textContent = "未检测到";
       $("previewBadge").hidden = false;
     }
   } catch (e) {
+    $("previewBadge").textContent="预览失败，请重新分析";
     // 预览失败不影响主流程，但记录日志便于排查
     // eslint-disable-next-line no-console
     console.error("Preview error:", e && e.message ? e.message : e);
   } finally {
-    if (s) {
-      try { if (dst) dst.delete(); } catch (_) {}
-      try { s.src.delete(); } catch (_) {}
-      try { s.gray.delete(); } catch (_) {}
-      try { s.thresh.delete(); } catch (_) {}
-      try { if (s.kernel) s.kernel.delete(); } catch (_) {}
-      try { if (s.regionMask && s.regionMask !== s.thresh) s.regionMask.delete(); } catch (_) {}
-      try { if (s.markers) s.markers.delete(); } catch (_) {}
-      try { for (const idx of s.keptIdx) { try { s.contours.get(idx).delete(); } catch (_) {} } } catch (_) {}
-      try { s.contours.delete(); } catch (_) {}
-      try { s.hierarchy.delete(); } catch (_) {}
-    }
+    disposeSegment(s,dst);
     previewRunning = false;
     if (previewPending) { previewPending = false; runPreview(); }
   }
@@ -1787,7 +1849,7 @@ function drawScaleOverlay() {
   ctx.textBaseline = "bottom";
   const calPx = +$("calpx").value, calLen = +$("calLen").value;
   let txt = `${len.toFixed(0)} px`;
-  if (calPx > 0 && calLen > 0) {
+  if (calPx > 0 && calLen > 0 && $("calUnit").value!=="px" && !panelUmPerPx()) {
     const real = (calLen * len) / calPx;
     txt = `${real.toFixed(2)} ${$("calUnit").value}  (${len.toFixed(0)} px)`;
   }
@@ -1797,17 +1859,19 @@ function ovPos(e) {
   const ov = $("srcOverlay");
   const rect = ov.getBoundingClientRect();
   const sx = ov.width / rect.width, sy = ov.height / rect.height;
-  return { x: (e.clientX - rect.left) * sx, y: (e.clientY - rect.top) * sy };
+  return { x: Math.max(0,Math.min(ov.width,(e.clientX-rect.left)*sx)), y: Math.max(0,Math.min(ov.height,(e.clientY-rect.top)*sy)) };
 }
 function toggleScale() {
   scaleMode = !scaleMode;
   const btn = $("drawScale");
   btn.classList.toggle("active", scaleMode);
+  $("drawScale").textContent=scaleMode?"结束画线":"在原图画线";
   $("srcOverlay").style.pointerEvents = scaleMode ? "auto" : "none";
   $("srcOverlay").style.cursor = scaleMode ? "crosshair" : "default";
+  if(scaleMode && matchMedia("(max-width:980px)").matches) $("frames").scrollIntoView({block:"start"});
   $("calHintLine").textContent = scaleMode
     ? "在原图上按住并拖出一条已知长度的线段，松开即自动填入像素数。"
-    : "点击「画标尺线」后，可在原图上拖线标出已知长度来设定比例尺。";
+    : "请按分析分辨率标定，换图后需重新标定。";
 }
 function bindScale() {
   const ov = $("srcOverlay");
@@ -1831,9 +1895,9 @@ function bindScale() {
     scaleLine = { x1: scaleLine.x1, y1: scaleLine.y1, x2: p.x, y2: p.y };
     drawEnd = null;
     const len = Math.hypot(scaleLine.x2 - scaleLine.x1, scaleLine.y2 - scaleLine.y1);
-    $("calpx").value = Math.max(1, Math.round(len));
-    $("calPxVal").textContent = $("calpx").value;
+    $("calpx").value=len>0?String(+len.toFixed(3)):"";
     updateScaleInfo();
+    applyCalibration();
     drawScaleOverlay();
   });
   // 触摸支持
@@ -1860,9 +1924,9 @@ function bindScale() {
     scaleLine = { x1: scaleLine.x1, y1: scaleLine.y1, x2: p.x, y2: p.y };
     drawEnd = null;
     const len = Math.hypot(scaleLine.x2 - scaleLine.x1, scaleLine.y2 - scaleLine.y1);
-    $("calpx").value = Math.max(1, Math.round(len));
-    $("calPxVal").textContent = $("calpx").value;
+    $("calpx").value=len>0?String(+len.toFixed(3)):"";
     updateScaleInfo();
+    applyCalibration();
     drawScaleOverlay();
   });
 }
@@ -1870,9 +1934,25 @@ function bindScale() {
 /* ---------- 事件绑定 ---------- */
 function bindUI() {
   $("pick").addEventListener("click", () => $("file").click());
-  $("file").addEventListener("change", (e) => loadFile(e.target.files[0]));
-  $("sample").addEventListener("click", loadSampleGrain);
-  $("samplePowder").addEventListener("click", loadSamplePowder);
+  $("file").addEventListener("change", (e) => {loadFile(e.target.files[0]);e.target.value="";});
+  $("openImage").onclick=()=>$("file").click();
+  $("blankStage").ondragover=e=>e.preventDefault();
+  $("blankStage").ondrop=e=>{e.preventDefault();loadFile(e.dataTransfer.files[0])};
+  document.querySelectorAll("[data-step],[data-to]").forEach(b=>b.onclick=()=>step(b.dataset.step||b.dataset.to));
+  document.addEventListener("paste",e=>{
+    if(document.querySelector("dialog[open]") || e.target.closest?.("input,textarea,[contenteditable]")) return;
+    const file=Array.from(e.clipboardData?.files||[]).find(f=>f.type.startsWith("image/"));
+    if(file){e.preventDefault();loadFile(file)}
+  });
+  bindCompare();
+  for(const [id,mode,paint] of [["sample","grain",loadSampleGrain],["samplePowder","otsu",loadSamplePowder]]){
+    $(id).onclick=()=>{
+      imageRequest++;
+      $("mode").value=mode;
+      $("mode").dispatchEvent(new Event("change"));
+      paint();
+    };
+  }
   $("run").addEventListener("click", analyze);
   $("expCsv").addEventListener("click", exportCsv);
   $("expPng").addEventListener("click", exportHistPng);
@@ -1882,17 +1962,25 @@ function bindUI() {
   $("batchRun").addEventListener("click", runBatch);
   $("batchCsv").addEventListener("click", exportBatchCsv);
   $("barUm").addEventListener("input", () => {
-    $("barUmVal").textContent = $("barUm").value;
+    clearBatch();
+    drawScaleOverlay();
     updateScaleInfo();
     applyCalibration();
   });
   $("drawScale").addEventListener("click", toggleScale);
-  $("clearScale").addEventListener("click", () => { scaleLine = null; drawEnd = null; drawScaleOverlay(); });
+  $("clearScale").addEventListener("click", () => {
+    $("calpx").value=$("calLen").value=$("barUm").value="";
+    scaleLine=drawEnd=null;
+    clearBatch();
+    updateScaleInfo();
+    drawScaleOverlay();
+    applyCalibration();
+  });
 
   // 拖拽
   const dz = $("drop");
   dz.addEventListener("click", (e) => {
-    if (e.target === $("pick")) return;
+    if (e.target.closest("button,input")) return;
     $("file").click();
   });
   ["dragover", "dragenter"].forEach((ev) =>
@@ -1932,6 +2020,7 @@ function bindUI() {
     if ($("grainWrap")) $("grainWrap").hidden = !grain;
     if ($("kernWrap")) $("kernWrap").hidden = grain;
     if ($("polarWrap")) $("polarWrap").hidden = grain;
+    $("circWrap").hidden=grain;
     if ($("wsWrap")) $("wsWrap").hidden = grain;
     const preset = MODE_PRESETS[m];
     if (preset) {
@@ -1983,7 +2072,7 @@ function bindUI() {
   if ($("keepEdge")) $("keepEdge").addEventListener("change", schedulePreviewImmediate);
 
   // 标尺校准
-  $("calpx").addEventListener("input", () => { $("calPxVal").textContent = $("calpx").value; updateScaleInfo(); drawScaleOverlay(); applyCalibration(); });
+  $("calpx").addEventListener("input", () => { scaleLine=drawEnd=null; updateScaleInfo(); drawScaleOverlay(); applyCalibration(); });
   $("calLen").addEventListener("input", () => { updateScaleInfo(); drawScaleOverlay(); applyCalibration(); });
   $("calUnit").addEventListener("change", () => { updateScaleInfo(); drawScaleOverlay(); applyCalibration(); });
 
@@ -1991,24 +2080,14 @@ function bindUI() {
 }
 
 function updateScaleInfo() {
-  const rect = currentPanel();
-  if (rect && rect.bar) {
-    const barUm = +$("barUm").value;
-    if (barUm > 0) {
-      const perPx = barUm / rect.bar.widthPx;
-      $("scaleInfo").textContent = `✅ 已自动标定（子图 ${PANEL_NAMES[panelIndex] || panelIndex + 1}）：比例尺白板宽 ${rect.bar.widthPx.toFixed(1)} px = ${barUm} µm，即 1 px ≈ ${perPx.toFixed(4)} µm。此标定优先于手动输入。`;
-      return;
-    }
-  }
-  const calPx = +$("calpx").value;
-  const calLen = +$("calLen").value;
-  const unit = $("calUnit").value;
-  if (calPx > 0 && calLen > 0) {
-    const perPx = calLen / calPx;
-    $("scaleInfo").textContent = `✅ 已标定：1 px ≈ ${perPx.toFixed(4)} ${unit}（或 1 ${unit} ≈ ${(calPx / calLen).toFixed(2)} px），可进行分割调节与正式分析。`;
-  } else {
-    $("scaleInfo").textContent = "⚠️ 请先在图上拖线标出已知长度，并在右侧输入对应真实长度 / 单位，再进行分析。";
-  }
+  const p=readParams();
+  const auto=panelUmPerPx();
+  const unit=p.unitLabel==="um"?"µm":p.unitLabel;
+  const description=p.calibrated?"1 px = "+(+p.unitPerPx.toPrecision(6))+" "+unit:"未标定 · px";
+  $("scaleBadge").textContent=imgLoaded?description:"未导入";
+  $("scaleInfo").textContent=auto
+    ? "子图标尺 "+currentPanel().bar.widthPx.toFixed(2)+" px，优先使用共用长度。"+description
+    : p.calibrated?description:"仅统计像素。换算需同时填写像素数和真实长度，并选择物理单位。";
 }
 
 /* ---------- 校准变更后实时重算结果 (无需重新"分析") ---------- */
@@ -2046,9 +2125,54 @@ window.addEventListener("DOMContentLoaded", () => {
     $("status").style.color = "var(--good)";
     $("status").textContent = "OpenCV 已就绪，上传图像或载入示例即可分析。";
     // 若用户在 OpenCV 就绪前就上传了图, 此刻补做拼图检测
-    if (imgLoaded) detectFigureIfComposite();
+    if (imgLoaded && !figurePanels) {detectFigureIfComposite();syncOverlay();updateScaleInfo();}
   }).catch((e) => {
     $("status").style.color = "var(--bad)";
     $("status").textContent = e.message;
   });
 });
+
+function bindCompare(){
+  const dialog=$("inspector");
+  const stage=$("compareStage");
+  const slider=$("split");
+  function split(value){
+    slider.value=value;
+    stage.style.setProperty("--split",slider.value+"%");
+  }
+  slider.oninput=()=>split(slider.value);
+  function move(e){
+    const box=stage.getBoundingClientRect();
+    split(100*(e.clientX-box.left)/box.width);
+  }
+  stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);move(e)};
+  stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId)) move(e)};
+  $("compare").onclick=()=>{
+    const r=currentPanel()||{x:0,y:0,w:srcCanvas.width,h:srcCanvas.height};
+    for(const id of ["before","after"]){
+      const canvas=$(id);
+      canvas.width=r.w;
+      canvas.height=r.h;
+      const ctx=canvas.getContext("2d");
+      if(id==="before") ctx.drawImage(srcCanvas,r.x,r.y,r.w,r.h,0,0,r.w,r.h);
+      else ctx.drawImage(dstCanvas,0,0);
+    }
+    stage.style.width="min(100%, "+(65*r.w/r.h)+"dvh)";
+    split(50);
+    dialog.showModal();
+    slider.focus();
+  };
+  $("closeCompare").onclick=()=>dialog.close();
+  dialog.onclose=()=>{for(const id of ["before","after"]) $(id).width=$(id).height=0};
+  $("annotated").onclick=()=>{
+    if(!lastResults) return;
+    dstCanvas.toBlob(blob=>{
+      if(!blob) return;
+      const a=document.createElement("a");
+      a.href=URL.createObjectURL(blob);
+      a.download="segmentation.png";
+      a.click();
+      setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+    });
+  };
+}

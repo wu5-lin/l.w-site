@@ -28,7 +28,8 @@ const APP_PAGES = [
 const STATIC_EXTRAS = [
   '/tools/ncre3/common.css',
   '/tools/ncre3/common.js',
-  '/tools/ncre3/practice.js',
+  '/tools/ncre3/practice.js?v=2',
+  '/tools/ncre3/common.css?v=2',
   '/tools/ncre3/ext-choice.json',
   '/tools/ncre3/quiz.html',
   '/tools/ncre3/ext.html',
@@ -366,7 +367,9 @@ function normalizePath(value) {
     return null;
   }
   if (!value.startsWith('/') || value.startsWith('//')) return null;
-  return value.split('#')[0].split('?')[0];
+  // Versioned public scripts/styles must match the exact cache key used by the HTML.
+  const asset = value.split('#')[0];
+  return /\?v=\d+$/.test(asset) ? asset : asset.split('?')[0];
 }
 
 function urlToFile(root, urlPath) {
