@@ -220,3 +220,80 @@ tbody tr:nth-child(even) { background: rgba(255,255,255,.02); }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .canvas-row { grid-template-columns: 1fr; }
 }
+
+/* Workbench */
+.particle [hidden] {display:none!important}
+body:has(.particle) .nav-bar {width:min(1344px,100%)}
+.particle {--accent:#67ddd0;--accent-2:#81baff;--panel:#151e2c;--panel-2:#1c2a3c;--border:#2c3c50;--shadow:0 12px 36px #01071626;--radius:18px}
+.particle .layout {grid-template-columns:334px minmax(0,1fr);gap:16px}
+.particle .controls {overflow:visible;display:flex;flex-direction:column;padding:14px;min-width:0;max-height:calc(100dvh - 98px)}
+.steps {display:flex;gap:3px;border-radius:12px;background:var(--bg-soft);padding:4px}
+.steps button {flex:1;border:0;border-radius:9px;padding:10px 2px;font-weight:600;background:transparent;color:var(--text-dim);cursor:pointer}
+.steps button[aria-pressed=true] {background:var(--panel-2);color:var(--accent)}
+.step-body {overflow:auto;scrollbar-width:thin;min-height:0}
+.step-body>.block {padding:18px 4px 0;margin-bottom:8px}
+.particle .dropzone {padding:30px 8px;background:#4dbbd509;border-color:#498d99}
+.particle .sample-row button {flex:1}
+.particle .run-zone {border-top:1px solid var(--border);padding-top:9px;margin-top:8px}
+.run-zone .status:empty {display:none}
+.particle #run {min-height:42px}
+.particle .output,.canvas-box,.cv-stack,.cv-wrap {min-width:0;max-width:100%}
+.lab-top,#inspector header,#labLinks {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lab-top strong,#inspector header strong {margin-right:auto}
+.lab-top button,#inspector button {font-size:13px;padding:8px 11px}
+.lab-top button:disabled {opacity:.42;cursor:default}
+#scaleBadge {font-size:12px;border-radius:8px;padding:5px 9px;background:#49cabe15;color:var(--accent)}
+#blankStage {background:radial-gradient(ellipse,#4dbbd510,transparent 70%),radial-gradient(#607a9933 .9px,transparent 1px) 0 0/18px 18px,var(--bg-soft);margin-top:16px;border-radius:14px;text-align:center;padding:58px 8px;color:var(--accent)}
+#blankStage h2 {font-size:19px;color:var(--text);margin:10px 0 4px}
+#blankStage p {font-size:14px;color:var(--text-dim);margin:0 0 16px}
+#imgMeta {margin:12px 0 16px}
+#imgMeta:empty {display:none}
+#frames {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.canvas-box figcaption {min-height:23px}
+.cv-stack,#dst,#src {width:100%}
+#srcOverlay {touch-action:none}
+#labLinks {gap:18px;margin:8px 0 12px}
+#labLinks a {color:var(--accent);text-decoration:none;font-size:13px}
+#labLinks a:hover {text-decoration:underline}
+.particle :is(#frames,#stats,#tableBlock,#chartBlock,#batchBlock) {scroll-margin-top:86px}
+.particle .stat {border:none;background:var(--bg-soft);padding:10px 4px;overflow-wrap:anywhere}
+.particle .stat .v {font-variant-numeric:tabular-nums;font-size:14px;color:var(--text)}
+.particle .key-stat {order:-1;background:linear-gradient(140deg,#4ae9cb13,transparent),var(--panel-2)}
+.particle .key-stat .v {font-size:19px;color:var(--accent)}
+.particle #hist {background:#1d232e}
+#inspector {width:min(94vw,1120px);border-radius:18px;color:var(--text);background:var(--panel);border:1px solid var(--border);padding:16px}
+#inspector::backdrop {background:#040710cf;backdrop-filter:blur(8px)}
+#compareStage {position:relative;margin:16px auto;touch-action:none;cursor:ew-resize;overflow:hidden;border-radius:10px}
+#compareStage canvas {width:100%}
+#after {position:absolute;inset:0;clip-path:inset(0 0 0 var(--split))}
+#compareStage i {position:absolute;inset:0 auto 0 var(--split);width:2px;background:white;box-shadow:0 0 6px #000}
+#compareStage i:before {content:'↔';font-style:normal;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;background:white;color:#0b1824;width:34px;height:34px;display:grid;place-items:center}
+#split {width:100%;cursor:ew-resize}
+@media(max-width:980px){
+ .particle .layout {grid-template-columns:minmax(0,1fr);padding:12px}
+ .particle .controls {max-height:none}
+ .step-body {max-height:38dvh}
+ .particle .dropzone {padding:12px 6px}
+ .particle .output {padding:14px}
+ .particle-head {padding:12px 16px 0;gap:6px}
+ .particle-jumps {font-size:12px}
+ .particle .stats-grid {grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+}
+@media(max-width:600px){
+ .particle .stats-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .lab-top strong {width:100%}
+ #frames {grid-template-columns:minmax(0,1fr)}
+ #blankStage {padding:24px 6px}
+ .particle #run {min-height:38px}
+ .particle .cv-wrap {min-height:0}
+}
+@media(max-height:480px){.particle .controls {position:static;max-height:none}.step-body {max-height:none}}
+
+
+@media(min-width:981px) and (min-height:481px){
+ .particle .controls {max-height:calc(100dvh - 185px);min-height:300px}
+}
+@media(max-width:980px) {
+ .particle .controls {position:static}
+ .particle .lab-top {scroll-margin-top:86px}
+}

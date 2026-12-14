@@ -15,7 +15,7 @@
     return v;
   }
 
-  var ranges = Array.prototype.slice.call(document.querySelectorAll('input[type="range"]'));
+  var ranges = Array.prototype.slice.call(document.querySelectorAll('input[type="range"]:not(#split)'));
   if (!ranges.length) return;
 
   ranges.forEach(function (r) {

@@ -24,7 +24,7 @@ const csp = [
 >
   <meta slot="head" http-equiv="Content-Security-Policy" content={csp} />
   <meta slot="head" name="keywords" content="SEM 粒径分析, 颗粒粒径分析, 电镜图像分割, 分水岭分割, OpenCV.js, 粒径分布, D10 D50 D90" />
-  <link slot="head" rel="stylesheet" href="/tools/particle/styles.css" />
+  <link slot="head" rel="stylesheet" href="/tools/particle/styles.css?v=2" />
   <script slot="head" type="application/ld+json" is:inline set:html={jsonLd}></script>
   <script slot="head" is:inline src="/tools/particle/cv-loader.js"></script>
   <div class="particle">
@@ -43,32 +43,37 @@ const csp = [
     <div class="layout">
       <!-- 左侧：上传 + 参数 -->
       <aside class="panel controls">
-        <p class="flow-hint">推荐流程：① <b>上传图像</b> → ② <b>标尺校准</b>（在图上拖线标出已知长度 + 输入真实数值）→ ③ <b>分割调节与标注</b> → ④ <b>开始分析</b></p>
-        <section class="block">
-          <h2>1 · 上传图像</h2>
+        <div class="steps" aria-label="分析步骤">
+          <button data-step="sourceStep" aria-pressed="true">01 导入</button>
+          <button data-step="scaleStep" aria-pressed="false">02 标定</button>
+          <button data-step="tuneStep" aria-pressed="false">03 分割</button>
+        </div>
+        <div class="step-body">
+        <section id="sourceStep" class="block">
+          <h2>选择显微图像</h2>
           <div id="drop" class="dropzone">
             <input type="file" id="file" accept="image/*" hidden />
-            <p class="dz-main">拖拽图片到此处，或 <button id="pick" class="link-btn">点击选择</button></p>
-            <p class="dz-sub">支持 SEM / TEM / 显微镜 / 粉末照片（JPG · PNG · WEBP）</p>
-            <div class="sample-row">
-              <button id="sample" class="ghost-btn">载入示例晶粒图</button>
-              <button id="samplePowder" class="ghost-btn">载入示例粉末图</button>
-            </div>
+            <p class="dz-main">拖入图片或粘贴截图，<button id="pick" class="link-btn">点击选择</button></p>
+            <p class="dz-sub">JPG · PNG · WebP</p>
           </div>
-          <p id="imgMeta" class="meta"></p>
+          <p class="hint">仅体验流程可使用以下模拟图，不作为实验数据。</p>
+          <div class="sample-row">
+              <button id="sample" class="ghost-btn">致密晶粒</button>
+              <button id="samplePowder" class="ghost-btn">分散粉末</button>
+          </div>
         </section>
 
-        <section class="block">
-          <h2>2 · 标尺校准（建议先完成）</h2>
-          <p class="hint">先把图中已知长度换算成真实尺寸，<strong>再</strong>进行分割调节与正式分析。可手动输入，也可在右侧原图上<strong>拖线</strong>自动测像素数。</p>
+        <section class="block" id="scaleStep" hidden>
+          <h2>标尺校准</h2>
+          <p class="hint">可在原图拖线，也可输入分析图上的像素长度。未标定时只报告像素。</p>
           <div class="calib-tools">
-            <button id="drawScale" class="ghost-btn" type="button">✏️ 画标尺线</button>
-            <button id="clearScale" class="ghost-btn" type="button">清除</button>
+            <button id="drawScale" class="ghost-btn" type="button">在原图画线</button>
+            <button id="clearScale" class="ghost-btn" type="button">清除标定</button>
           </div>
-          <p id="calHintLine" class="hint">点击「画标尺线」后，可在原图上拖线标出已知长度来设定比例尺。</p>
+          <p id="calHintLine" class="hint">请按分析分辨率标定，换图后需重新标定。</p>
           <label class="field">
-            <span>比例尺像素数 <b id="calPxVal">100</b></span>
-            <input type="range" id="calpx" min="1" max="2000" value="100" />
+            <span>比例尺像素长度（px）</span>
+            <input type="number" id="calpx" min="0" step="any" placeholder="拖线或输入像素长度" />
           </label>
           <label class="field">
             <span>对应实际长度</span>
@@ -83,9 +88,8 @@ const csp = [
             </div>
           </label>
           <p id="scaleInfo" class="meta"></p>
-        </section>
 
-        <section class="block" id="figureBlock" hidden>
+        <div class="block" id="figureBlock" hidden>
           <h2>2b · 论文插图模式</h2>
           <p class="hint">检测到这张图由<b>多个子图拼成</b>（论文里常见的 2×2 / 1×N 版式）。
             工具已自动按白色分隔条拆分，并定位了各子图右下角的<b>比例尺白板</b>与顶部的文字标注。
@@ -93,16 +97,17 @@ const csp = [
             （如需保留请自行勾选「保留接触图像边缘的颗粒」，但会拉偏统计）。</p>
           <p id="figureInfo" class="meta"></p>
           <label class="field">
-            <span>比例尺代表的真实长度 <b id="barUmVal">20</b> µm</span>
-            <input type="range" id="barUm" min="1" max="200" step="1" value="20" />
+            <span>各子图共用标尺长度（µm），请逐一核实</span>
+            <input type="number" id="barUm" min="0" step="any" placeholder="按原图填写，留空使用手动标定" />
           </label>
           <div id="panelChips" class="panel-chips"></div>
           <p class="hint">选中某个子图后点「开始分析」可单独细看；点下面的按钮则一次性测完所有子图并出对比表。</p>
           <button id="batchRun" class="primary-btn">批量测量全部子图</button>
+        </div>
+        <button class="ghost-btn" data-to="tuneStep">调整分割参数 →</button>
         </section>
 
-        <section class="block">
-          <h2>3 · 分割参数与标注</h2>
+        <section class="block" id="tuneStep" hidden>
 
           <label class="field">
             <span>分割方式</span>
@@ -157,7 +162,7 @@ const csp = [
             <input type="range" id="minarea" min="5" max="3000" step="5" value="20" />
           </label>
 
-          <label class="field">
+          <label class="field" id="circWrap">
             <span>最小圆度 <b id="cirVal">0.50</b></span>
             <input type="range" id="circ" min="0" max="1" step="0.05" value="0.50" />
           </label>
@@ -180,17 +185,17 @@ const csp = [
 
           <label class="field check">
             <input type="checkbox" id="blur" />
-            <span>高斯模糊降噪（让 SEM 晶界/颗粒边缘更干净）</span>
+            <span>高斯模糊降噪</span>
           </label>
 
           <label class="field check">
             <input type="checkbox" id="fill" />
-            <span>填充着色（用半透明颜色盖住每颗晶粒，更易核对）</span>
+            <span>半透明填充轮廓</span>
           </label>
 
           <label class="field check" id="wsWrap">
             <input type="checkbox" id="ws" />
-            <span>分水岭分离重叠颗粒（仅阈值模式；<b>默认关闭</b>——实测它会让每颗颗粒缩小一圈，参见下方 FAQ）</span>
+            <span>分水岭分离重叠颗粒</span>
           </label>
 
           <label class="field check">
@@ -201,13 +206,33 @@ const csp = [
           <p class="hint" style="margin-top:8px">💡 致密烧结组织（晶粒互相紧贴、整幅图没有背景）请用<b>晶粒模式</b>；分散粉末用 Otsu + 高斯模糊。晶粒模式漏检时，先调高「晶界灵敏度」。<b>晶粒模式下「最小圆度」不生效</b>——分水岭边界沿像素格走会让圆度被系统性低估，判断形状质量请看「实心度」列。</p>
         </section>
 
-        <button id="run" class="primary-btn" disabled>▶ 开始分析</button>
-        <p id="status" class="status"></p>
+        </div>
+        <div class="run-zone">
+          <button id="run" class="primary-btn" disabled>开始分析</button>
+          <p id="status" class="status" role="status"></p>
+        </div>
       </aside>
 
       <!-- 右侧：预览 + 结果 -->
       <section class="panel output">
-        <div class="canvas-row">
+        <div class="lab-top">
+          <strong>图像工作区</strong>
+          <span id="scaleBadge">未导入</span>
+          <button class="ghost-btn" id="compare" disabled>滑动对照</button>
+          <button class="ghost-btn" id="annotated" disabled>标注 PNG</button>
+        </div>
+        <div id="blankStage">
+          <svg viewBox="0 0 120 100" width="110" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="60" cy="50" r="44" opacity=".3" stroke-dasharray="3 4"/>
+            <circle cx="60" cy="50" r="34"/><circle cx="52" cy="38" r="12"/><circle cx="71" cy="57" r="15"/>
+            <circle cx="44" cy="61" r="7"/><path d="M8 50h22m60 0h22M60 0v19m0 62v19"/>
+          </svg>
+          <h2>从一张显微图开始</h2>
+          <p>标定、分割和统计均在本机完成</p>
+          <button class="ghost-btn" id="openImage">选择图片</button>
+        </div>
+        <p id="imgMeta" class="meta"></p>
+        <div id="frames" class="canvas-row" hidden>
           <figure class="canvas-box">
             <figcaption>原图（可<strong>画线定标尺</strong>）</figcaption>
             <div class="cv-wrap">
@@ -223,13 +248,21 @@ const csp = [
           </figure>
         </div>
 
+        <div id="labLinks" hidden>
+          <a href="#stats">统计概览</a><a href="#chartBlock">分布图</a><a href="#tableBlock">明细与导出 ↓</a>
+        </div>
+        <dialog id="inspector" aria-label="原图与分割对照">
+          <header><strong>左侧原图 · 右侧分割</strong><button class="ghost-btn" id="closeCompare">关闭</button></header>
+          <div id="compareStage"><canvas id="before"></canvas><canvas id="after"></canvas><i></i></div>
+          <input id="split" aria-label="原图占比" type="range" min="0" max="100" value="50"/>
+        </dialog>
         <div id="stats" class="stats-grid" hidden>
-          <div class="stat"><span class="k" id="sCountLabel">颗粒数</span><span class="v" id="sCount">–</span></div>
+          <div class="stat key-stat"><span class="k" id="sCountLabel">颗粒数</span><span class="v" id="sCount">–</span></div>
           <div class="stat"><span class="k">平均直径</span><span class="v" id="sMean">–</span></div>
           <div class="stat"><span class="k">中位直径</span><span class="v" id="sMedian">–</span></div>
-          <div class="stat"><span class="k">D10</span><span class="v" id="sD10">–</span></div>
-          <div class="stat"><span class="k">D50</span><span class="v" id="sD50">–</span></div>
-          <div class="stat"><span class="k">D90</span><span class="v" id="sD90">–</span></div>
+          <div class="stat key-stat"><span class="k">D10</span><span class="v" id="sD10">–</span></div>
+          <div class="stat key-stat"><span class="k">D50</span><span class="v" id="sD50">–</span></div>
+          <div class="stat key-stat"><span class="k">D90</span><span class="v" id="sD90">–</span></div>
           <div class="stat"><span class="k">不均匀度 Cu</span><span class="v" id="sCu">–</span></div>
           <div class="stat"><span class="k">曲率 Cc</span><span class="v" id="sCc">–</span></div>
           <div class="stat"><span class="k">跨度 Span</span><span class="v" id="sSpan">–</span></div>
@@ -242,7 +275,7 @@ const csp = [
           <div class="table-head">
             <h2 id="histTitle">粒径分布直方图</h2>
             <div class="table-actions">
-              <button id="expPng" class="ghost-btn">导出 300 DPI 图</button>
+              <button id="expPng" class="ghost-btn">导出 PNG · 2100 × 900</button>
             </div>
           </div>
           <canvas id="hist" height="220"></canvas>
@@ -317,8 +350,8 @@ const csp = [
       <span>SEM 颗粒粒径分析 · 纯前端实现，借鉴 Microsphere Size Analyzer / ParticleAnalyzer 思路</span>
     </p>
   </div>
-  <script is:inline src="/tools/particle/enhance-inputs.js"></script>
-  <script is:inline src="/tools/particle/app.js"></script>
+  <script is:inline src="/tools/particle/enhance-inputs.js?v=2"></script>
+  <script is:inline src="/tools/particle/app.js?v=2"></script>
   <script>
     import { mountToaster, toast } from '@yusufceng1z/ding';
 
