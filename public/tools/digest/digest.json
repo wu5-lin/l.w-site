@@ -1,84 +1,54 @@
 {
-  "updated": "2026-12-16 18:39 UTC",
+  "updated": "2026-12-16 19:00 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-12-16",
         "tag": "Seeking Alpha",
-        "title": "临近年底，10只势头最弱的中盘能源股",
+        "title": "日本经济新闻：摩根大通和美国银行将向美日协议所涉的纽约半导体工厂提供贷款",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4683482-10-mid-cap-energy-stocks-with-the-weakest-momentum-heading-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4683488-jpmorgan-bofa-to-lend-to-ny-semiconductor-plants-covered-under-us-japan-deal---nikkei?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-16",
+        "tag": "Seeking Alpha",
+        "title": "Stifel认为，2027年由人工智能驱动的网络威胁将日益增加，从而推动安全支出增长",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4683493-stifel-sees-rising-ai-driven-cyber-threats-boosting-security-spending-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-16",
+        "tag": "Seeking Alpha",
+        "title": "临近年底，10只小盘能源股的走势最疲软",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4683490-10-small-cap-energy-stocks-with-the-weakest-momentum-heading-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-16",
+        "tag": "CNBC Markets",
+        "title": "Pirro抨击摩根大通和Capital One关闭特朗普的银行账户，但表示没有违反任何法律",
+        "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+        "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+        "source": "CNBC Markets",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-16",
         "tag": "MarketWatch",
-        "title": "比特币的交易价格比其公允价值估值低31%。为什么逆向投资者认为这是买入良机。",
-        "summary": "Is bitcoin’s slump an AI-driven existential threat or just normal market noise?",
-        "url": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
+        "title": "债券市场对经济放缓的警告声音与日俱增",
+        "summary": "Credit spreads are pushing higher, as pain in markets spreads beyond stocks.",
+        "url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-16",
-        "tag": "Seeking Alpha",
-        "title": "戴尔股价上涨6%，科技股走高，从四天的下跌中反弹",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4683486-dell-adds-6-as-technology-shares-advance-rebounding-from-four-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-16",
-        "tag": "BBC Business",
-        "title": "美国各州起诉OpenAI、Anthropic和谷歌，要求停止“超高风险”人工智能",
-        "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-        "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-16",
-        "tag": "Investing.com",
-        "title": "Anthropic联合创始人警告称：“在圣诞节好好睡一觉”，因为人工智能正在加速发展",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/get-some-sleep-over-christmas-anthropic-cofounder-warns-as-ai-accelerates-5090696",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-16",
-        "tag": "Investing.com",
-        "title": "在波动交易后，股市有所企稳，华尔街的涨幅得以保持",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-rate-hike-fears-tech-losses-batter-wall-st-5088692",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-16",
-        "tag": "Seeking Alpha",
-        "title": "Apple Vision Pro逐渐淡出市场；在美国99%的零售网点均无售：报告",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4683477-apple-vision-pro-fades-away-unavailable-at-99-of-its-us-retail-locations-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-16",
-        "tag": "BBC Business",
-        "title": "Nandy 提出针对每个家庭的新BBC牌照费计划",
-        "summary": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
-        "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
         "region": "en",
         "category": "投资"
       },
@@ -94,11 +64,51 @@
       },
       {
         "date": "2026-12-16",
+        "tag": "Investing.com",
+        "title": "消息人士称，英伟达首席执行官黄仁勋承认与多名外国人有染",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-16",
+        "tag": "Investing.com",
+        "title": "Ciena股价飙升9%，Susquehanna给予“看好”评级",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/ciena-shares-jump-9-as-susquehanna-initiates-coverage-at-positive-5090713",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-16",
         "tag": "MarketWatch",
-        "title": "不要因为医生精疲力尽、心不在焉而责怪他们。不妨采取以下措施，确保您的声音被听到。",
-        "summary": "I’m an ER doctor. When I needed care, I felt gaslit in the exam room. Here’s what I’ll do next time.",
-        "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+        "title": "比特币的交易价格比其公允价值估值低31%。为什么逆向投资者认为这是买入良机。",
+        "summary": "Is bitcoin’s slump an AI-driven existential threat or just normal market noise?",
+        "url": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
         "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-16",
+        "tag": "BBC Business",
+        "title": "美国各州起诉OpenAI、Anthropic和谷歌，要求停止“超高风险”人工智能",
+        "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+        "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-16",
+        "tag": "BBC Business",
+        "title": "Nandy 提出针对每个家庭的新BBC牌照费计划",
+        "summary": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
+        "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
         "region": "en",
         "category": "投资"
       },
@@ -159,16 +169,6 @@
         "summary": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired f…",
         "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
         "source": "美国 SEC",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-15",
-        "tag": "CNBC Markets",
-        "title": "纽约联储主席威廉姆斯指出将进一步加息，并提到人工智能的影响",
-        "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-        "source": "CNBC Markets",
         "region": "en",
         "category": "投资"
       },
@@ -368,6 +368,26 @@
     "web3": [
       {
         "date": "2026-12-16",
+        "tag": "Cointelegraph",
+        "title": "Gemini寻求5000万美元的债务融资，并指出可能出售比特币",
+        "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
+        "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-16",
+        "tag": "PANews",
+        "title": "AMD股票盘中涨幅达10.10%，现报457.58美元",
+        "summary": "PANews 12月17日消息，据币安行情，AMD股票盘中涨幅达10.10%，现报457.58美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a28031-cb73-7177-a89e-7f9eda2193aa",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-16",
         "tag": "PANews",
         "title": "Curve Finance将Chainlink接入Block Oracle",
         "summary": "PANews12月17日消息，据Crypto Briefing报道，Curve Finance已将其Block Oracle接入Chainlink，以加强跨链安全并减少对LayerZero的依赖。该升级需获得Chainlink、LayerZero和Curve紧急DAO三方中的两方确认，首项治理提案现已上线。Chainlink的接入为以太坊区块哈希提供了一条独立于LayerZero的验证路径。Curve紧急DAO作为第三方来源，可在前两者结果不一致或其中一方不可用时参与确认，…",
@@ -414,16 +434,6 @@
         "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-16",
-        "tag": "PANews",
-        "title": "乌克兰首次出售查获加密资产募资770万美元",
-        "summary": "PANews 12月17日消息，据CoinDesk报道，乌克兰通过首次出售查获的加密资产为战争努力筹集770万美元。检方计划将所得款项用于乌克兰国防，并赔偿一个黑客组织的受害者；该组织被指造成超过1亿美元损失。",
-        "url": "https://www.panewslab.com/zh/articles/01a28001-5add-7437-a1c2-9c048a6f5f82",
-        "source": "PANews",
-        "region": "cn",
         "category": "web3"
       },
       {
@@ -515,16 +525,6 @@
         "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-12-16",
-        "tag": "Decrypt",
-        "title": "随着极端恐惧情绪笼罩加密货币市场，比特币持续走低",
-        "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
-        "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
@@ -535,6 +535,16 @@
         "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
         "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
         "source": "Google Blog",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-16",
+        "tag": "Ars Technica",
+        "title": "俄罗斯利用硅谷的人工智能工具诱使外国人前往乌克兰参战",
+        "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+        "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+        "source": "Ars Technica",
         "region": "en",
         "category": "科技"
       },
@@ -644,16 +654,6 @@
         "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
         "summary": "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium ，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。 模型定价： 输入：每百万 Tokens 6 美元 （IT之家注：现汇率约合 40.3 元人民币） 输出：每百万 Tokens 30 美元 （现汇率约合 201.3 元人民币） Titanium…",
         "url": "https://www.ithome.com/1/043/183.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-16",
-        "tag": "IT之家",
-        "title": "将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布",
-        "summary": "IT之家 12 月 16 日消息，一款名为 Pironman 5 Ultra 的树莓派 5 专用机箱最近在海外发布，该产品可将树莓派 5 化身成迷你 NAS 或入门级 AI 工作站。 据介绍， 这款机型正面配备两颗 RGB 风扇 ，可配合铝制散热器让树莓派 5 工作得更加稳定。内置两个 M.2 SSD 插槽，可以扩展树莓派 5 的存储空间。 同时， 该设备还带有 2000mAh 备用电池 ， 可作为 UPS（不间断电源）使用 。其正面还带有 0.96 英寸 OLED 小屏，…",
-        "url": "https://www.ithome.com/1/043/181.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
