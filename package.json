@@ -8,7 +8,7 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.4",
     "@techstark/opencv-js": "4.11.0-release.1",
     "@yusufceng1z/ding": "^0.0.9",
