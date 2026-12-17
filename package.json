@@ -12,7 +12,7 @@
     "@astrojs/sitemap": "^3.7.4",
     "@techstark/opencv-js": "4.11.0-release.1",
     "@yusufceng1z/ding": "^0.0.9",
-    "astro": "^7.4.10",
+    "astro": "^7.5.1",
     "fflate": "^0.8.4",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.5.438"
