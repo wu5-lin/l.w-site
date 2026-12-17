@@ -5,8 +5,15 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
       !q.original.trim() || !q.lang || !q.url.startsWith('https://'))) {
   throw new Error('每日一言需要至少 365 条不重复的原文，并附语言、译文、作者及 HTTPS 出处。');
 }
+// Inline a short window for the first paint and overnight rollover. The year is fetched on demand.
+const dayAtBuild = Math.floor((Date.now()+8*3600000)/86400000);
+const windowEntries = Object.fromEntries(Array.from({length:15},(_,i)=>{
+  const index=(dayAtBuild-1+i)%entries.length;
+  return [index,entries[index]];
+}));
+const first = entries[dayAtBuild%entries.length];
 ---
-<section class="verse" aria-label="每日一言">
+<section class="verse" data-window={JSON.stringify(windowEntries)} data-total={entries.length} data-day={dayAtBuild} aria-label="每日一言">
   <canvas class="view" aria-hidden="true"></canvas>
   <span class="star" aria-hidden="true"></span>
   <header>
@@ -20,9 +27,9 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
 
   </header>
   <div aria-live="polite" aria-atomic="true">
-    <blockquote dir="auto"></blockquote>
-    <p lang="zh-CN"></p>
-    <cite><a target="_blank" rel="noopener noreferrer" title="查看原文出处"></a></cite>
+    <blockquote dir="auto" lang={first.lang}>{first.original}</blockquote>
+    <p lang="zh-CN">{first.translation}</p>
+    <cite><a target="_blank" rel="noopener noreferrer" title="查看原文出处" href={first.url}>{first.author} · {first.source} ↗</a></cite>
   </div>
   <div class="controls">
     <button class="scenery" title="切换风景">
@@ -63,11 +70,23 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
 </dialog>
 
 <script>
-  import quotes from '../lib/quotes.json';
+  import quoteUrl from '../lib/quotes.json?url';
+  type Quote = (typeof import('../lib/quotes.json'))['default'][number];
 
   import {backdrop,sceneIndex,sceneNames,saveScene} from '../lib/landscape';
   import {postcard} from '../lib/postcard';
   const card = document.querySelector<HTMLElement>('.verse')!;
+  const total=Number(card.dataset.total);
+  const quotes:Record<number,Quote>=JSON.parse(card.dataset.window!);
+  let loading:Promise<void>|undefined;
+  function loadLibrary(){
+    return loading??=fetch(quoteUrl).then(async r=>{
+      if(!r.ok) throw Error('quotes');
+      const list:Quote[]=await r.json();
+      if(list.length!==total) throw Error('quotes');
+      Object.assign(quotes,list);
+    }).catch(e=>{loading=undefined;throw e});
+  }
   let scene=sceneIndex();
   const draw=backdrop(card.querySelector('canvas')!);
   const name=card.querySelector('.scenery span')!;
@@ -164,12 +183,12 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
   });
   let timer: number;
   let currentDay = -1;
-  let shown = -1;
+  let shown = Number(card.dataset.day)%total;
   let remaining: number[] = [];
   const shuffle = card.querySelector<HTMLButtonElement>('.shuffle')!;
   const reset = card.querySelector<HTMLButtonElement>('.reset')!;
   function show(index: number) {
-    if(shown!==-1 && scene===0 && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    if(shown!==index && scene===0 && !matchMedia('(prefers-reduced-motion: reduce)').matches){
       card.querySelector('.star')!.animate([
         {opacity:0,transform:'translate(0,0) rotate(-31deg)'},
         {opacity:1,offset:.24},
@@ -177,7 +196,7 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
       ],{duration:1050,easing:'ease-out'});
     }
     shown = index;
-    reset.hidden = index === currentDay % quotes.length;
+    reset.hidden = index === currentDay % total;
     const quote = quotes[index];
     const original = card.querySelector('blockquote')!;
     original.lang = quote.lang;
@@ -187,34 +206,52 @@ if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !=
     link.href = quote.url;
     link.textContent = quote.author + ' · ' + quote.source + '\u00a0↗';
   }
-  shuffle.addEventListener('click', () => {
-    if (!remaining.length) {
-      remaining = quotes.map((_, i) => i).filter(i => i !== currentDay % quotes.length);
+  function notice(message:string){
+    const feedback=card.querySelector('output')!;
+    clearTimeout(timeout);
+    feedback.value=message;
+    timeout=window.setTimeout(()=>feedback.value='',3000);
+  }
+  shuffle.addEventListener('click', async () => {
+    const day=currentDay;
+    if(!remaining.length){
+      shuffle.disabled=true;
+      try {await loadLibrary()} catch {notice('暂时离线，先从已缓存的句子中选择')}
+      finally {shuffle.disabled=false}
+      if(day!==currentDay) return;
+      remaining=Object.keys(quotes).map(Number).filter(i=>i!==currentDay%total);
     }
     let pick = Math.floor(Math.random() * remaining.length);
     if (remaining[pick] === shown) pick = (pick + 1) % remaining.length;
     show(remaining.splice(pick, 1)[0]);
   });
   reset.addEventListener('click', () => {
-    show(currentDay % quotes.length);
+    if(!quotes[currentDay%total]) {refresh();return}
+    show(currentDay % total);
     shuffle.focus({ preventScroll: true });
   });
   function refresh() {
     window.clearTimeout(timer);
     const now = Date.now();
     const day = Math.floor((now + offset) / dayLength);
+    if(!quotes[day%total]){
+      card.querySelector('time')!.textContent='离线摘录';
+      loadLibrary().then(refresh).catch(()=>{ timer=window.setTimeout(refresh,60000) });
+      return;
+    }
     if (day !== currentDay) {
       currentDay = day;
       remaining = [];
       const date = card.querySelector('time')!;
       date.dateTime = new Date(now + offset).toISOString().slice(0, 10);
       date.textContent = format.format(now);
-      show(day % quotes.length);
+      show(day % total);
     }
     timer = window.setTimeout(refresh, (day + 1) * dayLength - offset - now + 100);
   }
   refresh();
   window.addEventListener('pageshow', refresh);
+  window.addEventListener('online', refresh);
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) refresh();
   });

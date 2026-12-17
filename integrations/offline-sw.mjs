@@ -4,33 +4,19 @@
  * the built HTML instead of being committed as a static file.
  */
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync } from 'node:fs';
-import { writeFile } from 'node:fs/promises';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { mkdir, copyFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const OFFLINE_URL = '/offline/';
-const APP_PAGES = [
-  '/',
-  '/now/',
-  '/archive/',
-  '/search/',
-  '/tools/',
-  '/tools/digest/',
-  '/tools/images/',
-  '/tools/pdf/',
-  '/tools/focus/',
-  '/links/',
-  '/moments/',
-  '/tools/particle/',
-  '/tools/ncre3/',
-];
 const STATIC_EXTRAS = [
   '/tools/ncre3/common.css',
   '/tools/ncre3/common.js',
   '/tools/ncre3/practice.js?v=2',
   '/tools/ncre3/common.css?v=2',
   '/tools/ncre3/ext-choice.json',
+  '/tools/ncre3/ext-ref.json',
   '/tools/ncre3/quiz.html',
   '/tools/ncre3/ext.html',
   '/tools/ncre3/guide.html',
@@ -38,7 +24,7 @@ const STATIC_EXTRAS = [
   '/tools/ncre3/subnet.html',
   '/tools/ncre3/schedule.ics',
 ];
-// Refreshed on a schedule. Fetched during install, never mixed into the hashed precache.
+// Refreshed on a schedule. Included with offline reading, never mixed into the hashed precache.
 const DIGEST_JSON = '/tools/digest/digest.json';
 
 export function offlineServiceWorker() {
@@ -64,254 +50,78 @@ export async function writeServiceWorker(root) {
   const catalog = extractCatalog(offlineHtml);
   const postUrls = catalog.posts.slice(0, catalog.limit).map((post) => post.href);
 
-  for (const url of [OFFLINE_URL, ...APP_PAGES, ...postUrls]) {
-    const file = urlToFile(root, url);
-    if (!existsSync(file)) throw new Error(`Missing built page for ${url} (${file})`);
+  const opencv = '4.11.0-release.1';
+  const vendor = '/vendor/opencv/' + opencv + '/';
+  const pkg = fileURLToPath(new URL('../node_modules/@techstark/opencv-js/', import.meta.url));
+  const dest = join(root, vendor);
+  if (JSON.parse(readFileSync(join(pkg, 'package.json'), 'utf8')).version !== opencv) {
+    throw new Error('Update the versioned OpenCV URL and integrity check together');
   }
+  await mkdir(dest, { recursive: true });
+  await copyFile(join(pkg, 'dist/opencv.js'), join(dest, 'opencv.js'));
+  await copyFile(join(pkg, 'LICENSE'), join(dest, 'LICENSE.txt'));
 
-  const pagesToScan = [OFFLINE_URL, ...APP_PAGES, ...postUrls];
-  const stylesheets = [];
-  const scripts = [];
-  const icons = [];
-  for (const url of pagesToScan) {
-    const html = readFileSync(urlToFile(root, url), 'utf8');
-    const assets = extractAssets(html);
-    stylesheets.push(...assets.stylesheets);
-    scripts.push(...assets.scripts);
-    icons.push(...assets.icons);
-  }
-
-  // Astro shares static imports between entry points. Include those chunks even
-  // before the first visit to a tool, but keep on-demand imports (PDF.js etc.) lazy.
-  const modules = new Set(scripts);
-  for (const src of modules) {
-    if (!src.startsWith('/_astro/')) continue;
-    const code = readFileSync(urlToFile(root, src), 'utf8');
-    for (const match of code.matchAll(/\b(?:from|import)\s*["'](\.\/[\w.-]+\.js)["']/g)) {
-      modules.add('/_astro/' + match[1].slice(2));
+  const generated = readdirSync(join(root, '_astro')).map(name => '/_astro/' + name);
+  const shell = collect(root, [OFFLINE_URL, '/', '/tools/'], ['/avatar.webp']);
+  const packs = {};
+  function pack(id, pages, extras = []) {
+    const urls = collect(root, pages, extras, id === 'files').filter(url => !shell.includes(url));
+    const hash = createHash('sha256');
+    let bytes = 0;
+    for (const url of urls) {
+      const data = readFileSync(urlToFile(root, url));
+      bytes += data.length;
+      hash.update(url).update(data);
     }
+    // Keep scheduled news updates out of both the worker version and the size label.
+    if (id === 'read') urls.push(DIGEST_JSON);
+    packs[id] = { urls, bytes, key: 'lw-pack-' + id + '-' + hash.digest('hex').slice(0,12) };
   }
-  const shell = unique([OFFLINE_URL, '/avatar.webp', ...stylesheets, ...modules]);
-  for (const url of shell) {
-    const file = urlToFile(root, url);
-    if (!existsSync(file)) throw new Error(`Missing shell asset ${url} (${file})`);
-  }
-  if (stylesheets.length === 0 && !/<style[\s>]/i.test(offlineHtml)) {
-    throw new Error('Pause page has no stylesheet to precache');
-  }
+  pack('study', ['/tools/ncre3/'], STATIC_EXTRAS);
+  pack('files', ['/tools/images/', '/tools/pdf/'], generated.filter(url => /\/pdf\.worker\..*\.js$/.test(url)));
+  pack('focus', ['/tools/focus/', '/links/']);
+  pack('read', ['/now/', '/moments/', '/archive/', '/tools/digest/', ...postUrls],
+    generated.filter(url => /\/quotes\..*\.json$/.test(url)));
+  pack('lab', ['/tools/particle/'], [vendor + 'opencv.js']);
 
-  const hardPages = APP_PAGES.filter((url) => !shell.includes(url));
-  const staticExtras = STATIC_EXTRAS.filter((url) => existsSync(urlToFile(root, url)));
-  const extra = unique([...postUrls, ...icons, ...staticExtras]).filter(
-    (url) => !shell.includes(url) && !hardPages.includes(url),
-  );
-
-  // digest.json is intentionally absent here. A scheduled refresh must not mint a new worker.
-  const hash = createHash('sha256');
-  hash.update(readFileSync(fileURLToPath(import.meta.url)));
-  for (const url of [...shell, ...hardPages, ...extra]) {
-    const file = urlToFile(root, url);
-    if (existsSync(file)) hash.update(readFileSync(file));
-  }
-  const version = hash.digest('hex').slice(0, 12);
-  const cacheName = `lw-${version}`;
-
-  const source = renderServiceWorker({
-    cacheName,
-    shell,
-    hardPages,
-    extra,
-    stylesheets: unique(stylesheets),
-    digestJson: DIGEST_JSON,
-  });
-
+  const runtime = readFileSync(new URL('./worker.js', import.meta.url), 'utf8');
+  const hash = createHash('sha256').update(runtime).update(JSON.stringify(packs));
+  for (const url of shell) hash.update(url).update(readFileSync(urlToFile(root, url)));
+  const cacheName = 'lw-' + hash.digest('hex').slice(0, 12);
+  const stylesheets = extractAssets(offlineHtml).stylesheets;
+  const source = `/* Generated by offline-sw.mjs */
+const CACHE = ${JSON.stringify(cacheName)};
+const SHELL = ${JSON.stringify(shell)};
+const PACKS = ${JSON.stringify(packs)};
+const STYLESHEETS = ${JSON.stringify(stylesheets)};
+const OFFLINE_URL = ${JSON.stringify(OFFLINE_URL)};
+const DIGEST_JSON = ${JSON.stringify(DIGEST_JSON)};
+${runtime}`;
   const swPath = join(root, 'sw.js');
   await writeFile(swPath, source);
   return swPath;
 }
 
-function renderServiceWorker({ cacheName, shell, hardPages, extra, stylesheets, digestJson }) {
-  return `/* Generated at build time. Navigation failures fall back to the pause page. */
-const CACHE = ${JSON.stringify(cacheName)};
-const SHELL = ${JSON.stringify(shell)};
-const HARD_PAGES = ${JSON.stringify(hardPages)};
-const EXTRA = ${JSON.stringify(extra)};
-const STYLESHEETS = ${JSON.stringify(stylesheets)};
-const OFFLINE_URL = ${JSON.stringify(OFFLINE_URL)};
-const DIGEST_JSON = ${JSON.stringify(digestJson)};
-
-self.addEventListener('install', (event) => {
-  event.waitUntil((async () => {
-    const cache = await caches.open(CACHE);
-    await cache.addAll([...SHELL, ...HARD_PAGES]);
-    await Promise.all(EXTRA.map(async (url) => {
-      try {
-        await cache.add(url);
-      } catch (reason) {
-        console.warn('lw sw skipped', url, reason);
-      }
-    }));
-    /* Seed digest.json once while install still has a network. It is not a
-       hashed build asset: later requests stay network-first and replace this copy. */
-    try {
-      const digest = await fetch(new Request(DIGEST_JSON, { cache: 'no-store' }));
-      if (digest && digest.ok && digest.type === 'basic') {
-        await cache.put(DIGEST_JSON, digest);
-      }
-    } catch (reason) {
-      console.warn('lw sw skipped', DIGEST_JSON, reason);
+// Trace the actual generated chunks, including dynamic imports of the selected tools.
+function collect(root, pages, extras, includeDynamic = false) {
+  const urls = new Set([...pages, ...extras]);
+  for (const page of pages) {
+    const assets = extractAssets(readFileSync(urlToFile(root, page), 'utf8'));
+    for (const url of Object.values(assets).flat()) urls.add(url);
+  }
+  for (const url of urls) {
+    const file = urlToFile(root, url);
+    if (!existsSync(file)) throw new Error(`Missing offline asset ${url} (${file})`);
+    if (!url.startsWith('/_astro/') || !url.endsWith('.js')) continue;
+    const code = readFileSync(file, 'utf8');
+    const imports = includeDynamic
+      ? /\b(?:from|import)\s*(?:\(\s*)?["'`](?:\.\/|\/_astro\/)([\w.-]+\.(?:js|css))["'`]/g
+      : /\b(?:from|import)\s*["'`](?:\.\/|\/_astro\/)([\w.-]+\.(?:js|css))["'`]/g;
+    for (const match of code.matchAll(imports)) {
+      urls.add('/_astro/' + match[1]);
     }
-    await self.skipWaiting();
-  })());
-});
-
-self.addEventListener('activate', (event) => {
-  event.waitUntil((async () => {
-    const keys = await caches.keys();
-    await Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key)));
-    await self.clients.claim();
-  })());
-});
-
-self.addEventListener('fetch', (event) => {
-  const request = event.request;
-  if (request.method !== 'GET') return;
-
-  let url;
-  try {
-    url = new URL(request.url);
-  } catch {
-    return;
   }
-  if (url.origin !== self.location.origin) return;
-  if (url.pathname === '/sw.js') return;
-
-  if (request.mode === 'navigate') {
-    event.respondWith(networkFirstNavigation(request));
-    return;
-  }
-
-  if (url.pathname === '/tools/digest/digest.json') {
-    event.respondWith(networkFirstData(request));
-    return;
-  }
-
-  event.respondWith(cacheFirst(request));
-});
-
-async function networkFirstNavigation(request) {
-  const cached = await matchNavigation(request);
-  const controller = typeof AbortController === 'function' ? new AbortController() : null;
-  const timeoutMs = cached ? 6000 : 18000;
-  const timer = controller ? setTimeout(() => controller.abort(), timeoutMs) : 0;
-  try {
-    const headers = new Headers();
-    const accept = request.headers.get('Accept');
-    if (accept) headers.set('Accept', accept);
-    const init = {
-      headers,
-      cache: 'no-cache',
-      redirect: 'follow',
-    };
-    if (controller) init.signal = controller.signal;
-    const response = await fetch(new Request(request.url, init));
-    if (timer) clearTimeout(timer);
-    if (response && response.ok && response.type === 'basic') {
-      const finalPath = pagePath(new URL(response.url || request.url).pathname);
-      if (finalPath !== OFFLINE_URL) {
-        const cache = await caches.open(CACHE);
-        try {
-          await cache.put(finalPath, response.clone());
-        } catch {
-          /* The network response is still returned when it cannot be stored. */
-        }
-      }
-    }
-    if (response && (response.status < 500 || !cached)) return response;
-  } catch {
-    if (timer) clearTimeout(timer);
-    /* Network unavailable or timed out: try a cached page, then the pause page. */
-  }
-  if (cached) return cached;
-  const offline = await caches.match(OFFLINE_URL);
-  if (offline) return offline;
-  return fallbackDocument();
-}
-
-async function cacheFirst(request) {
-  const cached = await caches.match(request);
-  if (cached) return cached;
-  try {
-    const response = await fetch(request);
-    if (response && response.ok && response.type === 'basic') {
-      const cache = await caches.open(CACHE);
-      try {
-        await cache.put(request, response.clone());
-      } catch {
-        /* Ignore storage quota errors on large optional data files. */
-      }
-    }
-    return response;
-  } catch {
-    return Response.error();
-  }
-}
-
-async function networkFirstData(request) {
-  try {
-    const response = await fetch(new Request(request.url, { cache: 'no-cache' }));
-    if (response && response.ok && response.type === 'basic') {
-      const cache = await caches.open(CACHE);
-      try {
-        await cache.put(request, response.clone());
-      } catch {
-        /* Still return the fresh response if caching fails. */
-      }
-    }
-    if (response) return response;
-  } catch {
-    /* Offline: fall back to the last cached digest.json if available. */
-  }
-  const cached = await caches.match(request);
-  if (cached) return cached;
-  return Response.error();
-}
-
-async function matchNavigation(request) {
-  const path = pagePath(new URL(request.url).pathname);
-  return (await caches.match(path)) || (await caches.match(request));
-}
-
-function pagePath(pathname) {
-  if (pathname.endsWith('/index.html')) return pathname.slice(0, -10);
-  if (pathname.endsWith('/')) return pathname;
-  const last = pathname.split('/').pop() || '';
-  if (last.includes('.')) return pathname;
-  return pathname + '/';
-}
-
-function fallbackDocument() {
-  const links = STYLESHEETS.map((href) => '<link rel="stylesheet" href="' + href + '">').join('');
-  const html = '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">'
-    + '<title>这一会儿连不上 · lw</title>'
-    + '<meta name="robots" content="noindex">'
-    + '<meta name="viewport" content="width=device-width, initial-scale=1">'
-    + links
-    + '</head><body><main id="main"><section class="stage hero-stage offline-stage">'
-    + '<div class="stage-content"><div class="glass hero-card"><div>'
-    + '<h1>这一会儿连不上</h1>'
-    + '<p class="offline-lead">网络先去别处了，过一会儿再试试看。</p>'
-    + '<p class="tagline">Stay hungry, stay foolish.</p>'
-    + '<button class="offline-retry" type="button" onclick="location.reload()">再试一次</button>'
-    + '</div></div></div></section></main>'
-    + '<script>window.addEventListener("online",function(){location.reload()})<\\/script>'
-    + '</body></html>';
-  return new Response(html, {
-    status: 200,
-    headers: { 'Content-Type': 'text/html; charset=utf-8' },
-  });
-}
-`;
+  return [...urls];
 }
 
 function extractCatalog(html) {
@@ -377,10 +187,6 @@ function urlToFile(root, urlPath) {
   if (path === '/') return join(root, 'index.html');
   if (path.endsWith('/')) return join(root, path.slice(1), 'index.html');
   return join(root, path.slice(1));
-}
-
-function unique(values) {
-  return [...new Set(values)];
 }
 
 function decodeEntities(value) {

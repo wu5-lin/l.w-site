@@ -35,10 +35,12 @@ let previewPending = false;
  * 解析后才是真正的 cv 命名空间; 经典 opencv.js 则 window.cv 直接是命名空间。
  * 这里先解析 Promise, 再轮询 cv.imread 是否就绪。 */
 async function waitCv(timeout = 150000) {
+  window.startCv();
   const t0 = Date.now();
   const sleep = () => new Promise((r) => setTimeout(r, 100));
   // 1) 先等 opencv.js 脚本执行完, window.cv 出现 (可能还在下载 13MB wasm)
   while (!window.cv) {
+    if(window.__cvState==="error") throw new Error("OpenCV 加载失败，请检查网络后重试。");
     if (Date.now() - t0 > timeout) {
       throw new Error("OpenCV 加载超时，请检查网络后强制刷新（Ctrl+F5）重试");
     }
@@ -121,6 +123,7 @@ function invalidate(){
 }
 
 function resetWorkspace(sample){
+  window.startCv();
   isSample=sample;
   if(figureGray) figureGray.delete();
   figureGray=figurePanels=null;
@@ -135,7 +138,8 @@ function resetWorkspace(sample){
   $("frames").hidden=false;
   $("run").disabled=false;
   $("status").textContent=sample?"模拟图仅用于测试操作。":"";
-  if(!sample) detectFigureIfComposite();
+  panelsChecked=false;
+  preparePanels();
   step(sample?"tuneStep":"scaleStep");
   updateScaleInfo();
   syncOverlay();
@@ -1155,6 +1159,7 @@ async function analyze() {
   $("previewBadge").hidden = true;
   try {
     await waitCv();
+    preparePanels();
   } catch (e) {
     status.style.color = "var(--bad)";
     status.textContent = e.message;
@@ -1729,6 +1734,7 @@ async function runPreview() {
   try {
     await waitCv();
     if(lastResults || $("run").disabled) return;
+    preparePanels();
     const p = readParams();
     const rect = currentPanel();
     s = rect ? await segment(p, panelMat(rect, buildValidMask(rect, rect.bar)), null)
@@ -2121,16 +2127,16 @@ window.addEventListener("DOMContentLoaded", () => {
   bindUI();
   updateScaleInfo();
   syncOverlay();
-  waitCv().then(() => {
-    $("status").style.color = "var(--good)";
-    $("status").textContent = "OpenCV 已就绪，上传图像或载入示例即可分析。";
-    // 若用户在 OpenCV 就绪前就上传了图, 此刻补做拼图检测
-    if (imgLoaded && !figurePanels) {detectFigureIfComposite();syncOverlay();updateScaleInfo();}
-  }).catch((e) => {
-    $("status").style.color = "var(--bad)";
-    $("status").textContent = e.message;
-  });
+  $("status").textContent="选择图像后按需加载分析引擎。";
 });
+let panelsChecked=false;
+function preparePanels(){
+  if(panelsChecked || isSample || !imgLoaded || !window.cv?.imread) return;
+  panelsChecked=true;
+  detectFigureIfComposite();
+  syncOverlay();
+  updateScaleInfo();
+}
 
 function bindCompare(){
   const dialog=$("inspector");

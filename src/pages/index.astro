@@ -63,41 +63,52 @@ const posts = await getPosts();
       <Moments limit={3} />
     </section>
   </div>
-  <section class="box headlines" hidden>
+  <section class="box headlines">
     <header><h2>最新简报</h2><a href="/tools/digest/">查看简报 →</a></header>
   </section></div>
   <FileDesk />
   <script>
     import '../lib/resume';
-    fetch('/tools/digest/digest.json').then(r=>r.json()).then(data=>{
-      const panel=document.querySelector<HTMLElement>('.headlines')!;
-      const items = Object.values<any[]>(data.categories).flat().sort((a,b)=>b.date.localeCompare(a.date));
-      const seen=new Set();
-      let mute:string[]=[];
-      try { mute=JSON.parse(localStorage.getItem('lw.mute')||'[]') } catch {}
-      for(const item of items){
-        if(!/^https?:\/\//i.test(item.url)||seen.has(item.title)||mute.some(k=>(item.title+' '+item.summary+' '+item.source).toLowerCase().includes(k))) continue;
-        seen.add(item.title);
-        const a=document.createElement('a');
-        a.href=item.url;
-        a.target='_blank';
-        a.rel='noopener';
-        a.textContent=item.title;
-        const label=document.createElement('small');
-        label.textContent=item.date+' · '+item.source;
-        a.append(label);
-        a.onclick=()=>{
-          try {
-            const read=new Set<string>(JSON.parse(localStorage.getItem('lw.read')||'[]'));
-            read.add(item.url);
-            localStorage.setItem('lw.read',JSON.stringify([...read].slice(-1500)));
-          } catch {}
-        };
-        panel.append(a);
-        panel.hidden=false;
-        if(seen.size===4) break;
-      }
-    }).catch(()=>{ /* 简报不可用时隐藏该模块 */ });
+    const panel=document.querySelector<HTMLElement>('.headlines')!;
+    function loadHeadlines(){
+      fetch('/tools/digest/digest.json').then(r=>r.json()).then(data=>{
+        const items = Object.values<any[]>(data.categories).flat().sort((a,b)=>b.date.localeCompare(a.date));
+        const seen=new Set();
+        let mute:string[]=[];
+        try { mute=JSON.parse(localStorage.getItem('lw.mute')||'[]') } catch {}
+        for(const item of items){
+          if(!/^https?:\/\//i.test(item.url)||seen.has(item.title)||mute.some(k=>(item.title+' '+item.summary+' '+item.source).toLowerCase().includes(k))) continue;
+          seen.add(item.title);
+          const a=document.createElement('a');
+          a.href=item.url;
+          a.target='_blank';
+          a.rel='noopener';
+          a.textContent=item.title;
+          const label=document.createElement('small');
+          label.textContent=item.date+' · '+item.source;
+          a.append(label);
+          a.onclick=()=>{
+            try {
+              const read=new Set<string>(JSON.parse(localStorage.getItem('lw.read')||'[]'));
+              read.add(item.url);
+              localStorage.setItem('lw.read',JSON.stringify([...read].slice(-1500)));
+            } catch {}
+          };
+          panel.append(a);
+          if(seen.size===4) break;
+        }
+        if(!seen.size) panel.hidden=true;
+      }).catch(()=>{ panel.hidden=true });
+    }
+    // Avoid competing with the first screen, especially over mobile links.
+    if('IntersectionObserver' in window){
+      const observer=new IntersectionObserver(([entry])=>{
+        if(!entry.isIntersecting) return;
+        observer.disconnect();
+        loadHeadlines();
+      },{rootMargin:'0px 0px 80px'});
+      observer.observe(panel);
+    }else loadHeadlines();
   </script>
   <script is:inline>
     (function () {
