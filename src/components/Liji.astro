@@ -1,0 +1,111 @@
+---
+import '../styles/liji.css';
+interface Props { lang: 'zh' | 'en' }
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+const t = (cn:string, en:string) => zh ? cn : en;
+const repo = 'https://github.com/wu5-lin/liji';
+const version = 'v0.6.0';
+const base = '/liji/';
+const page = zh ? base : base+'en/';
+const absolute = (path:string) => new URL(path, Astro.site).href;
+const file = (name:string) => repo+'/releases/download/'+version+'/'+name;
+const docs = repo+'/blob/main/';
+const guide = docs+t('README.zh-CN.md','README.md');
+const title = 'Liji · '+t('SEM 粒径分析与图像测量','SEM particle analysis and image measurement');
+const description = t('在本机测量颗粒粒径、局部面积占比与截面宽度。对照原图修正轮廓，导出可复核的测量结果。','Measure particle sizes, area fractions and widths on your computer. Check outlines against the original image and export results for review.');
+const gallery = [
+  ['edits', t('颗粒修正','Edit particles'), t('拆分粘连颗粒，沿实际边界重绘轮廓。','Split touching particles and trace corrected outlines.')],
+  ['roi', t('局部分析','Area fraction'), t('框选区域，排除标尺和文字，核对目标掩膜。','Select a region, mask annotations and review target pixels.')],
+  ['width', t('截面测宽','Widths'), t('用平行截线测量宽度，对照灰度曲线检查边界。','Check parallel width measurements against an intensity trace.')],
+];
+const builds = [
+  {os:'Windows', hint:t('x64 · 安装或解压后运行 Liji.exe','x64 · Install or unzip and run Liji.exe'), items:[[t('安装程序','Installer'),'Windows-x64-Setup.exe'],[t('便携版','Portable'),'Windows-x64-portable.zip']]},
+  {os:'macOS',hint:t('解压 ZIP，打开 Liji.app','Extract the ZIP and open Liji.app'),items:[['Apple silicon','macOS-arm64.zip'],['Intel','macOS-x64.zip']]},
+  {os:'Linux',hint:t('解压 tar.gz，运行 Liji','Extract the tar.gz and run Liji'),items:[['x64','Linux-x64.tar.gz'],['ARM64','Linux-arm64.tar.gz']]},
+];
+---
+<!doctype html>
+<html lang={t('zh-CN','en')}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={absolute(page)} />
+  <link rel="alternate" hreflang="zh-CN" href={absolute(base)} />
+  <link rel="alternate" hreflang="en" href={absolute(base+'en/')} />
+  <link rel="alternate" hreflang="x-default" href={absolute(base)} />
+  <link rel="icon" href="/liji/mark.svg" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={absolute(page)} />
+  <meta property="og:image" content={absolute(base+'edits-'+lang+'.png')} />
+</head>
+<body>
+  <header><div class="wrap top">
+    <a class="brand" href={page}><img src="/liji/mark.svg" width="36" height="36" alt="" />Liji</a>
+    <nav>
+      <a href="#download">{t('下载','Download')}</a>
+      <a href={guide}>{t('使用指南','Guide')}</a>
+      <a href={repo}>GitHub ↗</a>
+      <a class="locale" lang={zh?'en':'zh-CN'} href={zh?base+'en/':base}>{t('English','中文')}</a>
+    </nav>
+  </div></header>
+  <main data-pagefind-body>
+    <section class="intro wrap">
+      <div class="pitch">
+        <div class="kicker"><i></i>{t('开源科学图像分析','Open-source microscopy')} · {version}</div>
+        <h1>{t('从显微图像','From micrographs')}<br/><em>{t('到颗粒尺寸','to particle sizes')}</em></h1>
+        <p>{description}</p>
+        <div class="actions">
+          <a class="primary" href="#download">{t('下载 Liji','Get Liji')} <span>↓</span></a>
+          <a class="secondary" href={guide}>{t('查看教程','Read the guide')} ↗</a>
+        </div>
+        <small>Windows　/　macOS　/　Linux</small>
+      </div>
+      <fieldset class="showcase">
+        <legend>{t('选择界面截图','Choose a screenshot')}</legend>
+        {gallery.map(([key,name,caption],i)=> <div class="option">
+          <input type="radio" name="demo" id={key} checked={i===0} />
+          <label for={key}>{name}</label>
+          <figure>
+            <a href={base+key+'-'+lang+'.png'} target="_blank" rel="noopener" title={t('查看大图','View full image')}>
+              <img src={base+key+'-'+lang+'.png'} alt={t('合成示例 · ','Synthetic example · ')+name} loading={i===0?'eager':'lazy'} />
+            </a>
+            <figcaption>{caption}</figcaption>
+          </figure>
+        </div>)}
+      </fieldset>
+    </section>
+    <section class="download" id="download"><div class="wrap">
+      <div class="row"><h2>{t('下载桌面版','Desktop downloads')} <code>{version}</code></h2>
+        <a href={repo+'/releases/latest'}>{t('最新版本与更新记录','Latest release & notes')} ↗</a></div>
+      <div class="platforms">
+        {builds.map(({os,hint,items})=><article>
+          <h3>{os}</h3><p>{hint}</p>
+          <div>{items.map(([name,suffix])=><a href={file('Liji-'+version+'-'+suffix)}>{name} ↓</a>)}</div>
+        </article>)}
+      </div>
+      <p class="note">{t('本版 Windows 文件未签名，macOS 版未经 Developer ID 签名与公证。请核验下载文件。','Windows files are unsigned. macOS builds lack Developer ID signing and notarization. Verify your download.')}
+        <a href={file('SHA256SUMS.txt')}>SHA-256 ↗</a> · <a href="#signing">Code signing policy</a></p>
+    </div></section>
+    <section class="wrap details">
+      <div><h2>{t('从标定开始','Start with calibration')}</h2>
+        <p>{t('导入原图，标记比例尺两端并输入实际长度。在分割图上检查轮廓，修正误检后导出 CSV、掩膜与标注图。','Open an original image, mark the scale bar and enter its length. Review the outlines, correct errors, then export CSV data, masks and annotated images.')}</p>
+        <p>{t('截图为合成测试图。二维投影测量受切面、标定和分辨率影响，正式分析前请用已知尺寸样品验证。','Screenshots use synthetic fixtures. Section angle, calibration and resolution affect 2D measurements. Validate against a known dimension.')}</p>
+        <a href="/tools/particle/">{t('试用独立的网页版 SEM 工具','Try the separate web tool (Chinese)')} ↗</a>
+      </div>
+      <div>
+        <h3 id="signing">{t('代码签名政策 · ','')}Code signing policy</h3>
+        <p>{t('已提交 SignPath Foundation 申请，尚未确认获批。当前版本由 wu5-lin 在 GitHub 发布。','An application to SignPath Foundation has been submitted. Approval is unconfirmed. The current release was published by wu5-lin on GitHub.')} <a href={docs+'CODE_SIGNING.md'}>{t('完整政策','Full policy')} ↗</a></p>
+        <h3 id="privacy">{t('隐私声明','Privacy')}</h3>
+        <p>{t('桌面程序在本地处理图像。导出文件可能包含路径、文件名或原图，分享前请检查。网站与下载服务另有访问日志。','The desktop app processes images locally. Check exports for paths, filenames and source images before sharing. Web and download hosts may log visits.')} <a href={docs+'PRIVACY.md'}>{t('了解详情','Details')} ↗</a></p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap row">
+    <div><a href="/">← lw</a>　Liji · <a href={docs+'LICENSE'}>MIT</a> · <a href="https://github.com/wu5-lin">wu5-lin</a></div>
+    <div><a href={docs+'CONTRIBUTING.md'}>{t('参与贡献','Contribute')}</a>　<a href={repo+'/issues'}>{t('反馈问题','Issues')}</a>　<a href={docs+'SECURITY.md'}>{t('安全报告','Security')}</a></div>
+  </div></footer>
+</body></html>
