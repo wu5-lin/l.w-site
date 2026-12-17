@@ -19,6 +19,7 @@
       ['资讯简报','/tools/digest/'],['碎碎念 · 个人动态','/moments/'],
       ['三级网络技术备考','/tools/ncre3/'],['全部工具','/tools/'],
       ['首页','/'],['文章归档','/archive/'],['标签','/tags/'],['现在','/now/'],
+      ['离线下载 · 题库、阅读与工具','/tools/#offline-packs'],
       ['SEM 粒径分析','/tools/particle/'],
       ['切换深浅色主题',()=>{
         document.querySelector('#theme-toggle,.ncre-theme-btn')?.click();

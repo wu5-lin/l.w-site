@@ -1,8 +1,9 @@
-/* OpenCV.js 加载器：只在粒径分析页按需从 CDN 拉取，wasm 已打进这个脚本。 */
+/* OpenCV.js 加载器：优先使用本站的固定版本，失败时回退到 CDN，wasm 已打进这个脚本。 */
 (function () {
   "use strict";
 
   var CDNS = [
+    "/vendor/opencv/4.11.0-release.1/opencv.js",
     "https://registry.npmmirror.com/@techstark/opencv-js/4.11.0-release.1/files/dist/opencv.js",
     "https://cdn.jsdelivr.net/npm/@techstark/opencv-js@4.11.0-release.1/dist/opencv.js",
     "https://unpkg.com/@techstark/opencv-js@4.11.0-release.1/dist/opencv.js"
@@ -91,11 +92,11 @@
       var b = document.getElementById("cvBanner");
       if (index + 1 < CDNS.length) {
         emitState("fallback");
-        if (b && !window.__ding) b.textContent = "主 CDN 较慢，正在切换备用源加载 OpenCV…";
+        if (b && !window.__ding) b.textContent = "正在切换备用源加载 OpenCV…";
       }
       loadScript(index + 1);
     }
-    loadTimer = setTimeout(nextFallback, 12000);
+    loadTimer = setTimeout(nextFallback, index===0 ? 24000 : 12000);
     s.addEventListener("load", function () {
       if (done) return;
       done = true;
@@ -106,5 +107,11 @@
     document.head.appendChild(s);
   }
 
-  loadScript(0);
+  var started=false;
+  window.startCv=function(){
+    if(started) return;
+    started=true;
+    emitState("loading");
+    loadScript(0);
+  };
 })();

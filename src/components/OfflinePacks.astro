@@ -1,0 +1,140 @@
+---
+const packs = [
+  ['study','三级网络技术','主库、扩展题、参考图和备考手册','/tools/ncre3/'],
+  ['files','文件工具','PDF 处理和图片工具箱','/tools/pdf/'],
+  ['focus','专注与导航','番茄钟和收藏目录，外站仍需联网','/tools/focus/'],
+  ['read','随身阅读','近期文章、动态、全年名言和一份简报快照','/archive/'],
+  ['lab','SEM 粒径分析','含 OpenCV 引擎，选图后在本机处理','/tools/particle/'],
+];
+---
+<details id="offline-packs" class="glass" data-pagefind-ignore>
+  <summary>
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
+    </svg>
+    离线下载
+    <span id="pack-count">按需保存题库和工具</span>
+    <svg class="chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+  </summary>
+  <p role="status" id="pack-status">正在检查本机缓存…</p>
+  {packs.map(([id,title,subtitle,url])=>(
+    <div data-pack={id}>
+      <div class="pack-copy"><strong>{title}</strong><span class="size"></span><small>{subtitle}</small></div>
+      <div class="actions">
+        <a href={url} hidden>打开</a>
+        <button type="button" data-action="save" disabled>下载</button>
+        <button type="button" data-action="remove" hidden>移除</button>
+      </div>
+    </div>
+  ))}
+  <p>显示的是解压后的文件大小，不含简报快照。离线包只保存在此浏览器，移除不影响刷题记录和普通浏览缓存。</p>
+</details>
+<script>
+  const panel=document.querySelector<HTMLDetailsElement>('#offline-packs')!;
+  const status=panel.querySelector<HTMLElement>('#pack-status')!;
+  const count=panel.querySelector<HTMLElement>('#pack-count')!;
+  const rows=panel.querySelectorAll<HTMLElement>('[data-pack]');
+  type State=Record<string,{bytes:number;ready:boolean;older:boolean}>;
+  const active=new Set<string>();
+  function request(action:string,id?:string):Promise<State>{
+    return new Promise((resolve,reject)=>{
+      if(!('serviceWorker' in navigator)) return reject();
+      const channel=new MessageChannel();
+      const timeout=setTimeout(()=>{channel.port1.close();reject()},action==='save'?180000:10000);
+      channel.port1.onmessage=({data})=>{
+        clearTimeout(timeout);
+        channel.port1.close();
+        if(data.error) reject(new Error(data.error));
+        else resolve(data);
+      };
+      navigator.serviceWorker.ready.then(reg=>{
+        reg.active?.postMessage({type:'offline',action,id},[channel.port2]);
+      }).catch(reject);
+    });
+  }
+  function render(state:State){
+    let saved=0;
+    for(const row of rows){
+      const id=row.dataset.pack!;
+      const item=state[id];
+      if(!item) continue;
+      const {bytes,ready,older}=item;
+      if(ready||older) saved++;
+      const size=bytes>=1e6?(bytes/1e6).toFixed(1)+' MB':Math.ceil(bytes/1000)+' KB';
+      row.querySelector('.size')!.textContent=size+(ready?' · 已保存':older?' · 有更新':'');
+      const save=row.querySelector<HTMLButtonElement>('[data-action="save"]')!;
+      const remove=row.querySelector<HTMLButtonElement>('[data-action="remove"]')!;
+      save.hidden=ready;
+      save.textContent=active.has(id)?'正在保存…':older?'更新':'下载';
+      save.disabled=!navigator.onLine||active.has(id);
+      remove.hidden=row.querySelector('a')!.hidden=!(ready||older);
+      remove.disabled=active.has(id);
+    }
+    count.textContent=saved?'已保存 '+saved+' / '+rows.length:'按需保存题库和工具';
+  }
+  let serial=0;
+  async function update(action='status',id?:string){
+    const n=++serial;
+    if(id) active.add(id);
+    try{
+      const result=await request(action,id);
+      if(id) active.delete(id);
+      if(!id&&n!==serial) return;
+      render(result);
+      status.textContent=action==='save'?'已保存，断网后可以从这里打开。':
+        action==='remove'?'已移除离线包。':navigator.onLine?'选择需要的内容，保存后断网也能用。':'当前离线，可打开已保存的内容。';
+    }catch(error){
+      if(id) active.delete(id);
+      if(!id&&n!==serial) return;
+      status.textContent=action==='status'?'离线服务暂不可用，请联网刷新页面或检查浏览器设置。':
+        error instanceof Error&&error.message==='QuotaExceededError'?'本机空间不足，请移除不用的离线包后重试。':'操作未完成，请检查网络和可用空间后重试。';
+      if(id) request('status').then(render).catch(()=>{});
+    }
+  }
+  for(const row of rows){
+    for(const btn of row.querySelectorAll<HTMLButtonElement>('button')){
+      btn.addEventListener('click',()=>{
+        for(const b of row.querySelectorAll('button')) b.disabled=true;
+        if(btn.dataset.action==='save') btn.textContent='正在保存…';
+        update(btn.dataset.action,row.dataset.pack);
+      });
+    }
+  }
+  function refresh(){if(panel.open) update()}
+  function openLink(){if(location.hash==='#offline-packs') panel.open=true}
+  panel.addEventListener('toggle',refresh);
+  window.addEventListener('hashchange',openLink);
+  window.addEventListener('online',refresh);
+  window.addEventListener('offline',refresh);
+  window.addEventListener('pageshow',refresh);
+  navigator.serviceWorker?.addEventListener('controllerchange',refresh);
+  openLink();
+</script>
+<style>
+  details {width:min(920px,calc(100% - 40px)); margin:0 auto 1.1rem; border-radius:18px; padding:0 clamp(14px,3vw,24px); scroll-margin-top:6rem}
+  summary {display:flex; align-items:center; gap:.6rem; padding:1rem 0; list-style:none; cursor:pointer; font-weight:650}
+  summary::-webkit-details-marker{display:none}
+  svg, a, strong + span {color:var(--accent)}
+  summary span {margin-left:auto; font-weight:400; font-size:.84rem; color:var(--muted)}
+  [open] .chevron {transform:rotate(180deg)}
+  [data-pack],.actions {display:flex; align-items:center; gap:.65rem; flex-wrap:wrap}
+  [data-pack] {border-top:1px solid var(--line); justify-content:space-between; padding:.85rem 0}
+  strong {font-size:.96rem}
+  .size {font-size:.8rem; margin-left:.65rem; white-space:nowrap; font-variant-numeric:tabular-nums}
+  small,p {font-size:.84rem; color:var(--muted); line-height:1.65}
+  small {display:block; margin-top:3px}
+  p {margin:.15rem 0 1rem}
+  .actions {margin-left:auto; font-size:.88rem}
+  @media(max-width:520px){
+    [data-pack] {display:grid; grid-template-columns:minmax(0,1fr) auto; gap:6px}
+    .actions {gap:2px}
+    .actions a {padding:10px 4px}
+    .actions button {padding:.65rem .5rem}
+    .size {display:block; margin:3px 0 0}
+    summary span {font-size:.76rem}
+  }
+  button {cursor:pointer; padding:.6rem .95rem; border:none; background:var(--pill); color:var(--accent); border-radius:12px; font:inherit}
+  button:disabled {cursor:default; opacity:.65}
+  button:enabled:hover,a:hover {text-decoration:underline}
+  [data-action=remove] {color:var(--muted); background:transparent}
+</style>

@@ -58,7 +58,11 @@ export const themeBootSource = `(function () {
 `;
 
 export const swRegisterSource = `if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('/sw.js', { scope: '/', updateViaCache: 'none' }).catch(function () {});
+  function registerOffline() {
+    navigator.serviceWorker.register('/sw.js', { scope: '/', updateViaCache: 'none' }).catch(function () {});
+  }
+  if (document.readyState === 'complete') registerOffline();
+  else window.addEventListener('load', registerOffline, { once: true });
 }
 `;
 
