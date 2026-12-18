@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18 07:49 UTC",
+  "updated": "2026-12-18 08:30 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-12-18",
         "tag": "Seeking Alpha",
-        "title": "6K将通过与D. Boral Acquisition的5.5亿美元合并上市",
+        "title": "高通确认将进行全球裁员，预计Alphawave部门将裁员5%",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4684206-6k-to-go-public-in-550m-merger-with-d-boral-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4684219-qualcomm-confirms-global-job-cuts-expects-5-layoff-at-alphawave-unit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -24,20 +24,30 @@
       },
       {
         "date": "2026-12-18",
-        "tag": "Investing.com",
-        "title": "消息人士称，越捷航空解决与租赁方的纠纷，为接收空客和波音飞机铺平道路",
+        "tag": "BBC Business",
+        "title": "伊丽莎白·霍姆斯（Elizabeth Holmes）试图推翻欺诈罪的定罪，称证据被隐瞒",
+        "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+        "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-18",
+        "tag": "Seeking Alpha",
+        "title": "Fairmount Biotech SPAC 以每股 10 美元的价格进行 7500 万美元的 IPO",
         "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/vietjet-settles-lessor-dispute-clearing-way-for-airbus-boeing-deliveries-sources-say-5094367",
-        "source": "Investing.com",
+        "url": "https://seekingalpha.com/news/4684205-fairmount-biotech-spac-prices-75m-ipo-at-10-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-18",
         "tag": "Investing.com",
-        "title": "Sprott Uranium Trust正在洽谈以14.6亿美元收购Yellow Cake",
+        "title": "美光发布财报后股价大跌，德国半导体股随之下挫",
         "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/sprott-uranium-trust-in-talks-to-acquire-yellow-cake-in-146b-deal-93CH-5094383",
+        "url": "https://www.investing.com/news/stock-market-news/german-semiconductor-stocks-fall-after-microns-postearnings-slump-5094405",
         "source": "Investing.com",
         "region": "en",
         "category": "投资"
@@ -45,9 +55,9 @@
       {
         "date": "2026-12-18",
         "tag": "Seeking Alpha",
-        "title": "受黑色星期五消费提振，英国11月零售销售额回升",
+        "title": "6K将通过与D. Boral Acquisition的5.5亿美元合并上市",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4684220-uk-retail-sales-rebound-in-november-as-black-friday-boosts-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4684206-6k-to-go-public-in-550m-merger-with-d-boral-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -123,16 +133,6 @@
         "category": "投资"
       },
       {
-        "date": "2026-12-18",
-        "tag": "BBC Business",
-        "title": "“网络安全的混乱阶段已经到来”——一种人工智能工具如何为黑客行为提供助力",
-        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-        "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "region": "en",
-        "category": "投资"
-      },
-      {
         "date": "2026-12-17",
         "tag": "CNBC Markets",
         "title": "芝加哥联储银行的古尔斯比警告称，人工智能正构成“危险的”通胀威胁",
@@ -204,6 +204,16 @@
       }
     ],
     "科研": [
+      {
+        "date": "2026-12-18",
+        "tag": "Nature 材料",
+        "title": "具有压缩应变硬化的结构化石英玻璃超材料",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s43246-026-01450-0",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
       {
         "date": "2026-12-18",
         "tag": "Nature 材料",
@@ -315,16 +325,6 @@
         "category": "科研"
       },
       {
-        "date": "2026-12-18",
-        "tag": "Nature 材料",
-        "title": "多层磁性隧道结中的自旋依赖性光谱响应和相干隧道效应",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-84699-2",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
         "date": "2026-12-17",
         "tag": "ScienceDaily 材料",
         "title": "海上风电场正在大规模地悄然改变着海底的地貌",
@@ -369,6 +369,26 @@
       {
         "date": "2026-12-18",
         "tag": "动区动趋",
+        "title": "MaiCoin 旗下 AMIS 獲台北金融科技獎，自研保管方案瞄準銀行與企業",
+        "summary": "MaiCoin 集團旗下 AMIS 帳聯網路科技的數位資產保管方案 AMIS Custody Solution […] 〈 MaiCoin 旗下 AMIS 獲台北金融科技獎，自研保管方案瞄準銀行與企業 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/maicoin-amis-custody-solution-wins-fintech-taipei-awards-innovation-startup/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-18",
+        "tag": "PANews",
+        "title": "币安将通过bStocks发放QQQ、SMH、AVGO等7只股票及ETF分红",
+        "summary": "PANews 12月18日消息，据官方公告，币安将为持有QQQB、SMHB、AVGOB、VSTB、STXB、SQQQB和TQQQB余额的用户通过bStocks发放Invesco QQQ Trust（QQQ）、VanEck Semiconductor ETF（SMH）、Broadcom Inc.（AVGO）、Vistra Corp.（VST）、Seagate Technology Holdings plc（STX）、ProShares UltraPro Short QQQ（S…",
+        "url": "https://www.panewslab.com/zh/articles/01a2882e-6a8d-75d0-a725-6415db18a73b",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-18",
+        "tag": "动区动趋",
         "title": "AI 能偷走比特幣？Adam Back 拆解抗量子升級：我還在買",
         "summary": "沉睡近 17 年的 1,350 枚比特幣異動，加上 OpenAI 與 Anthropic 披露密碼學數學弱點， […] 〈 AI 能偷走比特幣？Adam Back 拆解抗量子升級：我還在買 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
         "url": "https://www.blocktempo.com/adam-back-bitcoin-ai-quantum-signature-shrincs-waystone-p521-buying/",
@@ -382,16 +402,6 @@
         "title": "a16z 拆解 Stripe：從支付巨頭到 AI 代理與穩定幣底層帝國",
         "summary": "a16z 最新深度分析指出，處理全球 1.7% GDP 支付額的 Stripe 正透過收購 OpenRoute […] 〈 a16z 拆解 Stripe：從支付巨頭到 AI 代理與穩定幣底層帝國 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
         "url": "https://www.blocktempo.com/stripe-openrouter-75-billion-a16z-api-ai-agents-payments-infrastructure/",
-        "source": "动区动趋",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-18",
-        "tag": "动区动趋",
-        "title": "比特幣跌 68% 又被喊死！Onramp：本輪回撤比前三次淺",
-        "summary": "比特幣從 2025 年 10 月 6 日的 126,296 美元，跌到 12 月 5 日跌破 41,000 美 […] 〈 比特幣跌 68% 又被喊死！Onramp：本輪回撤比前三次淺 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/bitcoin-obituaries-onramp-drawdown-shallower-prior-cycles-quantum/",
         "source": "动区动趋",
         "region": "cn",
         "category": "web3"
@@ -424,16 +434,6 @@
         "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-18",
-        "tag": "PANews",
-        "title": "A股收评：创业板指高开低走跌超1%，机器人概念震荡回落",
-        "summary": "PANews 12月18日消息，据财联社报道，三大指数涨跌不一，沪指尾盘翻红，创业板指跌超1%，早盘一度涨超1%。沪深两市成交额1.35万亿，较上一个交易日缩量47亿。全市场超3700只个股下跌。盘面上，海南自贸概念爆发，海马汽车5天3板，双成药业、康芝药业、海汽集团、海南发展涨停；可控核聚变概念反复活跃，中广核技2连板，海陆重工涨停；旅游酒店概念表现活跃，峨眉山A、西安饮食涨停；电力板块盘中异动拉升，大连热电6天4板，梅雁吉祥、华电辽能双双涨停。",
-        "url": "https://www.panewslab.com/zh/articles/01a28807-4d71-76eb-bdfa-59f7d2e4ca2a",
-        "source": "PANews",
-        "region": "cn",
         "category": "web3"
       },
       {
@@ -530,11 +530,81 @@
     "科技": [
       {
         "date": "2026-12-18",
+        "tag": "钛媒体",
+        "title": "千亿抗凝药的较量，口服小分子FXIa大变局",
+        "summary": "中国分子能否搅局",
+        "url": "https://www.tmtpost.com/8245284.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-18",
+        "tag": "钛媒体",
+        "title": "给内娱卖份“换脸险”，会不会是视频模型们的好生意？",
+        "summary": "换脸已成刚需",
+        "url": "https://www.tmtpost.com/8244933.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-18",
         "tag": "开源中国",
-        "title": "苹果收紧 Apple 账户限制：新增 90 天换区等待期、中国大陆需绑定 +86 手机号",
-        "summary": "12 月 17 日，苹果更新了《更改 Apple 账户国家或地区》的支持页面内容。里面关于中国大陆的两条新规则让“换区”这件事的性质变了。 第一条从改动当天起生效：要把 Apple 账户改到中国大陆，账户必须关联一个 +86 电话号码，验证码会发到那个号码。改完之后，必须等 90 天才能再次更改所在地区。 第二条有个明确的生效日...",
-        "url": "https://www.oschina.net/news/504389",
+        "title": "qData 开源主数据平台（qData-mdm） v1.0.5 发布：新增自动调度配置方式，完善模型管理与申请操作体验",
+        "summary": "qData 开源主数据平台 v1.0.5 正式发布。 本次更新涉及数据接入、模型管理及主数据管理三大模块，重点优化任务调度配置，完善模型修改限制，并精简申请页面操作指引，进一步提升平台日常管理的便捷性。 开源地址： https://gitee.com/qiantongtech/qData-mdm 01 优化任务调度配置，简化周期性任务设置 本次更新对接入任务...",
+        "url": "https://www.oschina.net/news/504392",
         "source": "开源中国",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-18",
+        "tag": "开源中国",
+        "title": "VirtualBox 前开发者正考虑创建 fork 分支，以避免它“消亡”",
+        "summary": "\"我们为过去二十年里做出来的东西感到自豪，不想看着它消失。\" 说这句话的人是 Alexander Eichner，一名前 VirtualBox 开发者。12 月 17 日，他把这段话发在了 VirtualBox 官方仓库的 issue #1053 下面。 这条 issue 就是上一篇《甲骨文似乎已停止开发 VirtualBox 项目》提到的那个——标题叫「So, how do we go about ...",
+        "url": "https://www.oschina.net/news/504391/virtualbox-fork-likely",
+        "source": "开源中国",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-18",
+        "tag": "小众软件",
+        "title": "10 月埋雷，12 月安全更新失败，微软建议用户重装系统[Windows 11]",
+        "summary": "青小蛙表示也是第一次听微软说，建议重装系统的。 12 月 16 日，微软更新了 Windows 11 已知问题公告，确认今年 10 月份的一次系统更新，导致部分用户无法安装 12 月份的安全更新，甚至",
+        "url": "https://www.appinn.com/windows-11-update-error-0x800f081f/",
+        "source": "小众软件",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-18",
+        "tag": "IT之家",
+        "title": "上汽奥迪 E7X 旗舰 quattro 冰火庆典版上市，限时价 36.0888 万元",
+        "summary": "IT之家 12 月 18 日消息，上汽奥迪今日宣布推出奥迪 E7X 旗舰 quattro 冰火庆典版，限时臻享价 36.0888 万元。先锋 quattro 车型同步开放冰火庆典限定涂装，涂装指导价 9000 元，限时选装价 1088 元。 官方同步推出限时尊享权益，包括价值 8666 元礼包、至高 12000 元增换购补贴、首任车主整车质保、9 项奢享配置限时免费升级、专属高定车色赠送，以及金融方案、推荐奖励、流量福利、高阶辅助驾驶保障和 3 年安全顾问服务。 外观方面，…",
+        "url": "https://www.ithome.com/1/044/142.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-18",
+        "tag": "IT之家",
+        "title": "奕境 X9 两个月累计交付破万台：满配华为乾崑全栈智能，27.98 万元起",
+        "summary": "IT之家 12 月 18 日消息，奕境汽车今日宣布，自 10 月 18 日批量交付起， 奕境 X9 累计交付破 10000 台 。 连续两月霸榜 30-40 万增程大型 SUV NO.1 连续两月荣获 30 万以上增程全品类车型 NO.3 据IT之家此前报道，9 月 24 日， 奕境 X9 增程版车型上市 ，限时优惠价 27.98 万-35.98 万元；11 月 27 日， 奕境 X9 纯电版车型上市 ，限时优惠价 27.98 万元-31.98 万元。 奕境 X9 长 53…",
+        "url": "https://www.ithome.com/1/044/140.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-18",
+        "tag": "Solidot",
+        "title": "加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案",
+        "summary": "在南加州发生的一起涉及一辆大型半挂卡车的高速公路追捕行动中，警方查获了价值约 2 亿美元的被盗英伟达计算芯片。警方还发现了第二辆被盗卡车，有两人遭到逮捕。警方正在判断这起盗窃案是否属于一起更大规模犯罪计划的一部分，以及是否还有其他人涉案。被捕的两名嫌疑人分别是 25 岁的 Amrinder Singh 以及 36 岁的 Partap Rana Bhanu。由于英伟达芯片价格昂贵且供不应求，此类盗窃案频繁发生，警方为此成立了一个专门的工作组 Inland Empire Car…",
+        "url": "https://www.solidot.org/story?sid=86204",
+        "source": "Solidot",
         "region": "cn",
         "category": "科技"
       },
@@ -550,26 +620,6 @@
       },
       {
         "date": "2026-12-18",
-        "tag": "IT之家",
-        "title": "我国已建成世界上规模最大的寄递物流网络：前 11 个月业务量突破 2000 亿件，同比增长 3.0%",
-        "summary": "IT之家 12 月 18 日消息，国家邮政局今日公布 2026 年 1-11 月邮政行业运行情况，IT之家整理如下： 1—11 月，邮政行业业务收入（不包括邮政储蓄银行直接营业收入）累计完成 17155.3 亿元，同比增长 5.1%。其中，快递业务收入累计完成 14406.4 亿元，同比增长 6.3%。 1—11 月，邮政行业寄递业务量累计完成 2026.3 亿件， 同比增长 3.0% 。其中, 快递业务量累计完成 1869.9 亿件，同比增长 3.5%。 11 月份，邮政…",
-        "url": "https://www.ithome.com/1/044/050.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-18",
-        "tag": "IT之家",
-        "title": "思特威车载 CMOS 图像传感器累计出货量突破 1 亿颗，部分产品实现全流程国产化",
-        "summary": "IT之家 12 月 18 日消息，思特威昨日宣布，截至 2026 年第四季度， 思特威车载 CIS （IT之家注：CMOS 图像传感器） 累计出货量正式突破 1 亿颗 。 思特威（上海）电子科技股份有限公司 SmartSens Technology 是一家从事 CMOS 图像传感器芯片产品研发、设计和销售的企业，总部设立于上海。 官方表示， 思特威车载（AT）系列 已形成 1MP 至 8.3MP 分辨率 的完整车规 CIS 矩阵，符合 AEC-Q100、ISO 26262…",
-        "url": "https://www.ithome.com/1/044/049.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-18",
         "tag": "Engadget",
         "title": "诉讼指控Grok鼓励赌博并提供自杀指导",
         "summary": "The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.",
@@ -580,11 +630,11 @@
       },
       {
         "date": "2026-12-18",
-        "tag": "开源中国",
-        "title": "Mojo 编程语言 v1.3.0 发布，主打 GPU 编程、高性能计算和 AI 推理",
-        "summary": "今年 8 月，Mojo 正式发布 1.0 稳定版。这门曾被宣传为\"Python 的超集，C 的速度\"的编程语言，在 AI 时代明确了自己的定位： GPU 编程、高性能计算和 AI 推理 —— 这些 Python 靠 C 扩展才能触及的领域。 近日，Mojo 编程语言发布了 v1.3.0 更新，该版本里包含两项重要改动，放在一起看能看出这个语言的处境。 一、添加...",
-        "url": "https://www.oschina.net/news/504388/mojolang-1-3-0",
-        "source": "开源中国",
+        "tag": "少数派",
+        "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+        "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。 查看全文",
+        "url": "https://sspai.com/post/119798",
+        "source": "少数派",
         "region": "cn",
         "category": "科技"
       },
@@ -600,11 +650,11 @@
       },
       {
         "date": "2026-12-18",
-        "tag": "钛媒体",
-        "title": "小红书年度关键词「手搓」背后，一场正在发生的社区演变",
-        "summary": "AI降低了创造的门槛，也让社区进一步承载生活的可能。",
-        "url": "https://www.tmtpost.com/8244679.html",
-        "source": "钛媒体",
+        "tag": "雷峰网",
+        "title": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程",
+        "summary": "12 月 18 至 19 日，第九届 GAIR 全球人工智能与机器人大会将在深圳前海华侨城 JW 万豪酒店举行。主论坛之外，大会开设五个分论坛， “空间智能与多模态”是其中之一。 雷峰网雷峰网 2026 年，让 AI 从数字世界走进物理世界，成了不少论坛共同的开场白。落到这个专场，命题还要再具体一点：多模态攒下的理解能力，怎么接到空间表示与真机执行上，又怎么变成算得过账的交付。 这个专场的前身，是 2018 年 GAIR 大会首设的 计算机视觉专场 。此后八年里，Demet…",
+        "url": "https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html",
+        "source": "雷峰网",
         "region": "cn",
         "category": "科技"
       },
@@ -620,41 +670,11 @@
       },
       {
         "date": "2026-12-18",
-        "tag": "Solidot",
-        "title": "英国手语新增 100 个 AI 相关词汇",
-        "summary": "英国手语新增 100 个 AI 相关词汇和短语，其中包括 Deepfake,、AI slop、machine learning、AI psychosis、disinformation、guardrails、data bias 和 anthropomorphism。此前英国手语使用者表达这些术语只能通过逐个拼写字母的方式。聋人教师、手语语言学家和计算机专家组成的团队在英国皇家学会和爱丁堡大学的支持下共同开发了新的手语表达方式。自 2007 年以来英国手语新增了 7000 个新…",
-        "url": "https://www.solidot.org/story?sid=86201",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-18",
-        "tag": "钛媒体",
-        "title": "智能离开模型之后，2026 T-EDGE双城记释放8个信号",
-        "summary": "AI商业化进入持续验证阶段。",
-        "url": "https://www.tmtpost.com/8245442.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-18",
         "tag": "爱范儿",
         "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
         "summary": "Use agents. Have agency. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
         "url": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
         "source": "爱范儿",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-18",
-        "tag": "少数派",
-        "title": "11月音乐精选：听这6张专辑，开启新的缘分",
-        "summary": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ... 查看全文",
-        "url": "https://sspai.com/post/120946",
-        "source": "少数派",
         "region": "cn",
         "category": "科技"
       },
@@ -720,16 +740,6 @@
       },
       {
         "date": "2026-12-17",
-        "tag": "雷峰网",
-        "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
-        "summary": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。 作者丨 郑佳美 编辑丨岑 峰 刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同一个任务环境，不给它们现成的协作平台，让它们自己建立一套团队管理系统。 30 小时后，这支团队累计完成 36612 次数据库写入和 311734 次读取，整个项目的输出 Token 用量降到了此前方案的约三分之一。 没有预设好的消息…",
-        "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
-        "source": "雷峰网",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-17",
         "tag": "量子位",
         "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
         "summary": "跨本体跨任务零样本泛化",
@@ -746,16 +756,6 @@
         "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
         "source": "MIT Tech Review",
         "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-17",
-        "tag": "小众软件",
-        "title": "自建相册 Immich 紧急安全更新：上传图片可能触发远程代码执行漏洞",
-        "summary": "2026 年 12 月 16 日，开源、自托管照片管理工具 Immich 发布了 v3.4.3 版本，修复了一个严重的远程代码执行（RCE）漏洞。开发者在更新公告中明确敦促用户尽快升级。 如果你在 N",
-        "url": "https://www.appinn.com/immich-3-4-3-rce-security-update/",
-        "source": "小众软件",
-        "region": "cn",
         "category": "科技"
       },
       {
