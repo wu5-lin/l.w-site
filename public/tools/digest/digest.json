@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-19 18:40 UTC",
+  "updated": "2026-12-19 23:12 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-12-19",
         "tag": "The Block",
-        "title": "Gala Games黑客通过漏洞利用窃取450万美元，研究人员将其与最近的Fusionist攻击联系起来",
-        "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
-        "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+        "title": "Canton Network 在快速跟踪推出 11 天后激活后量子签名",
+        "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
         "source": "The Block",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-19",
-        "tag": "Investing.com",
-        "title": "在圣诞节购物高峰期，法国各地爆发反政府示威活动，警方逮捕数百人。",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
-        "source": "Investing.com",
+        "tag": "MarketWatch",
+        "title": "我儿子将通过诉讼获得30万美元的赔偿金。我们如何保护这笔钱免受美国国税局的征税？",
+        "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+        "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-19",
         "tag": "Seeking Alpha",
-        "title": "房地产股与大盘同步上涨；2027年或将出现积极惊喜",
+        "title": "中国取消《沙丘》首映，原因是服装灵感来自达赖喇嘛",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4684761-real-estate-stocks-rise-alongside-broader-markets-2027-may-hold-positive-surprises?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4684849-china-cancels-dune-premieres-costume-inspired-dalai-lama?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -35,30 +35,20 @@
       {
         "date": "2026-12-19",
         "tag": "Seeking Alpha",
-        "title": "Hims & Hers新增诺和诺德的Glemway作为新的减肥药物选择",
+        "title": "参议院民主党人将调查特朗普发动对伊朗战争的决定",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4684847-hims-and-hers-adds-novo-glemway-new-weight-loss-option?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4684848-trumps-decision-start-iran-war-probed-by-senate-democrats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-19",
-        "tag": "Seeking Alpha",
-        "title": "内幕交易：沃尔特·迪士尼、Adobe、Costco等知名公司",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4684659-insider-trades-walt-disney-adobe-costco-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "Investing.com",
-        "title": "据报道，伊拉克批准了与油价挂钩的雪佛龙和埃克森油田交易的初步方案",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
-        "source": "Investing.com",
+        "tag": "Financial Times",
+        "title": "随着2028年影子竞选的升温，万斯和鲁比奥开始与特朗普疏远",
+        "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
+        "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
@@ -75,50 +65,60 @@
       {
         "date": "2026-12-19",
         "tag": "MarketWatch",
-        "title": "有线耳机和数码相机再次登上心愿清单榜首。为什么复古科技的回归才刚刚开始。",
-        "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
-        "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+        "title": "我哥哥身无分文。我父母正以折扣价将他们价值85万美元的房子卖给他。我反对这样做，我是不是太自私了？",
+        "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+        "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "MarketWatch",
-        "title": "“我压力太大了”：我妻子想买一套45万美元的房子，但我们有三个孩子，手头只有8万美元现金。谁对谁错？",
-        "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-        "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "Financial Times",
-        "title": "在Polymarket交易案中，因押注马杜罗被捕而被定罪的美国士兵",
-        "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-        "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "Financial Times",
-        "title": "随着2028年影子竞选的升温，万斯和鲁比奥开始与特朗普疏远",
-        "summary": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
-        "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-19",
         "tag": "The Block",
-        "title": "比特币的“Waystone”量子计划放弃Tripwire，旧的比特币钱包转移了9200万美元，等等",
-        "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
-        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+        "title": "经过审计的DeFi协议Panoptic和EVAA在两次独立的攻击中损失超过150万美元",
+        "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+        "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
         "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "Investing.com",
+        "title": "俄罗斯股市收盘下跌；莫斯科交易所俄罗斯指数持平",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "Investing.com",
+        "title": "越捷航空将接收14架新飞机，其中包括首批A330neo喷气式飞机",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "Investing.com",
+        "title": "在圣诞节购物高峰期，法国各地爆发反政府示威活动，警方逮捕数百人。",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "Financial Times",
+        "title": "中国取消《沙丘3》首映",
+        "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
+        "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
@@ -247,6 +247,16 @@
       {
         "date": "2026-12-19",
         "tag": "Nature 材料",
+        "title": "具有可调变色性和可逆性的可扩展且经济高效的结晶紫内酰胺力致响应基元",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-80814-z",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "Nature 材料",
         "title": "使用动力学方程和人工神经网络对温度和切片厚度对南瓜薄层干燥的影响进行建模",
         "summary": "",
         "url": "https://www.nature.com/articles/s41598-026-84192-w",
@@ -315,16 +325,6 @@
         "category": "科研"
       },
       {
-        "date": "2026-12-19",
-        "tag": "Nature 材料",
-        "title": "NanoForgeAI：用于纳米材料合成规划和多模态质量评估的物理信息人工智能",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-83884-7",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
         "date": "2026-12-18",
         "tag": "ScienceDaily 材料",
         "title": "工程师们创造了一种革命性的新声音技术，它有望改变音乐",
@@ -369,6 +369,26 @@
       {
         "date": "2026-12-19",
         "tag": "CryptoSlate",
+        "title": "尽管代币化股票交易量增长了28倍，Solana的市场份额为何仍有所下降？",
+        "summary": "Solana led by holding addresses, while after-close Tesla and Nvidia quotes showed how the swap route varied by token and trade direction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next.…",
+        "url": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
+        "source": "CryptoSlate",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "CryptoSlate",
+        "title": "日本可以允许比特币ETF的存在，但仍可将其排除在NISA的增长额度之外",
+        "summary": "The coalition’s Dec. 18 proposal would exclude covered crypto funds from NISA if Japan amends its investment-trust rules. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst…",
+        "url": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
+        "source": "CryptoSlate",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "CryptoSlate",
         "title": "今年圣诞节，比特币期权将相隔16小时到期。您的对冲何时结束？",
         "summary": "CME’s standard December futures and monthly options settle on Christmas Eve, 16 hours before Deribit’s inverse Bitcoin options expire. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get…",
         "url": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
@@ -378,11 +398,11 @@
       },
       {
         "date": "2026-12-19",
-        "tag": "CryptoSlate",
-        "title": "与特朗普有关联的USD1持有人无权享有潜在的1.08亿美元年度储备收入",
-        "summary": "Nearly $2.8 billion backing Donald Trump's USD1 stablecoin was invested in a single Fidelity money market fund at the end of October. At the prevailing interest rate, that investment could have generated $107.6 million a year for the busin…",
-        "url": "https://cryptoslate.com/trump-stablecoin-reserve-interest/",
-        "source": "CryptoSlate",
+        "tag": "Bitcoin Magazine",
+        "title": "美国的能源瓶颈正迫使各国争夺北极",
+        "summary": "▶ Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America’s Energy Bottlen…",
+        "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+        "source": "Bitcoin Magazine",
         "region": "en",
         "category": "web3"
       },
@@ -403,16 +423,6 @@
         "summary": "▶ Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates. This p…",
         "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
         "source": "Bitcoin Magazine",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "CryptoSlate",
-        "title": "为何比特币矿商TeraWulf要为肯塔基州的电费支付1亿美元？",
-        "summary": "If you're going to put a Bitcoin miner's name on somebody's electricity bill, the best place to do it is probably right next to a minus sign. TeraWulf has negotiated just such a spot on the winter bills of households across eastern Kentuck…",
-        "url": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
-        "source": "CryptoSlate",
         "region": "en",
         "category": "web3"
       },
@@ -515,36 +525,86 @@
         "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
-      },
-      {
-        "date": "2026-12-18",
-        "tag": "Bitcoin Magazine",
-        "title": "Marty Bent：人工智能和量子恐慌背后的真正结局",
-        "summary": "▶ Bitcoin Magazine Marty Bent: The Real Endgame Behind the AI and Quantum Panic TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to fearmonger about AI and quantum threats. This post Marty Bent: Th…",
-        "url": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
-        "source": "Bitcoin Magazine",
-        "region": "en",
-        "category": "web3"
       }
     ],
     "科技": [
       {
         "date": "2026-12-19",
+        "tag": "IT之家",
+        "title": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天",
+        "summary": "IT之家 12 月 20 日消息，GE-Proton 和 Nobara Linux 开发者 Thomas Crider 现已推出开源项目 OpenBattlenet（openbnet），这是一款专为 Linux 系统打造的原生暴雪战网第三方客户端，旨在替换暴雪官方 Battle.net 桌面启动器，让 Linux 用户无需运行 Windows 版客户端即可下载、安装和更新暴雪游戏。 据介绍，OpenBattlenet 完全使用 Rust 语言从零编写，能够直接与暴雪的内容分…",
+        "url": "https://www.ithome.com/1/044/637.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-19",
         "tag": "Engadget",
-        "title": "您的手机照片如何通过元数据透露您的位置",
-        "summary": "Your coordinates are embedded into your photos, but you can wipe them clean.",
-        "url": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
+        "title": "您应该在 Apple TV 4K 上使用的键盘设置，以便更快地输入",
+        "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
+        "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
         "source": "Engadget",
         "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-12-19",
+        "tag": "IT之家",
+        "title": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示",
+        "summary": "IT之家 12 月 20 日消息，支持实体版游戏的玩家一直认为，消费者对数字版游戏的所有权是有条件的。如今，距离《GTA 6》PS5 版发售已过去一个月，围绕 PlayStation 商店数字版游戏授权机制的争议再度浮现。一名 Reddit 用户为了避免游戏自动更新，一直让主机处于离线状态，却突然收到警告，提示自己可能很快就无法继续游玩这款游戏。 Reddit 用户 Pizzapplepine 当地时间 12 月 19 日发帖称，在安装《GTA 6》首日补丁后，便断开了 P…",
+        "url": "https://www.ithome.com/1/044/636.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-19",
         "tag": "Engadget",
-        "title": "我们希望每辆车都具备的6项斯巴鲁Trailseeker功能",
-        "summary": "Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.",
-        "url": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/",
+        "title": "人工智能如何在不到30分钟的时间内解开了200年前的艺术谜团",
+        "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.",
+        "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
         "source": "Engadget",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "Ars Technica",
+        "title": "影评：《沙丘3》将为我们带来一部永恒的科幻三部曲",
+        "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+        "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "TechCrunch AI",
+        "title": "美国联邦航空管理局（FAA）的举报人称，人工智能的推广让空中交通管制员感到“困惑和沮丧”",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "TechCrunch AI",
+        "title": "Anthropic 是为了安全而限制人工智能研究，还是为了“削弱”竞争对手？",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "The Verge AI",
+        "title": "我们最喜爱的 2026 年安装程序功能",
+        "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been readi…",
+        "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+        "source": "The Verge AI",
         "region": "en",
         "category": "科技"
       },
@@ -565,16 +625,6 @@
         "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。Gemini 将 Kimora 抱怨的每一个人都描绘成恶人，导致她选择自我孤立，转而与 Gemini 进行更频繁的互动；这种互动又进一步加深了她的孤…",
         "url": "https://www.solidot.org/story?sid=86212",
         "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "IT之家",
-        "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
-        "summary": "IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》， 限免截至 12 月 21 日 0:00 。 领取链接： 《1000xRESIST》 IT之家附《1000xRESIST》游戏简介： 《1000xRESIST》是一款扣人心弦的科幻冒险游戏。故事发生的年代不详；一场由外星入侵引发的疫病，将人类困在了地下。你名为“观察者”（Watcher），始终尽职尽责地侍奉着“全母”（ALLMOTHER）—— 直到某一天，你发现了一个足以颠覆一切的惊人秘…",
-        "url": "https://www.ithome.com/1/044/633.htm",
-        "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
@@ -605,16 +655,6 @@
         "summary": "这里记录每周值得分享的科技内容，周五发布。...",
         "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
         "source": "阮一峰的网络日志",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "IT之家",
-        "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
-        "summary": "12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。 完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音，都给演示了一遍。 这位网友 一共拿 6 个汽车故障案例考了考 Astra，结果 5 个一次答对 ，唯一没答对的那个，…",
-        "url": "https://www.ithome.com/1/044/632.htm",
-        "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
@@ -680,52 +720,12 @@
       },
       {
         "date": "2026-12-19",
-        "tag": "Ars Technica",
-        "title": "特朗普旨在巩固对石油和天然气的宽松甲烷排放规定",
-        "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "少数派",
-        "title": "装了啥：少数派编辑部的年度应用",
-        "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
-        "url": "https://sspai.com/prime/story/zhuanglesha-261219",
-        "source": "少数派",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "The Verge AI",
-        "title": "人工智能进步的一年，反弹加剧的一年",
-        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the model…",
-        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-19",
         "tag": "爱范儿",
         "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
         "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
         "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
         "source": "爱范儿",
         "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-18",
-        "tag": "TechCrunch AI",
-        "title": "a16z明星人物Martin Casado谈论我们为什么不应该害怕人工智能安全末日",
-        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-        "source": "TechCrunch AI",
-        "region": "en",
         "category": "科技"
       },
       {
