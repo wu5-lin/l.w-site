@@ -5,7 +5,7 @@ const { lang } = Astro.props;
 const zh = lang === 'zh';
 const t = (cn:string, en:string) => zh ? cn : en;
 const repo = 'https://github.com/wu5-lin/liji';
-const version = 'v0.6.0';
+const version = 'v0.7.0';
 const base = '/liji/';
 const page = zh ? base : base+'en/';
 const absolute = (path:string) => new URL(path, Astro.site).href;
@@ -13,7 +13,7 @@ const file = (name:string) => repo+'/releases/download/'+version+'/'+name;
 const docs = repo+'/blob/main/';
 const guide = docs+t('README.zh-CN.md','README.md');
 const title = 'Liji · '+t('SEM 粒径分析与图像测量','SEM particle analysis and image measurement');
-const description = t('在本机测量颗粒粒径、局部面积占比与截面宽度。对照原图修正轮廓，导出可复核的测量结果。','Measure particle sizes, area fractions and widths on your computer. Check outlines against the original image and export results for review.');
+const description = t('在本机测量颗粒粒径、局部面积占比与截面宽度。保存实验进度，用独立参考物核验偏差，导出可复核的结果。','Measure particle sizes, area fractions and widths on your computer. Save your work, check measurements against a reference and export results for review.');
 const gallery = [
   ['edits', t('颗粒修正','Edit particles'), t('拆分粘连颗粒，沿实际边界重绘轮廓。','Split touching particles and trace corrected outlines.')],
   ['roi', t('局部分析','Area fraction'), t('框选区域，排除标尺和文字，核对目标掩膜。','Select a region, mask annotations and review target pixels.')],
@@ -93,14 +93,15 @@ const builds = [
     <section class="wrap details">
       <div><h2>{t('从标定开始','Start with calibration')}</h2>
         <p>{t('导入原图，标记比例尺两端并输入实际长度。在分割图上检查轮廓，修正误检后导出 CSV、掩膜与标注图。','Open an original image, mark the scale bar and enter its length. Review the outlines, correct errors, then export CSV data, masks and annotated images.')}</p>
-        <p>{t('截图为合成测试图。二维投影测量受切面、标定和分辨率影响，正式分析前请用已知尺寸样品验证。','Screenshots use synthetic fixtures. Section angle, calibration and resolution affect 2D measurements. Validate against a known dimension.')}</p>
+        <p>{t('用「几何测量」量取独立参考物，再点「精度复核」输入已知长度，查看偏差。没有标定不确定度数据时请留空。示例截图使用合成图。','Measure an independent reference under Measure. In Checks, enter its known length to see the deviation. Leave calibration uncertainty blank if unknown. Screenshots use synthetic images.')}</p>
+        <p>{t('选择「项目 → 保存项目」开启自动草稿。请保留原图和文件名，拖入 .liji 文件即可继续实验。','Choose Project → Save project to enable automatic drafts. Keep the original images and filenames. Drop the .liji file into Liji to resume.')}</p>
         <a href="/tools/particle/">{t('试用独立的网页版 SEM 工具','Try the separate web tool (Chinese)')} ↗</a>
       </div>
       <div>
         <h3 id="signing">{t('代码签名政策 · ','')}Code signing policy</h3>
         <p>{t('已提交 SignPath Foundation 申请，尚未确认获批。当前版本由 wu5-lin 在 GitHub 发布。','An application to SignPath Foundation has been submitted. Approval is unconfirmed. The current release was published by wu5-lin on GitHub.')} <a href={docs+'CODE_SIGNING.md'}>{t('完整政策','Full policy')} ↗</a></p>
         <h3 id="privacy">{t('隐私声明','Privacy')}</h3>
-        <p>{t('桌面程序在本地处理图像。导出文件可能包含路径、文件名或原图，分享前请检查。网站与下载服务另有访问日志。','The desktop app processes images locally. Check exports for paths, filenames and source images before sharing. Web and download hosts may log visits.')} <a href={docs+'PRIVACY.md'}>{t('了解详情','Details')} ↗</a></p>
+        <p>{t('桌面程序在本地处理图像。项目含文件名、坐标和保存历史，导出文件还可能包含路径或原图。分享前请检查。网站与下载服务另有访问日志。','Images are processed locally. Projects contain filenames, coordinates and saved revisions. Check exports for paths and source images before sharing. Web and download hosts may log visits.')} <a href={docs+'PRIVACY.md'}>{t('了解详情','Details')} ↗</a></p>
       </div>
     </section>
   </main>
