@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-19 07:41 UTC",
+  "updated": "2026-12-19 08:09 UTC",
   "categories": {
     "投资": [
+      {
+        "date": "2026-12-19",
+        "tag": "Investing.com",
+        "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "雪球·今日话题",
+        "title": "药明康德是比亚迪股价走势的未来预期",
+        "summary": "$比亚迪股份(01211)$ $比亚迪(SZ002594)$ $药明康德(SH603259)$ 药明康德的股价走势，很明显经历了第一波的大涨，第二波的大跌，第三波的大涨新高。 一，从2018年底的30元附近，3年半上涨到170元。 二，又从2021年7月份的高位，3年时间，下跌到35元以下。 三，从2024年9月份见底...",
+        "url": "https://xueqiu.com/2021998461/421609718",
+        "source": "雪球·今日话题",
+        "region": "cn",
+        "category": "投资"
+      },
       {
         "date": "2026-12-19",
         "tag": "Investing.com",
@@ -14,21 +34,21 @@
       },
       {
         "date": "2026-12-19",
+        "tag": "雪球·今日话题",
+        "title": "今天算了下今年亏哪里了 1.中概去年底1.08，持有50万股，今年跌了40%，目前持有110万股，今年亏损28万。 2.欧派年初持有1.5万股，去年底…",
+        "summary": "",
+        "url": "https://xueqiu.com/1515879647/421609525",
+        "source": "雪球·今日话题",
+        "region": "cn",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-19",
         "tag": "The Block",
         "title": "比特币的“Waystone”量子计划放弃Tripwire，旧的比特币钱包转移了9200万美元，等等",
         "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
         "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
         "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "Investing.com",
-        "title": "Anthropic 扩大了 Claude 在人工智能研究方面的保障措施",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
-        "source": "Investing.com",
         "region": "en",
         "category": "投资"
       },
@@ -173,31 +193,11 @@
         "category": "投资"
       },
       {
-        "date": "2026-12-18",
-        "tag": "欧洲央行",
-        "title": "欧洲央行工资跟踪指数在2027年为2.7%",
-        "summary": "",
-        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-        "source": "欧洲央行",
-        "region": "en",
-        "category": "投资"
-      },
-      {
         "date": "2026-12-17",
         "tag": "FT中文网",
         "title": "亮晴控股易主，董事会迎新面孔",
         "summary": "连锁医美诊所亮晴控股将控制权转让给昇展国际，创始人兼首席执行官留任，其丈夫则卸任董事会主席。",
         "url": "https://www.ftchinese.com/story/6217b1fd-59c6-4a20-a107-f205e042e8d6",
-        "source": "FT中文网",
-        "region": "cn",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-17",
-        "tag": "FT中文网",
-        "title": "首届卡塔尔四年展重新打捞季风与水域的记忆",
-        "summary": "从霍尔木兹海峡因战火而骤然降临的寂静，到跨越印度洋的季风航线，首届卡塔尔四年展有意识地跳出了欧美中心主义的策展框架，多哈的野心显然不止于收藏欧美艺术大师们的纪念碑。",
-        "url": "https://www.ftchinese.com/story/1f1f1982-f67d-4e49-8e2e-e41f2c2e0bdc",
         "source": "FT中文网",
         "region": "cn",
         "category": "投资"
@@ -369,9 +369,39 @@
       {
         "date": "2026-12-19",
         "tag": "PANews",
-        "title": "美股年末逼空只是仓位修补，高盛警告1月初四重支撑将同时耗尽",
-        "summary": "高盛认为，年末美股反弹主要来自仓位修补和衍生品逼空，并非趋势反转。",
-        "url": "https://www.panewslab.com/zh/articles/01a28d3e-8276-7493-90cd-59bd0a61b09d",
+        "title": "Chainlink非流通供应钱包向Coinbase存入400万枚LINK，价值约3096万美元",
+        "summary": "PANews 12月19日消息，据 Onchain Lens 监测，Chainlink 团队 11 小时前从其非流通供应钱包向 Coinbase 存入 400 万枚 LINK，价值 3096 万美元，疑似用于出售。该钱包仍持有 2540 万枚 LINK，价值 2.03 亿美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a28d57-9b2d-76c7-8373-0d166879626d",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "动区动趋",
+        "title": "美民主黨揭 100 小時議程：撤川普關稅、結束對伊朗戰事",
+        "summary": "美國眾議院民主黨領袖 Hakeem Jeffries 於 12 月 18 日公布第 120 屆新國會的「100 […] 〈 美民主黨揭 100 小時議程：撤川普關稅、結束對伊朗戰事 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/us-house-democrats-jeffries-100-hour-agenda-repeal-trump-tariffs/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "PANews",
+        "title": "此前质押超64万枚HYPE的某巨鲸再度质押38.8万枚，价值约2562万美元",
+        "summary": "PANews 12月19日消息，据 Onchain Lens 监测，一位巨鲸刚刚在 Hyperliquid 平台上质押了 38.8 万枚 HYPE，价值 2562 万美元。该巨鲸此前于 4 个月前从 FalconX 累计购入 672,134 枚 HYPE，当时价值 3757 万美元，目前已将其中约 643,911 枚 HYPE 用于质押，按当前价格计算，价值约 4252 万美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a28d48-95a1-77a2-a224-b5e0dda85c62",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "PANews",
+        "title": "德克萨斯州通过新电力费用规则，比特币矿工与AI数据中心成本或上升",
+        "summary": "PANews 12月19日消息，据 Cointelegraph 报道，德克萨斯州公用事业委员会（PUCT）批准了一项新规，可能会提高接入德克萨斯州电力可靠性委员会（ERCOT）电网的比特币矿企及 AI 数据中心的用电成本。 根据新规，输电费将基于全年的月度用电峰值来计算；对于符合条件的新增或扩容项目（容量至少达 75 兆瓦），还将设定 15 年的最低收费标准。即便企业实际用电量较低，其缴费基数也将至少按合同约定峰值需求的 85% 计算。这意味着，矿企此前通过在用电高峰期关停…",
+        "url": "https://www.panewslab.com/zh/articles/01a28d45-4311-73ef-ae36-c0eaa8af6f32",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -388,40 +418,10 @@
       },
       {
         "date": "2026-12-19",
-        "tag": "PANews",
-        "title": "过去7天CEX平台净流入超1.18万枚BTC，币安平台流入超3万枚",
-        "summary": "PANews 12月19日消息，Coinglass数据显示，过去24小时CEX平台净流出5,258.47枚BTC，其中币安平台流入1,304.65枚，Coinbase Pro平台流出5,481.32枚。过去7天CEX平台净流入11,815.48枚BTC，其中币安平台流入32,289.32枚，Coinbase Pro平台流出5,880.08枚，OKX平台流入6,574.08枚。",
-        "url": "https://www.panewslab.com/zh/articles/01a28d2b-755e-756d-92e5-5990dce92aa2",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "PANews",
-        "title": "上海警方侦破涉案超12亿元非法经营跨境期货业务案，涉及虚拟币入金",
-        "summary": "PANews 12月19日消息，据《新民晚报》报道，近日，上海警方侦破一起特大非法经营跨境期货业务案，抓获犯罪嫌疑人20余名，涉案金额超12亿元人民币。 经警方调查发现，该犯罪团伙为牟取不法利益，在境外注册金融平台公司，在国内成立多家公司并招募员工。在未经国家主管部门批准的情况下，自行开发搭建非法跨境期货交易平台及配套网页、APP，吸引投资者在其搭建的非法平台开户、以人民币或虚拟币入金，并向客户提供500倍至2000倍不等的交易杠杆，在平台从事黄金、外汇交易，平台按交易金额…",
-        "url": "https://www.panewslab.com/zh/articles/01a28d1b-eae5-7237-8d89-ac12b34490bf",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-19",
         "tag": "动区动趋",
         "title": "Anthropic 納入那斯達克 100，市值破 2 兆美元",
         "summary": "那斯達克 100 指數（Nasdaq-100）年度成分股調整將於美東時間 12 月 21 日（週一）開盤前正式 […] 〈 Anthropic 納入那斯達克 100，市值破 2 兆美元 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
         "url": "https://www.blocktempo.com/anthropic-joins-nasdaq-index-market-cap-surpasses-two-trillion-coreweave/",
-        "source": "动区动趋",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "动区动趋",
-        "title": "Scroll 遷 SCR 回以太坊主網，擬棄守 DeFi",
-        "summary": "以太坊 zkEVM Layer 2 網路 Scroll 於 12 月 18 日宣布，將原生代幣 SCR 以 1 […] 〈 Scroll 遷 SCR 回以太坊主網，擬棄守 DeFi 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/scroll-migrates-scr-token-to-ethereum-mainnet-ai-network-pivot/",
         "source": "动区动趋",
         "region": "cn",
         "category": "web3"
@@ -530,30 +530,10 @@
     "科技": [
       {
         "date": "2026-12-19",
-        "tag": "钛媒体",
-        "title": "【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
-        "summary": "（12月14日~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版",
-        "url": "https://www.tmtpost.com/8246516.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "钛媒体",
-        "title": "领克十周年，192万用户之后的增长命题",
-        "summary": "夹在银河和极氪之间，领克现在想用一辆大七座找位置。",
-        "url": "https://www.tmtpost.com/8246252.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-19",
         "tag": "IT之家",
-        "title": "数据中心成“吞电兽”：美国最大电网运营商警告明年夏天恐出现轮流停电",
-        "summary": "IT之家 12 月 19 日消息，据外媒 The Register 当地时间 17 日报道，美国最大电网运营商 PJM Interconnection（下称 PJM）希望获得 对新建数据中心实施限电 的权限，并警告称，随着电网压力不断加大， 最早到 2027 年夏季就可能需要轮流停电 。 PJM 运营高级副总裁迈克 · 布赖森回顾道，“从 2023 年起，PJM 就一直在警告，电力供需形势越来越紧张，恐怕难以维持用户所期待的供电可靠性。当初我们警告大家提防的风险，如今成了电…",
-        "url": "https://www.ithome.com/1/044/507.htm",
+        "title": "合作两年后告吹，曝现代、通用取消联合汽车开发计划",
+        "summary": "IT之家 12 月 19 日消息，据韩媒每日经济新闻消息，原定 2028 年起年产 80 万辆的现代汽车与通用汽车联合新车平台开发计划告吹。 据汽车行业 15 日消息，现代汽车已终止了与通用汽车合作开发面向北美市场的电动商用货车项目，并终止了负责开发团队的相关工作。 据IT之家此前报道，2024 年 9 月，现代汽车集团会长郑义宣与通用汽车董事长玛丽 · 博拉（Mary Barra）签署谅解备忘录， 双方合作正式启动 。但由于迟迟未能敲定美国工厂选址，供应商遴选及量产筹备工…",
+        "url": "https://www.ithome.com/1/044/522.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -561,10 +541,30 @@
       {
         "date": "2026-12-19",
         "tag": "IT之家",
-        "title": "消息称索尼 A7S4 即将发布：采用 FX5 同款传感器，机身设计风格类似 A7R6",
-        "summary": "IT之家 12 月 19 日消息，据 SonyAlphaRumors 援引五位不同的可靠消息源报道，索尼很快就会发布新款 A7S IV（A7S4）。 爆料称，索尼 A7S4 采用与 FX5 相同的 1680 万像素传感器（索尼官方宣传 FX5 有效像素数为 1660 万像素），机身设计风格与 A7R VI（A7R6）一致，售价为 4,600 欧元 （IT之家注：现汇率约合 32,983 元人民币） 。 ▲ 索尼 FX5 ▲ 索尼 Alpha 7R VI 此外，A7S4 内置…",
-        "url": "https://www.ithome.com/1/044/506.htm",
+        "title": "迈从 Ace 68 V2 电竞磁轴键盘“疾影黄”开售：RT 按键、8K 回报率，首发 234.25 元起",
+        "summary": "IT之家 12 月 19 日消息，迈从 Ace 68 V2（超竞版）电竞磁轴键盘推出“疾影黄”配色，提供环诺 / 星环磁轴与 TTC / 宝马磁轴两个版本，首发到手价 234.25 元起。 IT之家注意到，该机采用 68 配列，配备雾透拼色键帽与 磨砂金属装饰条 ；连接方式为有线连接。内部填充由铝合金定位板 + 硅胶夹心 + 纤维轴下垫 + PET 底垫 + 底棉 + 硅胶底垫组成。 性能方面，该机定位精度 0.001mm， 回报率 8K ，延迟 0.08ms 赛事级超低延…",
+        "url": "https://www.ithome.com/1/044/521.htm",
         "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "钛媒体",
+        "title": "霍家是懂传播学的",
+        "summary": "钱能让一个名字被看见，却未必能让公众永远记住。",
+        "url": "https://www.tmtpost.com/8246423.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-19",
+        "tag": "钛媒体",
+        "title": "没有验证，AI 的猜想永远只是猜想",
+        "summary": "验证才是让Ai飞起来的那道关",
+        "url": "https://www.tmtpost.com/8246464.html",
+        "source": "钛媒体",
         "region": "cn",
         "category": "科技"
       },
