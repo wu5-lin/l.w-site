@@ -1,0 +1,90 @@
+---
+import Base from '../../layouts/Base.astro';
+import { inlineScriptCsp } from '../../lib/theme-client';
+const csp = [
+  "default-src 'self'", "base-uri 'self'", "object-src 'none'", "form-action 'none'",
+  "img-src 'self' data: blob:", "connect-src 'self'",
+  `script-src 'self' ${inlineScriptCsp}`
+].join('; ') + ';';
+import '../../styles/workbench.css';
+const tabs=[
+  ['table','表格检查','M3 4h18v16H3z M3 9h18 M3 14h18 M10 9v11'],
+  ['text','文档整理','M6 3h9l4 4v14H6z M14 3v5h5 M9 12h7 M9 16h5'],
+  ['compare','回答对比','M3 4h7v16H3z M14 4h7v16h-7z M6 9h1 M17 15h1'],
+  ['math','公式转换','M4 4h16 M4 20h16 M6 4l7 8-7 8 M16 10l5 5 M21 10l-5 5'],
+  ['refs','参考文献','M5 21V3h14v18l-7-4z M9 8h6 M9 12h4'],
+  ['privacy','文本脱敏','M12 2 4 5v6q0 7 8 11 8-4 8-11V5z M8 12l3 3 5-6'],
+  ['mask','截图打码','M3 3h18v18H3z M3 13h18 M7 13v8 M12 13v8 M17 13v8 M3 17h18 M7 8h4']
+];
+---
+<Base title="AI 输出整理" description="在本机检查 Markdown 表格，导出 Excel 和 Word，对比回答，替换隐私信息或遮挡截图。">
+  <meta slot="head" http-equiv="Content-Security-Policy" content={csp} />
+  <section class="bench">
+    <a class="back" href="/tools/">← 全部工具</a>
+    <header class="bench-head">
+      <h1>AI 输出整理</h1>
+      <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h16v11H4z M7 10V7a5 5 0 0 1 10 0v3 M12 14v3"/></svg>本机处理 · 内容不上传</span>
+    </header>
+    <nav class="bench-tabs" aria-label="选择处理方式">
+      {tabs.map(([id,label,path])=><a href={'#'+id} data-view={id}><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={path}/></svg>{label}</a>)}
+    </nav>
+    <p id="purpose"></p>
+    <div id="editor" data-pagefind-ignore>
+      <div class="bench-pair">
+        <section class="sheet">
+          <div class="bench-row">
+            <label for="draft" id="source-label">原始内容</label>
+            <div class="bench-acts">
+              <button id="example">试用示例</button>
+              <button id="import-text">导入文件</button>
+              <input hidden type="file" id="text-file" accept=".md,.txt,.tsv,.bib,.ris,.tex" />
+              <button id="clear-text">清空</button>
+            </div>
+          </div>
+          <textarea id="draft" autocomplete="off" spellcheck="false" maxlength="500000"></textarea>
+          <label id="custom-label" hidden>额外遮盖的词
+            <input id="custom" autocomplete="off" spellcheck="false" maxlength="800" placeholder="姓名、单位等，用逗号分隔"/>
+          </label>
+          <label hidden id="cite-label">引用格式
+            <select id="cite-format"><option value="apa">APA</option><option value="vancouver">Vancouver</option></select>
+          </label>
+          <span class="bench-small" id="chars"></span>
+        </section>
+        <section class="sheet" id="other-panel" hidden>
+          <div class="bench-row"><label for="other">回答 B</label></div>
+          <textarea id="other" placeholder="粘贴另一份回答…" autocomplete="off" spellcheck="false" maxlength="500000"></textarea>
+        </section>
+        <section class="sheet" id="result-panel">
+          <div class="bench-row"><strong id="result-title">检查结果</strong><span class="bench-small" id="summary" aria-live="polite"></span></div>
+          <div id="preview"></div>
+          <div class="bench-acts" id="exports">
+            <button class="cta" id="export-office">导出 Excel</button>
+            <button id="copy-output">复制结果</button>
+            <button id="use-clean">用脱敏结果继续整理</button>
+            <button id="print-text">打印 / 存为 PDF</button>
+          </div>
+        </section>
+      </div>
+      <p id="feedback" role="status"></p>
+    </div>
+    <section class="sheet" id="redactor" hidden data-pagefind-ignore>
+      <div class="bench-row">
+        <label class="file-button cta">选择图片<input type="file" id="original" accept="image/jpeg,image/png,image/webp"/></label>
+        <div class="bench-acts">
+          <button id="undo" disabled>撤销一处</button>
+          <button id="clear-image" disabled>清空</button>
+          <button id="save-image" disabled>下载 PNG</button>
+        </div>
+      </div>
+      <div class="canvas-wrap">
+        <p id="empty-image">粘贴截图或选择 JPG、PNG、WebP</p>
+        <canvas id="mask-canvas" hidden aria-label="按住并拖动以遮盖，松开完成"></canvas>
+      </div>
+      <span id="metadata" role="status" class="bench-small"></span>
+    </section>
+    <aside class="bench-tip"><span id="note"></span><a href="/tools/#offline-packs">下载离线包 ↗</a></aside>
+  </section>
+</Base>
+<script>
+  import '../../lib/editor';
+</script>

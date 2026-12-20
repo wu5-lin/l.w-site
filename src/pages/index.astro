@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import { getPosts } from '../lib/posts';
 
+import TaskBar from '../components/TaskBar.astro';
 import FileDesk from '../components/FileDesk.astro';
 import Today from '../components/Today.astro';
 import Moments from '../components/Moments.astro';
@@ -47,7 +48,8 @@ const posts = await getPosts();
   </section>
   <Today />
   <section class="box quick">
-    <header><h2>常用工具</h2><button id="pick-files"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 14v6h18v-6"/></svg><span>拖入图片或 PDF · 可粘贴截图</span><b>选文件</b></button><a href="/tools/">全部工具 →</a></header>
+    <header><h2>快捷任务</h2><button id="pick-files"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 14v6h18v-6"/></svg><span>拖入图片或 PDF · 可粘贴截图</span><b>选文件</b></button><a href="/tools/">全部工具 →</a></header>
+    <TaskBar compact />
     <div>{links.map(([name,desc,path,icon])=>
       <a href={path==='links'?'/links/':'/tools/'+path+'/'}>
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d={icon}/></svg>

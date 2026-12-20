@@ -4,13 +4,44 @@
     const dialog=document.createElement('dialog');
     dialog.id='lw-command';
     dialog.setAttribute('aria-label','快捷指令');
-    dialog.innerHTML='<input type="search" aria-label="搜索指令或文章" placeholder="输入工具、页面或文章关键词…" autofocus><div></div><footer>↑ ↓ 选择　Enter 打开　Esc 关闭</footer>';
+    dialog.innerHTML=`
+      <section class="command-head">
+        <strong>快捷任务</strong><span>本机识别</span>
+        <button type="button" class="dismiss" aria-label="关闭快捷任务">×</button>
+      </section>
+      <input type="search" aria-label="搜索指令或文章" placeholder="输入任务，或搜索工具与文章" maxlength="160" autocomplete="off" autofocus>
+      <section class="command-examples" aria-label="试填指令">
+        <button type="button">图片压到 200 KB</button>
+        <button type="button">PDF 取第 3 到 8 页</button>
+        <button type="button">检查表格空值</button>
+      </section>
+      <div></div>
+      <footer aria-live="polite">↑ ↓ 选择　Enter 打开　Esc 关闭</footer>`;
     document.body.append(dialog);
     const input=dialog.querySelector('input');
     const list=dialog.querySelector('div');
     const footer=dialog.querySelector('footer');
     const hint=footer.textContent;
+    dialog.querySelector('.dismiss').onclick=()=>dialog.close();
+    const examples=dialog.querySelector('.command-examples');
+    for(const button of examples.children)button.onclick=()=>{
+      input.value=button.textContent;
+      input.focus();
+      input.select();
+      render();
+    };
     const commands=[
+      ['AI 输出整理 · 表格检查 / Excel','/tools/ai/#table'],
+      ['LaTeX 公式转换 · MathML','/tools/ai/#math'],
+      ['参考文献 · BibTeX / RIS 转 APA','/tools/ai/#refs'],
+      ['文本脱敏 · 手机号 / 邮箱 / 路径','/tools/ai/#privacy'],
+      ['截图打码 · 检查 EXIF','/tools/ai/#mask'],
+      ['图片压到 200 KB 以内','/tools/images/#kb=200'],
+      ['Markdown 转 Word / PDF · 清理格式','/tools/ai/#text'],
+      ['对比两份 AI 回答','/tools/ai/#compare'],
+      ['子网掩码 · 错因复盘','/tools/ncre3/ext.html?run=mask'],
+      ['复习今日错题','/tools/ncre3/quiz.html?run=wrong'],
+      ['Liji · 桌面图像测量','/liji/'],
       ['PDF 工具 · 合并 / 拆分 / 转图片','/tools/pdf/'],
       ['图片工具箱 · 压缩 / 裁剪 / 转换','/tools/images/'],
       ['番茄钟 · 专注 / 休息 / 白噪音','/tools/focus/'],
@@ -36,29 +67,77 @@
       [...list.children].forEach((b,i)=>b.classList.toggle('chosen',i===selected));
       list.children[selected]?.scrollIntoView({block:'nearest'});
     }
+    // Emit only known local routes and validated parameters. Never send raw task text to tools.
+    function parseTask(text){
+      const q=text.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+      if(!q)return;
+      const ai='/tools/ai/#';
+      if(/打码|遮盖|exif|去定位|抹掉|遮挡/.test(q))return ['截图打码 · 导出重新编码的 PNG',ai+'mask'];
+      if(/隐私|脱敏|匿名|敏感|手机号|身份证|去除邮箱/.test(q))return ['检查敏感内容 · 预览替换',ai+'privacy'];
+      if(/公式|latex|mathml/.test(q))return ['LaTeX 公式转换 · 预览 MathML',ai+'math'];
+      if(/参考文献|bibtex|引用格式|vancouver/.test(q))return ['参考文献 · 格式整理',ai+'refs'];
+      if(/表格|excel|xlsx|csv|查重|空值/.test(q))return ['整理表格 · 核对后导出 Excel',ai+'table'];
+      if(/对比|比较|差异/.test(q))return ['逐行对比两段文字',ai+'compare'];
+      if(/word|docx|markdown|去格式|纯文本|清理文本|整理.*回答/.test(q))return ['整理文字 · 导出 Word 或打印 PDF',ai+'text'];
+      if(/pdf|提取.*页|拆.*页/.test(q)){
+        const span=q.match(/(?:第|提取|pdf|截取|抽取)(\d{1,5})(?:页?(?:到|至|[-—~])第?(\d{1,5}))?页/);
+        const range=span&&Number(span[1])>0&&Number(span[2]||1)>0 ? span[1]+(span[2]?'-'+span[2]:'') : '';
+        const mode=/图片|png/.test(q)?'png':/拆|分开/.test(q)?'split':'pdf';
+        return ['PDF · '+(range?'第 '+range+' 页 · ':'')+({pdf:'提取或合并',png:'转 PNG',split:'逐页拆分'})[mode],
+          '/tools/pdf/#mode='+mode+(range?'&pages='+range:'')];
+      }
+      if(/子网掩码|练.*子网|掩码题/.test(q))return ['子网掩码专项 · 逐题核对网络位','/tools/ncre3/ext.html?run=mask'];
+      if(/子网/.test(q))return ['子网划分计算器','/tools/ncre3/subnet.html'];
+      if(/到期/.test(q))return ['三级网络技术 · 到期复习','/tools/ncre3/'+(/扩展/.test(q)?'ext':'quiz')+'.html?run=due'];
+      if(/错题|复习|刷题/.test(q))return ['三级网络技术 · '+(/错题/.test(q)?'错题重做':'今日速练'),
+        '/tools/ncre3/'+(/扩展/.test(q)?'ext':'quiz')+'.html?run='+(/错题/.test(q)?'wrong':'smart')];
+      const match=q.match(/(?:^|[^0-9.-])(\d+(?:\.\d+)?)(kb?|mb?|千字节|兆)(?![a-z])/);
+      if(match||/图片|压缩|照片|压图|webp|jpg|jpeg/.test(q)){
+        const kb=match?Math.floor(Number(match[1])*(/^(m|兆)/.test(match[2])?1000:1)):0;
+        if((match&&(kb<1||kb>50000))||/无损|不缩放|不改尺寸/.test(q))return ['打开图片工具箱 · 请手动核对限制','/tools/images/'];
+        const format=/jpg|jpeg/.test(q)?'jpeg':/png/.test(q)?'png':'webp';
+        return ['批量转 '+format.toUpperCase()+(kb?' · 每张 ≤ '+kb+' KB':' · 自选质量'),
+          '/tools/images/#format='+format+(kb?'&kb='+kb:'')];
+      }
+      if(/简报|资讯|热点/.test(q))return ['查看最新简报','/tools/digest/'];
+    }
     function render(){
       const q=input.value.trim();
+      examples.hidden=!!q;
       const matches=commands.filter(([name])=>name.toLowerCase().includes(q.toLowerCase()));
-      matches.push([q?'全文搜索「'+q+'」':'站内全文搜索','/search/?q='+encodeURIComponent(q)]);
+      const suggestion=parseTask(q);
+      if(suggestion){
+        const index=matches.findIndex(([,route])=>route===suggestion[1]);
+        if(index!==-1)matches.splice(index,1);
+        matches.unshift(suggestion);
+      }
+      matches.push([q?'全文搜索「'+q+'」':'站内全文搜索',q?'/search/#q='+encodeURIComponent(q):'/search/']);
       list.replaceChildren();
       for(const [name,action] of matches){
         const b=document.createElement('button');
         b.textContent=name;
-        b.onclick=()=>typeof action==='function'?action():location.assign(action);
+        if(action===suggestion?.[1])b.dataset.suggested='true';
+        b.onclick=()=>{
+          if(typeof action==='function')return action();
+          dialog.close();
+          location.assign(action);
+        };
         list.append(b);
       }
-      footer.textContent=hint;
+      footer.textContent=suggestion?'本机识别 · 回车打开工具，确认后再处理':hint;
       selected=0;
       highlight();
     }
     function open(e){
       e.preventDefault();
-      input.value='';
+      input.value=e.currentTarget?.dataset?.task||'';
       if(!dialog.open) dialog.showModal();
       input.focus();
       render();
     }
     input.oninput=render;
+    document.querySelectorAll('[data-task]').forEach(button=>button.addEventListener('click',open));
+    dialog.addEventListener('close',()=>{input.value='';list.replaceChildren()});
     dialog.addEventListener('click',e=>{if(e.target===dialog) dialog.close()});
     document.addEventListener('keydown',e=>{
       if(e.isComposing) return;
@@ -87,7 +166,7 @@
       key.textContent=navigator.platform.includes('Mac')?'⌘ K':'Ctrl K';
       trigger.append(key);
     }
-    trigger.title='快捷指令与搜索 · Ctrl / ⌘ K';
+    trigger.title='快捷任务与搜索 · Ctrl / ⌘ K';
     trigger.setAttribute('aria-label',trigger.title);
     trigger.onclick=open;
   }

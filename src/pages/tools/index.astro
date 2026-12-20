@@ -1,9 +1,10 @@
 ---
+import TaskBar from '../../components/TaskBar.astro';
 import OfflinePacks from '../../components/OfflinePacks.astro';
 import Base from '../../layouts/Base.astro';
 ---
 
-<Base title="工具" description="图片与 PDF 处理、番茄钟、收藏导航、资讯简报和学习工具。">
+<Base title="工具" description="AI 输出整理、隐私检查、图片与 PDF 处理、番茄钟、收藏导航、资讯简报和学习工具。">
   <section class="stage tools-stage">
     <div class="blobs" aria-hidden="true">
       <span class="blob blob-a"></span>
@@ -14,14 +15,25 @@ import Base from '../../layouts/Base.astro';
     <div class="stage-content">
       <div class="tools-head rise">
         <h1>工具</h1>
-        <p>日常处理文件、专注学习和浏览资讯。<a href="/links/">打开收藏导航 ↗</a></p>
+        <p>处理文件、整理回答、专注学习。<a href="/links/">打开收藏导航 ↗</a></p>
+      </div>
+      <TaskBar />
+      <div class="work-pair">
+        <a href="/tools/ai/#table">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4h18v15H3z M3 9h18 M10 9v10 M3 14h18"/></svg>
+          <div><strong>AI 输出整理</strong><span>表格检查 · Word / Excel · 回答对比</span></div><b>↗</b>
+        </a>
+        <a href="/tools/ai/#privacy">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5z M8 12l3 3 5-6"/></svg>
+          <div><strong>隐私检查</strong><span>敏感信息替换 · 截图打码 · EXIF</span></div><b>↗</b>
+        </a>
       </div>
       <OfflinePacks />
       <div class="tool-grid">
         <article class="glass tool-card rise">
           <div class="tool-icon" aria-hidden="true">图</div>
           <h2>图片工具箱</h2>
-          <p>批量压缩、居中裁剪、调整尺寸与转换格式，图片只留在本机。</p>
+          <p>按 KB 限制大小，批量裁剪、转格式和打包。</p>
           <p class="tool-links"><a href="/tools/images/">打开</a></p>
         </article>
         <article class="glass tool-card rise">
@@ -33,7 +45,7 @@ import Base from '../../layouts/Base.astro';
         <article class="glass tool-card rise">
           <div class="tool-icon" aria-hidden="true">PDF</div>
           <h2>PDF 工具</h2>
-          <p>合并、拆页、调整页序或导出 PNG，文件只在浏览器内处理。</p>
+          <p>合并、拆分、提取指定页，或导出 PNG。</p>
           <p class="tool-links"><a href="/tools/pdf/">打开</a></p>
         </article>
         <article class="glass tool-card rise d1">
@@ -44,7 +56,7 @@ import Base from '../../layouts/Base.astro';
             </svg>
           </div>
           <h2>SEM 粒径分析</h2>
-          <p>用阈值、形态学和分水岭量晶粒，图片只留在这台电脑上。</p>
+          <p>在本机分割晶粒、检查轮廓并导出测量结果。</p>
           <p class="tool-links">
             <a href="/tools/particle/">网页版</a>
             <a href="/liji/">Liji 桌面版</a>
@@ -58,7 +70,7 @@ import Base from '../../layouts/Base.astro';
             </svg>
           </div>
           <h2>资讯简报</h2>
-          <p>把公开的投资、科研、web3 和科技来源收成一页，给自己看。</p>
+          <p>浏览每日精选，对比不同来源，追踪关注的主题。</p>
           <p class="tool-links">
             <a href="/tools/digest/">打开</a>
           </p>
@@ -71,12 +83,36 @@ import Base from '../../layouts/Base.astro';
             </svg>
           </div>
           <h2>三级网络技术备考</h2>
-          <p>NCRE 三级网络技术刷题库、1666 题扩展真题库、备考手册与通关技巧，进度存本机浏览器。</p>
+          <p>今日速练、错题回顾、扩展真题与备考手册。</p>
           <p class="tool-links">
             <a href="/tools/ncre3/">打开</a>
+            <a href="/tools/ncre3/ext.html?run=mask">子网掩码专项</a>
           </p>
         </article>
       </div>
     </div>
   </section>
 </Base>
+
+<style>
+  :global(body:has(.tools-stage) .nav-bar){width:min(920px,100%)}
+  .tool-grid .tool-card{display:grid;gap:8px 12px;grid-template-columns:auto 1fr;align-items:center;padding:18px 20px}
+  .tool-grid .tool-card h2,.tool-grid .tool-card p{margin:0}
+  .tool-grid .tool-card p{grid-column:1/-1}
+  .tool-grid .tool-links{padding-top:5px}
+  .tool-grid .tool-links a{position:relative;z-index:1;text-decoration:none}
+  .tool-grid .tool-links a:hover{text-decoration:underline}
+  .tool-grid .tool-links a:first-child{position:static}
+  .tool-grid .tool-links a:first-child:before{content:'';position:absolute;inset:0}
+  .tool-grid .tool-links a:first-child:after{content:' →'}
+  .tools-head a{white-space:nowrap}
+  .work-pair{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));width:min(920px,100% - 40px);margin:17px auto}
+  .work-pair a{display:flex;align-items:center;gap:14px;padding:22px;border-radius:22px;background:linear-gradient(120deg,var(--tint),transparent),var(--glass);border:1px solid var(--line);text-decoration:none;--tone:var(--accent);--tint:var(--pill)}
+  .work-pair a+a{--tone:light-dark(#12654d,#82cbb8);--tint:#36aa931f}
+  .work-pair a:hover{border-color:var(--tone)}
+  .work-pair svg,.work-pair b{color:var(--tone);flex-shrink:0}
+  .work-pair b{margin-left:auto;font-weight:400}
+  .work-pair strong{font-size:18px}
+  .work-pair span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+  @media(max-width:700px){.work-pair{grid-template-columns:1fr;gap:10px}.work-pair a{padding:15px;gap:10px}}
+</style>
