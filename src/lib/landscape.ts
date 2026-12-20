@@ -6,6 +6,8 @@ const palettes = [
     mountains:['#ea9556','#cf6351','#91404a','#4d2d40'], water:'#571f39', ink:'#241932' },
   { name:'云水青山', sky:['#124456','#388899','#98cebe','#fff1c6'], sun:'#fffbe6',
     mountains:['#87b3a2','#589890','#236575','#164450'], water:'#0e4652', ink:'#0b2938' },
+  { name:'极光雪夜', sky:['#080e2d','#173869','#29768c','#a2dcce'], sun:'#f8fcff',
+    mountains:['#5e82a2','#385677','#1b3356','#0c213d'], water:'#092043', ink:'#07152c' },
 ];
 export const sceneNames=palettes.map(p=>p.name);
 export function sceneIndex(){
@@ -13,7 +15,7 @@ export function sceneIndex(){
     const saved=localStorage.getItem('lw.landscape');
     if(saved && sceneNames[Number(saved)]) return Number(saved);
   } catch {}
-  return 0;
+  return 3;
 }
 export function saveScene(i:number){
   try { localStorage.setItem('lw.landscape',String(i)) } catch {}
@@ -23,7 +25,7 @@ export function paint(canvas:HTMLCanvasElement, index:number) {
   const {width:w,height:h}=canvas;
   const c=canvas.getContext('2d')!;
   const p=palettes[index];
-  const portrait=h>w*1.5, night=index===0, forest=index===1;
+  const portrait=h>w*1.5, aurora=index===3, night=index===0||aurora, forest=index===1;
   const u=Math.min(w,h*1.95), sea=h*(portrait ? .79:.742);
   let seed=97236+index;
   function random(){
@@ -56,7 +58,30 @@ export function paint(canvas:HTMLCanvasElement, index:number) {
   }
   c.fillStyle=gradient(0,sea,p.sky);
   c.fillRect(0,0,w,h);
-  const sx=w*(portrait ? .63:w<h*1.55 ? .82:.746), sy=portrait ? sea-u*.39 : h*(forest ? .42:.278);
+  const sx=w*(portrait ? .63 : w<h*1.55 ? .84 : .793);
+  const sy=portrait ? sea-u*.39 : h*(w<h*1.55 ? .43 : forest ? .42 : aurora ? .325 : .278);
+  if(aurora){
+    // A folded curtain of light. The color and length of each ray depend on its position.
+    const rays=960;
+    c.save();
+    c.globalCompositeOperation='screen';
+    for(let band=0;band<3;band++){
+      const glow=gradient(-1,0,band===1?
+        ['#7045ff00','#916cff23','#9d7dff50','#61e7ff96','#4d9fff00']:
+        ['#124bfc00','#28a0ff14','#26ebcd37','#56fac4a1','#51fdc900']);
+      c.fillStyle=glow;
+      for(let i=0;i<rays;i++){
+        const t=i/rays,curve=(t-.74)*10+band*1.75;
+        const wave=.11*Math.sin(curve)+.05*Math.sin(curve*1.93)+.016*Math.sin(curve*4.1);
+        const y=sea-u*(.13+band*.079+wave+Math.pow(t-.64,2)*.48);
+        const hRay=u*(.14+.12*random()+.10*Math.sin(t*20+band)**2);
+        c.globalAlpha=(band===2?.32:1)*(.36+.32*Math.cos(t*38+band)**2+.3*random());
+        c.setTransform(1,0,hRay*(.16*Math.sin(curve)-.28),hRay,w*t,y);
+        c.fillRect(0,-1,w/rays*1.38,1);
+      }
+    }
+    c.restore();
+  }
   glow(sx,sy,u*.34,night?'#a1d7ff52':'#ffdb7ab8');
   if(night){
     for(let i=0;i<460;i++){
@@ -74,7 +99,13 @@ export function paint(canvas:HTMLCanvasElement, index:number) {
   }
   const radius=u*(night ? .044:.069);
   glow(sx,sy,radius*2.6,night?'#fff8df88':'#fff681cc');
-  disc(sx,sy,radius,p.sun);
+  if(aurora){
+    c.fillStyle=p.sun;
+    c.beginPath();
+    c.arc(sx,sy,radius*.71,-.66,Math.PI*.97);
+    c.bezierCurveTo(sx-radius*.25,sy+radius*.15,sx+radius*.37,sy-radius*.05,sx+Math.cos(-.66)*radius*.71,sy+Math.sin(-.66)*radius*.71);
+    c.fill();
+  }else disc(sx,sy,radius,p.sun);
   // Fine, wind-stretched wisps, with breaks that let the sun shine through.
   for(let i=0;i<21;i++){
     const x=w*random(),y=sea-u*(.07+random()*.29),len=u*(.04+random()*.23);
@@ -119,7 +150,11 @@ export function paint(canvas:HTMLCanvasElement, index:number) {
   slopes.forEach((values,i)=>{
     const color=p.mountains[i];
     const a=ridge(values.map(v=>sea-u*(v*(forest ? .009:.007)+random()*.026)),u*.038);
-    land(a,gradient(sea-u*.085,sea,[color,color+'a8']),sea);
+    if(aurora&&i<2){
+      land(a.map(y=>y-u*.027),gradient(sea-u*.21,sea,[i?'#91aed1':'#b9d3e8',color]),sea);
+      const faces=a.map((y,k)=>y+u*(.02*Math.sin(k*.078)+.012*Math.sin(k*.21)-.007));
+      land(faces,gradient(sea-u*.15,sea,[color,'#183852']),sea);
+    }else land(a,gradient(sea-u*.085,sea,[color,color+'a8']),sea);
     if(i>=2) a.forEach((y,j)=>{
       if(y<sea) tree(w*j/(a.length-1),y+u*.003,u*(.002+random()*.01),color);
     });
@@ -141,14 +176,48 @@ export function paint(canvas:HTMLCanvasElement, index:number) {
     c.fillRect(x,y,u*(.002+random()*.033),u*(.0004+random()*.002));
   }
   c.globalAlpha=1;
-  const shore=night ? .866:forest ? .925:.95;
+  const shore=.866;
+  if(aurora){
+    for(let i=0;i<320;i++){
+      const depth=random(),x=w*.846+u*(random()+random()-1)*(.019+.094*depth);
+      c.fillStyle=i%4?'#ffbc6055':'#ffec9e88';
+      c.fillRect(x,sea+depth*u*.064,u*(.002+.023*random()),u*.0015);
+    }
+  }
   const coast=ridge([.02,-.01,-.05,-.07,-.14,-.14,-.15,-.08,-.055,-.046,-.02,.032,.048,.035,.096].map(v=>sea-u*v),.021*u);
   land(coast,p.ink,h);
   coast.forEach((y,i)=>{
     const x=i/(coast.length-1);
     if(x>.925||x<.09) tree(w*x,y+u*.01,u*(.015+random()*.12)*(forest?1.42:.75),p.ink);
   });
-  if(night){
+  if(aurora){
+    const x=w*.845,y=coast[Math.round(.845*(coast.length-1))]+u*.008;
+    c.save();
+    c.translate(x,y);
+    c.scale(u*.112,u*.112);
+    for(const [dx,dy,size] of [[.47,.08,.98],[.7,.2,1.4],[-.68,.09,.7],[-.86,.1,.53],[-.52,.08,.78]]){
+      tree(dx,dy,size,p.ink);
+    }
+    shape('#132037',-.46,0,-.46,-.427,-.17,-.743,.5,-.32,.5,0);
+    shape('#552f32',.053,0,.053,-.35,.5,-.33,.5,-.03);
+    c.fillStyle='#132037';
+    c.fillRect(.24,-.81,.076,.32);
+    shape('#3c577b',-.187,-.762,.29,-.74,.58,-.345,.062,-.34);
+    shape('#bbd8e3',-.50,-.368,-.19,-.78,.31,-.77,.58,-.37,.049,-.395,-.19,-.704);
+    shape('#07172f',-.242,-.726,-.19,-.78,.105,-.364,.045,-.35,-.19,-.668,-.49,-.315,-.54,-.31);
+    for(const [x,y] of [[-.34,-.32],[-.168,-.32],[.122,-.26],[.296,-.26]]){
+      glow(x+.06,y+.084,.34,'#ff882788');
+      c.fillStyle='#ffdd87';
+      c.fillRect(x,y,.114,.157);
+      c.fillStyle='#61302a';
+      c.fillRect(x+.051,y,.012,.16);
+      c.fillRect(x,y+.07,.115,.013);
+    }
+    glow(-.21,-.46,.21,'#ff9b4388');
+    disc(-.21,-.46,.05,'#ffdd87');
+    shape('#bcd5e5',-.68,.055,-.22,.003,.53,-.056,.79,-.09,.52,-.01,.29,.02,-.03,.028);
+    c.restore();
+  }else if(night){
     const x=w*shore,y=coast[Math.round(shore*(coast.length-1))]+u*.009;
     c.save();
     c.translate(x,y);

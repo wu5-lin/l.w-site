@@ -1,0 +1,88 @@
+---
+import {tools} from '../lib/tool-list';
+const {home=false}=Astro.props;
+---
+<div class:list={[home?'tile-grid':'directory-grid']} id="tool-grid" data-catalog={home?'home':'all'}>
+  {tools.map(tool=>(
+    <article class:list={['tool-entry','tone-'+tool.tone,home?'tool-tile':'tool-card']}
+      data-tool={tool.id} data-default={tool.home?'yes':'no'} data-group={tool.group}
+      data-keys={home?undefined:tool.keywords} hidden={home&&!tool.home}>
+      <a href={tool.url} class="tool-main">
+        <span class="tile-icon" aria-hidden="true">
+          <svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d={tool.icon}/></svg>
+        </span>
+        <strong>{tool.name}</strong>
+        {home?<small>{tool.brief}</small>:<span class="description">{tool.desc}</span>}
+      </a>
+      {!home&&<>
+        <button type="button" class="pin-tool" aria-label={'在首页显示'+tool.name} title="在首页显示" aria-pressed={tool.home?'true':'false'}>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" width="18" height="18" stroke-width="1.7" stroke-linejoin="round"><path d="m12 3 2.9 6 6.5.9-4.7 4.6 1.1 6.4-5.8-3-5.8 3 1.1-6.4-4.7-4.6 6.5-.9z"/></svg>
+        </button>
+        <div class="entry-links">{tool.extra?.map(([text,href])=><a href={href}>{text}</a>)}<a href={tool.url} aria-label={'打开'+tool.name}>打开 →</a></div>
+      </>}
+    </article>
+  ))}
+</div>
+{home&&<p data-no-pins hidden>首页还没有常用工具。<a href="/tools/">选几个常用的工具 ↗</a></p>}
+<script>
+  import '../lib/catalog';
+</script>
+<style>
+  .tool-entry {min-width:0;position:relative;transition:background .18s,box-shadow .18s,transform .18s;--soft:color-mix(in srgb,var(--tone) 10%,transparent)}
+  .tool-entry[hidden]{display:none}
+  .tone-violet{--tone:light-dark(#8348b8,#cc9bff)}
+  .tone-indigo{--tone:light-dark(#5353bf,#a8abff)}
+  .tone-coral{--tone:light-dark(#b84924,#ff996b)}
+  .tone-sky{--tone:light-dark(#1b6cb3,#79bffc)}
+  .tone-rose{--tone:light-dark(#be3459,#ff8da7)}
+  .tone-gold{--tone:light-dark(#986112,#f6c464)}
+  .tone-green{--tone:light-dark(#156e55,#60dab5)}
+  .tone-teal{--tone:light-dark(#11757e,#7dd8df)}
+  .tool-entry .tool-main{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:11px;align-items:center;color:var(--ink);text-decoration:none;border-radius:inherit}
+  .tile-icon{color:var(--tone);background:color-mix(in srgb,var(--tone) 13%,var(--bg));width:39px;height:39px;border-radius:13px;display:grid;place-items:center;grid-row:1 / span 2}
+  .tile-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+  .tool-tile{border-radius:16px;background:var(--code);border:1px solid var(--line)}
+  .tool-tile a{padding:13px 12px;row-gap:2px}
+  .tool-tile strong{font-size:14px;line-height:1.5}
+  .tool-tile small{font-size:12px;line-height:1.5;white-space:nowrap;color:var(--muted)}
+  .directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .tool-card{background:var(--glass-solid);border:1px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:14px}
+  .tool-card .tile-icon{grid-row:auto;width:42px;height:42px}
+  .tool-card .tool-main{row-gap:15px}
+  .tool-card strong{font-size:17px;padding-right:28px}
+  .tool-card .tool-main::before{content:'';position:absolute;inset:0}
+  .description{grid-column:1/-1;font-size:14px;line-height:1.65;color:var(--muted)}
+  .entry-links{margin-top:auto;display:flex;gap:3px 12px;font-size:13px;flex-wrap:wrap}
+  .entry-links a{position:relative;color:var(--muted);text-decoration:none;line-height:2}
+  .entry-links a:last-child{margin-left:auto;color:var(--tone)}
+  .entry-links a:hover{text-decoration:underline}
+  .pin-tool{position:absolute;right:10px;top:19px;display:grid;place-items:center;width:42px;height:42px;border:none;background:transparent;color:var(--faint);cursor:pointer;border-radius:50%}
+  .pin-tool:hover{background:var(--code)}
+  .pin-tool[aria-pressed=true] svg{fill:currentColor;color:light-dark(#ad5f11,#f8be69)}
+  @media(hover:hover){
+    .tool-entry:hover {background:linear-gradient(var(--soft),var(--soft)),var(--glass-solid);transform:translateY(-2px);box-shadow:0 7px 18px var(--soft)}
+    .tool-entry:hover strong{color:var(--tone)}
+  }
+  @media(max-width:1030px) and (min-width:861px){
+    .tool-tile a{padding:12px 8px;column-gap:8px}
+    .tool-tile small{font-size:11px}
+    .tool-tile strong{font-size:13px}
+    .tile-icon{width:32px;height:34px}
+  }
+  @media(max-width:850px){.directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:610px){
+    .tile-grid{gap:7px}
+    .tool-tile .tool-main{padding:12px 2px 10px;grid-template-columns:minmax(0,1fr);justify-items:center;row-gap:7px}
+    .tool-tile strong{font-size:13px}
+    .tile-icon{grid-row:auto;width:34px;height:34px;border-radius:11px}
+    .tool-tile small{display:none}
+    .directory-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+    .tool-card{padding:14px 16px;gap:7px}
+    .tool-card .tool-main{row-gap:8px}
+    .pin-tool{top:14px}
+    .tool-card strong{font-size:16px}
+    .entry-links a{font-size:14px}
+  }
+  @media(max-width:360px){.tool-tile strong{font-size:12px}}
+  @media(prefers-reduced-motion:reduce){.tool-entry:hover{transform:none}}
+</style>

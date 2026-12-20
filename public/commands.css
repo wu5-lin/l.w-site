@@ -6,12 +6,6 @@
 #lw-command button {border-radius:10px;cursor:pointer}
 #lw-command button.chosen,#lw-command button:hover {background:var(--pill,#e78b402b);color:var(--accent,inherit)}
 #lw-command footer {padding:12px 22px;border-top:1px solid #8884;font-size:12px;color:inherit;margin:0}
-.nav-icon kbd {display:none}
-@media(min-width:760px){
-  .nav-icon:has(kbd) {display:flex;width:auto;gap:6px;padding:0 8px}
-  .nav-icon kbd {display:block;font:12px system-ui;border:1px solid var(--line);border-radius:6px;padding:2px 5px}
-}
-
 #lw-command button[data-suggested]{font-weight:620}
 #lw-command button[data-suggested]::before{content:'↳  ';color:var(--accent,inherit)}
 #lw-command input:focus{box-shadow:inset 0 -2px var(--accent,#d76c32)}
