@@ -3,6 +3,13 @@
         <input id="pictures" type="file" accept="image/jpeg,image/png,image/webp" multiple />
       </label>
       <p id="selection">支持多选，动图仅保留静态画面。</p>
+      <div class="row image-presets">
+        <span>每张上限</span>
+        <button type="button" data-kb="">不限</button>
+        {[100,200,500].map(size=><button type="button" data-kb={size}>{size} KB</button>)}
+        <label class="custom-limit"><input type="number" id="limit" min="1" max="50000" placeholder="自定" aria-label="每张上限 KB" /> KB</label>
+      </div>
+      <p id="size-hint"></p>
       <div class="options">
         <label>输出格式<select id="kind"><option value="webp">WebP</option><option value="jpeg">JPG · 白底</option><option value="png">PNG</option></select></label>
         <label>居中裁剪<select id="crop"><option value="0">原比例</option><option>1:1</option><option>4:3</option><option>3:4</option><option>16:9</option><option>9:16</option></select></label>
@@ -13,6 +20,8 @@
         <button class="primary" id="convert" disabled>开始处理</button>
         <button id="pack" disabled>打包下载</button>
         <button id="clear-pics">清空</button>
+        <button id="save-image-settings" type="button">保存为常用设置</button>
+        <button id="forget-image-settings" type="button" hidden>取消常用设置</button>
       </div>
       <p role="status" id="image-result"></p>
       <div id="previews"></div>
@@ -27,4 +36,11 @@
 #previews img{width:76px;height:70px;object-fit:contain;background:var(--code);border-radius:10px}
 #previews div{flex:1;min-width:132px}
 #previews small{display:block}
+ .pictures .image-presets{gap:6px}
+ .pictures .image-presets button{padding:8px 12px}
+ .pictures .image-presets span{margin-right:5px;font-size:14px}
+ .pictures .custom-limit input[type=number]{max-width:88px;padding:8px}
+ .pictures #size-hint{margin:8px 0;font-size:13px}
+ .pictures button[hidden]{display:none}
+ .pictures #previews article>div{min-width:min(132px,100%);overflow-wrap:anywhere}
 </style>

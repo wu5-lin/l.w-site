@@ -10,6 +10,20 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   const status=root.querySelector('#result')!;
   const docs:{file:File,doc:PDFDocument,range:string}[]=[];
 
+  let defaultRange='';
+  function applyTask(){
+    const params=new URLSearchParams(location.hash.slice(1));
+    const range=params.get('pages')||'';
+    defaultRange=/^[1-9]\d{0,4}(-[1-9]\d{0,4})?$/.test(range)?range:'';
+    const mode=params.get('mode');
+    if(mode&&['pdf','split','png'].includes(mode))root.querySelector<HTMLSelectElement>('#mode')!.value=mode;
+    if(defaultRange){
+      for(const doc of docs)doc.range=defaultRange;
+      display();
+      status.textContent='将提取每份 PDF 的第 '+defaultRange+' 页，选择文件后可修改。';
+    }
+  }
+
   function display(){
     submit.disabled=!docs.length;
     list.replaceChildren();
@@ -39,6 +53,10 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
       list.append(row);
     });
   }
+  if(root===document){
+    applyTask();
+    window.addEventListener('hashchange',applyTask);
+  }
   files.disabled=false;
   files.onchange=()=>read(Array.from(files.files||[]));
   async function read(selected:File[]){
@@ -49,7 +67,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
       try{
         const doc=await PDFDocument.load(await file.arrayBuffer());
         if(!doc.getPageCount()) throw Error();
-        docs.push({file,doc,range:''});
+        docs.push({file,doc,range:defaultRange});
       }catch{errors.push(file.name+' 无法读取，可能已加密、损坏或没有页面。')}
     }
     files.value='';

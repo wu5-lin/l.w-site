@@ -1,0 +1,39 @@
+---
+const {compact=false}=Astro.props;
+---
+<section class:list={['tasks',{compact}]} aria-label="快捷任务">
+  <button type="button" class="launch" data-task="" aria-label="快捷任务，输入你的需求">
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="m4 5 7 7-7 7M12 19h8"/></svg>
+    <span>想做什么？<em>试试「图片压到 200 KB」</em></span>
+    <kbd>Ctrl K</kbd><b aria-hidden="true">↵</b>
+  </button>
+  <div class="examples">
+    <a href="/tools/ai/#table">检查 AI 表格</a>
+    <a href="/tools/images/#kb=200">图片 ≤ 200 KB</a>
+    <a href="/tools/ai/#text">整理成 Word</a>
+    <a href="/tools/ai/#privacy">文本脱敏</a>
+    <a href="/tools/ai/#mask">截图打码</a>
+    <a href="/tools/ncre3/ext.html?run=mask">练子网掩码</a>
+  </div>
+</section>
+<style>
+  .tasks{margin:16px auto;width:min(920px,100% - 40px)}
+  .tasks.compact{width:100%;margin:14px 0}
+  .launch{display:flex;width:100%;align-items:center;gap:11px;border:1px solid color-mix(in srgb,var(--accent) 24%,var(--line));border-radius:16px;background:linear-gradient(105deg,var(--note),transparent 85%),var(--glass-solid);color:var(--accent);padding:14px 17px;font:15px var(--font);cursor:text;text-align:left}
+  .launch:hover{border-color:var(--accent)}
+  .launch span{color:var(--ink);margin-right:auto}
+  .launch em{font:14px var(--font);color:var(--muted);margin-left:8px}
+  .launch kbd{color:var(--muted);border:1px solid var(--line);font:12px var(--font);border-radius:6px;padding:3px 6px}
+  .launch b{font-size:20px;line-height:1}
+  .examples{display:flex;flex-wrap:wrap;gap:5px 19px;margin:9px 3px}
+  .examples a{font-size:13px;line-height:2;color:var(--muted);text-decoration:none}
+  .examples a:first-child,.examples a:hover{color:var(--accent)}
+  .examples a:first-child{font-weight:620}
+  @media(max-width:620px){
+    .launch{font-size:14px;padding:12px;gap:6px}
+    .launch kbd,.launch em{display:none}
+    .launch span:after{content:" 输入任务或搜索工具";color:var(--muted);font-size:13px}
+    .examples{display:grid;grid-template-columns:repeat(3,1fr);gap:3px 5px;margin:8px 0}
+    .examples a{font-size:12px;text-align:center;line-height:2.7;background:var(--code);border-radius:9px;white-space:nowrap}
+  }
+</style>

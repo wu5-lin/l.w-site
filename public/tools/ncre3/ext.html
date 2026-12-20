@@ -549,7 +549,26 @@ function pick(i){if(session.answered)return;session.answered=true;
   for(var j=0;j<opts.length;j++)opts[j].disabled=true;
   var ok=(i===q.a);opts[q.a].classList.add("right");if(!ok)opts[i].classList.add("wrong");
   grade(ok);practice.graded(ok, i);
-  var ex=$("exp");ex.innerHTML="<b>解析：</b>"+esc(q.e);ex.classList.add("show");}
+  var ex=$("exp");ex.innerHTML="<b>解析：</b>"+esc(q.e);ex.classList.add("show");
+  if(/子网掩码|该掩码/.test(q.q)){
+    function bits(choice){
+      const value=choice.trim();
+      if(/^\/\d{1,2}$/.test(value))return Number(value.slice(1));
+      if(!/^\d+(\.\d+){3}$/.test(value))return;
+      const raw=value.split('.').map(part=>Number(part).toString(2).padStart(8,'0')).join('');
+      if(/^1*0*$/.test(raw)&&raw.length===32)return raw.replace(/0+$/,'').length;
+    }
+    const answer=bits(q.o[q.a]), chosen=bits(q.o[i]);
+    if(answer<=32&&chosen<=32){
+      const tip=document.createElement('div');
+      const distance=chosen-answer;
+      tip.textContent=(distance?'你选的是 /'+chosen+'，网络位'+(distance>0?'多了 ':'少了 ')+Math.abs(distance)+' 位。':'')+
+        '正确前缀 /'+answer+' · '+('1'.repeat(answer)+'0'.repeat(32-answer)).match(/.{8}/g).join(' ');
+      tip.style.cssText='font-weight:600;margin-bottom:8px;overflow-wrap:anywhere';
+      ex.prepend(tip);
+    }
+  }
+}
 function grade(ok){var q=session.list[session.i];
   if(ok)session.right++;else{session.wrong++;session.sw.push(q);}
   state.done[q.id]=ok?1:0;
@@ -634,7 +653,13 @@ function loadChoice(){$("seq-sub").textContent="正在加载题库…";$("undone
       save();
     }
     $("usable-count").textContent=POOL.length+" 道可练，已排除 "+(CHOICE.length-POOL.length)+" 道缺图或缺少输出的题";
-    renderAll();practice.ready();}).catch(function(){$("seq-sub").textContent="题库加载较慢，点击上方或刷新重试";$("undone-count").textContent="加载失败，请刷新页面重试";var ch=$("chapters");if(ch)ch.innerHTML="<p class=\"hint\">选择题库加载失败，<button class=\"link-btn\" type=\"button\" onclick=\"loadChoice()\">点击重新加载</button></p>";});}
+    renderAll();practice.ready();
+    if(new URLSearchParams(location.search).get('run')==='mask'){
+      history.replaceState(null,'',location.pathname);
+      const ids=['X135','X605','X139','X143','X147','X151','X615','X622'];
+      const drill=ids.map(id=>CHOICE.find(q=>q.id===id)).filter(Boolean);
+      if(drill.length)begin(drill,'子网掩码专项');
+    }}).catch(function(){$("seq-sub").textContent="题库加载较慢，点击上方或刷新重试";$("undone-count").textContent="加载失败，请刷新页面重试";var ch=$("chapters");if(ch)ch.innerHTML="<p class=\"hint\">选择题库加载失败，<button class=\"link-btn\" type=\"button\" onclick=\"loadChoice()\">点击重新加载</button></p>";});}
 practice.init();
 loadChoice();
 </script>

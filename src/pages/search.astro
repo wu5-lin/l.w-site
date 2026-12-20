@@ -104,12 +104,17 @@ import Base from '../layouts/Base.astro';
         timer = setTimeout(runSearch, 160);
       });
 
-      var params = new URLSearchParams(location.search);
-      var initQ = params.get('q');
-      if (initQ) {
-        input.value = initQ;
-        runSearch();
+      function loadQuery() {
+        var hash = new URLSearchParams(location.hash.slice(1));
+        var initQ = hash.get('q') || new URLSearchParams(location.search).get('q');
+        if (hash.has('q')) history.replaceState(null, '', location.pathname);
+        if (initQ) {
+          input.value = initQ;
+          runSearch();
+        }
       }
+      loadQuery();
+      window.addEventListener('hashchange', loadQuery);
     })();
   </script>
 </Base>

@@ -78,7 +78,7 @@ export async function writeServiceWorker(root) {
     packs[id] = { urls, bytes, key: 'lw-pack-' + id + '-' + hash.digest('hex').slice(0,12) };
   }
   pack('study', ['/tools/ncre3/'], STATIC_EXTRAS);
-  pack('files', ['/tools/images/', '/tools/pdf/'], generated.filter(url => /\/pdf\.worker\..*\.js$/.test(url)));
+  pack('files', ['/tools/ai/', '/tools/images/', '/tools/pdf/'], generated.filter(url => /\/pdf\.worker\..*\.js$/.test(url)));
   pack('focus', ['/tools/focus/', '/links/']);
   pack('read', ['/now/', '/moments/', '/archive/', '/tools/digest/', ...postUrls],
     generated.filter(url => /\/quotes\..*\.json$/.test(url)));
