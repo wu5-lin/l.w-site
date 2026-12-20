@@ -1,0 +1,62 @@
+export const tools = [
+  {
+    id:'ai', name:'AI 输出整理', group:'文件', brief:'表格 · 文档 · 对比',
+    desc:'检查表格、整理文档或对比 AI 回答。', url:'/tools/ai/',
+    keywords:'AI Word Excel docx xlsx Markdown LaTeX 公式 MathML 参考文献 引用 BibTeX 格式转换 差异',
+    extra:[['Word','/tools/ai/#text'],['Excel','/tools/ai/#table'],['公式','/tools/ai/#math'],['文献','/tools/ai/#refs']],
+    icon:'M5 3h10l4 4v14H5z M14 3v5h5 M8 12h8 M8 16h5',tone:'violet',home:true,
+  },
+  {
+    id:'pdf', name:'PDF 工具', group:'文件', brief:'合并 · 拆分 · 转图',
+    desc:'合并多份文档，按页码提取、重排或转 PNG。', url:'/tools/pdf/',
+    keywords:'PDF 拆分 拆页 图片 导出 转换 zip',
+    icon:'M6 3h12a2 2 0 0 1 2 2v12H8a2 2 0 1 0 0 4h12 M6 3v14 M10 7h6 M10 11h4 M18 17v4',tone:'coral',home:true,
+  },
+  {
+    id:'images', name:'图片工具箱', group:'文件', brief:'压缩 · 裁剪 · 转换',
+    desc:'批量限制大小、裁剪和转格式，打包下载。', url:'/tools/images/',
+    keywords:'照片 图像 图片压缩 jpg png webp KB 200 缩放 预设',
+    extra:[['压到 200 KB','/tools/images/#kb=200']],
+    icon:'M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2 M3 17l6-6 5 5 3-3 4 4 M16 8a1 1 0 1 1-2 0 1 1 0 1 1 2 0',tone:'sky',home:true,
+  },
+  {
+    id:'ncre3', name:'三级网络技术', group:'学习', brief:'真题 · 模考 · 手册',
+    desc:'从今日速练开始，回顾错题、查阅备考手册。', url:'/tools/ncre3/',
+    keywords:'计算机三级 题库 NCRE 考试 复习 刷题 子网掩码',
+    extra:[['子网掩码','/tools/ncre3/ext.html?run=mask']],
+    icon:'M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14',tone:'indigo',home:true,
+  },
+  {
+    id:'focus',name:'番茄钟',group:'学习',brief:'专注 · 白噪音',
+    desc:'定时专注和休息，在风景中听白噪音。',url:'/tools/focus/',
+    keywords:'pomodoro 倒计时 沉浸 白噪声 学习',
+    extra:[['沉浸模式','/tools/focus/#immersive']],
+    icon:'M12 5a8 8 0 1 0 .01 0 M12 9v4l3 2 M9 2h6 M18 7l2-2',tone:'rose',home:true,
+  },
+  {
+    id:'links',name:'收藏导航',group:'阅读',brief:'网站 · 开源项目',
+    desc:'按用途查找实用网站、AI 服务和开源项目。',url:'/links/',
+    keywords:'网址 书签 github 推荐 导航',
+    icon:'M6 4q0-2 2-2h8q2 0 2 2v17l-6-4-6 4z M10 8h4',tone:'gold',home:true,
+  },
+  {
+    id:'privacy',name:'隐私检查',group:'文件',brief:'脱敏 · 遮盖 · EXIF',
+    desc:'替换敏感文字，给截图打码，检查图片元数据。',url:'/tools/ai/#privacy',
+    keywords:'文本脱敏 手机号 邮箱 路径 截图打码 EXIF 隐私保护',
+    extra:[['截图打码','/tools/ai/#mask']],
+    icon:'M12 2 4 5v6q0 7 8 11 8-4 8-11V5z M8 12l3 3 5-6',tone:'green',home:false,
+  },
+  {
+    id:'particle',name:'SEM 粒径分析',group:'学习',brief:'标定 · 分割 · 测量',
+    desc:'在本机分割颗粒、核对轮廓并导出测量结果。',url:'/tools/particle/',
+    keywords:'科研 SEM 电镜 图像 分析 标定 粒径 晶粒 Liji 科研工具 桌面',
+    extra:[['Liji 桌面版','/liji/'],['相关笔记','/blog/sem-ai-tool/']],
+    icon:'M13 10a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M21 13a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M12 4h.01 M7 19h.01',tone:'teal',home:false,
+  },
+  {
+    id:'digest',name:'资讯简报',group:'阅读',brief:'精选 · 热点 · 关注',
+    desc:'阅读今日简报，跟进关注话题，对照多家报道。',url:'/tools/digest/',
+    keywords:'资讯 热点 新闻 投资 科技 科研 web3 资讯简报',
+    icon:'M4 4h16v16H4z M8 8h8 M8 12h3 M8 16h3 M14 12h2v4h-2z',tone:'green',home:false,
+  },
+];

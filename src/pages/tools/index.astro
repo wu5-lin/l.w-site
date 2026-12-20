@@ -1,153 +1,82 @@
 ---
-import TaskBar from '../../components/TaskBar.astro';
-import OfflinePacks from '../../components/OfflinePacks.astro';
 import Base from '../../layouts/Base.astro';
+import ToolGrid from '../../components/ToolGrid.astro';
+import OfflinePacks from '../../components/OfflinePacks.astro';
+import {tools} from '../../lib/tool-list';
 ---
-
-<Base title="工具" description="AI 输出整理、隐私检查、图片与 PDF 处理、番茄钟、收藏导航、资讯简报和学习工具。">
-  <section class="stage tools-stage">
-    <div class="blobs" aria-hidden="true">
-      <span class="blob blob-a"></span>
-      <span class="blob blob-b"></span>
-      <span class="blob blob-c"></span>
-      <span class="blob blob-d"></span>
+<Base title="工具" description="在本机整理 AI 输出、处理图片和 PDF、检查隐私、刷题和专注。选择常用工具，直接从首页打开。">
+  <section class="toolbox">
+    <header class="toolbox-top">
+      <div>
+        <h1>工具箱</h1>
+        <p>文件在本机处理。点亮星标，把常用工具放到首页。</p>
+      </div>
+      <button type="button" class="ask" data-task="">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="m4 5 7 7-7 7M12 19h8"/></svg>
+        快捷任务 <kbd>Ctrl K</kbd>
+      </button>
+    </header>
+    <div class="tool-toolbar">
+      <label class="filter">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input id="tool-filter" type="search" placeholder="搜索工具或用途，如 Word、图片、打码…" autocomplete="off" aria-label="筛选工具" />
+        <span id="tool-count" aria-live="polite">{tools.length} 个工具</span>
+      </label>
+      <div class="groups" role="group" aria-label="工具分类">
+        {['全部','文件','学习','阅读','常用'].map(name=><button data-filter={name} aria-pressed={name==='全部'?'true':'false'}>{name}</button>)}
+      </div>
     </div>
-    <div class="stage-content">
-      <div class="tools-head rise">
-        <h1>工具</h1>
-        <p>处理文件、整理回答、专注学习。<a href="/links/">打开收藏导航 ↗</a></p>
-      </div>
-      <TaskBar />
-      <div class="work-pair">
-        <a href="/tools/ai/#table">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4h18v15H3z M3 9h18 M10 9v10 M3 14h18"/></svg>
-          <div><strong>AI 输出整理</strong><span>表格检查 · Word / Excel · 回答对比</span></div><b>↗</b>
-        </a>
-        <a href="/tools/ai/#privacy">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5z M8 12l3 3 5-6"/></svg>
-          <div><strong>隐私检查</strong><span>敏感信息替换 · 截图打码 · EXIF</span></div><b>↗</b>
-        </a>
-      </div>
-      <OfflinePacks />
-            <div class="tool-toolbar">
-              <input id="tool-filter" type="search" placeholder="筛选工具：PDF、图片、简报…" autocomplete="off" aria-label="筛选工具" />
-              <span id="tool-count" aria-live="polite">6 个工具</span>
-            </div>
-            <div class="tool-grid" id="tool-grid">
-        <article class="glass tool-card rise">
-          <div class="tool-icon" aria-hidden="true">图</div>
-          <h2>图片工具箱</h2>
-          <p>按 KB 限制大小，批量裁剪、转格式和打包。</p>
-          <p class="tool-links"><a href="/tools/images/">打开</a></p>
-        </article>
-        <article class="glass tool-card rise">
-          <div class="tool-icon" aria-hidden="true">◷</div>
-          <h2>番茄钟</h2>
-          <p>定时专注与休息，搭配白噪音和本机专注记录。</p>
-          <p class="tool-links"><a href="/tools/focus/">打开</a></p>
-        </article>
-        <article class="glass tool-card rise">
-          <div class="tool-icon" aria-hidden="true">PDF</div>
-          <h2>PDF 工具</h2>
-          <p>合并、拆分、提取指定页，或导出 PNG。</p>
-          <p class="tool-links"><a href="/tools/pdf/">打开</a></p>
-        </article>
-        <article class="glass tool-card rise d1">
-          <div class="tool-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7">
-              <circle cx="9" cy="12" r="4.2" />
-              <circle cx="15.2" cy="12" r="4.2" />
-            </svg>
-          </div>
-          <h2>SEM 粒径分析</h2>
-          <p>在本机分割晶粒、检查轮廓并导出测量结果。</p>
-          <p class="tool-links">
-            <a href="/tools/particle/">网页版</a>
-            <a href="/liji/">Liji 桌面版</a>
-            <a href="/blog/sem-ai-tool/">相关笔记</a>
-          </p>
-        </article>
-        <article class="glass tool-card rise d2">
-          <div class="tool-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
-              <path d="M5 7h14M5 12h14M5 17h9" />
-            </svg>
-          </div>
-          <h2>资讯简报</h2>
-          <p>浏览每日精选，对比不同来源，追踪关注的主题。</p>
-          <p class="tool-links">
-            <a href="/tools/digest/">打开</a>
-          </p>
-        </article>
-        <article class="glass tool-card rise d3">
-          <div class="tool-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
-            </svg>
-          </div>
-          <h2>三级网络技术备考</h2>
-          <p>今日速练、错题回顾、扩展真题与备考手册。</p>
-          <p class="tool-links">
-            <a href="/tools/ncre3/">打开</a>
-            <a href="/tools/ncre3/ext.html?run=mask">子网掩码专项</a>
-          </p>
-        </article>
-      </div>
-            <p class="tool-empty" id="tool-empty" hidden>没有找到相关工具，换个关键词试试。</p>
-          </div>
-        </section>
-
-        <script>
-            (() => {
-              const input = document.getElementById('tool-filter');
-              const count = document.getElementById('tool-count');
-              const empty = document.getElementById('tool-empty');
-              const cards = Array.from(document.querySelectorAll('#tool-grid .tool-card'));
-              if (!input || !count) return;
-              function apply() {
-                const q = input.value.trim().toLowerCase();
-                let shown = 0;
-                for (const card of cards) {
-                  const hit = !q || card.textContent.toLowerCase().includes(q);
-                  card.hidden = !hit;
-                  if (hit) shown++;
-                }
-                count.textContent = shown + ' 个工具';
-                if (empty) empty.hidden = shown !== 0;
-              }
-              input.addEventListener('input', apply);
-              apply();
-            })();
-          </script>
-      </Base>
-
+    <div class="pin-help">
+      <span id="pin-status" role="status">星标仅保存在此浏览器</span>
+      <button id="reset-pins" type="button">恢复默认</button>
+    </div>
+    <ToolGrid />
+    <div class="tool-empty" id="tool-empty" hidden>没有匹配的工具。<button id="clear-filter">显示全部</button></div>
+    <OfflinePacks />
+  </section>
+</Base>
 <style>
-  :global(body:has(.tools-stage) .nav-bar){width:min(920px,100%)}
-  .tool-grid .tool-card{display:grid;gap:8px 12px;grid-template-columns:auto 1fr;align-items:center;padding:18px 20px}
-  .tool-grid .tool-card h2,.tool-grid .tool-card p{margin:0}
-  .tool-grid .tool-card p{grid-column:1/-1}
-  .tool-grid .tool-links{padding-top:5px}
-  .tool-grid .tool-links a{position:relative;z-index:1;text-decoration:none}
-  .tool-grid .tool-links a:hover{text-decoration:underline}
-  .tool-grid .tool-links a:first-child{position:static}
-  .tool-grid .tool-links a:first-child:before{content:'';position:absolute;inset:0}
-  .tool-grid .tool-links a:first-child:after{content:' →'}
-  .tools-head a{white-space:nowrap}
-  .tool-toolbar{display:flex;align-items:center;gap:12px;width:min(920px,calc(100% - 40px));margin:18px auto 0}
-  .tool-toolbar input{flex:1;min-width:0;height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--glass);color:var(--ink);font:14px var(--font);outline:none;transition:border-color 180ms ease,background 180ms ease}
-  .tool-toolbar input::placeholder{color:var(--faint)}
-  .tool-toolbar input:focus{border-color:var(--accent);background:var(--glass-solid)}
-  .tool-toolbar span{font-size:12.5px;color:var(--faint);white-space:nowrap;font-variant-numeric:tabular-nums}
-  .tool-empty{width:min(920px,calc(100% - 40px));margin:18px auto 0;padding:26px;text-align:center;border:1px dashed var(--line);border-radius:18px;color:var(--muted);font-size:14px}
-  .tool-grid .tool-card[hidden]{display:none}
-  .work-pair{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));width:min(920px,100% - 40px);margin:17px auto}
-  .work-pair a{display:flex;align-items:center;gap:14px;padding:22px;border-radius:22px;background:linear-gradient(120deg,var(--tint),transparent),var(--glass);border:1px solid var(--line);text-decoration:none;--tone:var(--accent);--tint:var(--pill)}
-  .work-pair a+a{--tone:light-dark(#12654d,#82cbb8);--tint:#36aa931f}
-  .work-pair a:hover{border-color:var(--tone)}
-  .work-pair svg,.work-pair b{color:var(--tone);flex-shrink:0}
-  .work-pair b{margin-left:auto;font-weight:400}
-  .work-pair strong{font-size:18px}
-  .work-pair span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
-  @media(max-width:700px){.work-pair{grid-template-columns:1fr;gap:10px}.work-pair a{padding:15px;gap:10px}}
+  :global(body:has(.toolbox) .nav-bar){width:min(1088px,100%)}
+  :global(body:has(.toolbox) .footer){width:min(1088px,100% - 32px)}
+  :global(body:has(.toolbox)){background:radial-gradient(ellipse at 8% 10%,#f2a04c1e,transparent 40%),radial-gradient(ellipse at 90% 25%,#48b9af15,transparent 48%),var(--bg)}
+  .toolbox{width:min(1088px,100% - 32px);margin:40px auto}
+  .toolbox :global(#offline-packs){width:100%;margin-top:22px}
+  .toolbox-top,.tool-toolbar,.pin-help,.groups,.filter,.ask{display:flex;align-items:center;gap:12px}
+  .toolbox-top,.tool-toolbar,.pin-help{justify-content:space-between}
+  h1{margin:0;font-size:32px;letter-spacing:-.05em}
+  p{margin:3px 0 0;color:var(--muted);font-size:15px}
+  button{cursor:pointer;border:none;background:none;color:var(--muted);font:14px var(--font)}
+  button:hover{color:var(--accent)}
+  .ask{background:var(--glass-solid);border:1px solid var(--line);border-radius:14px;padding:11px 15px;gap:8px;color:var(--ink)}
+  .ask svg{color:var(--accent)}
+  kbd{font:12px var(--font);color:var(--muted);border:1px solid var(--line);padding:1px 4px;border-radius:4px}
+  .tool-toolbar{margin-top:25px;gap:22px}
+  .filter{flex:1;min-width:0;padding:0 15px;gap:10px;background:var(--glass-solid);border:1px solid var(--line);color:var(--muted);border-radius:15px}
+  .filter:focus-within{border-color:var(--accent)}
+  .filter input{flex:1;height:48px;background:none;min-width:0;color:var(--ink);border:0;outline:none;font:15px var(--font)}
+  .filter span{white-space:nowrap;font-size:13px}
+  .groups{gap:3px;padding:4px;border-radius:14px;background:var(--code)}
+  .groups button{border-radius:11px;padding:10px 17px}
+  .groups button[aria-pressed=true]{background:var(--glass-solid);color:var(--accent);box-shadow:0 2px 6px #0001;font-weight:bold}
+  .pin-help{color:var(--muted);margin:13px 3px;font-size:13px}
+  .pin-help button{font-size:13px;padding:6px 0;white-space:nowrap}
+  .tool-empty{padding:30px;text-align:center;border:1px dashed var(--line);border-radius:20px;color:var(--muted)}
+  .tool-empty button{color:var(--accent)}
+  @media(max-width:860px){
+    .tool-toolbar{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);margin-top:18px}
+    .groups button{flex:1;padding:10px 4px}
+    .toolbox{margin:22px auto}
+  }
+  @media(max-width:560px){
+    .toolbox-top{display:grid;grid-template-columns:1fr auto;gap:7px}
+    .toolbox-top>div{display:contents}
+    .toolbox-top p{grid-column:1/-1;font-size:13px}
+    .ask{grid-row:1;grid-column:2;padding:10px 12px}
+    .ask kbd{display:none}
+    h1{font-size:27px}
+    .filter{padding:0 10px;gap:6px}
+    .filter input{font-size:16px}
+    .filter input::placeholder{font-size:13px}
+    .pin-help,.pin-help button{font-size:12px}
+  }
 </style>

@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import { inlineScriptCsp } from '../../../lib/theme-client';
+import { topicRules } from '../../../lib/digest-topics';
 
 const csp = [
   "default-src 'self'",
@@ -74,7 +75,7 @@ const csp = [
     </details>
     <p role="status" id="notice"></p>
     <p class="meta" id="meta">加载中…</p>
-    <div class="news-grid" id="grid"></div>
+    <div class="news-grid" id="grid" data-topics={JSON.stringify(topicRules.map(([label,re])=>[label,re.source]))}></div>
     <div class="empty" id="empty" hidden>
       <span id="why">暂无匹配内容。</span>
       <div class="empty-actions">

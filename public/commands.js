@@ -161,11 +161,9 @@
       trigger.className='ncre-theme-btn lw-open';
       nav.append(trigger);
     }
-    if(trigger.matches('.nav-icon') && !trigger.querySelector('kbd')){
-      const key=document.createElement('kbd');
-      key.textContent=navigator.platform.includes('Mac')?'⌘ K':'Ctrl K';
-      trigger.append(key);
-    }
+    if(trigger.matches('.nav-icon') && !trigger.querySelector('kbd'))trigger.append(document.createElement('kbd'));
+    const shortcut=navigator.platform.includes('Mac')?'⌘ K':'Ctrl K';
+    document.querySelectorAll('.nav-icon kbd,[data-task] kbd').forEach(key=>key.textContent=shortcut);
     trigger.title='快捷任务与搜索 · Ctrl / ⌘ K';
     trigger.setAttribute('aria-label',trigger.title);
     trigger.onclick=open;

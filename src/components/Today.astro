@@ -1,5 +1,6 @@
 ---
 import entries from '../lib/quotes.json';
+import {sceneNames} from '../lib/landscape';
 if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !== entries.length ||
     entries.some(q => !q.author.trim() || !q.source.trim() || !q.translation.trim() ||
       !q.original.trim() || !q.lang || !q.url.startsWith('https://'))) {
@@ -16,15 +17,16 @@ const first = entries[dayAtBuild%entries.length];
 <section class="verse" data-window={JSON.stringify(windowEntries)} data-total={entries.length} data-day={dayAtBuild} aria-label="每日一言">
   <canvas class="view" aria-hidden="true"></canvas>
   <span class="star" aria-hidden="true"></span>
+  <div class="glints" aria-hidden="true"><i></i><i></i><i></i></div>
   <header>
     <span>每日一言</span><time></time>
+    <button type="button" class="reset" hidden>回到今日</button>
     <button type="button" class="shuffle">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M20 5v5h-5M4 19v-5h5M20 10a8.2 8.2 0 0 0-14.8-3M4 14a8.2 8.2 0 0 0 14.8 3"/>
       </svg>
       换一句
     </button>
-
   </header>
   <div aria-live="polite" aria-atomic="true">
     <blockquote dir="auto" lang={first.lang}>{first.original}</blockquote>
@@ -34,9 +36,11 @@ const first = entries[dayAtBuild%entries.length];
   <div class="controls">
     <button class="scenery" title="切换风景">
       <svg viewBox="0 0 24 24"><path d="M2 19 9 6l4 7 3-5 6 11Z"/><circle cx="18" cy="4" r="1.5"/></svg>
-      <span>星夜灯塔</span>
+      <span>极光雪夜</span>
     </button>
-    <button type="button" class="reset" hidden>回到今日</button>
+    <div class="scenes" role="group" aria-label="选择背景">
+      {sceneNames.map((label,i)=><button type="button" class="swatch" data-scene={i} aria-label={label} title={label}><i></i></button>)}
+    </div>
     <button class="copy" aria-label="复制原文、翻译和出处" title="复制原文、翻译和出处">
       <svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg>
     </button>
@@ -90,13 +94,22 @@ const first = entries[dayAtBuild%entries.length];
   let scene=sceneIndex();
   const draw=backdrop(card.querySelector('canvas')!);
   const name=card.querySelector('.scenery span')!;
-  name.textContent=sceneNames[scene];
-  card.querySelector('.scenery')!.addEventListener('click',()=>{
-    scene=(scene+1)%sceneNames.length;
-    saveScene(scene);
-    draw(scene);
+  const scenes=card.querySelectorAll<HTMLButtonElement>('.swatch');
+  function choose(index:number,persist=false){
+    const changed=scene!==index;
+    scene=index;
+    if(persist) saveScene(scene);
+    if(changed)draw(scene);
+    card.dataset.art=String(scene);
     name.textContent=sceneNames[scene];
-  });
+    scenes.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===scene)));
+    if(changed&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+      card.querySelector('canvas')!.animate([{opacity:.5},{opacity:1}],{duration:390,easing:'ease-out'});
+    }
+  }
+  choose(scene);
+  scenes.forEach((el,i)=>el.onclick=()=>choose(i,true));
+  card.querySelector('.scenery')!.addEventListener('click',()=>choose((scene+1)%sceneNames.length,true));
   const studio=document.querySelector<HTMLDialogElement>('.studio')!;
   const preview=studio.querySelector('canvas')!;
   const [art,formatSize,content]=studio.querySelectorAll('select');
@@ -170,12 +183,10 @@ const first = entries[dayAtBuild%entries.length];
   });
   function syncScene(){
     if(scene===sceneIndex()) return;
-    scene=sceneIndex();
-    draw(scene);
-    name.textContent=sceneNames[scene];
+    choose(sceneIndex());
   }
   window.addEventListener('pageshow',syncScene);
-  window.addEventListener('storage',e=>{if(e.key==='lw.landscape') syncScene()});
+  window.addEventListener('storage',e=>{if(!e.key||e.key==='lw.landscape') syncScene()});
   const offset = 8 * 3600000;
   const dayLength = 86400000;
   const format = new Intl.DateTimeFormat('zh-CN', {
@@ -188,7 +199,7 @@ const first = entries[dayAtBuild%entries.length];
   const shuffle = card.querySelector<HTMLButtonElement>('.shuffle')!;
   const reset = card.querySelector<HTMLButtonElement>('.reset')!;
   function show(index: number) {
-    if(shown!==index && scene===0 && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    if(shown!==index && (scene===0||scene===3) && !matchMedia('(prefers-reduced-motion: reduce)').matches){
       card.querySelector('.star')!.animate([
         {opacity:0,transform:'translate(0,0) rotate(-31deg)'},
         {opacity:1,offset:.24},
@@ -258,9 +269,16 @@ const first = entries[dayAtBuild%entries.length];
 </script>
 
 <style>
-.verse {position:relative;isolation:isolate;overflow:hidden;background:#172751;color:#fffdf3;display:flex;flex-direction:column;justify-content:space-between;min-width:0;border-radius:24px;box-shadow:var(--shadow);padding:20px 26px;gap:16px;min-height:320px}
-.view,.verse::before {position:absolute;inset:0;width:100%;height:100%;z-index:-2}
-.verse::before {content:'';z-index:-1;background:linear-gradient(90deg,#050d25bd,#07142c77 44%,transparent 72%)}
+.verse {display:flex;flex-direction:column;justify-content:space-between;min-width:0;padding:25px 30px 24px 38px;gap:18px;min-height:350px;color:#fffdf7}
+.view,.verse::before {position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
+.verse::before {content:'';z-index:-1;background:linear-gradient(90deg,#030e24bf 0%,#050e228a 40%,#07172d70 64%,transparent 79%),linear-gradient(0deg,#07132c88,transparent 32%)}
+.glints{display:none;position:absolute;inset:0;pointer-events:none;z-index:-1}
+.verse:is([data-art='0'],[data-art='3']) .glints{display:block}
+.glints i{position:absolute;left:69%;top:22%;width:4px;aspect-ratio:1;background:white;box-shadow:0 0 9px 2px #a8e7ffad;border-radius:50%;animation:glint 4s ease-in-out infinite}
+.glints i:nth-child(2){left:93%;top:32%;animation-delay:-2.6s;scale:.6}
+.glints i:nth-child(3){left:73%;top:14%;animation-delay:-1s;scale:.45}
+@keyframes glint{0%,100%{opacity:.05}52%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.glints i{animation:none;opacity:.65}}
 .star {position:absolute;top:4%;right:0;width:100px;height:2px;border-radius:100%;background:linear-gradient(90deg,#fff,transparent);box-shadow:0 0 5px #bbdeff55;opacity:0;pointer-events:none}
 .verse header,.controls {display:flex;align-items:center;gap:9px;flex-wrap:wrap;justify-content:flex-start}
 .verse header {font-size:13px;letter-spacing:.06em}
@@ -270,16 +288,27 @@ time {font-size:12px;color:#f1f0ff;border-left:1px solid #ffffff6b;padding-left:
 .verse button:not([hidden]) {display:inline-flex;align-items:center;gap:6px;backdrop-filter:blur(8px)}
 .verse button:hover,.verse button:focus-visible {background:#ffffff35;outline-color:white}
 .verse .copy,.verse .shuffle {margin-left:auto}
+.verse .reset:not([hidden]){margin-left:auto}
+.verse .reset:not([hidden])+.shuffle{margin-left:0}
 .verse .copy {padding:8px}
 .verse .reset {background:transparent;border:0;padding:4px}
 .verse svg {width:16px;height:16px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.verse [aria-live] {width:64%;text-shadow:0 1px 9px #030e1c88;overflow-wrap:anywhere}
-blockquote {margin:0;font:italic 500 clamp(22px,2.25vw,30px)/1.22 Georgia,serif;text-wrap:balance}
+.verse [aria-live] {width:min(64%,490px);text-shadow:0 1px 9px #030e1c88;overflow-wrap:anywhere}
+blockquote {margin:0;font:italic 500 clamp(23px,2.42vw,32px)/1.24 Georgia,serif;text-wrap:balance}
 blockquote:lang(ja),blockquote:lang(lzh) {font-style:normal;font-size:21px}
 p {margin:12px 0 10px;font:15px/1.65 var(--font);text-wrap:pretty}
 cite {text-wrap:balance;display:block;font:13px/1.5 var(--font);color:#f5f1e9}
 cite::before {content:'— ';opacity:.8}
+.verse cite a{text-decoration:none;color:inherit;opacity:.91}
 .verse cite a:hover {color:white;text-decoration:underline}
+.scenes {display:flex;align-items:center;gap:1px}
+.verse button.swatch{width:29px;min-height:34px;justify-content:center;border:0;background:none;padding:0;backdrop-filter:none}
+.swatch i{width:19px;height:19px;border-radius:50%;background:linear-gradient(145deg,#5261cb,#ffc6b2);box-shadow:0 0 0 1px #fff3}
+.swatch[data-scene="1"] i{background:linear-gradient(145deg,#b4455b,#ffcf73)}
+.swatch[data-scene="2"] i{background:linear-gradient(145deg,#23808b,#ffe9b8)}
+.swatch[data-scene="3"] i{background:linear-gradient(145deg,#544ad1,#24e8b0 80%)}
+.swatch[aria-pressed="true"] i{box-shadow:0 0 0 2px #142344,0 0 0 3.5px white}
+.swatch:hover i{transform:scale(1.08)}
 .verse output:empty {display:none}
 .verse output:not(:empty) {position:absolute;bottom:62px;right:18px;padding:6px 12px;background:#061021e6;font-size:13px;border-radius:12px}
 .studio {width:min(740px,94vw);margin:auto;border:none;color:var(--ink);background:var(--bg);border-radius:24px;padding:18px}
@@ -304,16 +333,36 @@ cite::before {content:'— ';opacity:.8}
 .studio .save:not([href]) {opacity:.55;pointer-events:none}
 .studio .save {padding:8px 14px;border-radius:24px;background:var(--accent);color:var(--bg);margin-left:auto}
 @media(max-width:760px){
-  .verse {padding:15px;min-height:310px;gap:12px}
+  .verse {padding:15px 19px 17px;min-height:280px;gap:15px}
   .verse [aria-live] {width:74%}
+  .verse cite{text-wrap:pretty}
   blockquote {font-size:21px}
   p {font-size:14px;line-height:1.55}
   .controls,.verse header {gap:5px}
   .verse button {padding:6px 9px;font-size:12px}
-  .verse::before {background:linear-gradient(92deg,#040f26cd,#0d153166 60%,transparent 91%)}
+  .verse::before {background:linear-gradient(95deg,#040f26d6,#0a143678 62%,transparent 85%),linear-gradient(180deg,#020b2066,transparent 52%,#020a2280)}
+  .verse button.swatch{padding:0;width:26px}
+  .swatch i{width:16px;height:16px}
+  .verse .reset:not([hidden]){padding:5px;font-size:12px}
+  .verse:has(.reset:not([hidden])) time{display:none}
+  .glints i{top:47%}
   .verse header {letter-spacing:0}
   time {padding-left:6px}
   .studio {padding:12px}
 }
-@media(max-width:365px){.verse {padding:12px}.verse button {padding-inline:7px}.scenery svg {display:none}}
+@media(min-width:761px) and (max-width:975px){
+  .verse{padding:22px}
+  .verse [aria-live]{width:70%}
+}
+@media(max-width:415px){
+  .verse{padding-inline:14px}
+  .scenery svg{display:none}
+  .verse .scenery{font-size:11px;padding-inline:6px}
+  .verse .controls{gap:4px}
+  .verse .poster{padding-inline:7px}
+}
+@media(max-width:355px){
+ .verse .scenes{display:none}
+ .verse header time{font-size:11px}
+}
 </style>
