@@ -1,117 +1,238 @@
 ---
 import Base from '../layouts/Base.astro';
-import PostList from '../components/PostList.astro';
-import { getPosts } from '../lib/posts';
-
+import { getPosts, formatDate } from '../lib/posts';
 import TaskBar from '../components/TaskBar.astro';
 import FileDesk from '../components/FileDesk.astro';
 import Today from '../components/Today.astro';
 import Moments from '../components/Moments.astro';
 import '../styles/home.css';
+
 const links = [
-  ['PDF 工具','合并 · 拆分 · 转图片','pdf','M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6 M9 17h4'],
-  ['资讯简报','精选 · 热点 · 关注','digest','M3 4h18v16H3z M7 8h10 M7 12h4 M7 16h4 M15 12h2v4h-2z'],
-  ['三级网络技术','题库 · 模考 · 手册','ncre3','M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14'],
-  ['图片工具箱','压缩 · 裁剪 · 转换','images','M3 4h18v16H3z M3 17l6-6 4 4 3-3 5 5 M16 8h.1'],
-  ['番茄钟','专注 · 休息 · 白噪音','focus','M12 5a8 8 0 1 0 .01 0 M10 2h4 M12 9v4l3 2'],
-  ['收藏导航','常用网站 · 开源项目','links','M6 4h12v17l-6-4-6 4z'],
+  ['PDF 工具', '合并 · 拆分 · 转图片', 'pdf', 'M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6 M9 17h4'],
+  ['资讯简报', '精选 · 热点 · 关注', 'digest', 'M3 4h18v16H3z M7 8h10 M7 12h4 M7 16h4 M15 12h2v4h-2z'],
+  ['三级网络技术', '题库 · 模考 · 手册', 'ncre3', 'M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14'],
+  ['图片工具箱', '压缩 · 裁剪 · 转换', 'images', 'M3 4h18v16H3z M3 17l6-6 4 4 3-3 5 5 M16 8h.1'],
+  ['番茄钟', '专注 · 休息 · 白噪音', 'focus', 'M12 5a8 8 0 1 0 .01 0 M10 2h4 M12 9v4l3 2'],
+  ['收藏导航', '常用网站 · 开源项目', 'links', 'M6 4h12v17l-6-4-6 4z'],
 ];
+
 const posts = await getPosts();
+const feature = posts[0];
+const recent = posts.slice(1, 3);
+const postHref = (post) => `/blog/${post.id}/`;
+const dateOf = (post) => post.data.date.toISOString().slice(0, 10);
 ---
 
 <Base>
   <link slot="head" rel="preload" as="image" href="/avatar.webp" type="image/webp" />
-<div class="desk"><div class="welcome"><section class="profile">
-          <div class="avatar-ring">
-            <img
-              class="avatar"
-              src="/avatar.webp"
-              width="128"
-              height="128"
-              alt="像素画：一只小狗抱着太阳"
-            />
-          </div>
-          <h1>lw</h1><p>记录生活，折腾网站和小工具。</p>
-          <p class="tagline">Stay hungry, stay foolish.</p>
-          <div class="social">
-            <a href="https://github.com/wu5-lin" rel="me noreferrer" target="_blank" aria-label="GitHub">
-              <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.47c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-            </a>
-            <a href="https://x.com/JayLynn_lw" rel="me noreferrer" target="_blank" aria-label="X">
-              <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M9.33 6.77 14.7.5h-1.27L8.77 5.89 5.08.5H.5l5.64 8.21L.5 15.5h1.27l4.93-5.74 3.94 5.74H15.5L9.33 6.77Zm-1.75 2.03-.57-.82L2.3 1.47h1.95l3.66 5.24.57.82 4.76 6.81H11.3L7.58 8.8Z"/></svg>
-            </a>
-            <a href="#contact" id="mail-link" data-u="hello" data-d="jalen.ccwu.cc" aria-label="发送邮件">
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
-            </a>
-          </div>
-    <div class="about"><a href="/now/">最近在忙什么 ↗</a> · <a href="/liji/">Liji 开源项目</a></div>
-  </section>
-  <Today />
-  <section class="box quick">
-    <header><h2>快捷任务</h2><button id="pick-files"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 14v6h18v-6"/></svg><span>拖入图片或 PDF · 可粘贴截图</span><b>选文件</b></button><a href="/tools/">全部工具 →</a></header>
-    <TaskBar compact />
-    <div>{links.map(([name,desc,path,icon])=>
-      <a href={path==='links'?'/links/':'/tools/'+path+'/'}>
-        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d={icon}/></svg>
-        <strong>{name}</strong><small>{desc}</small>
-      </a>)}</div>
-    <nav id="resume-tools" aria-label="接着上次" hidden></nav>
-  </section></div>
-  <div class="reading">
-    <section class="box"><header><h2>最近文章</h2><a href="/archive/">归档 →</a></header>
-      <PostList posts={posts.slice(0,3)} />
+
+  <div class="desk">
+    <div class="welcome">
+      <section class="profile">
+        <div class="avatar-ring">
+          <img
+            class="avatar"
+            src="/avatar.webp"
+            width="128"
+            height="128"
+            alt="像素画：一只小狗抱着太阳"
+          />
+        </div>
+        <h1>lw</h1>
+        <p class="lead">记录生活，折腾网站和小工具。</p>
+        <p class="tagline">Stay hungry, stay foolish.</p>
+        <div class="social">
+          <a href="https://github.com/wu5-lin" rel="me noreferrer" target="_blank" aria-label="GitHub">
+            <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.47c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          </a>
+          <a href="https://x.com/JayLynn_lw" rel="me noreferrer" target="_blank" aria-label="X">
+            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M9.33 6.77 14.7.5h-1.27L8.77 5.89 5.08.5H.5l5.64 8.21L.5 15.5h1.27l4.93-5.74 3.94 5.74H15.5L9.33 6.77Zm-1.75 2.03-.57-.82L2.3 1.47h1.95l3.66 5.24.57.82 4.76 6.81H11.3L7.58 8.8Z"/></svg>
+          </a>
+          <a href="#contact" id="mail-link" data-u="hello" data-d="jalen.ccwu.cc" aria-label="发送邮件">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+          </a>
+        </div>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span> 静态站点 · 工具本地运行</p>
+        <div class="about">
+          <a href="/now/">最近在忙什么 ↗</a>
+          <a href="/liji/">Liji 开源项目</a>
+        </div>
+      </section>
+
+      <Today />
+    </div>
+
+    <section class="box quick">
+      <header>
+        <h2>快捷任务</h2>
+        <div class="quick-head-right">
+          <button id="pick-files" type="button" title="拖入图片或 PDF · 可粘贴截图">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 14v6h18v-6"/></svg>
+            <span>拖入图片或 PDF · 可粘贴截图</span>
+            <b>选文件</b>
+          </button>
+          <a href="/tools/">全部工具 →</a>
+        </div>
+      </header>
+      <TaskBar compact />
+      <div class="tile-grid">
+        {links.map(([name, desc, path, icon]) => (
+          <a
+            class="tool-tile"
+                        href={path === 'links' ? '/links/' : `/tools/${path}/`}
+                      >
+            <span class="tile-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d={icon}/></svg>
+            </span>
+            <span class="tile-body">
+              <strong>{name}</strong>
+              <small>{desc}</small>
+            </span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </a>
+        ))}
+      </div>
+      <nav id="resume-tools" aria-label="接着上次" hidden></nav>
     </section>
-    <section class="box"><header><h2>碎碎念</h2><a href="/moments/">全部动态 →</a></header>
+
+      <div class="reading">
+    <section class="box reading-main">
+      <header>
+        <h2>最近文章</h2>
+        <a href="/archive/">归档 →</a>
+      </header>
+
+      {feature && (
+        <a class="post-feature" href={postHref(feature)}>
+          <span class="post-index" aria-hidden="true">01</span>
+          <span class="post-main">
+            <span class="post-meta">
+              <time datetime={dateOf(feature)}>{formatDate(feature.data.date)}</time>
+              <span class="pills">
+                {feature.data.tags.map((tag) => <span class="pill">{tag}</span>)}
+              </span>
+            </span>
+            <strong>{feature.data.title}</strong>
+            <small>{feature.data.summary}</small>
+          </span>
+          <span class="post-arrow" aria-hidden="true">阅读 →</span>
+        </a>
+      )}
+
+      <ul class="post-compact">
+        {recent.map((post) => (
+          <li>
+            <a href={postHref(post)}>
+              <time datetime={dateOf(post)}>{formatDate(post.data.date)}</time>
+              <span class="pc-body">
+                <strong>{post.data.title}</strong>
+                <small>{post.data.summary}</small>
+              </span>
+              <span class="pc-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="box reading-side">
+      <header>
+        <h2>碎碎念</h2>
+        <a href="/moments/">全部 →</a>
+      </header>
       <Moments limit={3} />
+      <div class="site-note">
+        <p class="sn-title">关于这站</p>
+        <p>写给自己的博客、每日简报、备考题库和本地工具。文件只在浏览器里处理，不上传服务器。</p>
+        <a href="/now/">最近在忙什么 ↗</a>
+      </div>
     </section>
   </div>
+
   <section class="box headlines">
-    <header><h2>最新简报</h2><a href="/tools/digest/">查看简报 →</a></header>
-  </section></div>
-  <FileDesk />
+    <header>
+      <h2>最新简报</h2>
+      <a href="/tools/digest/">查看简报 →</a>
+    </header>
+    <p class="headlines-status" id="headlines-status" hidden></p>
+      </section>
+      </div>
+
+      <FileDesk />
+
   <script>
     import '../lib/resume';
-    const panel=document.querySelector<HTMLElement>('.headlines')!;
-    function loadHeadlines(){
-      fetch('/tools/digest/digest.json').then(r=>r.json()).then(data=>{
-        const items = Object.values<any[]>(data.categories).flat().sort((a,b)=>b.date.localeCompare(a.date));
-        const seen=new Set();
-        let mute:string[]=[];
-        try { mute=JSON.parse(localStorage.getItem('lw.mute')||'[]') } catch {}
-        for(const item of items){
-          if(!/^https?:\/\//i.test(item.url)||seen.has(item.title)||mute.some(k=>(item.title+' '+item.summary+' '+item.source).toLowerCase().includes(k))) continue;
-          seen.add(item.title);
-          const a=document.createElement('a');
-          a.href=item.url;
-          a.target='_blank';
-          a.rel='noopener';
-          a.textContent=item.title;
-          const label=document.createElement('small');
-          label.textContent=item.date+' · '+item.source;
-          a.append(label);
-          a.onclick=()=>{
-            try {
-              const read=new Set<string>(JSON.parse(localStorage.getItem('lw.read')||'[]'));
-              read.add(item.url);
-              localStorage.setItem('lw.read',JSON.stringify([...read].slice(-1500)));
-            } catch {}
-          };
-          panel.append(a);
-          if(seen.size===4) break;
-        }
-        if(!seen.size) panel.hidden=true;
-      }).catch(()=>{ panel.hidden=true });
+    const panel = document.querySelector<HTMLElement>('.headlines')!;
+    const status = document.querySelector<HTMLElement>('#headlines-status')!;
+
+    function loadHeadlines() {
+      fetch('/tools/digest/digest.json')
+        .then((r) => r.json())
+        .then((data) => {
+          const items = Object.values<any[]>(data.categories).flat().sort((a, b) => b.date.localeCompare(a.date));
+          const seen = new Set<string>();
+          let mute: string[] = [];
+          try {
+            mute = JSON.parse(localStorage.getItem('lw.mute') || '[]');
+          } catch {}
+          let count = 0;
+          for (const item of items) {
+            if (!/^https?:\/\//i.test(item.url) || seen.has(item.title)) continue;
+            if (mute.some((k) => (item.title + ' ' + item.summary + ' ' + item.source).toLowerCase().includes(k))) continue;
+            seen.add(item.title);
+
+            const a = document.createElement('a');
+            a.href = item.url;
+            a.target = '_blank';
+            a.rel = 'noopener';
+
+            const title = document.createElement('span');
+            title.className = 'hl-title';
+            title.textContent = item.title;
+
+            const meta = document.createElement('span');
+            meta.className = 'hl-meta';
+            meta.textContent = item.date + ' · ' + item.source;
+
+            a.append(title, meta);
+            a.onclick = () => {
+              try {
+                const read = new Set<string>(JSON.parse(localStorage.getItem('lw.read') || '[]'));
+                read.add(item.url);
+                localStorage.setItem('lw.read', JSON.stringify([...read].slice(-1500)));
+              } catch {}
+            };
+            panel.append(a);
+            count++;
+            if (count === 4) break;
+          }
+          if (!count) {
+            status.hidden = false;
+            status.textContent = '简报还没有更新，去工具页看看。';
+          }
+        })
+        .catch(() => {
+          status.hidden = false;
+          status.textContent = '简报加载失败，请稍后再试。';
+        });
     }
+
     // Avoid competing with the first screen, especially over mobile links.
-    if('IntersectionObserver' in window){
-      const observer=new IntersectionObserver(([entry])=>{
-        if(!entry.isIntersecting) return;
-        observer.disconnect();
-        loadHeadlines();
-      },{rootMargin:'0px 0px 80px'});
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        ([entry]) => {
+          if (!entry.isIntersecting) return;
+          observer.disconnect();
+          loadHeadlines();
+        },
+        { rootMargin: '0px 0px 80px' },
+      );
       observer.observe(panel);
-    }else loadHeadlines();
+    } else {
+      loadHeadlines();
+    }
   </script>
+
   <script is:inline>
     (function () {
       var el = document.getElementById('mail-link');

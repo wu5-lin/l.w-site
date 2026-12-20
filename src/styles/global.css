@@ -779,24 +779,42 @@ a.pill:hover { background: var(--pill-hover); }
 .missing a { color: var(--accent); }
 
 .footer {
-  width: min(var(--measure), calc(100% - 40px));
-  margin: 28px auto 0;
-  padding: 18px 0 36px;
-  display: flex;
-  align-items: center;
-  gap: 16px;
+  width: min(1120px, calc(100% - 40px));
+  margin: 40px auto 0;
+  padding: 28px 0 36px;
   border-top: 1px solid var(--line);
-  color: var(--faint);
-  font-size: 13px;
+    color: var(--faint);
+    font-size: 12.5px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px 32px;
+    align-items: end;
+  }
+
+.footer p {
+  margin: 0;
+  letter-spacing: 0.01em;
+  line-height: 1.65;
 }
 
-.footer p { margin: 0; letter-spacing: 0.01em; }
-
-.footer nav {
-  margin-left: auto;
+.foot-brand {
   display: flex;
-  align-items: center;
-  gap: 16px;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.foot-word {
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: -0.045em;
+  color: var(--ink);
+}
+
+.foot-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  justify-self: end;
 }
 
 .footer a {
@@ -804,14 +822,44 @@ a.pill:hover { background: var(--pill-hover); }
   text-decoration: none;
 }
 
-.footer a:hover { color: var(--ink); }
-
-.footer-edit {
-  font-size: 12px;
-  opacity: 0.55;
+.footer a:hover {
+  color: var(--accent);
 }
 
-.footer-edit:hover { opacity: 1; }
+.foot-meta {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.foot-edit {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.foot-edit:hover {
+  opacity: 1;
+}
+
+@media (max-width: 700px) {
+  .footer {
+    grid-template-columns: 1fr;
+  }
+
+  .foot-links {
+    justify-content: flex-start;
+  }
+
+  .foot-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
 
 /* 导航失败时的暂停页：同一张首页玻璃卡片，停在视口里略高于正中的位置。
    margin-top 与首页相同，好让色块透出玻璃导航。
@@ -1363,19 +1411,43 @@ body:has(.offline-stage) main {
 }
 
 .nav-icon {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 9px;
+  border: 1px solid var(--line);
   border-radius: 999px;
-  color: var(--faint);
+  color: var(--muted);
   text-decoration: none;
-  transition: color 200ms ease, background 200ms ease;
+  font-size: 12px;
+  white-space: nowrap;
+  transition: color 200ms ease, background 200ms ease, border-color 200ms ease;
+}
+
+.nav-icon kbd {
+  font: 11px/1 var(--font);
+  color: var(--faint);
+  letter-spacing: 0.02em;
 }
 
 .nav-icon:hover {
   color: var(--ink);
   background: var(--row-hover);
+  border-color: var(--faint);
+}
+
+@media (max-width: 640px) {
+  .nav-icon {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .nav-icon kbd {
+    display: none;
+  }
 }
 
 .search-box {

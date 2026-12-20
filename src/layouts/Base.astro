@@ -73,9 +73,10 @@ const year = new Date().getFullYear();
         <a class="nav-link" href="/now/" aria-current={path.startsWith('/now') ? 'page' : undefined}>现在</a>
         <a class="nav-link" href="/moments/" aria-current={path.startsWith('/moments') ? 'page' : undefined}>动态</a>
         <a class="nav-link nav-tools" href="/tools/" aria-current={path.startsWith('/tools') ? 'page' : undefined}>工具</a>
-        <a class="nav-icon" href="/search/" aria-current={path.startsWith('/search') ? 'page' : undefined} aria-label="站内搜索" title="站内搜索">
-          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        </a>
+        <a class="nav-icon" href="/search/" aria-current={path.startsWith('/search') ? 'page' : undefined} aria-label="快捷任务与搜索" title="快捷任务与搜索 · Ctrl / ⌘ K">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                  <kbd>Ctrl K</kbd>
+                </a>
         <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换深浅色主题" title="切换深浅色主题">
           <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
           <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/></svg>
@@ -86,16 +87,25 @@ const year = new Date().getFullYear();
       <slot />
     </main>
     {footer && (
-      <footer class="footer">
-        <p>© {year} lw</p>
-        <nav aria-label="页脚">
-          <a href="/archive/">归档</a>
-          <a href="/tools/digest/">简报</a>
-          <a href="/rss.xml">RSS</a>
-          <a href="/tags/">标签</a>
-        </nav>
-      </footer>
-    )}
+          <footer class="footer">
+            <div class="foot-brand">
+              <a class="foot-word" href="/">lw</a>
+              <p>记录生活，折腾网站和小工具。<br />工具在本地运行，文件不上传。</p>
+            </div>
+            <nav class="foot-links" aria-label="页脚">
+              <a href="/archive/">文章</a>
+              <a href="/moments/">动态</a>
+              <a href="/tools/">工具</a>
+              <a href="/now/">现在</a>
+              <a href="/tags/">标签</a>
+              <a href="/rss.xml">RSS</a>
+            </nav>
+            <div class="foot-meta">
+              <p>© {year} lw</p>
+              <a class="foot-edit" href="https://app.pagescms.org/github/wu5-lin/l.w-site/main" target="_blank" rel="noopener">编辑</a>
+            </div>
+          </footer>
+        )}
     {import.meta.env.PROD && <script is:inline set:html={swRegisterSource}></script>}
   </body>
 </html>
