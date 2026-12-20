@@ -161,7 +161,7 @@
       trigger.className='ncre-theme-btn lw-open';
       nav.append(trigger);
     }
-    if(trigger.matches('.nav-icon')){
+    if(trigger.matches('.nav-icon') && !trigger.querySelector('kbd')){
       const key=document.createElement('kbd');
       key.textContent=navigator.platform.includes('Mac')?'⌘ K':'Ctrl K';
       trigger.append(key);
