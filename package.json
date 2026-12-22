@@ -9,7 +9,7 @@
     "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.4",
     "@citation-js/core": "0.9.0",
     "@citation-js/plugin-bibtex": "0.9.0",
