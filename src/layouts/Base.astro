@@ -64,6 +64,7 @@ const year = new Date().getFullYear();
     <slot name="head" />
     <link rel="stylesheet" href="/commands.css" />
     <script is:inline defer src="/commands.js"></script>
+    <script is:inline defer src="/season.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">跳到正文</a>
@@ -106,6 +107,7 @@ const year = new Date().getFullYear();
         </nav>
         <div class="foot-meta">
           <p>© {year} lw</p>
+          <button type="button" id="season-toggle" hidden></button>
         </div>
       </footer>
     )}

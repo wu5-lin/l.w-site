@@ -1508,3 +1508,7 @@ body:has(.offline-stage) main {
 .archive-list a:hover .archive-title {
   color: var(--accent);
 }
+
+.foot-meta #season-toggle:not([hidden]) { font: inherit; color: inherit; background: none; border: 0; padding: 6px 0; cursor: pointer; }
+.foot-meta #season-toggle:hover { color: var(--accent); }
+@media print { #lw-season { display: none !important; } }

@@ -10,15 +10,34 @@ const palettes = [
     mountains:['#5e82a2','#385677','#1b3356','#0c213d'], water:'#092043', ink:'#07152c' },
 ];
 export const sceneNames=palettes.map(p=>p.name);
-export function sceneIndex(){
+// Without a manual choice the painting follows the visitor's season and time of day.
+export function autoScene(month:number,hour:number){
+  if(hour>=16&&hour<19) return 1; // dusk
+  if(hour>=19||hour<6) return month===12||month<=2 ? 3 : 0;
+  return month>=9&&month<=11 ? 1 : 2;
+}
+export function greeting(month:number,hour:number){
+  if(hour>=23||hour<5) return '夜深了，忙完就早点休息吧。';
+  const hello=hour<11?'早上好':hour<14?'中午好':hour<18?'下午好':'晚上好';
+  const care=month>=3&&month<=5?'春天来了，有空出去走走。':month>=6&&month<=8?'天热，记得多喝水。':
+    month>=9&&month<=11?'天转凉了，添件衣服。':'天冷，注意保暖。';
+  return hello+'。'+care;
+}
+export function savedScene(){
   try {
     const saved=localStorage.getItem('lw.landscape');
     if(saved && sceneNames[Number(saved)]) return Number(saved);
   } catch {}
-  return 3;
 }
-export function saveScene(i:number){
-  try { localStorage.setItem('lw.landscape',String(i)) } catch {}
+export function sceneIndex(){
+  const now=new Date();
+  return savedScene() ?? autoScene(now.getMonth()+1,now.getHours());
+}
+export function saveScene(i?:number){
+  try {
+    if(i===undefined) localStorage.removeItem('lw.landscape');
+    else localStorage.setItem('lw.landscape',String(i));
+  } catch {}
 }
 
 export function paint(canvas:HTMLCanvasElement, index:number) {

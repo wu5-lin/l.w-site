@@ -28,6 +28,7 @@ const first = entries[dayAtBuild%entries.length];
       换一句
     </button>
   </header>
+  <p class="care"></p>
   <div aria-live="polite" aria-atomic="true">
     <blockquote dir="auto" lang={first.lang}>{first.original}</blockquote>
     <p lang="zh-CN">{first.translation}</p>
@@ -77,7 +78,7 @@ const first = entries[dayAtBuild%entries.length];
   import quoteUrl from '../lib/quotes.json?url';
   type Quote = (typeof import('../lib/quotes.json'))['default'][number];
 
-  import {backdrop,sceneIndex,sceneNames,saveScene} from '../lib/landscape';
+  import {backdrop,sceneIndex,sceneNames,saveScene,savedScene,greeting} from '../lib/landscape';
   import {postcard} from '../lib/postcard';
   const card = document.querySelector<HTMLElement>('.verse')!;
   const total=Number(card.dataset.total);
@@ -101,7 +102,7 @@ const first = entries[dayAtBuild%entries.length];
     if(persist) saveScene(scene);
     if(changed)draw(scene);
     card.dataset.art=String(scene);
-    name.textContent=sceneNames[scene];
+    name.textContent=savedScene()===undefined?'随时节':sceneNames[scene];
     scenes.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===scene)));
     if(changed&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
       card.querySelector('canvas')!.animate([{opacity:.5},{opacity:1}],{duration:390,easing:'ease-out'});
@@ -109,7 +110,12 @@ const first = entries[dayAtBuild%entries.length];
   }
   choose(scene);
   scenes.forEach((el,i)=>el.onclick=()=>choose(i,true));
-  card.querySelector('.scenery')!.addEventListener('click',()=>choose((scene+1)%sceneNames.length,true));
+  // Cycle: follow the season -> each painting -> follow the season.
+  card.querySelector('.scenery')!.addEventListener('click',()=>{
+    const saved=savedScene();
+    if(saved===sceneNames.length-1){saveScene();choose(sceneIndex())}
+    else choose(saved===undefined?0:saved+1,true);
+  });
   const studio=document.querySelector<HTMLDialogElement>('.studio')!;
   const preview=studio.querySelector('canvas')!;
   const [art,formatSize,content]=studio.querySelectorAll('select');
@@ -182,10 +188,15 @@ const first = entries[dayAtBuild%entries.length];
     timeout=window.setTimeout(()=>feedback.value='',1900);
   });
   function syncScene(){
+    const now=new Date();
+    card.querySelector('.care')!.textContent=greeting(now.getMonth()+1,now.getHours());
+    name.textContent=savedScene()===undefined?'随时节':sceneNames[sceneIndex()];
     if(scene===sceneIndex()) return;
     choose(sceneIndex());
   }
+  syncScene();
   window.addEventListener('pageshow',syncScene);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncScene()});
   window.addEventListener('storage',e=>{if(!e.key||e.key==='lw.landscape') syncScene()});
   const offset = 8 * 3600000;
   const dayLength = 86400000;
@@ -296,6 +307,7 @@ time {font-size:12px;color:#f1f0ff;border-left:1px solid #ffffff6b;padding-left:
 .verse [aria-live] {width:min(64%,490px);text-shadow:0 1px 9px #030e1c88;overflow-wrap:anywhere}
 blockquote {margin:0;font:italic 500 clamp(23px,2.42vw,32px)/1.24 Georgia,serif;text-wrap:balance}
 blockquote:lang(ja),blockquote:lang(lzh) {font-style:normal;font-size:21px}
+.verse .care {margin:0;min-height:1.6em;font-size:14px;color:#ffe9c7;text-shadow:0 1px 9px #030e1c}
 p {margin:12px 0 10px;font:15px/1.65 var(--font);text-wrap:pretty}
 cite {text-wrap:balance;display:block;font:13px/1.5 var(--font);color:#f5f1e9}
 cite::before {content:'— ';opacity:.8}
