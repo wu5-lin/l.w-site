@@ -30,7 +30,9 @@ export function observation(data:Reading,name:string,now=Date.now()){
   const info=codes.get(data?.weather_code);
   if(!info||!Number.isFinite(data.temperature_2m)||!Number.isInteger(data.time))return;
   const time=data.time*1000;
-  if(time<=now-lifetime || time>now+refreshInterval)return;
+  // The model clock and the visitor's device clock can differ by more than a
+  // single update interval. Cap validity by both observation time and receipt time.
+  if(Math.abs(now-time)>=lifetime)return;
   const [label,sky,level]=info;
   return {name,time,temperature:data.temperature_2m,code:data.weather_code,label,sky,level,
     expires:Math.min(now+lifetime,time+lifetime)};

@@ -31,7 +31,9 @@ test('Do not infer conditions from missing, malformed or expired data',()=>{
     assert.equal(observation(fields,'北京',now),undefined);
   }
   assert.equal(observation(data,'北京',now+lifetime),undefined);
-  assert.equal(observation(data,'北京',now-refreshInterval-1),undefined);
+  assert.equal(observation(data,'北京',now-lifetime),undefined);
+  const slowDevice=now-refreshInterval-1;
+  assert.equal(observation(data,'北京',slowDevice).expires,slowDevice+lifetime);
   assert.equal(observation(data,'北京',now+refreshInterval).expires,now+lifetime);
 });
 
