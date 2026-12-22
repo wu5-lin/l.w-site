@@ -58,5 +58,6 @@ button{font-size:14px;padding:7px 12px;cursor:pointer}
 button[aria-pressed=true],button:hover,.sites a:hover{color:var(--accent);background:var(--pill)}
 .sites{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,254px),1fr))}
 .sites a:not([hidden]){display:grid;gap:5px;padding:18px;text-decoration:none;overflow-wrap:anywhere}
+@media(max-width:600px){.sites{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.sites a:not([hidden]){padding:12px;align-content:start}.sites small:last-child{display:none}}
 span{float:right;color:var(--accent)}small{color:var(--muted)}small:last-child{font-size:12px;color:var(--faint)}
 </style>

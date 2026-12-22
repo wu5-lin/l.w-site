@@ -18,7 +18,7 @@ body:has(.desk) {
 body:has(.verse[data-art="0"]){--accent:light-dark(#5754ae,#c0b7ff)}
 body:has(.verse[data-art="1"]){--accent:light-dark(#ac4717,#ffb282)}
 body:has(.verse[data-art="2"]){--accent:light-dark(#216e50,#92dfae)}
-body:has(.desk) .nav-bar{width:min(1088px,100%);border-color:var(--line)}
+body:has(.desk) .nav-bar{border-color:var(--line)}
 body:has(.desk) .footer,.desk{width:min(1088px,100% - 32px)}
 .desk{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin:20px auto}
 .desk a{text-decoration:none}

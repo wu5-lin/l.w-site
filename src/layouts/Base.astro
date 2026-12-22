@@ -72,9 +72,9 @@ const year = new Date().getFullYear();
         <a class="brand" href="/" aria-current={path === '/' ? 'page' : undefined}>lw</a>
         <a class="nav-link" href="/now/" aria-current={path.startsWith('/now') ? 'page' : undefined}>现在</a>
         <a class="nav-link" href="/moments/" aria-current={path.startsWith('/moments') ? 'page' : undefined}>动态</a>
-        <a class="nav-link nav-extra" href="/archive/" aria-current={path.startsWith('/archive') ? 'page' : undefined}>文章</a>
-        <a class="nav-link nav-extra" href="/tools/digest/" aria-current={path.startsWith('/tools/digest') ? 'page' : undefined}>简报</a>
-        <a class="nav-link nav-tools" href="/tools/" aria-current={path.startsWith('/tools') && !path.startsWith('/tools/digest') ? 'page' : undefined}>工具</a>
+        <a class="nav-link" href="/archive/" aria-current={path.startsWith('/archive') ? 'page' : undefined}>文章</a>
+        <a class="nav-link" href="/tools/digest/" aria-current={path.startsWith('/tools/digest') ? 'page' : undefined}>简报</a>
+        <a class="nav-link" href="/tools/" aria-current={path.startsWith('/tools') && !path.startsWith('/tools/digest') ? 'page' : undefined}>工具</a>
         <a class="nav-icon" href="/search/" aria-current={path.startsWith('/search') ? 'page' : undefined} aria-label="快捷任务与搜索" title="快捷任务与搜索 · Ctrl / ⌘ K">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <kbd>Ctrl K</kbd>

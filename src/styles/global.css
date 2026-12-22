@@ -169,7 +169,7 @@ a { color: inherit; }
 }
 
 .nav-bar {
-  width: min(720px, 100%);
+  width: min(1088px, 100%);
   height: var(--nav-h);
   margin: 0 auto;
   padding: 0 8px 0 14px;
@@ -203,14 +203,9 @@ a { color: inherit; }
 .nav-link:hover { color: var(--ink); }
 
 @media (max-width: 600px) {
-  .nav-extra { display: none; }
-}
-
-.nav-tools {
-  margin-left: auto;
-  font-size: 13px;
-  color: var(--faint);
-  letter-spacing: 0.04em;
+  .nav { padding-inline: 10px; }
+  .nav-bar { padding: 0 6px; gap: 0; }
+  .nav-link { font-size: 14px; padding: 8px 7px; }
 }
 
 .nav-bar a[aria-current="page"] {
@@ -644,13 +639,18 @@ a.pill:hover { background: var(--pill-hover); }
 
 .tag-list {
   list-style: none;
-  margin: 12px 0 0;
+  margin: 18px 0 0;
   padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
 }
 
-.tag-list li + li { margin-top: 16px; }
-
 .tag-list a {
+  display: block;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
   text-decoration: none;
   font-size: 20px;
   letter-spacing: -0.03em;
@@ -998,8 +998,9 @@ body:has(.offline-stage) main {
 }
 
 @media (max-width: 380px) {
-  .nav { padding-inline: 10px; }
-  .nav-bar { padding-left: 8px; gap: 0; }
+  .nav { padding-inline: 6px; }
+  .nav-link { font-size: 13px; padding-inline: 5px; }
+  .brand { padding-inline: 5px; }
   .hero-card { padding: 32px 20px 22px; }
   .hero-card h1 { font-size: 32px; }
   .avatar-ring { width: 120px; height: 120px; }
@@ -1308,6 +1309,7 @@ body:has(.offline-stage) main {
 }
 
 .nav-icon {
+  margin-left: auto;
   display: inline-flex;
   align-items: center;
   gap: 6px;
