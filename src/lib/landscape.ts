@@ -40,7 +40,7 @@ export function saveScene(i?:number){
   } catch {}
 }
 
-export function paint(canvas:HTMLCanvasElement, index:number) {
+export function paint(canvas:HTMLCanvasElement, index:number, sky?:string) {
   const {width:w,height:h}=canvas;
   const c=canvas.getContext('2d')!;
   const p=palettes[index];
@@ -77,8 +77,9 @@ export function paint(canvas:HTMLCanvasElement, index:number) {
   }
   c.fillStyle=gradient(0,sea,p.sky);
   c.fillRect(0,0,w,h);
+  const covered=sky==='rain'||sky==='snow'||sky==='fog'||sky==='cloud';
   const sx=w*(portrait ? .63 : w<h*1.55 ? .84 : .793);
-  const sy=portrait ? sea-u*.39 : h*(w<h*1.55 ? .43 : forest ? .42 : aurora ? .325 : .278);
+  const sy=portrait ? sea-u*.39 : h*(w<h*1.55 ? .50 : forest ? .42 : aurora ? .325 : .278);
   if(aurora){
     // A folded curtain of light. The color and length of each ray depend on its position.
     const rays=960;
@@ -132,6 +133,31 @@ export function paint(canvas:HTMLCanvasElement, index:number) {
       const start=x+random()*len*.72,dy=random()*len*.05;
       shape(night?'#ffd0ed16':'#fff9cc25',start,y+dy,x+len,y,start+len*.2,y+dy-len*.009);
     }
+  }
+  // Paint clouds before the ridges so the lake reflects the same overcast sky.
+  // Keep their contours independent of the terrain's random seed.
+  if(covered){
+    const heavy=sky==='rain';
+    c.save();
+    c.globalAlpha=sky==='cloud' ? .68 : .94;
+    c.fillStyle=gradient(0,sea,night?['#142747','#406284','#9db9d0']:
+      heavy?['#354b68','#6484a1','#bdccda']:['#627f9d','#9db7c9','#edf5f8']);
+    c.fillRect(0,0,w,sea);
+    for(let layer=0;layer<4;layer++){
+      const base=sea*(.31+layer*.098);
+      c.beginPath();
+      c.moveTo(0,0);
+      for(let i=0;i<=140;i++){
+        const x=i/140;
+        const wave=Math.sin(9*x+layer*3)+.36*Math.sin(23*x+layer)+.15*Math.sin(50*x-layer*2);
+        c.lineTo(x*w,base+wave*sea*.057);
+      }
+      c.lineTo(w,0);
+      c.closePath();
+      c.fillStyle=gradient(base-sea*.33,base+sea*.08,['#24385200',heavy?'#18284069':'#364d683e']);
+      c.fill();
+    }
+    c.restore();
   }
   // Subdivide each ridge to give the rock faces a natural, irregular silhouette.
   function ridge(anchors:number[],roughness:number){
@@ -190,7 +216,7 @@ export function paint(canvas:HTMLCanvasElement, index:number) {
     const t=random(),y=sea+(h-sea)*t;
     const highlight=i%3===0;
     const x=highlight?sx+(random()+random()-1)*u*(.045+t*.14):w*random();
-    c.globalAlpha=random()*(highlight ? .86:.26)*(1-t*.7);
+    c.globalAlpha=random()*(highlight ? (covered ? .14 : .86):.26)*(1-t*.7);
     c.fillStyle=highlight?p.sun:i%2?p.ink:'#ffd8c3';
     c.fillRect(x,y,u*(.002+random()*.033),u*(.0004+random()*.002));
   }
@@ -271,7 +297,7 @@ export function paint(canvas:HTMLCanvasElement, index:number) {
     shape('#ffbb73',-.03,-.14,-.03,-1,.364,-.14);
     c.restore();
   }
-  if(!night) for(const [dx,dy,size] of [[-.114,-.039,.014],[-.076,-.065,.009],[-.14,-.078,.008],[-.17,-.057,.006]]){
+  if(!night&&!covered) for(const [dx,dy,size] of [[-.114,-.039,.014],[-.076,-.065,.009],[-.14,-.078,.008],[-.17,-.057,.006]]){
     const x=sx+u*dx,y=sy+u*dy,s=u*size;
     shape(p.ink,x-s,y-s*.38,x-s*.37,y-s*.38,x,y,x+s*.56,y-s*.47,x+s,y-s*.39,x,y+s*.24);
   }
@@ -288,14 +314,14 @@ export function paint(canvas:HTMLCanvasElement, index:number) {
   c.fillRect(0,0,w,h);
 }
 
-export function backdrop(canvas:HTMLCanvasElement){
+export function backdrop(canvas:HTMLCanvasElement, sky?:()=>string|undefined){
   let current=sceneIndex();
   function draw(){
     const scale=Math.min(2,devicePixelRatio,2560/Math.max(canvas.offsetWidth,canvas.offsetHeight));
     if(!canvas.offsetWidth||!canvas.offsetHeight) return;
     canvas.width=Math.round(canvas.offsetWidth*scale);
     canvas.height=Math.round(canvas.offsetHeight*scale);
-    paint(canvas,current);
+    paint(canvas,current,sky?.());
   }
   new ResizeObserver(draw).observe(canvas);
   return (i:number)=>{current=i;draw()};

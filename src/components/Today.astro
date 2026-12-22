@@ -1,4 +1,5 @@
 ---
+import Weather from './Weather.astro';
 import entries from '../lib/quotes.json';
 import {sceneNames} from '../lib/landscape';
 if (entries.length < 365 || new Set(entries.map(q => q.original.trim())).size !== entries.length ||
@@ -28,7 +29,7 @@ const first = entries[dayAtBuild%entries.length];
       换一句
     </button>
   </header>
-  <p class="care"></p>
+  <Weather />
   <div aria-live="polite" aria-atomic="true">
     <blockquote dir="auto" lang={first.lang}>{first.original}</blockquote>
     <p lang="zh-CN">{first.translation}</p>
@@ -78,7 +79,7 @@ const first = entries[dayAtBuild%entries.length];
   import quoteUrl from '../lib/quotes.json?url';
   type Quote = (typeof import('../lib/quotes.json'))['default'][number];
 
-  import {backdrop,sceneIndex,sceneNames,saveScene,savedScene,greeting} from '../lib/landscape';
+  import {backdrop,sceneIndex,sceneNames,saveScene,savedScene} from '../lib/landscape';
   import {postcard} from '../lib/postcard';
   const card = document.querySelector<HTMLElement>('.verse')!;
   const total=Number(card.dataset.total);
@@ -93,7 +94,13 @@ const first = entries[dayAtBuild%entries.length];
     }).catch(e=>{loading=undefined;throw e});
   }
   let scene=sceneIndex();
-  const draw=backdrop(card.querySelector('canvas')!);
+  const draw=backdrop(card.querySelector('canvas')!,()=>card.dataset.sky);
+  let lastSky=card.dataset.sky;
+  window.addEventListener('lw:weather',()=>{
+    if(lastSky===card.dataset.sky)return;
+    lastSky=card.dataset.sky;
+    draw(scene);
+  });
   const name=card.querySelector('.scenery span')!;
   const scenes=card.querySelectorAll<HTMLButtonElement>('.swatch');
   function choose(index:number,persist=false){
@@ -188,13 +195,12 @@ const first = entries[dayAtBuild%entries.length];
     timeout=window.setTimeout(()=>feedback.value='',1900);
   });
   function syncScene(){
-    const now=new Date();
-    card.querySelector('.care')!.textContent=greeting(now.getMonth()+1,now.getHours());
     name.textContent=savedScene()===undefined?'随时节':sceneNames[sceneIndex()];
     if(scene===sceneIndex()) return;
     choose(sceneIndex());
   }
   syncScene();
+  window.setInterval(()=>{if(!document.hidden)syncScene()},60000);
   window.addEventListener('pageshow',syncScene);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncScene()});
   window.addEventListener('storage',e=>{if(!e.key||e.key==='lw.landscape') syncScene()});
@@ -210,7 +216,7 @@ const first = entries[dayAtBuild%entries.length];
   const shuffle = card.querySelector<HTMLButtonElement>('.shuffle')!;
   const reset = card.querySelector<HTMLButtonElement>('.reset')!;
   function show(index: number) {
-    if(shown!==index && (scene===0||scene===3) && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    if(shown!==index && (!card.dataset.sky||card.dataset.sky==='clear') && (scene===0||scene===3) && !matchMedia('(prefers-reduced-motion: reduce)').matches){
       card.querySelector('.star')!.animate([
         {opacity:0,transform:'translate(0,0) rotate(-31deg)'},
         {opacity:1,offset:.24},
@@ -223,8 +229,8 @@ const first = entries[dayAtBuild%entries.length];
     const original = card.querySelector('blockquote')!;
     original.lang = quote.lang;
     original.textContent = quote.original;
-    card.querySelector('p')!.textContent = quote.translation;
-    const link = card.querySelector('a')!;
+    card.querySelector('blockquote + p')!.textContent = quote.translation;
+    const link = card.querySelector('cite a')!;
     link.href = quote.url;
     link.textContent = quote.author + ' · ' + quote.source + '\u00a0↗';
   }
@@ -307,7 +313,13 @@ time {font-size:12px;color:#f1f0ff;border-left:1px solid #ffffff6b;padding-left:
 .verse [aria-live] {width:min(64%,490px);text-shadow:0 1px 9px #030e1c88;overflow-wrap:anywhere}
 blockquote {margin:0;font:italic 500 clamp(23px,2.42vw,32px)/1.24 Georgia,serif;text-wrap:balance}
 blockquote:lang(ja),blockquote:lang(lzh) {font-style:normal;font-size:21px}
-.verse .care {margin:0;min-height:1.6em;font-size:14px;color:#ffe9c7;text-shadow:0 1px 9px #030e1c}
+.verse:is([data-sky="rain"],[data-sky="snow"],[data-sky="cloud"],[data-sky="fog"]) .glints{display:none}
+.view{transition:filter .8s}
+.verse[data-sky="rain"] .view{filter:saturate(.58) brightness(.79) hue-rotate(9deg)}
+.verse[data-sky="snow"] .view{filter:saturate(.65) brightness(1.08)}
+.verse[data-sky="cloud"] .view{filter:saturate(.72)}
+.verse[data-sky="fog"] .view{filter:contrast(.74) saturate(.48) blur(1px)}
+@media(prefers-reduced-motion:reduce){.view{transition:none}}
 p {margin:12px 0 10px;font:15px/1.65 var(--font);text-wrap:pretty}
 cite {text-wrap:balance;display:block;font:13px/1.5 var(--font);color:#f5f1e9}
 cite::before {content:'— ';opacity:.8}
