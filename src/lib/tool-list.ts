@@ -8,8 +8,8 @@ export const tools = [
   },
   {
     id:'pdf', name:'PDF 工具', group:'文件', brief:'合并 · 拆分 · 转图',
-    desc:'合并多份文档，按页码提取、重排或转 PNG。', url:'/tools/pdf/',
-    keywords:'PDF 拆分 拆页 图片 导出 转换 zip',
+    desc:'合并 PDF 和图片，按页码提取、重排或转 PNG。', url:'/tools/pdf/',
+    keywords:'PDF 拆分 拆页 图片 图片转PDF 导出 转换 zip',
     icon:'M6 3h12a2 2 0 0 1 2 2v12H8a2 2 0 1 0 0 4h12 M6 3v14 M10 7h6 M10 11h4 M18 17v4',tone:'coral',home:true,
   },
   {
@@ -38,6 +38,12 @@ export const tools = [
     desc:'按用途查找实用网站、AI 服务和开源项目。',url:'/links/',
     keywords:'网址 书签 github 推荐 导航',
     icon:'M6 4q0-2 2-2h8q2 0 2 2v17l-6-4-6 4z M10 8h4',tone:'gold',home:true,
+  },
+  {
+    id:'dev',name:'开发小工具',group:'文件',brief:'JSON · 编解码',
+    desc:'JSON 格式化、Base64、时间戳、哈希和随机密码。',url:'/tools/dev/',
+    keywords:'JSON 格式化 Base64 URL 编码 解码 时间戳 timestamp SHA 哈希 密码 生成 字数统计',
+    icon:'M8 6 2 12l6 6 M16 6l6 6-6 6 M14 4l-4 16',tone:'indigo',home:false,
   },
   {
     id:'privacy',name:'隐私检查',group:'文件',brief:'脱敏 · 遮盖 · EXIF',

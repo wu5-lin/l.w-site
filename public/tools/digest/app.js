@@ -244,6 +244,9 @@ function dateAttrs(d) {
     return chosen;
   }
 
+  var limit=30, lastView='';
+  $('more').addEventListener('click',function(){limit+=30;render()});
+
   function render() {
     var grid = $("grid");
     var empty = $("empty");
@@ -251,7 +254,10 @@ function dateAttrs(d) {
     var items = curate(filterItems());
 
 
+    const view=JSON.stringify([state.view,state.cat,state.region,state.q,$('sourceFilter').value,selectedTopic,$('past').checked]);
+    if(view!==lastView){lastView=view;limit=30}
     visible=items;
+    $('more').hidden=items.length<=limit;
     $('history').hidden=state.view!=='history'||!history.length;
     const stamp=source()?.updated;
     const prefix=state.view==='saved'?'本机收藏':stamp?'更新于 '+formatUpdated(stamp):DATA?'暂无简报':'加载中…';
@@ -271,7 +277,7 @@ function dateAttrs(d) {
     var bjNow = new Date(Date.now() + 8 * 3600 * 1000);
     var todayStr = bjNow.getUTCFullYear() + "-" + pad(bjNow.getUTCMonth() + 1) + "-" + pad(bjNow.getUTCDate());
     var html = "";
-    for (var i = 0; i < items.length; i++) {
+    for (var i = 0; i < Math.min(items.length,limit); i++) {
       var it = items[i];
       var catClass = "cat-" + esc(it.category);
       var rLabel = regionLabel(it.region);

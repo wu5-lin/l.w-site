@@ -11,3 +11,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.swp
+
+# 本机工具配置
+.arts/
+.security/

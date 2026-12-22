@@ -44,6 +44,8 @@
       ['Liji · 桌面图像测量','/liji/'],
       ['PDF 工具 · 合并 / 拆分 / 转图片','/tools/pdf/'],
       ['图片工具箱 · 压缩 / 裁剪 / 转换','/tools/images/'],
+      ['开发小工具 · JSON / Base64 / 时间戳 / 密码','/tools/dev/'],
+      ['图片转 PDF','/tools/pdf/'],
       ['番茄钟 · 专注 / 休息 / 白噪音','/tools/focus/'],
       ['沉浸专注 · 风景番茄钟','/tools/focus/#immersive'],
       ['收藏导航 · 网站与开源项目','/links/'],
@@ -79,6 +81,8 @@
       if(/表格|excel|xlsx|csv|查重|空值/.test(q))return ['整理表格 · 核对后导出 Excel',ai+'table'];
       if(/对比|比较|差异/.test(q))return ['逐行对比两段文字',ai+'compare'];
       if(/word|docx|markdown|去格式|纯文本|清理文本|整理.*回答/.test(q))return ['整理文字 · 导出 Word 或打印 PDF',ai+'text'];
+      if(/(图片|照片|jpg|png).*(转|合并|做成|拼成).*pdf/.test(q))return ['图片转 PDF · 合并为一个文件','/tools/pdf/'];
+      if(/json|base64|时间戳|哈希|sha-?\d|随机密码|urldecode|url编码|url解码|字数/.test(q))return ['开发小工具 · 格式化与编解码','/tools/dev/'];
       if(/pdf|提取.*页|拆.*页/.test(q)){
         const span=q.match(/(?:第|提取|pdf|截取|抽取)(\d{1,5})(?:页?(?:到|至|[-—~])第?(\d{1,5}))?页/);
         const range=span&&Number(span[1])>0&&Number(span[2]||1)>0 ? span[1]+(span[2]?'-'+span[2]:'') : '';

@@ -76,6 +76,7 @@ const csp = [
     <p role="status" id="notice"></p>
     <p class="meta" id="meta">加载中…</p>
     <div class="news-grid" id="grid" data-topics={JSON.stringify(topicRules.map(([label,re])=>[label,re.source]))}></div>
+    <button type="button" id="more" class="reset-btn" hidden>显示更多</button>
     <div class="empty" id="empty" hidden>
       <span id="why">暂无匹配内容。</span>
       <div class="empty-actions">

@@ -1,0 +1,79 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/utility.css';
+---
+<Base title="开发小工具" description="JSON 格式化、Base64、URL 编解码、时间戳、哈希和随机密码，全部在本机完成。">
+  <section class="utility dev">
+    <a class="back" href="/tools/">← 全部工具</a>
+    <h1>开发小工具</h1>
+    <p>内容只在浏览器里处理，不会上传。</p>
+    <div class="panel">
+      <textarea id="in" rows="8" spellcheck="false" autocomplete="off" aria-label="输入" placeholder="粘贴 JSON、文字、Base64 或时间戳…"></textarea>
+      <div class="row">
+        <button type="button" data-op="json">格式化 JSON</button>
+        <button type="button" data-op="min">压缩 JSON</button>
+        <button type="button" data-op="b64">Base64 编码</button>
+        <button type="button" data-op="unb64">Base64 解码</button>
+        <button type="button" data-op="url">URL 编码</button>
+        <button type="button" data-op="unurl">URL 解码</button>
+        <button type="button" data-op="time">时间戳互转</button>
+        <button type="button" data-op="hash">SHA 哈希</button>
+        <button type="button" data-op="count">字数统计</button>
+        <button type="button" data-op="pass">随机密码</button>
+      </div>
+      <textarea id="out" rows="10" readonly spellcheck="false" aria-label="结果" placeholder="结果"></textarea>
+      <div class="row">
+        <button type="button" id="copy">复制结果</button>
+        <button type="button" id="swap">结果填回输入</button>
+        <span id="status" role="status"></span>
+      </div>
+    </div>
+  </section>
+</Base>
+<style>
+  textarea{display:block;width:100%;box-sizing:border-box;resize:vertical;margin:0 0 12px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--code);color:var(--ink);font:13px/1.6 ui-monospace,Consolas,monospace}
+  .row+textarea{margin-top:12px}
+</style>
+<script>
+  import {formatJson,toBase64,fromBase64,toDate,password} from '../../lib/devtools';
+  const input=document.querySelector<HTMLTextAreaElement>('#in')!;
+  const output=document.querySelector<HTMLTextAreaElement>('#out')!;
+  const status=document.querySelector('#status')!;
+  async function hash(text:string){
+    const data=new TextEncoder().encode(text);
+    const lines=await Promise.all(['SHA-1','SHA-256','SHA-512'].map(async name=>
+      name+'  '+Array.from(new Uint8Array(await crypto.subtle.digest(name,data)),b=>b.toString(16).padStart(2,'0')).join('')));
+    return lines.join('\n');
+  }
+  const ops:Record<string,(s:string)=>string|Promise<string>>={
+    json:s=>formatJson(s),
+    min:s=>formatJson(s,0),
+    b64:toBase64,
+    unb64:fromBase64,
+    url:encodeURIComponent,
+    unurl:decodeURIComponent,
+    time:s=>{
+      const date=s.trim()?toDate(s):new Date();
+      return ['本地时间  '+date.toLocaleString('zh-CN'),'ISO 8601  '+date.toISOString(),
+        '秒  '+Math.floor(date.getTime()/1000),'毫秒  '+date.getTime()].join('\n');
+    },
+    hash,
+    count:s=>['字符  '+[...s].length,'不含空白  '+[...s.replace(/\s/g,'')].length,
+      '汉字  '+(s.match(/\p{Script=Han}/gu)?.length||0),'英文单词  '+(s.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g)?.length||0),
+      '行  '+(s?s.split('\n').length:0),'UTF-8 字节  '+new TextEncoder().encode(s).length].join('\n'),
+    pass:()=>Array.from({length:5},()=>password(20)).join('\n'),
+  };
+  const reasons:Record<string,string>={json:'不是合法的 JSON',min:'不是合法的 JSON',unb64:'不是合法的 Base64 文本',unurl:'不是合法的 URL 编码'};
+  for(const button of document.querySelectorAll<HTMLButtonElement>('[data-op]')){
+    button.onclick=async()=>{
+      status.textContent='';
+      try{output.value=await ops[button.dataset.op!](input.value)}
+      catch(e){output.value='';status.textContent='无法处理：'+(reasons[button.dataset.op!]||(e as Error).message)}
+    };
+  }
+  document.querySelector<HTMLButtonElement>('#copy')!.onclick=async()=>{
+    try{await navigator.clipboard.writeText(output.value);status.textContent='已复制'}
+    catch{output.select();status.textContent='请按 Ctrl / ⌘ C 复制'}
+  };
+  document.querySelector<HTMLButtonElement>('#swap')!.onclick=()=>{input.value=output.value;output.value=''};
+</script>

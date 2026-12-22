@@ -2,6 +2,26 @@ import { PDFDocument } from 'pdf-lib';
 import { pageRange } from './page-range';
 import worker from 'pdfjs-dist/build/pdf.worker.min.mjs?worker&url';
 
+// Redraw through a canvas: applies EXIF rotation and handles WebP, which pdf-lib cannot embed.
+async function imagePage(file:File){
+  const bitmap=await createImageBitmap(file);
+  const scale=Math.min(1,4096/Math.max(bitmap.width,bitmap.height));
+  const canvas=document.createElement('canvas');
+  canvas.width=Math.max(1,Math.round(bitmap.width*scale));
+  canvas.height=Math.max(1,Math.round(bitmap.height*scale));
+  const c=canvas.getContext('2d')!;
+  c.fillStyle='#fff';
+  c.fillRect(0,0,canvas.width,canvas.height);
+  c.drawImage(bitmap,0,0,canvas.width,canvas.height);
+  bitmap.close();
+  const blob=await new Promise<Blob|null>(resolve=>canvas.toBlob(resolve,'image/jpeg',0.92));
+  if(!blob) throw Error();
+  const doc=await PDFDocument.create();
+  const image=await doc.embedJpg(await blob.arrayBuffer());
+  doc.addPage([image.width,image.height]).drawImage(image,{x:0,y:0,width:image.width,height:image.height});
+  return doc;
+}
+
 export function mount(root:Document | HTMLElement, initial:File[]=[]){
   const files=root.querySelector<HTMLInputElement>('#files')!;
   const area=root.querySelector<HTMLFieldSetElement>('.pdf fieldset')!;
@@ -65,7 +85,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
     const errors=[];
     for(const file of selected){
       try{
-        const doc=await PDFDocument.load(await file.arrayBuffer());
+        const doc=file.type.startsWith('image/')?await imagePage(file):await PDFDocument.load(await file.arrayBuffer());
         if(!doc.getPageCount()) throw Error();
         docs.push({file,doc,range:defaultRange});
       }catch{errors.push(file.name+' 无法读取，可能已加密、损坏或没有页面。')}
@@ -76,10 +96,10 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
     area.disabled=false;
   }
 
-  async function pngPages(file:File,pages:number[],append:(data:Uint8Array)=>void){
+  async function pngPages(doc:PDFDocument,file:File,pages:number[],append:(data:Uint8Array)=>void){
     const pdfjs=await import('pdfjs-dist');
     pdfjs.GlobalWorkerOptions.workerSrc=worker;
-    const task=pdfjs.getDocument({data:await file.arrayBuffer(),useSystemFonts:true});
+    const task=pdfjs.getDocument({data:file.type.startsWith('image/')?await doc.save():await file.arrayBuffer(),useSystemFonts:true});
     try{
       const pdf=await task.promise;
       const canvas=document.createElement('canvas');
@@ -116,7 +136,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
         status.textContent='已处理 '+n+' / '+total+' 页';
       }
       for(const {doc,file,pages} of jobs){
-        if(mode==='png') await pngPages(file,pages,append);
+        if(mode==='png') await pngPages(doc,file,pages,append);
         else if(mode==='split'){
           for(const index of pages){
             const out=await PDFDocument.create();

@@ -67,7 +67,6 @@ body:has(.bench){background:radial-gradient(ellipse at 14% 12%,#eb943a1b,transpa
  .bench,.bench-pair,.bench #result-panel,#preview{display:block!important;max-height:none;overflow:visible;box-shadow:none;background:white;color:black;border:0;margin:0;padding:0;width:100%}
 }
 
-body:has(.bench) .nav-bar{width:min(1040px,100%)}
 body:has(.bench) .footer{width:min(1040px,100% - 32px)}
 #cite-label{color:var(--muted);font-size:14px}
 #cite-format{margin-left:8px;border:1px solid var(--line);border-radius:9px;background:var(--glass-solid);color:var(--ink);padding:8px;font:inherit}
