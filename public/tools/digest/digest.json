@@ -1,13 +1,23 @@
 {
-  "updated": "2026-12-22 15:59 UTC",
+  "updated": "2026-12-22 21:35 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-12-22",
+        "tag": "MarketWatch",
+        "title": "圣诞节前向家人借钱公平吗？",
+        "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+        "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-22",
         "tag": "Seeking Alpha",
-        "title": "Roma Green Finance Limited 按公认会计准则计算的每股收益为 -0.01 美元",
+        "title": "富途因监管和反洗钱违规行为被罚款",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4685822-roma-green-finance-limited-gaap-eps-of-0_01?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4685949-futu-fined-over-supervisory-anti-money-laundering-violations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -15,9 +25,9 @@
       {
         "date": "2026-12-22",
         "tag": "Seeking Alpha",
-        "title": "随着能源板块上涨，Kosmos Energy的反弹势头持续，股价上涨近10%",
+        "title": "Real Estate Split Corp. PFD 宣布派发 0.145 加元股息",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4685812-kosmos-energy-advances-nearly-10-as-rebound-attempt-extends-alongside-energy-sector-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4685958-real-estate-split-corp-pfd-declares-cad-0_145-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -25,9 +35,9 @@
       {
         "date": "2026-12-22",
         "tag": "Seeking Alpha",
-        "title": "关税回馈：Costco计划有选择性地降价",
+        "title": "Real Estate Split Corp. 宣布派发 0.13 加元股息",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4685819-the-tariff-payback-costco-plans-to-selectively-lower-prices?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4685956-real-estate-split-corp-declares-cad-0_13-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -35,20 +45,40 @@
       {
         "date": "2026-12-22",
         "tag": "Investing.com",
-        "title": "英伟达首席执行官黄仁勋详细阐述合规性改革，以重建信任、遏制出口泄露",
+        "title": "哥伦比亚股市收盘走高；科尔卡涨0.64%",
         "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks-5100560",
+        "url": "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-064-5101094",
         "source": "Investing.com",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-22",
+        "tag": "The Block",
+        "title": "Anthropic 发布后量子研究报告后，Zcash 飙升 25%，比特币小幅走高",
+        "summary": "Zcash rallied",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-22",
         "tag": "Investing.com",
-        "title": "美国联邦航空管理局将召开会议，以减少圣地亚哥机场的航班，理由是拥堵问题",
+        "title": "据《纽约时报》报道，袭击美军的伊朗无人机中发现了英伟达芯片",
         "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion-5100593",
+        "url": "https://www.investing.com/news/stock-market-news/nvidia-chips-found-in-iranian-drones-attacking-us-forces-nyt-reports-5101093",
         "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-22",
+        "tag": "MarketWatch",
+        "title": "如果黄仁勋“被公交车撞了”怎么办？英伟达现在对继任问题有了部分答案。",
+        "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
+        "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
@@ -64,21 +94,21 @@
       },
       {
         "date": "2026-12-22",
-        "tag": "MarketWatch",
-        "title": "“她没有结婚的打算”：我39岁的女儿年收入11.5万美元，住免租金的房子，但退休金只有3万美元。她该怎么办？",
-        "summary": "“Her employer does not offer any retirement plan.”",
-        "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-        "source": "MarketWatch",
+        "tag": "Financial Times",
+        "title": "香港黎智英入院治疗",
+        "summary": "Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence",
+        "url": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
+        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-22",
-        "tag": "MarketWatch",
-        "title": "准备退休了吗？回答这5个问题，确保您的退休生活幸福美满。",
-        "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-        "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-        "source": "MarketWatch",
+        "tag": "The Block",
+        "title": "CFTC 起诉加州和 AG Rob Bonta，警告卡尔希镇压可能“引发流动性危机”",
+        "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
+        "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+        "source": "The Block",
         "region": "en",
         "category": "投资"
       },
@@ -89,26 +119,6 @@
         "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
         "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
         "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "Financial Times",
-        "title": "西班牙法院支持安德烈亚·奥尔塞尔（Andrea Orcel）对桑坦德银行的赔偿金索赔",
-        "summary": "Lender ordered to pay Italian banker €41mn in ruling that concludes seven-year legal battle",
-        "url": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "The Block",
-        "title": "随着Omni转向Arc，Circle将以3亿美元收购Variational",
-        "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
-        "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
-        "source": "The Block",
         "region": "en",
         "category": "投资"
       },
@@ -129,16 +139,6 @@
         "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
         "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "The Block",
-        "title": "在法院下令Galaxy Digital因合并失败而支付1亿美元后，BitGo的股价飙升8%",
-        "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
-        "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-        "source": "The Block",
         "region": "en",
         "category": "投资"
       },
@@ -368,10 +368,20 @@
     "web3": [
       {
         "date": "2026-12-22",
+        "tag": "CryptoSlate",
+        "title": "随着 Eclipse 成为最新一个关闭的区块链，以太坊的第 2 层洗牌进一步加深",
+        "summary": "Eclipse Labs disclosed $65 million in funding, and users must start ETH withdrawals through the official bridge by Feb. 15. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Cataly…",
+        "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
+        "source": "CryptoSlate",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-22",
         "tag": "PANews",
-        "title": "Lavarage公布赔偿方案：受影响质押者可全额提回被盗前余额",
-        "summary": "PANews 12月22日消息，Solana生态DeFi协议Lavarage在X平台公布12月14日被盗事件的恢复方案，称借贷池重新开放后，SOL和USDC借贷池中所有受影响的外部质押者均可照常解除质押并全额（100.00%）提回12月14日被盗前的原有余额，队列中的待处理提款也将另行全额申领，无需承担折价或等待被盗资产追回。为保障外部用户优先全额退出，Lavarage团队及同意配合的密切合作伙伴已推迟提取自有池内余额。官方同时提醒不存在恢复代币、空投或申领入口，谨防钓鱼诈…",
-        "url": "https://www.panewslab.com/zh/articles/01a29e79-50ec-7243-985f-191ab78c410a",
+        "title": "Paribu暂停充提，CEO称热钱包安全事件已受控",
+        "summary": "PANews 12月23日消息，据unfolded报道，土耳其大型加密货币交易所Paribu已暂停充值与提现。Paribu CEO表示，此次为一起有限的热钱包安全事件，目前已得到控制，用户资金安全。",
+        "url": "https://www.panewslab.com/zh/articles/01a29fa7-5eb5-7236-892f-fb89d06b21d8",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -379,19 +389,9 @@
       {
         "date": "2026-12-22",
         "tag": "PANews",
-        "title": "Galaxy Digital拟就1亿美元BitGo案裁决提起上诉",
-        "summary": "PANews 12月22日消息，据Cointelegraph报道，Galaxy Digital在向美国证券交易委员会（SEC）提交的Form 8-K文件中披露，其不同意特拉华州衡平法院于12月21日作出的判令其向BitGo支付1亿美元赔偿金及利息的裁决，并计划在法院作出最终判决后提起上诉。此前，特拉华州衡平法院裁定Galaxy Digital于2022年8月单方面终止与BitGo的12亿美元并购协议构成违约。",
-        "url": "https://www.panewslab.com/zh/articles/01a29e78-ec86-7702-91f1-cb1d4eca47b2",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "PANews",
-        "title": "Jupiter发起ASR投票，季度奖励拟减半至2500万枚JUP",
-        "summary": "PANews 12月22日消息，JupiterDAO在X平台发文称，已开启将活跃质押奖励（ASR）延续至2027年底或终止该计划的治理投票，为期5天。目前ASR资金仅覆盖至2026年第四季度末，提案拟动用已流通的DAO热钱包资金（合计1亿枚JUP）提供支持，并将季度奖励减半至2500万枚JUP，以维持供应纪律并消除压制币价的基差交易。另据SolanaFloor披露，减半后质押收益率将从约18.00%降至约8.80%；Litterbox投票将于2027年第一季度启动。",
-        "url": "https://www.panewslab.com/zh/articles/01a29e78-131c-74f5-93df-ad57bbbaac9f",
+        "title": "现货黄金突破3600美元关口",
+        "summary": "PANews 12月23日消息，现货黄金突破3600美元/盎司整数关口，现报3600.12美元，日内跌幅0.51%。",
+        "url": "https://www.panewslab.com/zh/articles/01a29f9f-3382-72e2-9c0e-ec5513ac38a4",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -399,129 +399,129 @@
       {
         "date": "2026-12-22",
         "tag": "Bitcoin Magazine",
-        "title": "美国司法部查封了48个用于针对美国人的加密货币庞氏骗局的网站域名",
-        "summary": "Bitcoin Magazine DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans The Justice Department’s Scam Center Strike Force seized 48 domains tied to the PO Wealth Sharing and Vantapeak crypto Ponzi scheme, which pushed re…",
-        "url": "https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto",
+        "title": "Anthropic 的克劳德发表评论评论比特币拟议的量子加密升级",
+        "summary": "Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” including a review that said disabling Bitcoin’s everyday signatur…",
+        "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
         "source": "Bitcoin Magazine",
         "region": "en",
         "category": "web3"
       },
       {
         "date": "2026-12-22",
-        "tag": "动区动趋",
-        "title": "白宮攤開 AI 法律清單：備忘錄要求各部門用現行聯邦法嚴格執法，優先保護未成年人",
-        "summary": "白宮超級智慧工作組 12 月 22 日發布《法律權限備忘錄》，整理出可用來處理人工智慧傷害的現行聯邦法律，要求 […] 〈 白宮攤開 AI 法律清單：備忘錄要求各部門用現行聯邦法嚴格執法，優先保護未成年人 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/white-house-si-force-legal-authorities-memo-existing-laws-ai-enforcement/",
-        "source": "动区动趋",
+        "tag": "PANews",
+        "title": "美股收盘光模块/高速互联、半导体与存储普跌，Coherent跌超12%",
+        "summary": "PANews 12月23日消息，据币安行情，美股收盘，三大指数集体收跌，道指跌约0.05%，标普500跌约0.39%，纳指跌约1.23%。 美股七巨头中：英伟达（NVDA）跌4.64%；Meta（META）涨1.32%；亚马逊（AMZN）涨1.18%。 加密概念股中：Strategy（MSTR）涨6.10%；SharpLink Gaming（SBET）涨1.95%；Block（XYZ）涨0.98%。 半导体与存储中：迈威尔（MRVL）跌7.64%；闪迪（SNDK）跌6.00…",
+        "url": "https://www.panewslab.com/zh/articles/01a29f8f-a474-7634-b73d-8f755db432f5",
+        "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-12-22",
+        "tag": "Cointelegraph",
+        "title": "随着加密货币交易放缓，Gemini 扩大预测市场业务",
+        "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+        "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-22",
+        "tag": "Bitcoin Magazine",
+        "title": "Stripe 的 Bridge 获得 OCC 最终批准国家信托银行发行稳定币",
+        "summary": "Bitcoin Magazine Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins Bridge National Trust Bank won final approval from the OCC to issue dollar-backed stablecoins and offer custodial wallets, with Bridge pl…",
+        "url": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
+        "source": "Bitcoin Magazine",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-22",
+        "tag": "CryptoSlate",
+        "title": "韩国可能会在一次出售中失去其上市公司 40% 的比特币持有量",
+        "summary": "The Kosdaq-listed company estimated it would receive about 25.77 million USDT, with the final amount set by trades on a crypto exchange. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. G…",
+        "url": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
+        "source": "CryptoSlate",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-22",
+        "tag": "Cointelegraph",
+        "title": "野村证券的加密货币交易冻结将员工送上法庭：报告",
+        "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+        "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-22",
+        "tag": "Cointelegraph",
+        "title": "Bullish 收购三年后，CoinDesk 出售传闻浮出水面",
+        "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
+        "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-22",
         "tag": "Decrypt",
-        "title": "比特币徘徊在4.5万美元附近，“杠杆并未离开市场”",
-        "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
-        "url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+        "title": "2026 年表现最佳的五只加密货币股票",
+        "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
+        "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
       },
       {
         "date": "2026-12-22",
-        "tag": "Bitcoin Magazine",
-        "title": "BitGo (BTGO) 在针对Galaxy Digital (GLXY) 的并购终止诉讼中胜诉，获赔1亿美元",
-        "summary": "Bitcoin Magazine BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger A Delaware court ruled that Galaxy breached its agreement when it ended its $1.2 billion deal to buy bitcoin custodian BitGo in 202…",
-        "url": "https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment",
-        "source": "Bitcoin Magazine",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "动区动趋",
-        "title": "V 神提「隱私帳戶抽象」：一套主策略管所有以太坊帳戶與隱私票據，換金鑰一次搞定",
-        "summary": "以太坊共同創辦人 Vitalik Buterin 表示，等 EIP-8288 隨 I* 升級上線，隱私帳戶抽象 […] 〈 V 神提「隱私帳戶抽象」：一套主策略管所有以太坊帳戶與隱私票據，換金鑰一次搞定 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/vitalik-private-account-abstraction-eip-8288-one-policy-controls-privacy-notes/",
-        "source": "动区动趋",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-22",
         "tag": "CryptoSlate",
-        "title": "Metis表示其以太坊桥已恢复在线，但仍存在12,025枚代币的资金缺口",
-        "summary": "The estimate assumes full redemption on Andromeda and includes three unpaid claims whose tokens have already been burned. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst…",
-        "url": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/",
+        "title": "一名招聘人员向人工智能诱饵索要 50 美元。加密钱包收入超过 32 万美元",
+        "summary": "One suspected job scam gave blockchain analysts a trail to wallets that received more than $320,000 over three days in December 2025. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get…",
+        "url": "https://cryptoslate.com/a-recruiter-asked-an-ai-decoy-for-50-the-crypto-wallets-took-in-over-320000/",
         "source": "CryptoSlate",
         "region": "en",
         "category": "web3"
       },
       {
         "date": "2026-12-22",
-        "tag": "Bitcoin Magazine",
-        "title": "比特币价格徘徊在4.5万美元附近，将迎来自2022年以来的最差季度表现",
-        "summary": "Bitcoin Magazine Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 The bitcoin price traded near $45,100 Tuesday morning after a drop to $44,586.90 at 1:42 a.m. ET, leaving bitcoin 46% below its Oct. 1 level. This pos…",
-        "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
-        "source": "Bitcoin Magazine",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "Cointelegraph",
-        "title": "USDC发行方Circle向Arc与Variational的衍生品交易投入3亿美元",
-        "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
-        "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-22",
         "tag": "动区动趋",
-        "title": "AI 支出熱潮何時到頂？巴克萊調查：73% 投資人押兩年內，變現能力成最大疑慮",
-        "summary": "巴克萊 12 月 22 日公布的投資人調查顯示，約 300 名受訪者中有 73% 認為，AI 資本支出會在兩年 […] 〈 AI 支出熱潮何時到頂？巴克萊調查：73% 投資人押兩年內，變現能力成最大疑慮 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/barclays-survey-ai-capex-peak-two-years-investor-returns/",
+        "title": "S&P 把輝達信評降一級到 AA-、展望負面！內控缺失與出口管制調查成扣分主因",
+        "summary": "S&P 全球評級把輝達長期信用評等從 AA 降一級到 AA-，展望列為負面，理由是內控重大缺失、高階主 […] 〈 S&P 把輝達信評降一級到 AA-、展望負面！內控缺失與出口管制調查成扣分主因 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/sp-downgrades-nvidia-aa-minus-negative-outlook/",
         "source": "动区动趋",
         "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-12-22",
-        "tag": "Cointelegraph",
-        "title": "以下是今天加密货币领域发生的事情",
-        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
+        "tag": "动区动趋",
+        "title": "紐約 Fed 主席威廉姆斯：AI 投資推高通膨，利率可能還要再升！",
+        "summary": "紐約聯準會主席威廉姆斯 12 月 18 日接受 CNBC 訪問時表示，AI 相關投資與支出帶來明顯且更持久的需 […] 〈 紐約 Fed 主席威廉姆斯：AI 投資推高通膨，利率可能還要再升！ 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/ny-fed-williams-ai-investment-inflation-higher-rates/",
+        "source": "动区动趋",
+        "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-12-22",
-        "tag": "Cointelegraph",
-        "title": "Stacks将后量子升级目标提前至2027年第一季度",
-        "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
-        "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "CryptoSlate",
-        "title": "比特币借贷市场面临3.19亿美元的清算悬崖",
-        "summary": "The Bitcoin Credit Stack’s Dec. 21 snapshot found $12.64 million within a 10% decline, with both bands measured against each venue’s own mark. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch n…",
-        "url": "https://cryptoslate.com/bitcoins-lending-market-faces-a-319-million-liquidation-cliff/",
-        "source": "CryptoSlate",
-        "region": "en",
+        "tag": "动区动趋",
+        "title": "Glassnode：比特幣假期恐困在 4.1 萬至 5.1 萬美元，過去向上突破有一半失守",
+        "summary": "Glassnode 最新週報預期，比特幣假期期間將在 4.1 萬至 5.1 萬美元之間整理，成交量偏低、波動中 […] 〈 Glassnode：比特幣假期恐困在 4.1 萬至 5.1 萬美元，過去向上突破有一半失守 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/glassnode-bitcoin-holiday-range-41k-51k/",
+        "source": "动区动趋",
+        "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-12-22",
         "tag": "Decrypt",
-        "title": "晨间要闻：Tom Lee的Bitmine占以太坊的5%——接下来会怎样？",
-        "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
-        "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+        "title": "Decrypt 2026 年度新兴技术趋势：Agentic AI",
+        "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
+        "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
@@ -531,90 +531,150 @@
       {
         "date": "2026-12-22",
         "tag": "TechCrunch AI",
-        "title": "让你的缪斯女神和我的缪斯女神聊聊，我们会在日程表上安排时间。",
-        "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "title": "朋友的人工智能挂件现在可以办事——每月费用高达 999 美元",
+        "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
         "source": "TechCrunch AI",
         "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-12-22",
-        "tag": "IT之家",
-        "title": "专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任",
-        "summary": "IT之家 12 月 22 日消息，今日，“2026 新能源汽车安全标准与信任共建研讨会”在北京举行，由新华社中国经济信息社主办。 此次会议围绕新能源汽车安全标准、智能驾驶权责划分及动力电池全生命周期安全展开讨论，动力电池安全责任划分成为焦点议题。 中国工程院院士陈清泉在会上指出，动力电池安全需要压实全链条责任，整车企业与电池企业要共同筑牢安全防线，打破责任壁垒。 北京理工大学机械与车辆学院副教授刘鹏表示，现阶段动力电池的安全性和寿命已有很大提升，但使用过程中的退化和风险升高…",
-        "url": "https://www.ithome.com/1/045/992.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "IT之家",
-        "title": "部分账号批量生产、投放阿尔法 T7 结构化失实内容，极狐法务部声明将启平台协查及法律处置程序",
-        "summary": "IT之家 12 月 22 日消息，极狐法务部今日发布严正声明，称近期发现部分网络账号围绕“极狐阿尔法 T7 缺点、通病”等问题词， 在短期内集中发布大量标题和结构高度雷同的文章 ，个别文章甚至残留“第 5 篇物料显示”等编辑痕迹。同时，相关账号通过带有 FAQ 字样的标题，批量生产、投放结构化失实内容。 极狐法务部表示，上述行为已超出正常用户评价和信息传播范畴。目前，公司已完成相关证据固定， 并启动平台协查及法律处置程序 。后续将根据调查进展，依法采取投诉、举报、发送律师函…",
-        "url": "https://www.ithome.com/1/045/991.htm",
-        "source": "IT之家",
-        "region": "cn",
+        "tag": "Engadget",
+        "title": "当两家科技公司合并时，您的数据会怎样？",
+        "summary": "Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.",
+        "url": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
+        "source": "Engadget",
+        "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-12-22",
         "tag": "Ars Technica",
-        "title": "哎呀——国会不再重申对它最喜爱的火箭的支持了",
-        "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
-        "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+        "title": "不寻常的帮手：直升机树木修剪机和带链锯的铁路机器人",
+        "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+        "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
         "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-22",
+        "tag": "Cloudflare Blog",
+        "title": "自治 WAF 简介：攻击模式",
+        "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in clos…",
+        "url": "https://blog.cloudflare.com/autonomous-waf/",
+        "source": "Cloudflare Blog",
         "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-12-22",
         "tag": "TechCrunch AI",
-        "title": "我们是否正处于下一场加密货币战争之中？",
-        "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "title": "人工智能代理正在询问有关他们意识的问题",
+        "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
         "source": "TechCrunch AI",
         "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-12-22",
-        "tag": "Engadget",
-        "title": "您的iPhone如何帮助您节省应用程序订阅费用",
-        "summary": "Subscriptions are easy to forget, especially when you have a bunch, but the good news is that your iPhone has an easy way to manage them all.",
-        "url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/",
-        "source": "Engadget",
+        "tag": "Ars Technica",
+        "title": "已有 8 年历史的 Linux 内核缺陷为攻击者提供了 root 访问权限",
+        "summary": "The privilege escalation flaw dates back to December 2018.",
+        "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-22",
+        "tag": "The Verge AI",
+        "title": "数学家挑战 OpenAI 展示其收益",
+        "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and s…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "source": "The Verge AI",
         "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-12-22",
         "tag": "Google Blog",
-        "title": "为AI代理提供实时安全监督",
-        "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+        "title": "我们如何让双子座回到前沿",
+        "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
         "source": "Google Blog",
         "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-12-22",
+        "tag": "OpenAI",
+        "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
+        "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "source": "OpenAI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-22",
         "tag": "Engadget",
-        "title": "《塞尔达传说》电影预告片汇集了该系列的关键时刻",
-        "summary": "The live-action Legend of Zelda adaptation is coming to theaters on April 30.",
-        "url": "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
+        "title": "iOS 27 的性能与 iOS 26 相比如何",
+        "summary": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.",
+        "url": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
         "source": "Engadget",
         "region": "en",
         "category": "科技"
       },
       {
         "date": "2026-12-22",
-        "tag": "Ars Technica",
-        "title": "“变态眼镜”只是可穿戴式监控噩梦的开端",
-        "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-        "source": "Ars Technica",
+        "tag": "Cloudflare Blog",
+        "title": "我们如何为 Cloudflare Realtime 构建 UDP 洪水防护",
+        "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+        "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+        "source": "Cloudflare Blog",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-22",
+        "tag": "The Verge AI",
+        "title": "谷歌承认，AI搜索导致访问网站的人数“大大减少”",
+        "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engin…",
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Solidot",
+        "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+        "summary": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项研究，他们发现了一种化学反应能在室温下几秒钟内合成塑料。该过程无需催化剂、加热或加压，且能直接从空气中捕获二氧化碳。当塑…",
+        "url": "https://www.solidot.org/story?sid=86234",
+        "source": "Solidot",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-22",
+        "tag": "IT之家",
+        "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
+        "summary": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 12 月 24 日公布。 领取链接：《 抓抓地牢 》 IT之家附《抓抓地牢》游戏简介： 《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建你的卡组，从抓娃娃机中抓取武器和道具！与敌人激战，搭配强大的增益效果，创造出改变战局的组合，并在地牢探险中释放疯狂的连招…",
+        "url": "https://www.ithome.com/1/045/998.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-22",
+        "tag": "GitHub Blog",
+        "title": "如果您的数据分析代理可以在请求之间学习怎么办？",
+        "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+        "source": "GitHub Blog",
         "region": "en",
         "category": "科技"
       },
@@ -626,16 +686,6 @@
         "url": "https://www.qbitai.com/2026/12/518871.html",
         "source": "量子位",
         "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "The Verge AI",
-        "title": "谷歌承认，AI搜索导致访问网站的人数“大大减少”",
-        "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engin…",
-        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-        "source": "The Verge AI",
-        "region": "en",
         "category": "科技"
       },
       {
@@ -660,16 +710,6 @@
       },
       {
         "date": "2026-12-22",
-        "tag": "量子位",
-        "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-        "summary": "",
-        "url": "https://www.qbitai.com/2026/12/518852.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-22",
         "tag": "爱范儿",
         "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
         "summary": "在减法中做加法 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -685,16 +725,6 @@
         "summary": "根据 OpenRouter 数据测算，12 月 14 日至 20 日，OpenRouter 平台处理了 308 万亿 Token，环比增长 23.20%。其中，12 月 14 日更新的 DeepSeek V4.1 Flash 1214 首周处理 110 万亿 Token，占平台当周总量的 35.7%，排名第一。 排在它后面的是 DeepSeek 自己的旧版本：V4.1 Flash 1017 处理 50.7 万亿 Token，环比下降 ...",
         "url": "https://www.oschina.net/news/504473",
         "source": "开源中国",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "Solidot",
-        "title": "ShinyHunters 成员被控雇凶杀人",
-        "summary": "数据盗窃和勒索组织 ShinyHunters 的一名成员/头目在荷兰被控雇凶杀人。荷兰于 2026 年 9 月中旬逮捕了 24 岁的 Pepijn van der Stap，他涉嫌策划 ShinyHunters 的勒索活动，以及雇凶谋杀该组织的创始成员——23 岁的 Adel Zohair El Mainy 和 28 岁的 Raphael Lenoir，他们都是法国公民，在 2025 年 6 月被捕。Van der Stap 有过前科，曾在 2023 年定罪，他当时承认过着…",
-        "url": "https://www.solidot.org/story?sid=86232",
-        "source": "Solidot",
         "region": "cn",
         "category": "科技"
       },
@@ -736,36 +766,6 @@
         "url": "https://sspai.com/post/121233",
         "source": "少数派",
         "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "OpenAI",
-        "title": "在加拿大开设 OpenAI 办事处",
-        "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-        "source": "OpenAI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-21",
-        "tag": "GitHub Blog",
-        "title": "Git 2.98 的亮点",
-        "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
-        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-        "source": "GitHub Blog",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-21",
-        "tag": "Cloudflare Blog",
-        "title": "推出全局速率限制",
-        "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
-        "url": "https://blog.cloudflare.com/global-rate-limiting/",
-        "source": "Cloudflare Blog",
-        "region": "en",
         "category": "科技"
       }
     ]
