@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-23 11:40 UTC",
+  "updated": "2026-12-23 19:10 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-12-23",
         "tag": "Seeking Alpha",
-        "title": "Simplify Commodities Strategy No K-1 ETF宣布每月分红0.3000美元",
+        "title": "SA 问：SpaceX 是买入、卖出还是持有？",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4686043-simplify-commodities-strategy-no-k-1-etf-declares-monthly-distribution-of-03000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4686429-sa-asks-is-spacex-a-buy-sell-or-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -15,9 +15,9 @@
       {
         "date": "2026-12-23",
         "tag": "Seeking Alpha",
-        "title": "Simplify US Equity PLUS Managed Futures Strategy ETF宣布每月分红1.8000美元",
+        "title": "ProShares Ultra MSCI 新兴市场宣布季度分配为 0.3239 美元",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4686042-simplify-us-equity-plus-managed-futures-strategy-etf-declares-monthly-distribution-of-18000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4686457-proshares-ultra-msci-emerging-markets-declares-quarterly-distribution-of-03239?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
@@ -25,29 +25,19 @@
       {
         "date": "2026-12-23",
         "tag": "Seeking Alpha",
-        "title": "Simplify Chinese Commodities Strategy No K-1 ETF宣布每月分红0.1300美元",
+        "title": "ProShares Ultra MSCI EAFE 宣布季度分配为 0.5335 美元",
         "summary": "",
-        "url": "https://seekingalpha.com/news/4686041-simplify-chinese-commodities-strategy-no-k-1-etf-declares-monthly-distribution-of-01300?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "url": "https://seekingalpha.com/news/4686456-proshares-ultra-msci-eafe-declares-quarterly-distribution-of-05335?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-23",
-        "tag": "MarketWatch",
-        "title": "特朗普警告称，一项获得一致通过的芯片出口法案可能会引发“大规模贸易战”。以下是他仍有可能破坏该法案的方式。",
-        "summary": "",
-        "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-23",
         "tag": "Investing.com",
-        "title": "分析——化肥制造商CF在伊朗战争意外 windfall 后前景黯淡",
+        "title": "强劲的消费者支出抵消了更严重的通胀担忧，华尔街股市上涨",
         "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/analysisfertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall-5102096",
+        "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
         "source": "Investing.com",
         "region": "en",
         "category": "投资"
@@ -55,9 +45,19 @@
       {
         "date": "2026-12-23",
         "tag": "Investing.com",
-        "title": "为什么 TomTom 的股价今天飙升？",
+        "title": "每周初请失业金人数周四圣诞节前交易清淡",
         "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/why-is-tomtom-stock-surging-today-93CH-5102132",
+        "url": "https://www.investing.com/news/stock-market-news/weekly-jobless-claims-headline-thin-prechristmas-trading-thursday-93CH-5102757",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Investing.com",
+        "title": "消息人士称，体育流媒体 DAZN 正在探索出售和其他选择",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-5102734",
         "source": "Investing.com",
         "region": "en",
         "category": "投资"
@@ -65,9 +65,9 @@
       {
         "date": "2026-12-23",
         "tag": "MarketWatch",
-        "title": "如果没有美联储的决策日，标普500指数将低55%——这只是高盛最疯狂的市场统计数据之一。",
-        "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
-        "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+        "title": "我 35 年的朋友非常关心别人的抵押贷款和房屋。我应该结束这段友谊吗？",
+        "summary": "“We’re both married, and over the decades we’ve raised children.”",
+        "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "region": "en",
         "category": "投资"
@@ -84,21 +84,51 @@
       },
       {
         "date": "2026-12-23",
-        "tag": "Investing.com",
-        "title": "TomTom 推出 1500 万欧元的股份回购计划；股价飙升 5%",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/tomtom-launches-15-mln-share-buyback-program-shares-jump-5-93CH-5102115",
-        "source": "Investing.com",
+        "tag": "MarketWatch",
+        "title": "诈骗仍然是大生意：如何防止欺诈并为您的资产筑起围墙",
+        "summary": "Protect yourself — and your family members — and limit any damage.",
+        "url": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
+        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-23",
         "tag": "Financial Times",
-        "title": "普华永道老板与黄仁勋在台上畅饮威士忌，引发关注",
-        "summary": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
-        "url": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
+        "title": "美国新屋销售跌至四年低点",
+        "summary": "Declining purchases are the latest sign that high mortgage rates are hitting the housing market",
+        "url": "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1",
         "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "The Block",
+        "title": "比特币的注意力真空",
+        "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the c…",
+        "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "CNBC Markets",
+        "title": "“不是一个半空的市场”：Pimco 将固定收益 ETF 视为应对波动性的关键工具",
+        "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+        "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+        "source": "CNBC Markets",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "CNBC Markets",
+        "title": "新兴的网络安全公司可能会在对抗人工智能驱动的网络攻击中占据优势。这就是为什么",
+        "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+        "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+        "source": "CNBC Markets",
         "region": "en",
         "category": "投资"
       },
@@ -114,40 +144,40 @@
       },
       {
         "date": "2026-12-23",
+        "tag": "The Block",
+        "title": "以太坊基金会测试人工智能能否应对网络未来的升级",
+        "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+        "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-23",
         "tag": "BBC Business",
-        "title": "为什么美国的新芯片管制几乎不可能实施",
-        "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-        "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+        "title": "报告称 Anthropic 的内部人工智能代理可能会欺骗安全控制",
+        "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+        "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-23",
-        "tag": "The Block",
-        "title": "“绝不能失败的任务”：美国立法者敦促金融和加密货币公司做好量子准备",
-        "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-        "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-        "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "The Block",
-        "title": "Anthropic发布加密研究后，Zcash和比特币价格飙升；Circle向Variational投资3亿美元；还有更多资讯",
-        "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
-        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-        "source": "The Block",
+        "tag": "Financial Times",
+        "title": "华尔街银行预测，随着中东出口恢复，2027 年油价将下跌",
+        "summary": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
+        "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
       {
         "date": "2026-12-23",
         "tag": "Financial Times",
-        "title": "Andreessen Horowitz已投资“裸体化”应用和性聊天机器人",
-        "summary": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
-        "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+        "title": "普华永道老板与黄仁勋在台上畅饮威士忌，引发关注",
+        "summary": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
+        "url": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
@@ -171,39 +201,19 @@
         "source": "FT中文网",
         "region": "cn",
         "category": "投资"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "CNBC Markets",
-        "title": "圣诞树指标显示消费者支出谨慎",
-        "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-        "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "CNBC Markets",
-        "title": "风险的代价：面对飓风、战争和厄尔尼诺现象，保险公司2027年展望",
-        "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-        "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-        "source": "CNBC Markets",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-21",
-        "tag": "美国 SEC",
-        "title": "SEC 指控 Broad Street Capital Markets 及其首席执行官和首席交易员以及 SRN Advisors 及其联合创始人参与 6800 万美元的欺诈计划",
-        "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisor…",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-        "source": "美国 SEC",
-        "region": "en",
-        "category": "投资"
       }
     ],
     "科研": [
+      {
+        "date": "2026-12-23",
+        "tag": "ScienceDaily 材料",
+        "title": "普通木材转变为可与铝媲美的透明、柔韧的超级材料",
+        "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materia…",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+        "source": "ScienceDaily 材料",
+        "region": "en",
+        "category": "科研"
+      },
       {
         "date": "2026-12-23",
         "tag": "Nature 材料",
@@ -217,9 +227,9 @@
       {
         "date": "2026-12-23",
         "tag": "Nature 材料",
-        "title": "助催化剂可能会提高局部活性，但会抑制整个颗粒的光阳极性能",
+        "title": "单层 WSe2 的晶圆级合成，具有可重复的主导 p 型输运，用于同质 CMOS 逻辑",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41563-026-02822-0",
+        "url": "https://www.nature.com/articles/s41467-026-79353-4",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -237,9 +247,49 @@
       {
         "date": "2026-12-23",
         "tag": "Nature 材料",
-        "title": "原位多模态成像显示，颗粒光阳极上的单个助催化剂颗粒可以抑制远处晶面的光活性",
+        "title": "零场维格纳固体的量子熔化和波美兰丘克效应",
         "summary": "",
-        "url": "https://www.nature.com/articles/s41563-026-02816-y",
+        "url": "https://www.nature.com/articles/s41535-026-00969-2",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Nature 材料",
+        "title": "吱吱作响的运动鞋和一只大薛定谔猫——2026 年自然播客亮点",
+        "summary": "",
+        "url": "https://www.nature.com/articles/d41586-026-03924-0",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Nature 材料",
+        "title": "通过碱性酚盐稳定有机光伏的低功函数",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41586-026-11569-2",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Nature 材料",
+        "title": "基于硅纳米粒子的表面增强几种染料分子和量子点的荧光",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41598-026-83017-0",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Nature 材料",
+        "title": "外表面过程主导纳米多孔材料的小晶体和超薄膜的整体传质阻力",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s43246-026-01464-8",
         "source": "Nature 材料",
         "region": "en",
         "category": "科研"
@@ -257,6 +307,26 @@
       {
         "date": "2026-12-23",
         "tag": "Nature 材料",
+        "title": "扩散驱动界面空洞闭合的通用原子尺度框架",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-81313-x",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Nature 材料",
+        "title": "腐殖酸介导老化微塑料的疏水性定制，以有效去除泡沫浮选",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41545-026-00660-w",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Nature 材料",
         "title": "层状过渡金属氟化物中红宝石晶格反铁磁体的实现",
         "summary": "",
         "url": "https://www.nature.com/articles/s41467-026-79771-4",
@@ -265,62 +335,12 @@
         "category": "科研"
       },
       {
-        "date": "2026-12-23",
-        "tag": "Nature 材料",
-        "title": "糠醇浓度对糠醇化竹材光稳定性、热稳定性和理化性质的影响",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-84182-y",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "Nature 材料",
-        "title": "ZnO纳米颗粒和枯草杆菌对自修复混凝土力学性能和耐久性能的综合影响",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41598-026-82244-9",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "Nature 材料",
-        "title": "太赫兹矢量场拓扑的时间分辨成像",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-80753-9",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "Nature 材料",
-        "title": "合金电极使高阻忆阻器稳定，用于低能耗人工智能硬件",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41563-026-02842-w",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "Nature 材料",
-        "title": "大语言模型作为晶体学副驾驶和自主代理：增强和代理晶体学",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-81391-x",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "Nature 材料",
-        "title": "使用光能供电和控制的可生物再吸收生物电子刺激系统",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-81314-w",
-        "source": "Nature 材料",
+        "date": "2026-12-22",
+        "tag": "ScienceDaily 材料",
+        "title": "围绕黑洞飞驰的恒星可能揭示爱因斯坦理论的失败之处",
+        "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring the…",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+        "source": "ScienceDaily 材料",
         "region": "en",
         "category": "科研"
       },
@@ -343,135 +363,15 @@
         "source": "ScienceDaily 材料",
         "region": "en",
         "category": "科研"
-      },
-      {
-        "date": "2026-12-20",
-        "tag": "ScienceDaily 材料",
-        "title": "科学家发现“永久性化学品”的隐性弱点",
-        "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy con…",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-19",
-        "tag": "ScienceDaily 材料",
-        "title": "南极望远镜揭示了迄今为止最清晰的隐形宇宙图",
-        "summary": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the…",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
-        "source": "ScienceDaily 材料",
-        "region": "en",
-        "category": "科研"
       }
     ],
     "web3": [
       {
         "date": "2026-12-23",
-        "tag": "PANews",
-        "title": "Paribu热钱包被盗资产大部分已被兑换为6,719枚ETH，价值约1,018万美元",
-        "summary": "PANews 12月23日消息，据Lookonchain监测，土耳其加密货币交易所Paribu热钱包遭攻击，约1,358万美元资产被盗。攻击者已将其中大部分资产兑换为6,719枚ETH，价值约1,018万美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a2a2b1-1d3f-76f5-bdda-4ce4ec73742c",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-23",
         "tag": "CryptoSlate",
-        "title": "Circle在衍生品交易上押注3亿美元，面临2亿美元的流动性考验",
-        "summary": "Variational Research projects more than $200 million in USDC deposits and liquidity, with new Omni accounts expected to settle on Arc first. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch nex…",
-        "url": "https://cryptoslate.com/circles-300-million-bet-on-derivatives-trading-faces-a-200-million-liquidity-test/",
-        "source": "CryptoSlate",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "PANews",
-        "title": "分析：美元进一步上涨空间或有限，市场已消化美联储加息预期",
-        "summary": "PANews 12月23日消息，分析师Simon-Peter Massabni表示，由于市场已充分计入美联储加息预期，美元短期内进一步上涨的空间可能有限。根据LSEG数据，市场预计美联储2027年将累计加息约60个基点，相当于至少加息两次。分析师认为，若美元指数要突破上周创下的21个月高点106.650，市场可能需要开始预期明年加息三次。",
-        "url": "https://www.panewslab.com/zh/articles/01a2a2a7-6d15-7478-b6eb-00dba0a041ac",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "PANews",
-        "title": "密码学家Nadim Kobeissi质疑Anthropic后量子安全证明，称其量子安全归约计算成本高于直接破解",
-        "summary": "PANews 12月23日消息，密码学家Nadim Kobeissi发文称，他审查了Anthropic此前发布的加密研究报告，该报告声称已通过Lean 4对NIST后量子签名标准ML-DSA的x86-64和Arm机器码进行了经典及量子安全性形式化证明。Kobeissi指出，这项证明存在多项问题： 一是Lean证明没有对安全归约所需的运行时间作出上界约束，而报告自身的量子归约成本估算显示，部分计算开销甚至超过直接破解ML-DSA所需的成本。以ML-DSA-44为例，相关量子归…",
-        "url": "https://www.panewslab.com/zh/articles/01a2a2a6-47dd-752d-bd3f-3500416352dd",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "动区动趋",
-        "title": "WLFI 斷尾！阿聯皇室大股東把 49% 股權捐給慈善信託",
-        "summary": "阿聯國家安全顧問塔赫農支持的投資實體，已將川普家族加密公司 World Liberty Financial（W […] 〈 WLFI 斷尾！阿聯皇室大股東把 49% 股權捐給慈善信託 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/uae-tahnoon-donates-49-percent-wlfi-stake-charity-trust-harkin/",
-        "source": "动区动趋",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "动区动趋",
-        "title": "土耳其交易所 Paribu 被盜 1360 萬美元，公司全額承擔",
-        "summary": "土耳其加密貨幣交易所 Paribu 的熱錢包在週二（22 日）晚間遭駭，12 分鐘內被 39 筆交易轉走約 1 […] 〈 土耳其交易所 Paribu 被盜 1360 萬美元，公司全額承擔 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/paribu-turkey-exchange-hot-wallet-hack-39-transactions-cover-losses/",
-        "source": "动区动趋",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "Cointelegraph",
-        "title": "如何在今年圣诞节度过一次愉快的加密货币小审讯",
-        "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, to Wall Street and gambling.",
-        "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "动区动趋",
-        "title": "矽谷六十年神秘史：從迷幻藥、靈媒到 AI，科技精英為何迷上玄學",
-        "summary": "矽谷有一部廣為人知的科技發明史，也有一條並行六十年的精神探險史。從滑鼠發明者恩格爾巴特、賈伯斯的印度禪修，到奧 […] 〈 矽谷六十年神秘史：從迷幻藥、靈媒到 AI，科技精英為何迷上玄學 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/silicon-valley-sixty-years-psychedelics-mediums-artificial-intelligence-openai/",
-        "source": "动区动趋",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "Cointelegraph",
-        "title": "法国工作组希望巴黎在2030年之前成为代币化股票中心",
-        "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
-        "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "Decrypt",
-        "title": "随着Anthropic重点介绍后量子密码学工作，Zcash和比特币价格飙升",
-        "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-        "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "CryptoSlate",
-        "title": "SOL Strategies借款数百万购买Solana，如今正以极低价格出售",
-        "summary": "At the latest disclosed sale price, a hypothetical year of gross staking rewards would be worth about 42% of the planned $2.5 million principal payment. Read the full story on CryptoSlate Understand the crypto stories that matter and what…",
-        "url": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
+        "title": "Claude 估计，在量子备份的情况下，每个区块的比特币支付量将超过 300 笔",
+        "summary": "The model uses an earlier Bitcoin upgrade design, while Claude’s Zcash prototypes show how much larger shielded payment proofs could get. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next.…",
+        "url": "https://cryptoslate.com/claude-estimates-just-over-300-bitcoin-payments-per-block-with-a-quantum-backup/",
         "source": "CryptoSlate",
         "region": "en",
         "category": "web3"
@@ -479,9 +379,89 @@
       {
         "date": "2026-12-23",
         "tag": "Cointelegraph",
-        "title": "比特币在Anthropic量子评论发布后涨至4.9万美元，随后涨幅收窄",
-        "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
-        "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "加密钱包追踪器 Cielo 将在交易机器人被收购五个月后关闭",
+        "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
+        "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "动区动趋",
+        "title": "澤倫斯基簽了加密法！烏克蘭 2027 開牌照、獲利課 23%",
+        "summary": "澤倫斯基簽署第 5085-IX 號法律，烏克蘭虛擬資產市場進入許可制與課稅時代：個人年度淨獲利課 18% 所得 […] 〈 澤倫斯基簽了加密法！烏克蘭 2027 開牌照、獲利課 23% 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/ukraine-crypto-law-signed-zelenskyy-licensing-tax-mica-2027/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "动区动趋",
+        "title": "美國核心 PCE 升至 3.4%、美債殖利率全面走高！1 月升息一碼機率達 85%",
+        "summary": "美國 11 月核心 PCE 年增 3.4% 創三年新高，10 年期美債殖利率突破 5.03%、30 年期達 5 […] 〈 美國核心 PCE 升至 3.4%、美債殖利率全面走高！1 月升息一碼機率達 85% 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/treasury-yields-rise-core-pce-fed-hike-bets-consumer-confidence/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "PANews",
+        "title": "Sei：Sei Labs新Rust客户端完成后量子基准测试，未批处理约8万TPS",
+        "summary": "PANews 12月24日消息，Sei在X平台发文称，Sei Labs已在新Rust客户端Axion上，按当前Sei主网规模（40个验证者、5个区域）运行完整的后量子ML-DSA-44测试。Sei称，未批处理时TPS约为8万（峰值8.17万），批处理时约为26.5万。Sei还对比称，未批处理速度接近Solana 8验证者2.1万TPS原型的4倍，批处理超过12倍；Sei表示将推进后量子化。",
+        "url": "https://www.panewslab.com/zh/articles/01a2a41c-5141-7274-998b-7ed4d3f1eb61",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Cointelegraph",
+        "title": "泽连斯基签署监管乌克兰加密货币市场的法律，对利润征税",
+        "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
+        "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "CryptoSlate",
+        "title": "比特币的每周看跌期权溢价有所下降，而一月份的保护费仍然昂贵",
+        "summary": "The premium for protecting against a fall in Bitcoin over Christmas week eased much faster than the premium for protection into January. In its Dec. 21 brief, Laevitas put Bitcoin's seven-day 25-delta options skew at -4.35 volatility point…",
+        "url": "https://cryptoslate.com/bitcoins-weekly-put-premium-eased-while-january-protection-stayed-expensive/",
+        "source": "CryptoSlate",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "动区动趋",
+        "title": "SpaceX 明年擬砸 2,500 億美元買輝達晶片！單一客戶貢獻三分之一營收，回扣還比其他客戶加總多",
+        "summary": "SpaceX 預計在 2027 年採購約 2,500 億美元的輝達晶片，約占輝達明年預估營收 7,000 億美 […] 〈 SpaceX 明年擬砸 2,500 億美元買輝達晶片！單一客戶貢獻三分之一營收，回扣還比其他客戶加總多 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/spacex-250-billion-nvidia-chips-2027-rebates-largest-customer/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "PANews",
+        "title": "Aave推出Stripe Bridge支持的虚拟账户，美用户可直接收发银行转账",
+        "summary": "PANews12月24日消息，据Crypto Briefing报道，DeFi借贷协议Aave推出由Stripe旗下Bridge支持的虚拟账户，使美国用户可通过Aave App直接收发银行转账。报道称，存入资金将自动转换为稳定币，年化收益率最高可达7.25%。",
+        "url": "https://www.panewslab.com/zh/articles/01a2a3fe-07ef-7531-ba0c-b21005381a78",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Cointelegraph",
+        "title": "美国通胀加剧加息预期，比特币交易价格接近 4.7 万美元",
+        "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "region": "en",
         "category": "web3"
@@ -489,9 +469,9 @@
       {
         "date": "2026-12-23",
         "tag": "Bitcoin Magazine",
-        "title": "伊利诺伊州新出台比特币税：324家商家现已接受比特币",
-        "summary": "Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027 This post New Illinois Bitcoin Tax:…",
-        "url": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
+        "title": "摩根士丹利策略师表示，比特币在量子准备方面“有些落后”，但人工智能和量子风险不会使数字资产失效",
+        "summary": "Bitcoin Magazine Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereu…",
+        "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
         "source": "Bitcoin Magazine",
         "region": "en",
         "category": "web3"
@@ -499,30 +479,50 @@
       {
         "date": "2026-12-23",
         "tag": "CryptoSlate",
-        "title": "Circle的USDC基础设施为Solana在为跨链支付提供资金方面提供了优势",
-        "summary": "The source-chain wait affects payments that need a fresh standard deposit. Senders with enough USDC already in Gateway can move straight to transfer authorization. Read the full story on CryptoSlate Understand the crypto stories that matte…",
-        "url": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments/",
+        "title": "法国向比特币持有者提供较低的税收处罚，但希望他们的钱包历史记录",
+        "summary": "From Jan. 1, eligible applicants need exchange records for hosted accounts and sworn histories for coins they held themselves. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Cat…",
+        "url": "https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/",
         "source": "CryptoSlate",
         "region": "en",
         "category": "web3"
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "tag": "Bitcoin Magazine",
-        "title": "Matt Crosby的2027年比特币宏观展望：即将迎来历史新高",
-        "summary": "▶ Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on…",
-        "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+        "title": "在 11 月 PCE 报告发布后，比特币价格在周二突破 48,000 美元的反弹中部分回吐",
+        "summary": "Bitcoin Magazine Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report The bitcoin price fell to a low of $46,073 on Wednesday after November PCE inflation topped forecasts, paring a Tuesday rally that…",
+        "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
         "source": "Bitcoin Magazine",
         "region": "en",
         "category": "web3"
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "tag": "Decrypt",
-        "title": "2026 年表现最佳的五只加密货币股票",
-        "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
-        "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+        "title": "从屏幕价格到钱包：代币化股票互换的实际运作方式",
+        "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+        "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
         "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Decrypt",
+        "title": "早间分钟：Claude 称 Zcash 为“有史以来最复杂的密码学”",
+        "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
+        "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+        "source": "Decrypt",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Ethereum Foundation",
+        "title": "EthBench：人工智能对以太坊的理解程度如何？",
+        "summary": "Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite measures how well coding agents implement new Ethereum protocol specifications in clie…",
+        "url": "https://blog.ethereum.org/en/2026/12/23/ethbench",
+        "source": "Ethereum Foundation",
         "region": "en",
         "category": "web3"
       }
@@ -530,41 +530,151 @@
     "科技": [
       {
         "date": "2026-12-23",
-        "tag": "IT之家",
-        "title": "联想拯救者预告轻量化电竞鼠标系列：Z7 FLX 专为小手打造，Y7 FLX 契合中手握持",
-        "summary": "IT之家 12 月 23 日消息，联想拯救者今天在微博发文，预告即将上市的轻量化电竞鼠标系列。 据介绍，该系列鼠标包含 Z7 FLX、Y7 FLX 等型号，前者专为小手打造，后者契合中大手握持。 参数方面，该系列鼠标搭载 Nordic 54LM20 旗舰主控，可实现双 8000Hz 回报率，号称“真满血”。支持三模连接，适配游戏、办公等场景。 截至目前，拯救者暂未公布该系列鼠标的更多信息，IT之家将持续关注，第一时间带来最新消息。",
-        "url": "https://www.ithome.com/1/046/549.htm",
-        "source": "IT之家",
+        "tag": "Ars Technica",
+        "title": "欧洲的贝皮科伦坡航天器在前往水星的崎岖旅程中发现了另一个障碍",
+        "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+        "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "TechCrunch AI",
+        "title": "在 Anthropic 内部，人工智能代理主导一切，而人类则试图迎头赶上",
+        "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Ars Technica",
+        "title": "“避免美国主义”：淹没在人工智能投诉中，英国法官建议更好的提示",
+        "summary": "Without good prompts, AI writes too many words too quickly.",
+        "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+        "source": "Ars Technica",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Engadget",
+        "title": "Netflix 刚刚发布了《身体问题 3》第二季的动感预告片",
+        "summary": "It premieres January 14.",
+        "url": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
+        "source": "Engadget",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "The Verge AI",
+        "title": "循环中没有人",
+        "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced i…",
+        "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "Engadget",
+        "title": "哪款 Android 流媒体盒与 Apple TV 4K 最相似？",
+        "summary": "If you're not an Apple fan, you can still get a great streaming experience by going with one of these Android TV alternatives for the Apple TV 4K.",
+        "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
+        "source": "Engadget",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "MIT Tech Review",
+        "title": "查看我们边境死亡调查背后的数据",
+        "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for oth…",
+        "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+        "source": "MIT Tech Review",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "MIT Tech Review",
+        "title": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员并没有看到这一点。",
+        "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexi…",
+        "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+        "source": "MIT Tech Review",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-24",
+        "tag": "虎嗅",
+        "title": "渲染器、模拟器、规划器：世界模型的三条路线，别混为一谈",
+        "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一场\"吵得起来却分不出高下\"的争论，和一个被忽略的真相。 世界模型现在是AI最热的词，也是AI最乱的词。但乱的不只是\"定义没共识\"——比定义更乱的是路线。 2026年，这个赛道至少挤着三条截然不同的技术路线，背后站着截然不同的大佬：李飞飞押空间智能，杨立昆赌因果认知架构，英伟达做物理一致性的世界基础模型。三拨人用的词不一样、技术不一样、甚至连\"世界模型该长什么样\"的想象都不一样。 外界爱把这写成\"路线之争\"、\"谁将胜出\"…",
+        "url": "https://www.huxiu.com/article/4916379.html?f=rss",
+        "source": "虎嗅",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-24",
+        "tag": "虎嗅",
+        "title": "追觅缺的不是反思，是把存货变成现金",
+        "summary": "本文来自微信公众号： 旧叔笔谈 ，作者：旧叔 随着俞浩在朋友圈写下深刻反思，并且京东当天宣布注资追觅、当晚又在平台挂出低至半价的追觅产品年终清仓，关于“宇宙浩”的故事已经告一段落。 就在半年前，追觅还曾按700亿元的估值四下融资找钱。此时此刻，它却不得不低头求援京东，且要先卖掉扫地机和洗地机，才能换回复产的钱。 俞浩为什么低头？京东又为什么选择先接下追觅库存？这些问题在结果面前，已经显得没那么重要。 重要的是，追觅似乎又活了。而在真正被盘活之前，它仍有更重要的问题需要去解决…",
+        "url": "https://www.huxiu.com/article/4916365.html?f=rss",
+        "source": "虎嗅",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-23",
         "tag": "IT之家",
-        "title": "海信 RGB-MiniLED 电视 E8T 系列发布：玲珑真彩背光 2.0，国补后到手价 12999 元",
-        "summary": "IT之家 12 月 23 日消息，海信 RGB-Mini LED 电视 E8T 系列于今日正式发布，分为三种尺寸版本，普通版 12999 元起，Pro 版 14999 元起。IT之家汇总如下： E8T 75 英寸：首发价 14499 元，补贴后到手价 12999 元（6480 玲珑控色分区、5000nits 真彩高亮度） 85 英寸：首发价 21499 元，补贴后到手价 19999 元（8640 玲珑控色分区、5500nits 真彩高亮度） 100 英寸：首发价 25499…",
-        "url": "https://www.ithome.com/1/046/548.htm",
+        "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
+        "summary": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排， 除数据备份与迁移功能外，其他功能都会停止使用 。 IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造， 今年 3 月开启内测 ； 可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景 。 今年 7 月，有报道称腾讯发布内部组织调整通知，腾讯 QClaw 产品中心相关业务和部分团队，将调整至云产品…",
+        "url": "https://www.ithome.com/1/046/607.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-12-23",
-        "tag": "钛媒体",
-        "title": "连拿央国企大标背后，百度搭子没把Agent当工具卖",
-        "summary": "再先进的模型，如果不能转化成企业的经营效益，企业就仍然是智能时代的局外人。",
-        "url": "https://www.tmtpost.com/8250658.html",
-        "source": "钛媒体",
+        "date": "2026-12-24",
+        "tag": "Solidot",
+        "title": "我们开始像 AI 聊天机器人那样说话？",
+        "summary": "马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.7 万小时的播客节目中的出现频率。他们发现，被早期 AI 模型过度使用的词汇，自 2022 年 11 月下旬 ChatGPT 问世后，在人类的自发语言表达中出现了突发性增长。然而…",
+        "url": "https://www.solidot.org/story?sid=86242",
+        "source": "Solidot",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-23",
         "tag": "钛媒体",
-        "title": "智能座舱下一场竞赛，比的是谁让用户少做事",
-        "summary": "当一辆车不再需要用户花时间研究它有多智能，智能化的价值才能真正体现出来。",
-        "url": "https://www.tmtpost.com/8250374.html",
+        "title": "磷化铟扩产潮起：云南锗业36亿定增亮相，海外衬底龙头集体重挫",
+        "summary": "上市16年来最接近“乌鸡变凤凰”的一次机会？",
+        "url": "https://www.tmtpost.com/8251093.html",
         "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "量子位",
+        "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+        "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+        "url": "https://www.qbitai.com/2026/12/519073.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-23",
+        "tag": "开源中国",
+        "title": "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快",
+        "summary": "AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包括以下特性： 内存安全没有垃圾回收器，也不需要手写生命周期标注。Blood 在编译期...",
+        "url": "https://www.oschina.net/news/504503/blood-lang",
+        "source": "开源中国",
         "region": "cn",
         "category": "科技"
       },
@@ -580,30 +690,10 @@
       },
       {
         "date": "2026-12-23",
-        "tag": "The Verge AI",
-        "title": "这款售价99美元的手机搭载了可振动编码的操作系统",
-        "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operati…",
-        "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-        "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "开源中国",
-        "title": "开发者为什么对 Claude Code 点“拒绝”？",
-        "summary": "先更新分支再改代码，这次提交别带上某个文件，或者把刚才选的库换掉。开发者在 Claude Code 里按下“拒绝”时，常常还想告诉智能体下一步该怎么做。史蒂文斯理工学院和马萨诸塞大学波士顿分校的研究人员分析了 88,787 个任务和超过 114 万次工具调用，追踪开发者在哪些环节叫停操作，又怎样把任务引回自己预期的方向。在...",
-        "url": "https://www.oschina.net/doc/850",
-        "source": "开源中国",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-23",
         "tag": "雷峰网",
-        "title": "雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报",
-        "summary": "要闻提示 1.雪中送炭！京东宣布向追觅注资，俞浩感谢刘强东：不辜负每一份信任 2.3C跨境大卖被曝裁员，涉及营销研发等多个部门！刚入职校招生也收到通知 3.小红书被曝即将上线众筹功能！首期招募科技硬件、独立游戏项目 4.微博CEO王高飞：Claude这家公司真是太坏了！ 5.董明珠透露自己又批评人了：踢脚线取暖器卖断货“你们要负责任” 6.英特尔或拿下中国AI芯片大单！字节、阿里、腾讯承诺采购超200万颗 7.Anthropic给Claude划7条戒律：不得毁灭人类、不得非…",
-        "url": "https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html",
+        "title": "火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账",
+        "summary": "这两天，2026 火山引擎 FORCE 原动力大会上，火山引擎披露了一组数据，2026 年，平台上年消耗超过万亿 Token 的企业已超过 500 家，是上一年的 5 倍。 为什么要用万亿 Token 来衡量企业 AI 的落地程度？ 在会后的群访中，火山引擎总裁谭待解释，单看 Token 消耗总量，很难判断增长究竟来自少数几家互联网大厂，还是来自更多行业、更多企业。而万亿 Token 俱乐部成员数量的增长，则能反映出有多少企业真正开始大规模使用 AI。 “企业都是非常精明的…",
+        "url": "https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html",
         "source": "雷峰网",
         "region": "cn",
         "category": "科技"
@@ -620,50 +710,10 @@
       },
       {
         "date": "2026-12-23",
-        "tag": "雷峰网",
-        "title": "盘点2026年国产大模型十大进展：月更迭代 加速创新",
-        "summary": "2026年，人工智能技术加速演进，大模型正从知识问答走向复杂推理、多模态理解和智能体执行。从年初到年末，国产大模型产品几乎月月更新，技术创新不断涌现，模型能力和应用边界持续拓展。 这一年，阿里巴巴（千问）、百度（文心）、字节跳动（豆包）、腾讯（混元）、小米（MiMo）等科技大厂，以及深度求索（DeepSeek）、月之暗面（Kimi）、智谱（GLM）、稀宇科技（MiniMax）等AI原生企业，纷纷推出新模型。从Kimi的万亿级模型架构创新、DeepSeek的长上下文效率优化，…",
-        "url": "https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html",
-        "source": "雷峰网",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "Solidot",
-        "title": "法官裁决索尼无需向 PS5 买家退还关税",
-        "summary": "索尼将获得 5 亿美元的关税退款，法官裁定，索尼无需将这笔钱分给多掏了数百美元购买 PS5 游戏机的消费者。去年美国在全球大规模征收关税，索尼等公司据此提高了相关产品的售价。今年 2 月美国最高法院裁决征收关税违法，索尼等公司随后起诉美国政府要求退还关税。而玩家们则随后对任天堂、微软和索尼等公司提起集体诉讼，想要获得部分退还的关税。索尼预计将会获得 5.08 亿美元的关税退款，大部分退款将交给游戏部门。索尼律师表示：“为自愿购买的消费品支付公平的市场价格，不构成法律上可认定…",
-        "url": "https://www.solidot.org/story?sid=86239",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "开源中国",
-        "title": "JetBrains 推出 Kotlin 付费安全订阅服务“Kotlin LTS”",
-        "summary": "JetBrains 于 12 月 23 日在 Kotlin 官方博客宣布推出 Kotlin 长期安全支持（Long-Term Security Support，以下简称 Kotlin LTS），这是一项付费订阅服务。订阅后，团队可继续使用现有的 Kotlin 技术栈，包括较旧版本及生态库，同时获得有针对性的安全修复。 订阅内容包括定向的安全向后移植（backport）补丁，通过订阅者...",
-        "url": "https://www.oschina.net/news/504500/kotlin-lang-long-term-security-support",
-        "source": "开源中国",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-23",
         "tag": "小众软件",
         "title": "每日赛博领鸡蛋（2026 圣诞特别版）12月23日",
         "summary": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年",
         "url": "https://www.appinn.com/eggs-christmas-2026/",
-        "source": "小众软件",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "小众软件",
-        "title": "PVE 曝出5项严重安全漏洞：仅有控制台权限，就可能接管宿主机",
-        "summary": "使用 Proxmox VE（PVE）搭建家庭服务器、软路由、NAS 的同学，记得升级了。 （2026年度词汇，就是四个字：记得升级！） 2026 年 12 月 21 日至 22 日，开源虚拟化平台 P",
-        "url": "https://www.appinn.com/proxmox-ve-security-vulnerabilities-2026-12/",
         "source": "小众软件",
         "region": "cn",
         "category": "科技"
@@ -680,26 +730,6 @@
       },
       {
         "date": "2026-12-23",
-        "tag": "Engadget",
-        "title": "Grammarly同意支付最高350万美元的和解金，以了结针对“专家审核”人工智能工具的诉讼",
-        "summary": "Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.",
-        "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
-        "source": "Engadget",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-23",
-        "tag": "量子位",
-        "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-        "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-        "url": "https://www.qbitai.com/2026/12/519046.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-23",
         "tag": "Google Blog",
         "title": "我们如何与日本的创意界合作，以负责任的方式打造人工智能",
         "summary": "How we partnered with Japan’s creative community to explore generative AI, while building responsibly and respecting creators.",
@@ -709,22 +739,12 @@
         "category": "科技"
       },
       {
-        "date": "2026-12-22",
-        "tag": "Ars Technica",
-        "title": "由于出现热量问题，美国宇航局计划对空间站进行紧急太空行走",
-        "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-        "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "TechCrunch AI",
-        "title": "朋友的人工智能挂件现在可以办事——每月费用高达 999 美元",
-        "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-        "source": "TechCrunch AI",
+        "date": "2026-12-23",
+        "tag": "OpenAI",
+        "title": "动画世界",
+        "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "url": "https://openai.com/index/animating-worlds",
+        "source": "OpenAI",
         "region": "en",
         "category": "科技"
       },
@@ -740,31 +760,11 @@
       },
       {
         "date": "2026-12-22",
-        "tag": "OpenAI",
-        "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
-        "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-        "url": "https://openai.com/index/chatgpt-financial-services-updates",
-        "source": "OpenAI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-22",
         "tag": "GitHub Blog",
         "title": "如果您的数据分析代理可以在请求之间学习怎么办？",
         "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
         "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
         "source": "GitHub Blog",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-22",
-        "tag": "MIT Tech Review",
-        "title": "人工智能在科学领域：5个存在性问题的答案",
-        "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aught…",
-        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-        "source": "MIT Tech Review",
         "region": "en",
         "category": "科技"
       }
