@@ -1,13 +1,13 @@
 ---
 import Base from './Base.astro';
+import PageHead from '../components/PageHead.astro';
 
 const { frontmatter } = Astro.props;
 ---
 
 <Base title={frontmatter.title} description={frontmatter.description}>
-  <article class="page prose">
-    <a class="back" href="/">← 首页</a>
-    <h1>{frontmatter.title}</h1>
-    <slot />
-  </article>
+  <section class="page">
+    <PageHead title={frontmatter.title} desc={frontmatter.description} />
+    <article class="surface prose"><slot /></article>
+  </section>
 </Base>

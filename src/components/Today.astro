@@ -108,7 +108,7 @@ const first = entries[dayAtBuild%entries.length];
     scene=index;
     if(persist) saveScene(scene);
     if(changed)draw(scene);
-    card.dataset.art=String(scene);
+    card.dataset.art=document.documentElement.dataset.art=String(scene);
     name.textContent=savedScene()===undefined?'随时节':sceneNames[scene];
     scenes.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===scene)));
     if(changed&&!matchMedia('(prefers-reduced-motion: reduce)').matches){

@@ -1,30 +1,6 @@
 /* Tool body. Page chrome and color tokens come from the shared layout. */
 
-.digest {
-  width: min(960px, calc(100% - 32px));
-  margin: 0 auto;
-  padding: 32px 0 16px;
-  --card: #ffffff;
-}
-
-:root[data-theme="dark"] .digest {
-  --card: #1a1a1a;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .digest {
-    --card: #1a1a1a;
-  }
-}
-
-.digest h1 {
-  margin: 0 0 6px;
-  font-size: 28px;
-  letter-spacing: -0.03em;
-  font-weight: 640;
-}
-
-.lead { margin: 0 0 18px; color: var(--muted); font-size: 15px; }
+.digest { --card: var(--glass-solid); }
 
 .controls {
   position: sticky;
@@ -38,7 +14,8 @@
   margin-bottom: 16px;
   border-radius: 16px;
   background: var(--glass);
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   backdrop-filter: blur(20px) saturate(180%);
 }
@@ -58,22 +35,27 @@
 .ctl { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .ctl-label { font-size: 12px; color: var(--faint); }
 
-.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg { display: flex; flex-wrap: wrap; gap: 3px; width: fit-content; max-width: 100%; padding: 4px; border-radius: 14px; background: var(--code); }
+.seg:empty { display: none; }
 
 .seg button {
   font: inherit;
   font-size: 13px;
-  padding: 6px 10px;
-  border-radius: 999px;
-  border: 1px solid var(--line);
+  padding: 7px 12px;
+  border-radius: 11px;
+  border: 0;
   background: transparent;
   color: var(--muted);
   cursor: pointer;
 }
 
+.seg button:hover { color: var(--accent); }
+
 .seg button.active {
-  color: var(--ink);
-  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 620;
+  background: var(--card);
+  box-shadow: var(--shadow);
 }
 
 .search { position: relative; flex: 1; min-width: 180px; }
@@ -121,7 +103,7 @@
 .news-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 14px;
 }
 
 @media (max-width: 760px) {
@@ -132,8 +114,9 @@
 .dcard {
   background: var(--card);
   border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 14px 14px 12px;
+  border-radius: 18px;
+  padding: 18px 18px 14px;
+  box-shadow: var(--shadow);
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -141,9 +124,8 @@
 }
 
 .dcard:hover {
-  border-color: var(--faint);
+  border-color: var(--accent);
   transform: translateY(-2px);
-  box-shadow: var(--shadow);
 }
 
 .badge-new {
@@ -160,9 +142,9 @@
 
 .tag {
   font-size: 12px;
-  padding: 2px 8px;
+  padding: 3px 9px;
   border-radius: 999px;
-  border: 1px solid currentColor;
+  background: color-mix(in srgb, currentColor 11%, transparent);
 }
 
 .cat-投资 { color: #b45309; }

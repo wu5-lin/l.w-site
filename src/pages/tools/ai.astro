@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
 import { inlineScriptCsp } from '../../lib/theme-client';
 const csp = [
   "default-src 'self'", "base-uri 'self'", "object-src 'none'", "form-action 'none'",
@@ -19,12 +20,8 @@ const tabs=[
 ---
 <Base title="AI 输出整理" description="在本机检查 Markdown 表格，导出 Excel 和 Word，对比回答，替换隐私信息或遮挡截图。">
   <meta slot="head" http-equiv="Content-Security-Policy" content={csp} />
-  <section class="bench">
-    <a class="back" href="/tools/">← 全部工具</a>
-    <header class="bench-head">
-      <h1>AI 输出整理</h1>
-      <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h16v11H4z M7 10V7a5 5 0 0 1 10 0v3 M12 14v3"/></svg>本机处理 · 内容不上传</span>
-    </header>
+  <section class="tool-page bench">
+    <PageHead tool="ai" title="AI 输出整理" desc="检查表格、整理文档、对比回答，也能脱敏和打码。" local />
     <nav class="bench-tabs" aria-label="选择处理方式">
       {tabs.map(([id,label,path])=><a href={'#'+id} data-view={id}><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={path}/></svg>{label}</a>)}
     </nav>

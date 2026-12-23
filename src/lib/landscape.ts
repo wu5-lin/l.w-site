@@ -316,13 +316,24 @@ export function paint(canvas:HTMLCanvasElement, index:number, sky?:string) {
 
 export function backdrop(canvas:HTMLCanvasElement, sky?:()=>string|undefined){
   let current=sceneIndex();
+  let drawn='';
   function draw(){
     const scale=Math.min(2,devicePixelRatio,2560/Math.max(canvas.offsetWidth,canvas.offsetHeight));
     if(!canvas.offsetWidth||!canvas.offsetHeight) return;
-    canvas.width=Math.round(canvas.offsetWidth*scale);
-    canvas.height=Math.round(canvas.offsetHeight*scale);
-    paint(canvas,current,sky?.());
+    const width=Math.round(canvas.offsetWidth*scale),height=Math.round(canvas.offsetHeight*scale);
+    const conditions=sky?.();
+    const key=[width,height,current,conditions].join('/');
+    if(key===drawn)return;
+    canvas.width=width;
+    canvas.height=height;
+    paint(canvas,current,conditions);
+    drawn=key;
   }
-  new ResizeObserver(draw).observe(canvas);
-  return (i:number)=>{current=i;draw()};
+  const observer = new ResizeObserver(draw);
+  observer.observe(canvas);
+  // Keep the observer alive: a short-lived one is collected and stops redrawing.
+  (canvas as HTMLCanvasElement & {lwObserver?: ResizeObserver}).lwObserver = observer;
+  requestAnimationFrame(draw);
+
+  return (i:number)=>{current=i;draw()}
 }

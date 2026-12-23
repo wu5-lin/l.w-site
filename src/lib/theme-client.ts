@@ -1,15 +1,16 @@
 import { createHash } from 'node:crypto';
+import { autoScene } from './landscape';
 
 /** Browser chrome and page background. Kept in one place so the meta tags and the boot script match. */
 export const THEME_COLOR = {
-  light: '#fafafa',
-  dark: '#111111',
+  light: '#f4f7fa',
+  dark: '#0b111a',
 } as const;
 
 /**
  * Runs from the document head, before first paint.
  * A saved lw-theme wins over the system preference; otherwise the media-query
- * theme-color tags are left alone.
+ * theme-color tags are left alone. data-art picks the accent that goes with the current painting.
  */
 export const themeBootSource = `(function () {
   var LIGHT = ${JSON.stringify(THEME_COLOR.light)};
@@ -22,6 +23,10 @@ export const themeBootSource = `(function () {
       nodes[i].removeAttribute('media');
     }
   }
+  var autoScene = ${autoScene.toString()};
+  var now = new Date(), art;
+  try { art = localStorage.getItem('lw.landscape'); } catch (e) {}
+  document.documentElement.dataset.art = /^[0-3]$/.test(art || '') ? art : autoScene(now.getMonth() + 1, now.getHours());
   try {
     var saved = localStorage.getItem('lw-theme');
     if (saved === 'light' || saved === 'dark') {

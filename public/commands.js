@@ -1,6 +1,16 @@
 (()=>{
   function mount(){
     if(document.getElementById('lw-command')) return;
+    if(location.hostname==='lw-jalen.pages.dev'){
+      const entry=document.querySelector('.direct-link');
+      if(entry){
+        entry.removeAttribute('href');
+        entry.title='正在使用直连入口，进度保存在当前域名';
+        entry.lastChild.textContent='直连版';
+      }
+      const footerLink=document.querySelector('.direct-footer');
+      if(footerLink){footerLink.href='https://lw.jalen.ccwu.cc/';footerLink.textContent='原站首页'}
+    }
     const dialog=document.createElement('dialog');
     dialog.id='lw-command';
     dialog.setAttribute('aria-label','快捷指令');
@@ -18,6 +28,8 @@
       <div></div>
       <footer aria-live="polite">↑ ↓ 选择　Enter 打开　Esc 关闭</footer>`;
     document.body.append(dialog);
+    // Added from here so a closed dialog never holds up the first paint.
+    document.head.append(Object.assign(document.createElement('link'),{rel:'stylesheet',href:'/commands.css'}));
     const input=dialog.querySelector('input');
     const list=dialog.querySelector('div');
     const footer=dialog.querySelector('footer');
@@ -39,6 +51,8 @@
       ['图片压到 200 KB 以内','/tools/images/#kb=200'],
       ['Markdown 转 Word / PDF · 清理格式','/tools/ai/#text'],
       ['对比两份 AI 回答','/tools/ai/#compare'],
+      ['三级 · 今日速练 10 题','/tools/ncre3/quiz.html?run=smart'],
+      ['三级 · 限时模考','/tools/ncre3/quiz.html#exam'],
       ['子网掩码 · 错因复盘','/tools/ncre3/ext.html?run=mask'],
       ['复习今日错题','/tools/ncre3/quiz.html?run=wrong'],
       ['Liji · 桌面图像测量','/liji/'],
@@ -174,4 +188,21 @@
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',mount);
   else mount();
+
+  // Fetch a page while the pointer rests on its link. The service worker answers the click with it.
+  const seen=new Set([location.pathname]);
+  let rest=0;
+  function ahead(e){
+    clearTimeout(rest);
+    const a=e.target.closest?.('a[href]');
+    if(!a||a.origin!==location.origin||!/(\/|\.html)$/.test(a.pathname)||seen.has(a.pathname)||
+      navigator.connection?.saveData||/2g/.test(navigator.connection?.effectiveType||'')||!navigator.serviceWorker?.controller) return;
+    rest=setTimeout(()=>{
+      seen.add(a.pathname);
+      setTimeout(()=>seen.delete(a.pathname),60000);
+      fetch(a.pathname).catch(()=>seen.delete(a.pathname));
+    },e.type==='touchstart'?0:65);
+  }
+  document.addEventListener('pointerover',ahead,{passive:true});
+  document.addEventListener('touchstart',ahead,{passive:true});
 })();

@@ -1,42 +1,45 @@
 ---
 import FocusView from '../../components/FocusView.astro';
+import PageHead from '../../components/PageHead.astro';
 import Base from '../../layouts/Base.astro';
 import '../../styles/utility.css';
 ---
 <Base title="番茄钟" description="专注计时、休息提醒、白噪音与本机记录。">
-  <section class="utility timer">
-    <a class="back" href="/tools/">← 全部工具</a>
-    <h1>番茄钟</h1>
-    <p>完成一轮专注后切换到休息，每四轮安排一次长休息。下一轮由你开始。</p>
-    <div class="panel">
-      <div class="row modes">
-        <button>专注</button><button>短休息</button><button>长休息</button>
-      </div>
-      <div class="dial">
-        <svg viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="102" />
-          <circle class="progress" cx="110" cy="110" r="102" pathLength="100" stroke-dasharray="100"/></svg>
-        <div><time role="timer">25:00</time><span id="phase">准备专注</span></div>
-      </div>
-      <div class="row"><button id="start" class="primary">开始</button><button id="reset">重置</button><FocusView /></div>
-      <p id="message" role="status"></p>
-      <div class="row">
-        <label><input type="checkbox" id="noise"/> 白噪音</label>
-        <label><input type="checkbox" id="chime" checked/> 结束提示音</label>
-      </div>
-      <details>
-        <summary>调整时长（分钟）</summary>
-        <p>切换模式、重置或应用时长会放弃当前未完成的计时。</p>
-        <div class="row durations">
-          {['专注','短休息','长休息'].map((name,i)=><label>{name}<input type="number" min="1" max="120" required value={[25,5,15][i]}/></label>)}
-          <button id="apply">应用</button>
+  <section class="tool-page utility timer">
+    <PageHead tool="focus" title="番茄钟" desc="完成一轮专注后休息一下，每四轮安排一次长休息。下一轮由你开始。" />
+    <div class="split">
+      <div class="panel clock">
+        <div class="row modes">
+          <button>专注</button><button>短休息</button><button>长休息</button>
         </div>
-      </details>
-    </div>
-    <div class="panel stats">
-      <h2>今日专注</h2><strong id="total"></strong>
-      <p>按本机日期统计完成的专注轮次。浏览器休眠时声音可能延迟，关闭页面后不会响铃。</p>
-      <div id="week"></div>
-      <small id="storage">仅保存在当前浏览器，展示最近七天。</small>
+        <div class="dial">
+          <svg viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="102" />
+            <circle class="progress" cx="110" cy="110" r="102" pathLength="100" stroke-dasharray="100"/></svg>
+          <div><time role="timer">25:00</time><span id="phase">准备专注</span></div>
+        </div>
+        <div class="row"><button id="start" class="primary">开始</button><button id="reset">重置</button><FocusView /></div>
+        <p id="message" role="status"></p>
+        <div class="row">
+          <label><input type="checkbox" id="noise"/> 白噪音</label>
+          <label><input type="checkbox" id="chime" checked/> 结束提示音</label>
+        </div>
+      </div>
+      <div class="side">
+        <div class="panel stats">
+          <h2>今日专注</h2><strong id="total"></strong>
+          <div id="week"></div>
+          <small id="storage">仅保存在当前浏览器，展示最近七天。</small>
+          <p>按本机日期统计完成的专注轮次。浏览器休眠时声音可能延迟，关闭页面后不会响铃。</p>
+        </div>
+        <details class="panel" open>
+          <summary>调整时长（分钟）</summary>
+          <div class="row durations">
+            {['专注','短休息','长休息'].map((name,i)=><label>{name}<input type="number" min="1" max="120" required value={[25,5,15][i]}/></label>)}
+            <button id="apply">应用</button>
+          </div>
+          <p>切换模式、重置或应用时长会放弃当前未完成的计时。</p>
+        </details>
+      </div>
     </div>
   </section>
 </Base>
@@ -44,21 +47,22 @@ import '../../styles/utility.css';
   import '../../lib/focus';
 </script>
 <style is:global>
-.timer{max-width:620px}
-.timer .row{justify-content:center}
-.timer .dial{width:min(250px,100%);aspect-ratio:1;margin:24px auto;position:relative;display:grid;place-items:center;text-align:center}
-.timer svg{position:absolute;inset:0;transform:rotate(-90deg);fill:none;stroke:var(--line);stroke-width:6}
-.timer .progress{stroke:var(--accent);stroke-linecap:round}
-.timer time{display:block;font-size:clamp(42px,12vw,58px);line-height:1.35;letter-spacing:-.05em;font-variant-numeric:tabular-nums;font-weight:600}
-.timer #phase,.timer #message{font-size:14px;color:var(--muted)}
-.timer #message{text-align:center}
-.timer .primary{min-width:120px}
-.timer details{margin-top:22px;border-top:1px solid var(--line);padding-top:15px}
-.timer summary{cursor:pointer;color:var(--muted);font-size:14px}
-.timer .durations{align-items:flex-end;justify-content:start}
-.timer .durations input{display:block;margin-top:6px;width:84px}
-.stats h2{font-size:16px;margin:0 0 6px}
-.stats strong{font-size:23px}
-#week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin:12px 0;text-align:center;color:var(--muted);font-size:12px;gap:3px}
-#week span{border-radius:9px;background:var(--note);padding:8px 0;white-space:pre-line}
+.timer .clock .row{justify-content:center}
+.timer .dial{width:min(320px,100%);aspect-ratio:1;margin:26px auto;position:relative;display:grid;place-items:center;text-align:center;border-radius:50%;background:radial-gradient(circle,var(--pill),transparent 68%)}
+.timer .dial svg{position:absolute;inset:0;transform:rotate(-90deg);fill:none;stroke:var(--code);stroke-width:8}
+.timer .dial .progress{stroke:var(--accent);stroke-linecap:round}
+.timer time{display:block;font-size:clamp(48px,13vw,74px);line-height:1.25;letter-spacing:-.05em;font-variant-numeric:tabular-nums;font-weight:600}
+.timer :is(#phase,#message){font-size:14px;color:var(--muted)}
+.timer #message{text-align:center;margin:10px 0}
+.timer .primary{min-width:130px}
+.timer summary{cursor:pointer;font-size:16px;font-weight:620}
+.timer .durations{align-items:flex-end;margin-top:14px}
+.timer .durations input{display:block;margin-top:6px;width:80px}
+.timer details p{margin-top:12px}
+.stats h2{font-size:16px;margin:0 0 4px}
+.stats strong{font-size:28px;letter-spacing:-.03em}
+#week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin:14px 0 10px;text-align:center;color:var(--muted);font-size:12px;gap:5px}
+#week span{border-radius:10px;background:var(--code);padding:10px 0;white-space:pre-line}
+#week span:last-child{background:var(--pill);color:var(--accent);font-weight:600}
+.stats p{margin-top:8px}
 </style>

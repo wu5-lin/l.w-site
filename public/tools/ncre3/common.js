@@ -20,7 +20,7 @@
     btn.type = "button";
     btn.className = "ncre-theme-btn";
     function sync() {
-      btn.textContent = isDark() ? "☀️ 日间" : "🌙 夜间";
+      btn.textContent = isDark() ? "浅色" : "深色";
     }
     sync();
     btn.addEventListener("click", function () {
@@ -77,7 +77,7 @@
 
     var header = wrap.querySelector("header");
     if (isIndex && header) {
-      header.insertBefore(bar, header.firstChild);
+      header.before(bar);
     } else {
       wrap.insertBefore(bar, wrap.firstChild);
     }
@@ -93,10 +93,6 @@ const siteIcon = document.createElement('link');
 siteIcon.rel = 'icon';
 siteIcon.href = '/favicon-32.png';
 document.head.append(siteIcon);
-const commandStyles = document.createElement('link');
-commandStyles.rel='stylesheet';
-commandStyles.href='/commands.css';
-document.head.append(commandStyles);
 const commandScript = document.createElement('script');
 commandScript.src='/commands.js';
 document.head.append(commandScript);

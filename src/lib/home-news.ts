@@ -111,12 +111,6 @@ window.addEventListener('storage',e=>{
   if(!e.key||['lw.mute','lw.follow','lw.read','lw.saved'].includes(e.key))render();
 });
 window.addEventListener('pageshow',e=>{if(e.persisted)render()});
-if('IntersectionObserver' in window){
-  const observer=new IntersectionObserver(([entry])=>{
-    if(!entry.isIntersecting)return;
-    observer.disconnect();
-    load();
-  },{rootMargin:'120px'});
-  observer.observe(panel);
-}else load();
+// The feed is a small local file; loading it immediately avoids a stuck "reading…" state when the panel starts below the fold.
+load();
 export {};

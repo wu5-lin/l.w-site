@@ -13,8 +13,9 @@ const OFFLINE_URL = '/offline/';
 const STATIC_EXTRAS = [
   '/tools/ncre3/common.css',
   '/tools/ncre3/common.js',
-  '/tools/ncre3/practice.js?v=2',
-  '/tools/ncre3/common.css?v=2',
+  '/tools/ncre3/practice.js?v=4',
+  '/tools/ncre3/common.js?v=4',
+  '/tools/ncre3/common.css?v=4',
   '/tools/ncre3/ext-choice.json',
   '/tools/ncre3/ext-ref.json',
   '/tools/ncre3/quiz.html',
@@ -62,7 +63,7 @@ export async function writeServiceWorker(root) {
   await copyFile(join(pkg, 'LICENSE'), join(dest, 'LICENSE.txt'));
 
   const generated = readdirSync(join(root, '_astro')).map(name => '/_astro/' + name);
-  const shell = collect(root, [OFFLINE_URL, '/', '/tools/'], ['/avatar.webp']);
+  const shell = collect(root, [OFFLINE_URL, '/', '/tools/'], ['/avatar.webp', '/commands.css']);
   const packs = {};
   function pack(id, pages, extras = []) {
     const urls = collect(root, pages, extras, id === 'files').filter(url => !shell.includes(url));

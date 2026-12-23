@@ -5,8 +5,8 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>三级网络技术 · 备考总入口</title>
-<link rel="stylesheet" href="common.css">
-<script src="common.js"></script>
+<link rel="stylesheet" href="common.css?v=4">
+<script src="common.js?v=4"></script>
 <style>
   :root {
     --blue: #185FA5; --blue-bg: #E6F1FB; --blue-deep: #0C447C;
@@ -101,37 +101,68 @@
 <div class="wrap">
 
 <header>
-  <div class="hub-intro">
-    <div><div class="eyebrow">NCRE · 科目 35</div><h1>三级网络技术</h1></div>
-    <a class="focus-link" href="/tools/focus/" target="_blank" rel="noopener">打开番茄钟 ↗</a>
-  </div>
-  <div class="launch">
-    <a id="primary" href="quiz.html?run=smart">开始今日练习</a>
-    <a href="quiz.html?run=wrong" id="errors">主库错题</a>
-    <a href="ext.html?run=smart" id="more">扩展练习</a>
-    <a href="quiz.html#exam">模考</a>
-  </div>
-  <div id="resume-links"></div>
-  <small>速练每轮最多 10 题，优先到期题和错题。到期复习每轮最多 30 题。 <a href="/tools/#offline-packs">下载离线题库 ↓</a></small>
+  <section class="net-hero">
+    <svg class="mesh" viewBox="0 0 520 250" aria-hidden="true">
+      <defs>
+        <radialGradient id="globe" cx=".72" cy=".28" r=".72">
+          <stop stop-color="#38e0d8" stop-opacity=".32"/><stop offset=".8" stop-color="#256ca4" stop-opacity=".12"/><stop offset="1" stop-color="#4ff5da" stop-opacity=".18"/>
+        </radialGradient>
+        <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#a1fffa" opacity=".38"/></pattern>
+        <g id="point"><circle r="11" fill="#4affe8" opacity=".16"/><circle r="4.2" fill="#c5fff8" stroke="#44d2cb" stroke-width="2"/></g>
+      </defs>
+      <g transform="translate(320,159) rotate(-24)" fill="none" stroke="#9aeffc" stroke-opacity=".28">
+        <circle r="143" fill="url(#globe)"/><circle r="142" fill="url(#dots)"/>
+        <ellipse rx="55" ry="143"/><ellipse rx="108" ry="143"/><path d="M-143 0H143M0-143V143"/>
+        <ellipse rx="143" ry="41"/><ellipse rx="130" ry="28" cy="-59"/><ellipse rx="130" ry="28" cy="59"/>
+        <ellipse rx="231" ry="61" stroke="#54e6ce" stroke-opacity=".68" stroke-width="1.4"/>
+      </g>
+      <path d="M58 157 177 116 238 54 344 98 423 72 487 30M177 116 233 174 344 98 371 177 423 72 488 141M233 174 371 177 488 141" fill="none" stroke="#7cf8e4" stroke-width="1.3" opacity=".81"/>
+      <g><use href="#point" x="177" y="116"/><use href="#point" x="238" y="54"/><use href="#point" x="344" y="98"/><use href="#point" x="423" y="72"/><use href="#point" x="233" y="174"/><use href="#point" x="371" y="177"/><use href="#point" x="488" y="141"/></g>
+      <g fill="#ffdc95"><circle cx="487" cy="30" r="4"/><circle cx="58" cy="157" r="4"/></g>
+    </svg>
+    <div class="eyebrow">NCRE　/　科目 35</div>
+    <h1>三级网络技术</h1>
+    <p id="daily-plan">优先复习到期题和错题，再练新题。</p>
+    <div class="launch">
+      <a id="primary" href="quiz.html?run=smart">开始今日练习</a>
+      <a href="quiz.html#exam">限时模考</a>
+    </div>
+    <div id="resume-links"></div>
+  </section>
 </header>
 
 <div class="panel dash" id="study-dash">
-  <div class="dash-head">
-    <h2>本机备考进度总览</h2>
-    <span class="dash-streak" id="dash-streak">读取中…</span>
-  </div>
   <div class="dash-grid">
-    <div class="dash-cell"><b id="dash-today">0 / 20</b><span>今日刷题（主库）</span></div>
-    <div class="dash-cell" id="dash-due-cell"><b id="dash-due">0</b><span>今日到期复习</span></div>
-    <div class="dash-cell"><b id="dash-done">0</b><span>累计已刷（主+扩）</span></div>
+    <div class="dash-cell goal"><div id="goal-ring"></div><div><b id="dash-today">–</b><span>主库今日目标</span></div></div>
+    <div class="dash-cell" id="dash-due-cell"><b id="dash-due">–</b><span>到期复习</span></div>
+    <div class="dash-cell"><b id="dash-done">–</b><span>累计已练</span></div>
     <div class="dash-cell"><b id="dash-exam">–</b><span>最近模考</span></div>
   </div>
   <div class="dash-tip">
-    <span id="dash-sub">刷题进度保存在当前浏览器，换设备请使用各题库的「导出备份」。</span>
+    <span id="dash-streak"></span><span id="dash-sub"></span>
     <span id="dash-act"></span>
   </div>
 </div>
 
+<section class="entry-block">
+  <div class="section-title"><h2>开始练习</h2><a href="/tools/#offline-packs">下载离线题库 ↓</a></div>
+  <div class="shortcuts">
+    <a href="quiz.html"><svg viewBox="0 0 24 24"><path d="M4 3h16v18H4zM8 8h8M8 12h8M8 16h4"/></svg><b>主库练习</b><small>选择 · 填空 · 应用</small></a>
+    <a href="ext.html"><svg viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg><b>扩展真题</b><small>按章节筛选</small></a>
+    <a href="quiz.html?run=wrong" id="errors"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4zM10 8l4 4m0-4-4 4"/></svg><b>错题本</b><small>主库错题</small></a>
+    <a href="quiz.html#card"><svg viewBox="0 0 24 24"><path d="M5 7h16v13H5zM2 16V4h15m-7 9 2 2 4-4"/></svg><b>记忆卡片</b><small>翻卡自测</small></a>
+  </div>
+  <div class="topic-row"><strong>专项练习</strong>
+    <a href="ext.html?run=mask">子网掩码</a><a href="quiz.html?run=topic&amp;q=VLAN">VLAN</a><a href="quiz.html?run=topic&amp;q=IPv6">IPv6</a><a href="quiz.html?run=topic&amp;q=路由">路由</a><a id="more" href="ext.html?run=smart">扩展速练 →</a>
+  </div>
+</section>
+
+<div class="section-title"><h2>备考资料</h2><a href="/tools/focus/" target="_blank" rel="noopener">打开番茄钟 ↗</a></div>
+<div class="grid">
+  <a class="card" href="guide.html"><h3>备考手册 ↗</h3><p>卷面分值、复习计划与章节考点</p></a>
+  <a class="card" href="subnet.html"><h3>子网计算器 ↗</h3><p>练习 CIDR、路由聚合与二进制对齐</p></a>
+  <a class="card" href="tips.html"><h3>通关技巧 ↗</h3><p>解题模板与易混知识点速查</p></a>
+</div>
 <details class="panel prep" id="signup-prep">
   <summary>报名准备与考试日程</summary>
   <div class="prep-sub">按所在省考试院公告和准考证填写日期，仅保存到本机。</div>
@@ -163,53 +194,18 @@
   </details>
 </details>
 
-<h2>练习与资料</h2>
-<div class="grid">
-  <a class="card" href="guide.html">
-    <span class="tag t-blue">作战地图</span>
-    <h3>① 备考手册</h3>
-    <p>考试信息、报名清单、卷面结构与拿分拆解、逐月计划、十章高频考点、资料清单。备考期全程对照使用。</p>
-  </a>
-  <a class="card" href="quiz.html">
-    <span class="tag t-green">主战场</span>
-    <h3>② 刷题库（含模考）</h3>
-    <p>选择题 106 + 真题 60 + 填空特训 115 + 应用题 36 + 背卡 80。<b>全真模考</b>：120 分钟计时（40 单选 + 20 填空 + 5 应用）、自动判分、薄弱章节诊断、每日打卡、考场命令纸打印。</p>
-  </a>
-  <a class="card" href="ext.html">
-    <span class="tag t-amber">题量担当</span>
-    <h3>③ 扩展真题库 1666 题</h3>
-    <p><b>1471 道选择题</b>（自动排除缺图和缺少输出的题目）+ <b>195 道综合题与应用题原题</b>（12 道含原图、132 道缺图已标注，全部含详解，不判分）。按章节专项或随机刷。</p>
-  </a>
-  <a class="card" href="tips.html">
-    <span class="tag t-teal">技巧汇总</span>
-    <h3>④ 通关技巧</h3>
-    <p>网上的高分经验帖提炼：综合题四大题型解法模板、刷题软件对比、30 天计划、考场技巧与易混点速查。</p>
-  </a>
-  <a class="card" href="quiz.html#exam">
-    <span class="tag t-amber">考前必做</span>
-    <h3>⑤ 全真模考</h3>
-    <p>刷完一遍题库后开始模考。建议每两周一次，把「待消灭错题」和「未掌握卡片」两个数字都压到 0。</p>
-  </a>
-  <a class="card" href="subnet.html">
-    <span class="tag t-blue">大题专项</span>
-    <h3>⑥ IP 子网与路由聚合练习器</h3>
-    <p>无限随机出题练子网划分、CIDR 路由聚合与二进制对齐计算，附带自由计算器，专攻综合题与应用题。</p>
-  </a>
-</div>
-
 <details class="panel"><summary>建议学习顺序</summary>
   <p>先按章节做选择题，标记陌生概念。每天从今日练习开始，再用填空题和子网练习检查是否能独立写出答案。</p>
   <p>完成一轮后做限时模考，根据分项得分回到对应章节。考前集中复习错题和未掌握的记忆卡。</p>
 </details>
 
-<div class="warn">
-  <b>三个诚实提醒：</b><br>
+<details class="warn"><summary>题库来源与使用说明</summary>
+
   1. 扩展真题库的 1666 道题整理自 GitHub 公开仓库 <b>MSTAT-Lseng/jisuanji-sanji</b>，该仓库<b>未声明开源许可证</b>、题库源自第三方网站「无忧考吧」。仅供你个人本地备考，请勿对外分发或商用。<br>
   2. 扩展真题库里的 195 道综合题/应用题原题<b>没有标准答案</b>（原库如此），只提供题干与详解：其中 12 道含原图、132 道缺图并已标注、其余无需图。缺图题请对照纸质原卷或原题库软件作答。<br>
-  3. 报名窗口短、机位先报先得，<b>这是最容易掉链子的一环</b>——建议现在就注册好 ETEST 账号。
-</div>
+</details>
 
-<footer>备考材料 · 数据来源：考试大纲与历年考点整理</footer>
+<footer>进度按浏览器和域名分别保存，换入口前请在主库和扩展库分别导出备份。<a id="alternate" href="https://lw-jalen.pages.dev/tools/ncre3/" rel="noreferrer">大陆直连入口 ↗</a></footer>
 
 </div>
 <script>
@@ -234,6 +230,11 @@
   /* ===== 报名准备卡：勾选状态本地保存 ===== */
   if (location.hash === "#signup-prep") document.getElementById("signup-prep").open = true;
   var PREP_KEY = "ncre3-signup-prep-v1";
+  if(location.hostname==="lw-jalen.pages.dev"){
+    var alternate=document.getElementById("alternate");
+    alternate.href="https://lw.jalen.ccwu.cc/tools/ncre3/";
+    alternate.textContent="原站入口 ↗";
+  }
   var boxes = [].slice.call(document.querySelectorAll("[data-prep]"));
   var pstate = {};
   try { pstate = JSON.parse(localStorage.getItem(PREP_KEY) || "{}") || {}; } catch (e) { pstate = {}; }
@@ -300,7 +301,10 @@
   });
   $("primary").textContent=dueMain ? "复习到期 " + Math.min(30, dueMain) + " 题" : "主库速练 10 题";
   if(dueMain) $("primary").href="quiz.html?run=due";
-  $("errors").textContent="主库错题 · "+(qState.wrong||[]).length;
+  $("errors").querySelector('small').textContent="主库 · "+(qState.wrong||[]).length+" 道错题";
+  $("goal-ring").style.setProperty('--goal',Math.min(100,dToday/dGoal*100)+'%');
+  if(dueMain) $("daily-plan").textContent='主库有 '+dueMain+' 道到期题，先巩固再练新题。';
+  else if(dToday>0) $("daily-plan").textContent=dToday>=dGoal?'已完成今日主库目标，试试专项练习。':'离今日主库目标还差 '+(dGoal-dToday)+' 题。';
   if(dueExt){ $("more").textContent="扩展复习 · "+dueExt; $("more").href="ext.html?run=due"; }
   if((eState.wrong||[]).length){
     var extWrong=document.createElement("a");
@@ -321,6 +325,7 @@
   });
   var lastExam = allExams.length ? allExams[allExams.length - 1] : null;
 
+  $("dash-sub").textContent="进度保存在当前浏览器，可以随时回来继续。";
   $("dash-today").textContent = dToday + " / " + dGoal;
   $("dash-due").textContent = dueAll;
   $("dash-done").textContent = (qDone + eDone) + " 题";
@@ -335,7 +340,7 @@
       : '<a href="ext.html?run=due">去扩展库复习 →</a>';
   } else if (qDone + eDone > 0) {
     var wrongAll = (qState.wrong ? qState.wrong.length : 0) + (eState.wrong ? eState.wrong.length : 0);
-    $("dash-sub").textContent = "当前错题本待消灭：" + wrongAll + " 题 · 今日无到期复习。";
+    $("dash-sub").textContent = "两库共 " + wrongAll + " 道错题，今日无到期复习。";
   }
 })();
 </script>

@@ -1,0 +1,43 @@
+---
+import { tools } from '../lib/tool-list';
+
+interface Props {
+  title: string;
+  desc?: string;
+  /** Tool id from tool-list.ts. Adds its icon and links back to the toolbox. */
+  tool?: string;
+  back?: [href: string, label: string];
+  /** Files stay on this device. */
+  local?: boolean;
+}
+
+const { title, desc, tool, local, back = tool ? ['/tools/', '全部工具'] : ['/', '首页'] } = Astro.props;
+const icon = tools.find((t) => t.id === tool)?.icon;
+---
+
+<header class="page-head">
+  <canvas aria-hidden="true"></canvas>
+  <a class="back" href={back[0]}>← {back[1]}</a>
+  <div class="page-title">
+    {icon && (
+      <span class="head-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d={icon} /></svg>
+      </span>
+    )}
+    <div>
+      <h1>{title}</h1>
+      {desc && <p>{desc}</p>}
+    </div>
+    <slot />
+    {local && (
+      <span class="head-note">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h16v11H4z M7 10V7a5 5 0 0 1 10 0v3" /></svg>
+        本机处理 · 不上传
+      </span>
+    )}
+  </div>
+</header>
+<script>
+  import { backdrop } from '../lib/landscape';
+  backdrop(document.querySelector<HTMLCanvasElement>('.page-head canvas')!);
+</script>

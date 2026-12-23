@@ -84,17 +84,23 @@ self.addEventListener('fetch', event => {
   event.waitUntil(reply.then(() => Promise.allSettled(writes)));
 });
 
+// Pages fetched on hover (commands.js) answer the click for a minute. After that, network first again.
+const ahead = new Map();
+
 async function respond(request, nav, data, writes) {
-  const key = nav ? pagePath(new URL(request.url).pathname) : request;
+  const path = new URL(request.url).pathname;
+  const hover = !nav && /(\/|\.html)$/.test(path);
+  const key = nav || hover ? pagePath(path) : request;
   const cached = await matchCurrent(key);
-  if (cached && (!(nav || data) || self.navigator.onLine === false)) return cached;
+  if (cached && nav && Date.now() - ahead.get(key) < 60000) return cached;
+  if (cached && (!(nav || hover || data) || self.navigator.onLine === false)) return cached;
   const controller = new AbortController();
-  const timer = nav || data ? setTimeout(() => controller.abort(), cached ? 6000 : 18000) : 0;
+  const timer = nav || hover || data ? setTimeout(() => controller.abort(), cached ? 6000 : 18000) : 0;
   try {
-    const response = await fetch(request, nav || data ? { cache: 'no-cache', signal: controller.signal } : {});
+    const response = await fetch(request, nav || hover || data ? { cache: 'no-cache', signal: controller.signal } : {});
     if (response.ok && response.type === 'basic' && !response.redirected && key !== OFFLINE_URL) {
       const copy = response.clone();
-      writes.push(caches.open(CACHE).then(cache => cache.put(key, copy)));
+      writes.push(caches.open(CACHE).then(cache => cache.put(key, copy)).then(() => { if (hover) ahead.set(key, Date.now()); }));
     }
     if (response.status < 500) return response;
     return cached || await caches.match(key) || response;

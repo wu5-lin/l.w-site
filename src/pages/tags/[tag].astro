@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
 import { tags } from '../../lib/tags';
 import PostList from '../../components/PostList.astro';
 import { getPosts } from '../../lib/posts';
@@ -20,12 +21,13 @@ const { tag, posts } = Astro.props;
 
 <Base title={tag} description={`标签「${tag}」下的文章`} searchable={false}>
   <section class="posts">
-    <a class="back" href="/tags/">← 标签</a>
-    <h1 class="page-title">{tag}</h1>
+    <PageHead title={tag} desc={`${posts.length} 篇文章`} back={['/tags/', '全部标签']} />
+    <div class="surface">
     {posts.length === 0 ? (
       <p class="empty-note">这个标签下还没有文章。</p>
     ) : (
       <PostList posts={posts} />
     )}
+    </div>
   </section>
 </Base>

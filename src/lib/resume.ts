@@ -20,6 +20,20 @@ function refresh(){
     if(!Array.isArray(round?.ids)||!Number.isInteger(round.i)||round.i<0||round.i>=round.ids.length) continue;
     link('/tools/ncre3/'+bank+'.html?run=resume','继续'+name+' · 第 '+(round.i+1)+' / '+round.ids.length+' 题');
   }
+  const main=read('ncre3-quiz-v2');
+  const tile=document.querySelector<HTMLElement>('.tile-grid [data-tool="ncre3"]');
+  if(tile){
+    const now=new Date();
+    const date=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+    const done=main?.daily?.log?.[date];
+    const goal=main?.daily?.goal;
+    const active=Number.isInteger(done)&&done>0&&Number.isInteger(goal)&&goal>0;
+    const description=tile.querySelector('small')!;
+    tile.dataset.brief??=description.textContent||'';
+    description.textContent=active?'今日 '+done+' / '+goal+' 题':tile.dataset.brief;
+    tile.style.setProperty('--today',active?Math.min(100,done*100/goal)+'%':'0%');
+    tile.title=active?description.textContent:'三级网络技术';
+  }
   const timer=read('lw.focus.v1');
   const phase=['专注','短休息','长休息'][timer?.mode];
   if(!phase||!Number.isFinite(timer.left)||!Number.isFinite(timer.end)) return;
@@ -38,6 +52,6 @@ function refresh(){
   update();
 }
 window.addEventListener('pageshow',refresh);
-window.addEventListener('storage',e=>{if(!e.key||e.key==='lw.focus.v1'||e.key.startsWith('ncre3-round-')) refresh()});
+window.addEventListener('storage',e=>{if(!e.key||e.key==='lw.focus.v1'||e.key.startsWith('ncre3-')) refresh()});
 document.addEventListener('visibilitychange',()=>document.hidden?clearInterval(interval):refresh());
 refresh();

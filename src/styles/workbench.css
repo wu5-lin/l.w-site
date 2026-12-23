@@ -1,28 +1,22 @@
-.bench{width:min(1040px,100% - 32px);margin:30px auto}
-body:has(.bench){background:radial-gradient(ellipse at 14% 12%,#eb943a1b,transparent 46%),var(--bg)}
 .bench [hidden]{display:none!important}
-.bench .back{color:var(--muted);font-size:14px;text-decoration:none}
-.bench .back:hover{color:var(--accent)}
-.bench-head,.bench-head span,.bench-tabs,.bench-tabs a,.bench-acts,.bench-row,.bench-tip{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.bench-head,.bench-row,.bench-tip{justify-content:space-between}
-.bench h1{font-size:clamp(24px,4vw,32px);margin:0;letter-spacing:-.04em}
-.bench-head{margin:12px 0 18px}
-.bench-head span,.bench .ok,.bench .added{color:light-dark(#12684f,#95d8c6)}
-.bench-head span,.bench-small,.bench-tip{font-size:13px}
+.bench-tabs,.bench-tabs a,.bench-acts,.bench-row,.bench-tip{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bench-row,.bench-tip{justify-content:space-between}
+.bench .ok,.bench .added{color:light-dark(#12684f,#95d8c6)}
+.bench-small,.bench-tip{font-size:13px}
 .bench-tabs{background:var(--code);padding:5px;border-radius:17px;gap:3px}
 .bench-tabs a{flex:1;white-space:nowrap;text-decoration:none;justify-content:center;color:var(--muted);font-size:14px;font-weight:550;border-radius:13px;padding:11px 8px}
 .bench-tabs a:hover{color:var(--ink)}
-.bench-tabs [aria-current]{background:var(--glass-solid);box-shadow:0 1px 5px #32170513;color:var(--accent)}
-.bench p,.bench-small,.bench-tip{color:var(--muted)}
-.bench p{margin:15px 0;font-size:14px}
+.bench-tabs [aria-current]{background:var(--glass-solid);box-shadow:var(--shadow);color:var(--accent)}
+.bench>p,.bench :is(#editor,#redactor) p,.bench-small,.bench-tip{color:var(--muted)}
+.bench>p,.bench :is(#editor,#redactor) p{margin:15px 0;font-size:14px}
 .bench-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .bench-pair:has(#other-panel:not([hidden])) #result-panel{grid-column:1/-1}
 .bench-pair:has(#other-panel:not([hidden])) textarea{min-height:150px}
-.bench .sheet{padding:18px;display:flex;flex-direction:column;gap:14px;min-width:0;background:var(--glass);box-shadow:var(--shadow);border:1px solid var(--line);border-radius:22px}
+.bench .sheet{padding:18px;display:flex;flex-direction:column;gap:14px;min-width:0;background:var(--glass-solid);box-shadow:var(--shadow);border:1px solid var(--line);border-radius:22px}
 .bench-row{min-height:36px;font-size:15px;font-weight:620}
 .bench-small{font-weight:400}
 .bench .bench-acts{gap:6px}
-.bench button,.bench .file-button{padding:9px 13px;border-radius:11px;border:1px solid var(--line);background:var(--glass-solid);color:var(--ink);font:500 14px var(--font);cursor:pointer}
+.bench button,.bench .file-button{padding:9px 13px;border-radius:12px;border:1px solid var(--line);background:var(--code);color:var(--ink);font:500 14px var(--font);cursor:pointer}
 .bench #editor .bench-row button{font-size:13px;padding:7px 9px;border-color:transparent;background:var(--code)}
 .bench button:enabled:hover,.bench #editor .bench-row button:hover{background:var(--pill);color:var(--accent)}
 .bench button:disabled{opacity:.55;cursor:default}
@@ -55,7 +49,6 @@ body:has(.bench){background:radial-gradient(ellipse at 14% 12%,#eb943a1b,transpa
  .bench textarea{min-height:178px;font-size:16px}
  .bench .sheet{padding:14px;gap:10px}
  .bench-tabs a{flex:1 0 22%;gap:4px;font-size:13px}
- .bench-head span{font-size:12px}
  .bench-tabs svg{display:none}
  #preview{min-height:134px}
  .bench .bench-row{gap:5px}
@@ -67,7 +60,6 @@ body:has(.bench){background:radial-gradient(ellipse at 14% 12%,#eb943a1b,transpa
  .bench,.bench-pair,.bench #result-panel,#preview{display:block!important;max-height:none;overflow:visible;box-shadow:none;background:white;color:black;border:0;margin:0;padding:0;width:100%}
 }
 
-body:has(.bench) .footer{width:min(1040px,100% - 32px)}
 #cite-label{color:var(--muted);font-size:14px}
 #cite-format{margin-left:8px;border:1px solid var(--line);border-radius:9px;background:var(--glass-solid);color:var(--ink);padding:8px;font:inherit}
 .formula{display:grid;place-items:center;min-height:130px;overflow:auto;font-size:22px;color:var(--ink);border-bottom:1px solid var(--line);margin-bottom:14px}

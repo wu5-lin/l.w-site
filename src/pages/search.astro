@@ -1,11 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
 ---
 
 <Base title="搜索" description="站内全文搜索文章与工具。" noindex searchable={false}>
   <section class="page search-page">
-    <a class="back" href="/">← 首页</a>
-    <h1>搜索</h1>
+    <PageHead title="搜索" desc="全文检索文章与工具。" />
     <div class="search-box">
       <input
         type="search"

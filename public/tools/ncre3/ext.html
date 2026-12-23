@@ -5,9 +5,10 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>三级网络技术 · 扩展真题库（1666 题）</title>
-<link rel="stylesheet" href="common.css?v=2">
-<script src="common.js"></script>
-<script src="practice.js?v=2"></script>
+<link rel="preload" href="ext-choice.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="common.css?v=4">
+<script src="common.js?v=4"></script>
+<script src="practice.js?v=4"></script>
 <style>
 :root{--blue:#185FA5;--blue-bg:#E6F1FB;--blue-deep:#0C447C;--teal:#0F6E56;--teal-bg:#E1F5EE;--green:#3B6D11;--green-bg:#EAF3DE;--amber:#854F0B;--amber-bg:#FAEEDA;--red:#A32D2D;--red-bg:#FCEBEB;--ink:#26262A;--muted:#5F5E5A;--line:#E4E2DC;--card:#FFF;--page:#F7F6F2}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -139,7 +140,7 @@ h3{font-size:14px;font-weight:700;margin:16px 0 8px}
   </div>
 </nav>
 <header>
-  <h1>三级网络技术 · 扩展真题库</h1>
+  <h1>扩展真题库</h1>
   <div class="sub">选择题 1471 道（<span id="usable-count">正在核对题目</span>） + 综合题与应用题原题 195 道（12 道含原图、132 道缺图已标注，全部含详解，可自评掌握度）</div>
   <div id="coverage"></div>
   <div class="stats">
@@ -229,6 +230,8 @@ h3{font-size:14px;font-weight:700;margin:16px 0 8px}
   </div>
   <div class="bar"><i id="bar-fill" style="width:0%"></i></div>
   <div class="practice-tools">
+    <button id="size-toggle" aria-pressed="false" title="切换大字模式">大字</button>
+    <button id="mark" aria-pressed="false" hidden>标记</button>
     <button id="pause-round">保存并返回</button>
     <label><input type="checkbox" id="auto"> 答对自动下一题</label>
     <span role="status" id="feedback"></span>
@@ -239,22 +242,23 @@ h3{font-size:14px;font-weight:700;margin:16px 0 8px}
   <div class="exp" id="exp"></div>
   <div class="quiz-foot">
     <button class="fav-btn" id="fav" onclick="toggleFav()">☆ 收藏</button>
-    <span><button class="skip-btn" id="skip" onclick="skipQ()">跳过</button><button class="next-btn" id="next" onclick="nextQ()">下一题</button></span>
+    <span><button class="skip-btn" id="prev" onclick="practice.previous()" hidden>上一题</button><button class="skip-btn" id="skip" onclick="skipQ()">跳过</button><button class="next-btn" id="next" onclick="nextQ()">下一题</button></span>
   </div>
-  <div class="center"><button class="quit" onclick="endSession(true)">提前交卷</button></div>
-  <p class="kbd">快捷键：1 / 2 / 3 / 4 或 A / B / C / D 选择答案 · 回车进入下一题</p>
+  <div class="center"><button class="quit" onclick="practice.submit()">提前交卷</button></div>
+  <p class="kbd">按 A–D 或 1–4 选择，Enter 继续</p>
 </section>
 
 <section id="result" class="hide">
   <div class="res-big"><b id="res-score">0%</b><p id="res-detail"></p></div>
   <div class="center"><span class="pill g" id="res-right"></span> <span class="pill r" id="res-wrong"></span></div>
-  <ul class="wrong-list" id="res-wronglist"></ul>
   <div class="center" style="margin-top:12px">
+    <button type="button" class="btn" hidden id="retry-marked"></button>
     <button type="button" class="btn" hidden id="retry-skipped"></button>
     <button class="btn hide" id="res-redo" onclick="redoWrong()">重练本轮错题</button>
     <button class="btn ghost" onclick="goHome()">返回</button>
   </div>
   <p class="hint center" id="res-tip"></p>
+  <ul class="wrong-list" id="res-wronglist"></ul>
 </section>
 
 <div class="src" style="margin-top:6px">
@@ -514,6 +518,7 @@ function begin(list,label,isExam,mins){if(!list.length){alert("没有可用题�
   session={list:list,i:0,right:0,wrong:0,label:label,answered:false,isExam:!!isExam,mins:mins||0,
     sw:[],redo:null,isSeq:label==="顺序刷题"};
   session.skipped=[];
+  practice.start();
   showView("quiz");if(isExam)startTimer(mins);else $("timer").classList.add("hide");renderQ();}
 function startSeq(){if(state.seq>=POOL.length)state.seq=0;begin(POOL.slice(state.seq),"顺序刷题");}
 function startRandom(n){begin(practice.distinct(shuffle(POOL.slice())).slice(0,n),"随机 "+n+" 题");}
@@ -542,9 +547,9 @@ function renderQ(){var q=session.list[session.i];session.answered=false;
   var ex=$("exp");ex.className="exp";ex.innerHTML="";
   $("next").classList.remove("show");$("skip").style.visibility="visible";
   var L=["A","B","C","D"],h="";
-  q.o.forEach(function(o,i){h+='<button class="opt" onclick="pick('+i+')"><b>'+L[i]+'.</b> '+esc(o)+'</button>';});
+  q.o.forEach(function(o,i){h+='<button class="opt" onclick="pick('+i+')"><b>'+L[i]+'</b> '+esc(o)+'</button>';});
   $("opt-area").innerHTML=h;updateFav(q.id);practice.showQuestion();}
-function pick(i){if(session.answered)return;session.answered=true;
+function pick(i){if(session.isExam)return practice.examPick(i);if(session.answered)return;session.answered=true;
   var q=session.list[session.i],opts=$("opt-area").children;
   for(var j=0;j<opts.length;j++)opts[j].disabled=true;
   var ok=(i===q.a);opts[q.a].classList.add("right");if(!ok)opts[i].classList.add("wrong");
@@ -569,7 +574,7 @@ function pick(i){if(session.answered)return;session.answered=true;
     }
   }
 }
-function grade(ok){var q=session.list[session.i];
+function recordAnswer(q,ok){
   if(ok)session.right++;else{session.wrong++;session.sw.push(q);}
   state.done[q.id]=ok?1:0;
   var wi=state.wrong.indexOf(q.id);
@@ -577,18 +582,23 @@ function grade(ok){var q=session.list[session.i];
   if(!ok&&wi<0)state.wrong.push(q.id);
   bumpReview(q.id,ok);
   if(session.isSeq)state.seq=Math.min(seqBase+session.i+1,POOL.length);
+}
+function grade(ok){
+  recordAnswer(session.list[session.i],ok);
   save();
   $("p-right").textContent="对 "+session.right;$("p-wrong").textContent="错 "+session.wrong;
   $("next").textContent=session.i===session.list.length-1?"查看成绩":"下一题";
   $("next").classList.add("show");$("skip").style.visibility="hidden";}
-function skipQ(){if(session.answered)return; session.skipped.push(session.list[session.i]);if(session.i<session.list.length-1){session.i++;renderQ();}else endSession();}
-function nextQ(){if(!session.answered)return;if(session.i<session.list.length-1){session.i++;renderQ();}else endSession();}
+function skipQ(){if(session.isExam)return practice.advance();if(session.answered)return; session.skipped.push(session.list[session.i]);if(session.i<session.list.length-1){session.i++;renderQ();}else endSession();}
+function nextQ(){if(session.isExam)return practice.advance();if(!session.answered)return;if(session.i<session.list.length-1){session.i++;renderQ();}else endSession();}
 function toggleFav(){var id=session.list[session.i].id,fi=state.fav.indexOf(id);
   if(fi>=0)state.fav.splice(fi,1);else state.fav.push(id);save();updateFav(id);}
 function updateFav(id){var on=state.fav.indexOf(id)>=0,b=$("fav");
   b.className="fav-btn"+(on?" on":"");b.textContent=on?"★ 已收藏":"☆ 收藏";}
-function endSession(aborted){
-  if(aborted&&session&&session.isExam&&!confirm("模考尚未完成，确定提前交卷并按当前已答题评分吗？"))return;
+function endSession() {
+  if (!session || session.submitted) return;
+  if (session.isExam) practice.scoreExam();
+  session.submitted=true;
   if(examTimer){clearInterval(examTimer);examTimer=null;}
   if(!session)return;
   var tot=session.list.length,ans=session.right+session.wrong,sw=session.sw.slice();
@@ -598,7 +608,7 @@ function endSession(aborted){
     var score=Math.round(100*session.right/Math.max(tot,1));
     var used=(session.mins*60-(session.left!==undefined?session.left:0));
     $("res-score").textContent=score+" 分";
-    $("res-detail").textContent="套卷模考 · "+tot+" 题 · 用时 "+Math.floor(used/60)+" 分 "+(used%60)+" 秒";
+    $("res-detail").textContent="套卷模考 · 已答 "+ans+" / "+tot+" 题 · 用时 "+Math.floor(used/60)+" 分 "+(used%60)+" 秒";
     state.exams.push({d:new Date().toLocaleDateString("zh-CN"),s:score,at:Date.now()});
     if(state.exams.length>10)state.exams=state.exams.slice(-10);
     save();
@@ -609,12 +619,7 @@ function endSession(aborted){
     $("res-tip").textContent=ans===0?"本轮未作答":session.right/ans>=0.85?"很稳！":session.right/ans>=0.65?"不错，重练错题更稳。":"错题已进错题本，先重练。";
   }
   $("res-right").textContent="答对 "+session.right+" 题";$("res-wrong").textContent="答错 "+session.wrong+" 题";
-  if(sw.length){var h="",L=["A","B","C","D"];sw.forEach(function(q){
-    var ansStr=L[q.a]+". "+(q.o&&q.o[q.a]?q.o[q.a]:"");
-    h+="<li><details><summary>"+esc(q.q.length>44?q.q.slice(0,44)+"…":q.q)+"</summary>"
-      +"<div class='w-detail'>"+esc(q.q)+"<div class='w-ans'>正确答案："+esc(ansStr)+"</div>解析："+esc(q.e)+"</div></details></li>";});
-    $("res-wronglist").innerHTML=h;$("res-redo").classList.remove("hide");session.redo=sw;}
-  else{$("res-wronglist").innerHTML="";$("res-redo").classList.add("hide");session.redo=null;}
+  session.redo=sw;
   renderAll();}
 function redoWrong(){if(session&&session.redo&&session.redo.length)begin(session.redo.slice(),"重练本轮错题");}
 function goHome(){showView("home");renderAll();}
@@ -633,7 +638,7 @@ function searchChoice(){
   out.innerHTML=h;
 }
 document.addEventListener("keydown",function(e){
-  if(document.querySelector("dialog[open]")||e.isComposing||e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.defaultPrevented||document.querySelector("dialog[open]")||e.isComposing||e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;
   if($("quiz").classList.contains("hide")||!session)return;
   var q=session.list[session.i];
   if(!session.answered){var m={"1":0,"2":1,"3":2,"4":3,"a":0,"b":1,"c":2,"d":3},k=e.key.toLowerCase();

@@ -62,7 +62,6 @@ const year = new Date().getFullYear();
     <link rel="alternate" type="application/rss+xml" title="lw" href="/rss.xml" />
     <script is:inline set:html={themeBootSource}></script>
     <slot name="head" />
-    <link rel="stylesheet" href="/commands.css" />
     <script is:inline defer src="/commands.js"></script>
     <script is:inline defer src="/season.js"></script>
   </head>
@@ -76,6 +75,13 @@ const year = new Date().getFullYear();
         <a class="nav-link" href="/archive/" aria-current={path.startsWith('/archive') ? 'page' : undefined}>文章</a>
         <a class="nav-link" href="/tools/digest/" aria-current={path.startsWith('/tools/digest') ? 'page' : undefined}>简报</a>
         <a class="nav-link" href="/tools/" aria-current={path.startsWith('/tools') && !path.startsWith('/tools/digest') ? 'page' : undefined}>工具</a>
+        <a class="nav-link study-link" href="/tools/ncre3/" title="计算机三级网络技术">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6q6 5 12 0v-6m4-2v7"/></svg>
+          <span>三级刷题</span>
+        </a>
+        <a class="direct-link" href={'https://lw-jalen.pages.dev'+path} title="大陆直连入口，进度按域名分别保存" rel="noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>大陆直连
+        </a>
         <a class="nav-icon" href="/search/" aria-current={path.startsWith('/search') ? 'page' : undefined} aria-label="快捷任务与搜索" title="快捷任务与搜索 · Ctrl / ⌘ K">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <kbd>Ctrl K</kbd>
@@ -102,6 +108,8 @@ const year = new Date().getFullYear();
           <a href="/now/">现在</a>
           <a href="/tools/digest/">简报</a>
           <a href="/liji/">Liji</a>
+          <a href="/tools/ncre3/">三级刷题</a>
+          <a href="https://lw-jalen.pages.dev/" rel="noreferrer" class="direct-footer">大陆直连</a>
           <a href="/tags/">标签</a>
           <a href="/rss.xml">RSS</a>
         </nav>

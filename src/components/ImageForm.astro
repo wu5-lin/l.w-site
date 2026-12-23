@@ -1,46 +1,48 @@
-    <fieldset class="panel">
-      <label class="upload">＋ 选择图片或拖到这里
-        <input id="pictures" type="file" accept="image/jpeg,image/png,image/webp" multiple />
-      </label>
-      <p id="selection">支持多选，动图仅保留静态画面。</p>
-      <div class="row image-presets">
-        <span>每张上限</span>
-        <button type="button" data-kb="">不限</button>
-        {[100,200,500].map(size=><button type="button" data-kb={size}>{size} KB</button>)}
-        <label class="custom-limit"><input type="number" id="limit" min="1" max="50000" placeholder="自定" aria-label="每张上限 KB" /> KB</label>
+    <fieldset class="split">
+      <div class="panel">
+        <label class="drop">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>
+          <strong>选择图片或拖到这里</strong>
+          <small>JPG、PNG、WebP，可多选</small>
+          <input id="pictures" type="file" accept="image/jpeg,image/png,image/webp" multiple />
+        </label>
+        <p id="selection">支持多选，动图仅保留静态画面。</p>
+        <p role="status" id="image-result"></p>
+        <div id="previews"></div>
       </div>
-      <p id="size-hint"></p>
-      <div class="options">
-        <label>输出格式<select id="kind"><option value="webp">WebP</option><option value="jpeg">JPG · 白底</option><option value="png">PNG</option></select></label>
-        <label>居中裁剪<select id="crop"><option value="0">原比例</option><option>1:1</option><option>4:3</option><option>3:4</option><option>16:9</option><option>9:16</option></select></label>
-        <label>最长边上限（像素）<input id="edge" type="number" min="1" max="16384" placeholder="原尺寸" /></label>
-        <label>质量 <output id="quality-label">82%</output><input id="quality" aria-label="质量" type="range" min="1" max="100" value="82"/></label>
-      </div>
-      <div class="row">
+      <div class="panel side">
+        <div class="row image-presets">
+          <span>每张上限</span>
+          <button type="button" data-kb="">不限</button>
+          {[100,200,500].map(size=><button type="button" data-kb={size}>{size} KB</button>)}
+          <label class="custom-limit"><input type="number" id="limit" min="1" max="50000" placeholder="自定" aria-label="每张上限 KB" /> KB</label>
+        </div>
+        <p id="size-hint"></p>
+        <div class="options">
+          <label>输出格式<select id="kind"><option value="webp">WebP</option><option value="jpeg">JPG · 白底</option><option value="png">PNG</option></select></label>
+          <label>居中裁剪<select id="crop"><option value="0">原比例</option><option>1:1</option><option>4:3</option><option>3:4</option><option>16:9</option><option>9:16</option></select></label>
+          <label>最长边上限（像素）<input id="edge" type="number" min="1" max="16384" placeholder="原尺寸" /></label>
+          <label>质量 <output id="quality-label">82%</output><input id="quality" aria-label="质量" type="range" min="1" max="100" value="82"/></label>
+        </div>
         <button class="primary" id="convert" disabled>开始处理</button>
-        <button id="pack" disabled>打包下载</button>
-        <button id="clear-pics">清空</button>
-        <button id="save-image-settings" type="button">保存为常用设置</button>
-        <button id="forget-image-settings" type="button" hidden>取消常用设置</button>
+        <div class="row">
+          <button id="pack" disabled>打包下载</button>
+          <button id="clear-pics">清空</button>
+          <button id="save-image-settings" type="button">保存为常用设置</button>
+          <button id="forget-image-settings" type="button" hidden>取消常用设置</button>
+        </div>
       </div>
-      <p role="status" id="image-result"></p>
-      <div id="previews"></div>
     </fieldset>
 <style is:global>
-.pictures .upload{display:block;position:relative;text-align:center;border:1px dashed var(--accent);border-radius:18px;background:var(--note);color:var(--accent);padding:40px 12px;font-size:16px}
-.pictures .upload:focus-within{outline:2px solid}
-.pictures .upload input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
-.pictures .options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin:20px 0}
-.pictures .options :is(select,input){display:block;width:100%;margin:5px 0}
-#previews article{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding:14px 0;font-size:14px;overflow-wrap:anywhere}
-#previews img{width:76px;height:70px;object-fit:contain;background:var(--code);border-radius:10px}
-#previews div{flex:1;min-width:132px}
+.pictures .options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pictures .options :is(select,input){display:block;width:100%;margin-top:6px}
+#previews article{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding:14px 0;font-size:14px}
+#previews img{width:76px;height:70px;object-fit:contain;background:var(--code);border-radius:12px}
+#previews div{flex:1;min-width:min(132px,100%);overflow-wrap:anywhere}
 #previews small{display:block}
- .pictures .image-presets{gap:6px}
- .pictures .image-presets button{padding:8px 12px}
- .pictures .image-presets span{margin-right:5px;font-size:14px}
- .pictures .custom-limit input[type=number]{max-width:88px;padding:8px}
- .pictures #size-hint{margin:8px 0;font-size:13px}
- .pictures button[hidden]{display:none}
- .pictures #previews article>div{min-width:min(132px,100%);overflow-wrap:anywhere}
+.pictures .image-presets{gap:6px}
+.pictures .image-presets button{padding:8px 11px}
+.pictures .image-presets span{width:100%;font-size:14px;color:var(--muted)}
+.pictures .custom-limit input[type=number]{width:78px;padding:8px}
+.pictures button[hidden],.pictures #size-hint:empty,.pictures #image-result:empty{display:none}
 </style>

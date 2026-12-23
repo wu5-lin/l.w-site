@@ -1,11 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
 import { directory, publicUrl } from '../lib/directory';
 ---
 <Base title="收藏导航" description="精选公开网站和开源项目。">
-  <section class="shelf">
-    <a class="back" href="/">← 首页</a>
-    <h1>收藏导航</h1>
+  <section class="tool-page shelf">
+    <PageHead tool="links" title="收藏导航" desc="按用途整理的实用网站、AI 服务和开源项目。" />
     <input id="link-search" type="search" placeholder="搜索名称、网址或用途" aria-label="搜索网站" autocomplete="off" />
     <div class="chips" aria-label="导航分类">
       {['全部', ...directory.map(([group])=>group)].map((name,i)=>
@@ -49,15 +49,15 @@ import { directory, publicUrl } from '../lib/directory';
   input.oninput=filter;
 </script>
 <style>
-.shelf{width:min(940px,calc(100% - 32px));margin:30px auto}
-h1{margin:14px 0}h2{font-size:18px;margin:25px 0 12px}
-input,button,.sites a{background:var(--glass);color:var(--ink);border:1px solid var(--line);border-radius:16px;font:inherit}
+h2{font-size:18px;margin:26px 0 12px}
+input,button,.sites a{background:var(--glass-solid);color:var(--ink);border:1px solid var(--line);border-radius:16px;font:inherit}
 input{width:100%;padding:14px 18px}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}
 button{font-size:14px;padding:7px 12px;cursor:pointer}
 button[aria-pressed=true],button:hover,.sites a:hover{color:var(--accent);background:var(--pill)}
 .sites{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,254px),1fr))}
-.sites a:not([hidden]){display:grid;gap:5px;padding:18px;text-decoration:none;overflow-wrap:anywhere}
+.sites a:not([hidden]){display:grid;gap:5px;padding:18px;text-decoration:none;overflow-wrap:anywhere;box-shadow:var(--shadow);transition:transform .18s,border-color .18s}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.sites a:hover{transform:translateY(-2px);border-color:var(--accent)}}
 @media(max-width:600px){.sites{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.sites a:not([hidden]){padding:12px;align-content:start}.sites small:last-child{display:none}}
 span{float:right;color:var(--accent)}small{color:var(--muted)}small:last-child{font-size:12px;color:var(--faint)}
 </style>

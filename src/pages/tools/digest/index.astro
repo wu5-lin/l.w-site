@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import PageHead from '../../../components/PageHead.astro';
 import { inlineScriptCsp } from '../../../lib/theme-client';
 import { topicRules } from '../../../lib/digest-topics';
 
@@ -19,9 +20,8 @@ const csp = [
 <Base title="资讯简报" description="每天自动收一轮公开的投资、科研、web3 与科技来源，给自己看。">
   <meta slot="head" http-equiv="Content-Security-Policy" content={csp} />
   <link slot="head" rel="stylesheet" href="/tools/digest/styles.css" />
-  <div class="digest">
-    <h1>资讯简报</h1>
-    <p class="lead">浏览最新报道，按关注词挑选，或对照多家媒体的报道。</p>
+  <div class="tool-page digest">
+    <PageHead tool="digest" title="资讯简报" desc="浏览最新报道，按关注词挑选，或对照多家媒体的报道。" />
     <div class="controls">
       <div class="ctl">
         <span class="ctl-label">类别</span>

@@ -1,13 +1,14 @@
 ---
 import ImageForm from '../../components/ImageForm.astro';
+import PageHead from '../../components/PageHead.astro';
 import Base from '../../layouts/Base.astro';
 import '../../styles/utility.css';
 ---
 <Base title="图片工具箱" description="浏览器本地批量压缩、裁剪、缩放和转换图片。">
-  <section class="utility pictures">
-    <a class="back" href="/tools/">← 全部工具</a>
-    <h1>图片工具箱</h1>
-    <p>批量处理 JPG、PNG 和 WebP。本机重新编码，不复制原始 EXIF。<a href="/tools/ai/#mask">检查图片或打码 →</a></p>
+  <section class="tool-page utility pictures">
+    <PageHead tool="images" title="图片工具箱" desc="批量压缩、裁剪和转换格式。重新编码后不带原始 EXIF。" local>
+      <a class="head-link" href="/tools/ai/#mask">检查图片或打码 →</a>
+    </PageHead>
     <ImageForm />
   </section>
 </Base>

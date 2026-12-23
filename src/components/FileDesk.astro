@@ -11,7 +11,7 @@ import '../styles/utility.css';
   <div id="workspace"></div>
 </dialog>
 <template id="image-form"><section class="pictures utility"><ImageForm /></section></template>
-<template id="pdf-form"><section class="pdf"><PdfForm /></section></template>
+<template id="pdf-form"><section class="pdf utility"><PdfForm /></section></template>
 <script>
   const picker=document.querySelector<HTMLInputElement>('#quick-input')!;
   const hint=document.getElementById('drop-hint')!;
@@ -90,8 +90,7 @@ import '../styles/utility.css';
   .file-desk h2 {margin:0;font-size:21px}
   .file-desk header button {font:22px/1 var(--font);border-radius:50%;color:var(--ink);background:var(--code);border:0;width:36px;height:36px;cursor:pointer}
   .file-desk p {font-size:14px;color:var(--muted)}
-  .file-desk :global(.utility) {width:100%;margin:0}
-  .file-desk :global(.pictures fieldset) {padding:0;border:none;background:none;box-shadow:none}
-  .file-desk :global(.pictures .upload),.file-desk :global(.pdf .drop) {padding:20px 10px}
+  .file-desk :global(.panel) {padding:0;border:0;background:none;box-shadow:none}
+  .file-desk :global(.drop) {min-height:130px;padding:16px 10px}
   .file-desk:has(:global(fieldset:disabled)) header button {opacity:.45;cursor:wait}
 </style>

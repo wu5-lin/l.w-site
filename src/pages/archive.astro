@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
 import { getPosts, isoDate } from '../lib/posts';
 
 const posts = await getPosts();
@@ -21,9 +22,8 @@ function monthDay(d: Date) {
 
 <Base title="归档" description={`全部 ${posts.length} 篇文章与随笔的时间线归档。`} searchable={false}>
   <section class="page archive-page">
-    <a class="back" href="/">← 首页</a>
-    <h1>归档</h1>
-    <p class="archive-sub">共 {posts.length} 篇记录</p>
+    <PageHead title="文章" desc={`共 ${posts.length} 篇，按时间排列。`}><a class="head-link" href="/tags/">按标签看 →</a></PageHead>
+    <div class="surface">
     {years.map((year) => (
       <section class="archive-year" aria-labelledby={`y-${year}`}>
         <h2 id={`y-${year}`}>{year}</h2>
@@ -40,5 +40,6 @@ function monthDay(d: Date) {
         </ol>
       </section>
     ))}
+    </div>
   </section>
 </Base>

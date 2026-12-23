@@ -1,25 +1,4 @@
-body:has(.desk) {
-  --accent:light-dark(#076a69,#70dfcc);
-  --bg:light-dark(#f4f7fa,#0b111a);
-  --ink:light-dark(#162737,#f0f4f9);
-  --muted:light-dark(#506174,#b6c5d5);
-  --faint:light-dark(#5d6d80,#98aabd);
-  --line:light-dark(#12315b14,#c1ddff1a);
-  --glass-solid:light-dark(#ffffffed,#151f2a);
-  --glass:light-dark(#ffffffbf,#151f2ad9);
-  --shadow:0 8px 25px #0a2c4f09;
-  --code:light-dark(#f6f8fb,#1c2938);
-  --note:color-mix(in srgb,var(--accent) 7%,transparent);
-  --nav-active:var(--pill);
-  --pill:color-mix(in srgb,var(--accent) 12%,transparent);
-  background:radial-gradient(ellipse at 20% 0%,var(--pill),transparent 45%),
-    radial-gradient(ellipse at 92% 13%,#7d80ee13,transparent 45%),var(--bg);
-}
-body:has(.verse[data-art="0"]){--accent:light-dark(#5754ae,#c0b7ff)}
-body:has(.verse[data-art="1"]){--accent:light-dark(#ac4717,#ffb282)}
-body:has(.verse[data-art="2"]){--accent:light-dark(#216e50,#92dfae)}
-body:has(.desk) .nav-bar{border-color:var(--line)}
-body:has(.desk) .footer,.desk{width:min(1088px,100% - 32px)}
+.desk{width:min(1088px,100% - 32px)}
 .desk{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin:20px auto}
 .desk a{text-decoration:none}
 
@@ -138,3 +117,15 @@ body:has(.desk) .footer,.desk{width:min(1088px,100% - 32px)}
   .news-nav button{padding-inline:5px}
   .quick .tasks .examples a{font-size:11px}
 }
+
+.desk .tile-grid [data-tool="ncre3"]{overflow:hidden}
+.desk .tile-grid [data-tool="ncre3"]:after{content:'';position:absolute;bottom:0;left:0;height:3px;width:var(--today,0%);background:var(--tone);pointer-events:none}
+.box>header h2{display:inline-flex;align-items:center;gap:9px}
+.box>header h2:before{content:'';width:4px;height:16px;border-radius:8px;background:var(--accent)}
+.box>header a{padding-block:6px}
+#resume-tools a{display:inline-flex;align-items:center;gap:6px}
+#resume-tools a:before{content:'▶';font-size:10px}
+#resume-tools a:focus-visible{outline-offset:2px}
+.desk .news-list strong{font-size:15px;font-weight:550}
+.desk .news-list a{transition:color .18s}
+@media(max-width:365px){.box>header h2:before{display:none}}

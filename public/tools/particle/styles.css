@@ -1,47 +1,22 @@
-/* Tool surface only. Tokens stay off :root so the shared nav can follow lw-theme. */
+/* Tool surface. Colors map to the site tokens; the image wells and the chart stay dark in both themes. */
 .particle {
-  color-scheme: dark;
-  --bg: #0b0e13;
-  --bg-soft: #11151c;
-  --panel: #161b23;
-  --panel-2: #1d232e;
-  --border: #2a3340;
-  --text: #eceff4;
-  --text-dim: #b0b9c6;
-  --accent: #4dbbd5;
-  --accent-2: #7c8fc0;
-  --good: #5cae86;
-  --warn: #d7a24a;
-  --bad: #d4736f;
-  --radius: 14px;
-  --shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
-  margin-top: 12px;
-  background:
-    radial-gradient(1200px 600px at 80% -10%, rgba(77, 187, 213, 0.08), transparent),
-    radial-gradient(900px 500px at -10% 10%, rgba(124, 143, 192, 0.08), transparent),
-    var(--bg);
-  color: var(--text);
-  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --bg-soft: var(--code);
+  --panel: var(--glass-solid);
+  --panel-2: var(--code);
+  --border: var(--line);
+  --text: var(--ink);
+  --text-dim: var(--muted);
+  --good: #237a55;
+  --warn: #8a5a0c;
+  --bad: #b43c3a;
+  --radius: 20px;
+  width: min(1344px, calc(100% - 32px));
+  margin: 24px auto;
   line-height: 1.6;
 }
-
-.particle-head {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 16px;
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 14px 28px 0;
-}
-.particle-head h1 { margin: 0; font-size: 20px; letter-spacing: 0.5px; font-weight: 650; }
-.particle-head .tagline { margin: 4px 0 0; font-size: 12px; color: var(--text-dim); }
-.particle-jumps { display: flex; gap: 16px; margin: 0; font-size: 14px; }
-.particle-jumps a { color: var(--text-dim); text-decoration: none; }
-.particle-jumps a:hover { color: var(--accent); }
-
-@media (max-width: 720px) {
-  .particle-head { flex-direction: column; align-items: flex-start; padding: 16px 16px 0; }
+:root[data-theme="dark"] .particle { --good: #7fd3a8; --warn: #e6b765; --bad: #f0938e; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .particle { --good: #7fd3a8; --warn: #e6b765; --bad: #f0938e; }
 }
 
 /* ---------- OpenCV 加载横幅 ---------- */
@@ -49,10 +24,10 @@
 
   text-align: center; font-size: 13px; padding: 8px 16px;
   color: var(--warn); background: var(--panel);
-  border-bottom: 1px solid var(--border);
+  border: 1px solid var(--border); border-radius: 14px;
 }
-.cv-banner.ok { color: var(--good); border-bottom-color: var(--good); }
-.cv-banner.err { color: var(--bad); border-bottom-color: var(--bad); }
+.cv-banner.ok { color: var(--good); }
+.cv-banner.err { color: var(--bad); border-color: var(--bad); }
 .cv-banner[hidden] { display: none; }
 
 .particle :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -60,7 +35,7 @@
 /* ---------- layout ---------- */
 .layout {
   display: grid; grid-template-columns: 360px 1fr; gap: 22px;
-  padding: 16px 28px 24px; max-width: 1400px; margin: 0 auto; align-items: start;
+  padding: 16px 0 24px; align-items: start;
 }
 .panel {
   background: var(--panel); border: 1px solid var(--border);
@@ -78,7 +53,6 @@
 .block { margin-bottom: 22px; }
 .block h2 {
   font-size: 14px; margin: 0 0 12px; color: var(--accent);
-  text-transform: uppercase; letter-spacing: 1px;
 }
 .flow-hint {
   font-size: 12px; color: var(--text-dim); background: var(--panel-2);
@@ -92,7 +66,7 @@
   border: 1.5px dashed var(--border); border-radius: 12px; padding: 18px;
   text-align: center; transition: border-color .2s, background .2s; cursor: pointer;
 }
-.dropzone.drag { border-color: var(--accent); background: rgba(77,187,213,.06); }
+.dropzone.drag { border-color: var(--accent); background: var(--note); }
 .dz-main { margin: 0 0 6px; font-size: 14px; }
 .dz-sub { margin: 0 0 12px; font-size: 12px; color: var(--text-dim); }
 .link-btn { background: none; border: none; color: var(--accent); cursor: pointer; font-size: 14px; padding: 0; }
@@ -139,7 +113,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
   border: 1px solid var(--border); background: var(--panel-2); color: var(--text);
   border-radius: 8px; padding: 6px 10px; font-size: 12px; cursor: pointer;
 }
-.panel-chip.active { border-color: var(--accent); color: var(--accent); background: rgba(77,187,213,.10); }
+.panel-chip.active { border-color: var(--accent); color: var(--accent); background: var(--note); }
 .note { font-size: 13px; color: var(--text-dim); background: var(--panel-2); padding: 12px; border-radius: 10px; border-left: 3px solid var(--accent); }
 
 /* ---------- buttons ---------- */
@@ -148,11 +122,11 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
   border: 1px solid var(--border); transition: transform .1s, box-shadow .2s, background .2s;
 }
 .primary-btn {
-  width: 100%; background: linear-gradient(135deg, var(--accent), var(--accent-2));
-  color: #06121b; font-weight: 700; border: none; margin-top: 4px;
+  width: 100%; background: var(--accent);
+  color: var(--bg); font-weight: 700; border: none; margin-top: 4px;
 }
 .primary-btn:disabled { opacity: .5; cursor: not-allowed; }
-.primary-btn:not(:disabled):hover { box-shadow: 0 6px 20px rgba(77,187,213,.35); transform: translateY(-1px); }
+.primary-btn:not(:disabled):hover { box-shadow: var(--shadow); transform: translateY(-1px); }
 .ghost-btn { background: var(--panel-2); color: var(--text); }
 .ghost-btn:hover { border-color: var(--accent); }
 .status { font-size: 12px; color: var(--warn); min-height: 16px; margin: 10px 0 0; text-align: center; }
@@ -176,9 +150,9 @@ canvas { max-width: 100%; height: auto; display: block; }
 
 /* ---------- 标尺工具 ---------- */
 .calib-tools { display: flex; gap: 8px; margin: 4px 0 8px; }
-.ghost-btn.active { border-color: var(--accent); color: var(--accent); background: rgba(77,187,213,.08); }
+.ghost-btn.active { border-color: var(--accent); color: var(--accent); background: var(--note); }
 .badge {
-  display: inline-block; background: var(--accent); color: #06121b;
+  display: inline-block; background: var(--accent); color: var(--bg);
   font-weight: 700; padding: 2px 8px; border-radius: 8px; font-size: 11px; margin-left: 8px;
 }
 #fitInfo { font-size: 12px; color: var(--text-dim); margin-top: 6px; }
@@ -192,7 +166,7 @@ canvas { max-width: 100%; height: auto; display: block; }
 .stat .v { font-size: 18px; font-weight: 700; color: var(--accent); }
 
 .chart-block, .table-block { margin-top: 18px; }
-.chart-block h2, .table-block h2 { font-size: 14px; color: var(--accent); margin: 0 0 10px; text-transform: uppercase; letter-spacing: 1px; }
+.chart-block h2, .table-block h2 { font-size: 14px; color: var(--accent); margin: 0 0 10px; }
 #hist { width: 100%; background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; }
 
 .table-head { display: flex; justify-content: space-between; align-items: center; }
@@ -200,10 +174,10 @@ canvas { max-width: 100%; height: auto; display: block; }
 table { width: 100%; border-collapse: collapse; font-size: 13px; }
 thead th { position: sticky; top: 0; background: var(--panel-2); color: var(--text-dim); padding: 8px 10px; text-align: left; }
 tbody td { padding: 7px 10px; border-top: 1px solid var(--border); }
-tbody tr:nth-child(even) { background: rgba(255,255,255,.02); }
+tbody tr:nth-child(even) { background: var(--note); }
 
 /* ---------- info sections ---------- */
-.info { max-width: 1400px; margin: 0 auto; padding: 0 28px 24px; scroll-margin-top: calc(var(--nav-h) + 22px); }
+.info { padding: 0 0 24px; scroll-margin-top: calc(var(--nav-h) + 22px); }
 .info h2 { font-size: 16px; color: var(--text); }
 .info ol { color: var(--text-dim); font-size: 14px; padding-left: 20px; }
 .info li { margin-bottom: 6px; }
@@ -224,15 +198,14 @@ tbody tr:nth-child(even) { background: rgba(255,255,255,.02); }
 /* Workbench */
 .particle [hidden] {display:none!important}
 body:has(.particle) .nav-bar {width:min(1344px,100%)}
-.particle {--accent:#67ddd0;--accent-2:#81baff;--panel:#151e2c;--panel-2:#1c2a3c;--border:#2c3c50;--shadow:0 12px 36px #01071626;--radius:18px}
 .particle .layout {grid-template-columns:334px minmax(0,1fr);gap:16px}
 .particle .controls {overflow:visible;display:flex;flex-direction:column;padding:14px;min-width:0;max-height:calc(100dvh - 98px)}
 .steps {display:flex;gap:3px;border-radius:12px;background:var(--bg-soft);padding:4px}
 .steps button {flex:1;border:0;border-radius:9px;padding:10px 2px;font-weight:600;background:transparent;color:var(--text-dim);cursor:pointer}
-.steps button[aria-pressed=true] {background:var(--panel-2);color:var(--accent)}
+.steps button[aria-pressed=true] {background:var(--panel);box-shadow:var(--shadow);color:var(--accent)}
 .step-body {overflow:auto;scrollbar-width:thin;min-height:0}
 .step-body>.block {padding:18px 4px 0;margin-bottom:8px}
-.particle .dropzone {padding:30px 8px;background:#4dbbd509;border-color:#498d99}
+.particle .dropzone {padding:30px 8px;background:var(--note);border-color:color-mix(in srgb,var(--accent) 55%,transparent)}
 .particle .sample-row button {flex:1}
 .particle .run-zone {border-top:1px solid var(--border);padding-top:9px;margin-top:8px}
 .run-zone .status:empty {display:none}
@@ -242,8 +215,8 @@ body:has(.particle) .nav-bar {width:min(1344px,100%)}
 .lab-top strong,#inspector header strong {margin-right:auto}
 .lab-top button,#inspector button {font-size:13px;padding:8px 11px}
 .lab-top button:disabled {opacity:.42;cursor:default}
-#scaleBadge {font-size:12px;border-radius:8px;padding:5px 9px;background:#49cabe15;color:var(--accent)}
-#blankStage {background:radial-gradient(ellipse,#4dbbd510,transparent 70%),radial-gradient(#607a9933 .9px,transparent 1px) 0 0/18px 18px,var(--bg-soft);margin-top:16px;border-radius:14px;text-align:center;padding:58px 8px;color:var(--accent)}
+#scaleBadge {font-size:12px;border-radius:8px;padding:5px 9px;background:var(--pill);color:var(--accent)}
+#blankStage {background:radial-gradient(ellipse,var(--pill),transparent 70%),radial-gradient(#607a9940 .9px,transparent 1px) 0 0/18px 18px,var(--bg-soft);margin-top:16px;border-radius:14px;text-align:center;padding:58px 8px;color:var(--accent)}
 #blankStage h2 {font-size:19px;color:var(--text);margin:10px 0 4px}
 #blankStage p {font-size:14px;color:var(--text-dim);margin:0 0 16px}
 #imgMeta {margin:12px 0 16px}
@@ -258,7 +231,7 @@ body:has(.particle) .nav-bar {width:min(1344px,100%)}
 .particle :is(#frames,#stats,#tableBlock,#chartBlock,#batchBlock) {scroll-margin-top:86px}
 .particle .stat {border:none;background:var(--bg-soft);padding:10px 4px;overflow-wrap:anywhere}
 .particle .stat .v {font-variant-numeric:tabular-nums;font-size:14px;color:var(--text)}
-.particle .key-stat {order:-1;background:linear-gradient(140deg,#4ae9cb13,transparent),var(--panel-2)}
+.particle .key-stat {order:-1;background:var(--note)}
 .particle .key-stat .v {font-size:19px;color:var(--accent)}
 .particle #hist {background:#1d232e}
 #inspector {width:min(94vw,1120px);border-radius:18px;color:var(--text);background:var(--panel);border:1px solid var(--border);padding:16px}
@@ -270,13 +243,11 @@ body:has(.particle) .nav-bar {width:min(1344px,100%)}
 #compareStage i:before {content:'↔';font-style:normal;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;background:white;color:#0b1824;width:34px;height:34px;display:grid;place-items:center}
 #split {width:100%;cursor:ew-resize}
 @media(max-width:980px){
- .particle .layout {grid-template-columns:minmax(0,1fr);padding:12px}
+ .particle .layout {grid-template-columns:minmax(0,1fr)}
  .particle .controls {max-height:none}
  .step-body {max-height:38dvh}
  .particle .dropzone {padding:12px 6px}
  .particle .output {padding:14px}
- .particle-head {padding:12px 16px 0;gap:6px}
- .particle-jumps {font-size:12px}
  .particle .stats-grid {grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 }
 @media(max-width:600px){

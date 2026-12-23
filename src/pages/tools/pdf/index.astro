@@ -1,12 +1,12 @@
 ---
 import PdfForm from '../../../components/PdfForm.astro';
+import PageHead from '../../../components/PageHead.astro';
 import Base from '../../../layouts/Base.astro';
+import '../../../styles/utility.css';
 ---
 <Base title="PDF 工具" description="在本机合并、拆分、重排 PDF 或导出 PNG。">
-  <section class="page pdf">
-    <a class="back" href="/tools/">← 全部工具</a>
-    <h1>PDF 工具</h1>
-    <p>只在浏览器内处理，文件不会上传。请先解密受保护的文档。</p>
+  <section class="tool-page utility pdf">
+    <PageHead tool="pdf" title="PDF 工具" desc="合并、拆分、重排，或把页面转成图片。受保护的文档请先解密。" local />
     <PdfForm />
   </section>
 </Base>

@@ -1,38 +1,55 @@
 ---
 import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
 import '../../styles/utility.css';
+
+const groups:[string,[string,string][]][]=[
+  ['JSON',[['json','格式化'],['min','压缩']]],
+  ['Base64',[['b64','编码'],['unb64','解码']]],
+  ['URL',[['url','编码'],['unurl','解码']]],
+  ['其他',[['time','时间戳互转'],['hash','SHA 哈希'],['count','字数统计'],['pass','随机密码']]],
+];
 ---
 <Base title="开发小工具" description="JSON 格式化、Base64、URL 编解码、时间戳、哈希和随机密码，全部在本机完成。">
-  <section class="utility dev">
-    <a class="back" href="/tools/">← 全部工具</a>
-    <h1>开发小工具</h1>
-    <p>内容只在浏览器里处理，不会上传。</p>
-    <div class="panel">
-      <textarea id="in" rows="8" spellcheck="false" autocomplete="off" aria-label="输入" placeholder="粘贴 JSON、文字、Base64 或时间戳…"></textarea>
-      <div class="row">
-        <button type="button" data-op="json">格式化 JSON</button>
-        <button type="button" data-op="min">压缩 JSON</button>
-        <button type="button" data-op="b64">Base64 编码</button>
-        <button type="button" data-op="unb64">Base64 解码</button>
-        <button type="button" data-op="url">URL 编码</button>
-        <button type="button" data-op="unurl">URL 解码</button>
-        <button type="button" data-op="time">时间戳互转</button>
-        <button type="button" data-op="hash">SHA 哈希</button>
-        <button type="button" data-op="count">字数统计</button>
-        <button type="button" data-op="pass">随机密码</button>
+  <section class="tool-page utility dev">
+    <PageHead tool="dev" title="开发小工具" desc="JSON、编解码、时间戳、哈希和随机密码。" local />
+    <div class="panel ops">
+      {groups.map(([name,ops])=>(
+        <div class="row" role="group" aria-label={name}>
+          <span>{name}</span>
+          {ops.map(([op,label])=><button type="button" data-op={op}>{label}</button>)}
+        </div>
+      ))}
+    </div>
+    <div class="panes">
+      <div class="panel">
+        <label for="in">输入</label>
+        <textarea id="in" rows="16" spellcheck="false" autocomplete="off" placeholder="粘贴 JSON、文字、Base64 或时间戳，再点上面的操作…"></textarea>
       </div>
-      <textarea id="out" rows="10" readonly spellcheck="false" aria-label="结果" placeholder="结果"></textarea>
-      <div class="row">
-        <button type="button" id="copy">复制结果</button>
-        <button type="button" id="swap">结果填回输入</button>
-        <span id="status" role="status"></span>
+      <div class="panel">
+        <label for="out">结果</label>
+        <textarea id="out" rows="16" readonly spellcheck="false" placeholder="结果会出现在这里"></textarea>
+        <div class="row">
+          <button type="button" id="copy" class="primary">复制结果</button>
+          <button type="button" id="swap">结果填回输入</button>
+          <span id="status" role="status"></span>
+        </div>
       </div>
     </div>
   </section>
 </Base>
 <style>
-  textarea{display:block;width:100%;box-sizing:border-box;resize:vertical;margin:0 0 12px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--code);color:var(--ink);font:13px/1.6 ui-monospace,Consolas,monospace}
-  .row+textarea{margin-top:12px}
+  .ops{display:flex;flex-wrap:wrap;gap:12px 28px;margin-bottom:16px}
+  .ops .row{gap:6px}
+  .ops span{font-size:13px;color:var(--muted);margin-right:3px}
+  .panes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+  label{display:block;margin-bottom:8px;font-weight:600}
+  .utility .panel textarea{display:block;width:100%;resize:vertical;font:13.5px/1.65 ui-monospace,Consolas,monospace}
+  textarea+.row{margin-top:12px}
+  @media(max-width:760px){
+    .panes{grid-template-columns:minmax(0,1fr)}
+    textarea{height:210px}
+  }
 </style>
 <script>
   import {formatJson,toBase64,fromBase64,toDate,password} from '../../lib/devtools';
