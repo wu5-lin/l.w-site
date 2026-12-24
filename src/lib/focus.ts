@@ -1,3 +1,4 @@
+import {readPlan,storePlan,today,observePlan} from './plan';
 import {backdrop,sceneIndex,sceneNames,saveScene} from './landscape';
 const get = <T extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as T;
 const modes=Array.from(document.querySelectorAll<HTMLButtonElement>('.modes button'));
@@ -196,3 +197,27 @@ window.addEventListener('hashchange',openView);
 openView();
 setInterval(tick,500);
 export {};
+
+// The active task is local. Completing a task never cancels a running timer.
+const taskButtons=document.querySelectorAll<HTMLButtonElement>('.focus-task');
+function showTask(){
+  const plan=readPlan();
+  const task=plan.items.find(x=>x.id===plan.active);
+  for(const button of taskButtons){
+    button.hidden=!task;
+    button.textContent=task?'○　'+task.title:'';
+    button.title=task?'标记完成 · '+task.title:'';
+    button.setAttribute('aria-label',button.title);
+    button.onclick=()=>{
+      const current=readPlan();
+      const item=current.items.find(x=>x.id===task?.id);
+      if(item&&current.active===item.id){
+        item.done=today();
+        current.active='';
+        if(!storePlan(current))return;
+      }
+      showTask();
+    };
+  }
+}
+observePlan(showTask);

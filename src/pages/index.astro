@@ -4,6 +4,7 @@ import { getPosts, formatDate, isoDate } from '../lib/posts';
 import TaskBar from '../components/TaskBar.astro';
 import ToolGrid from '../components/ToolGrid.astro';
 import FileDesk from '../components/FileDesk.astro';
+import Plan from '../components/Plan.astro';
 import Today from '../components/Today.astro';
 import Moments from '../components/Moments.astro';
 import '../styles/home.css';
@@ -39,6 +40,7 @@ const posts = (await getPosts()).slice(0,3);
         </div>
       </section>
       <Today />
+      <Plan />
     </div>
 
     <div class="deck">

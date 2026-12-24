@@ -41,7 +41,10 @@ const {home=false}=Astro.props;
   .tool-entry .tool-main{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:11px;align-items:center;color:var(--ink);text-decoration:none;border-radius:inherit}
   .tile-icon{color:var(--tone);background:color-mix(in srgb,var(--tone) 13%,var(--bg));width:39px;height:39px;border-radius:13px;display:grid;place-items:center;grid-row:1 / span 2}
   .tile-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
-  .tool-tile{border-radius:16px;background:var(--code);border:1px solid var(--line)}
+  .tool-tile{border-radius:16px;background:linear-gradient(115deg,color-mix(in srgb,var(--tone) 8%,var(--glass-solid)),var(--glass-solid));border:1px solid color-mix(in srgb,var(--tone) 15%,var(--glass-solid))}
+  .tool-tile .tile-icon{background:var(--tone);color:var(--glass-solid);box-shadow:0 4px 10px -4px var(--tone)}
+  .tool-tile .tool-main{padding-block:16px}
+  @media(min-width:1031px){.tool-tile strong{font-size:15px}.tool-tile a{row-gap:4px}}
   .tool-tile a{padding:13px 12px;row-gap:2px}
   .tool-tile strong{font-size:14px;line-height:1.5}
   .tool-tile small{font-size:12px;line-height:1.5;white-space:nowrap;color:var(--muted)}

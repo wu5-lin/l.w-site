@@ -105,7 +105,7 @@ const practice = (() => {
     if (ext) begin(list, label);
     else begin(list, label, pool);
   }
-  function run(mode) {
+  function run(mode,params) {
     const all = questions();
     if (!all.length) return;
     const due = new Set(reviewDueIds());
@@ -122,6 +122,34 @@ const practice = (() => {
       return launch(list, mode === 'wrong' ? '全部错题' : '到期复习');
     }
     const base = ext ? POOL : BANK.concat(REAL);
+    if(mode==='custom'){
+      const count=Number(params.get('count'));
+      const limit=[5,10,20,30].includes(count)?count:10;
+      const scope=params.get('scope');
+      const sets=new Map([
+        ['smart',['混合速练',all]],
+        ['fresh',['新题练习',all.filter(q=>state.done[q.id]===undefined)]],
+        ['wrong',['错题重练',mistakes]],
+      ]);
+      if(!ext){
+        sets.set('choice',['单项选择',BANK.concat(REAL)]);
+        sets.set('real',['历年真题',REAL]);
+        sets.set('blank',['综合填空',BLANK]);
+        sets.set('apply',['应用题',APPLY]);
+      }
+      const [title,pool]=sets.get(scope)||sets.get('smart');
+      const allowed=new Set(pool);
+      const ordered=review.filter(q=>allowed.has(q))
+        .concat(shuffle(mistakes.filter(q=>allowed.has(q))),
+                shuffle(pool.filter(q=>state.done[q.id]===undefined)),
+                shuffle(pool.slice()));
+      const list=distinct(ordered).slice(0,limit);
+      if(!list.length){
+        byId('study-note').textContent='此范围暂无可练题目，可以试试其他专项或速练。';
+        return;
+      }
+      return launch(list,title);
+    }
     const fresh = shuffle(base.filter(q=>state.done[q.id]===undefined));
     const selected = distinct(review.concat(shuffle(mistakes),fresh,shuffle(base.slice()))).slice(0,10);
     launch(selected, '今日速练');
@@ -168,6 +196,7 @@ const practice = (() => {
     byId('opt-area').querySelectorAll('.opt').forEach((el,k)=>{
       const selected=(session.order?.[k]??k)===session.picks[i];
       el.classList.toggle('chosen',selected);
+      el.nextElementSibling.disabled=selected;
       el.setAttribute('aria-pressed',String(selected));
     });
     const marked=session.flags.has(i);
@@ -214,6 +243,7 @@ const practice = (() => {
     byId('review-pick').textContent=answer?'你的答案　'+answer:'';
     byId('review-answer').textContent='参考答案　'+(q.o?.[q.a]??q.ans??'详见解析');
     byId('review-note').textContent=q.e||'暂无解析';
+    if(typeof subnetLab!=='undefined')subnetLab.explain(byId('review-note'),q);
     review.showModal();
     review.scrollTop=0;
   }
@@ -335,6 +365,7 @@ const practice = (() => {
   }
   function showQuestion() {
     clearTimeout(queueTimer);
+    paper.show();
     byId('feedback').textContent='';
     byId('pause-round').hidden = session.isExam;
     byId('mark').hidden=!session.isExam;
@@ -361,6 +392,12 @@ const practice = (() => {
     checkpoint();
   }
   function graded(ok,selected) {
+    paper.graded();
+    const question=session.list[session.i];
+    // The page finishes rendering its text explanation after grading.
+    queueMicrotask(()=>{
+      if(typeof subnetLab!=='undefined'&&session?.list[session.i]===question&&!session.isExam&&!byId('exp').querySelector('.bit-example'))subnetLab.explain(byId('exp'),question);
+    });
     if(selected!=null){
       session.picks[session.i]=selected;
     }
@@ -371,7 +408,7 @@ const practice = (() => {
     note.className=ok?'correct':'incorrect';
     byId('bar-fill').style.width=(session.i+1)/session.list.length*100+'%';
     checkpoint();
-    if (ok && !session.isExam && byId('auto').checked && session.i+1<session.list.length) {
+    if (ok && !session.isExam && byId('paper').hidden && byId('auto').checked && session.i+1<session.list.length) {
       queueTimer=setTimeout(()=>{if (!document.hidden && !document.querySelector('dialog[open]')) nextQ();},1100);
     }
   }
@@ -394,6 +431,7 @@ const practice = (() => {
       if(selected!=null)body.querySelector('.w-pick').textContent='你的答案　'+(Number.isInteger(selected)?q.o[selected]:selected);
       body.querySelector('.w-ans').textContent='参考答案　'+(q.o?.[q.a]??q.ans);
       body.querySelector('.w-note').textContent=q.e||'';
+      if(typeof subnetLab!=='undefined')subnetLab.explain(body,q);
       list.append(li);
     }
   }
@@ -465,13 +503,14 @@ const practice = (() => {
       form.requestSubmit();
       return;
     }
-    if (['resume','smart','wrong','due'].includes(mode)) {
+    if (['resume','smart','wrong','due','custom'].includes(mode)) {
       history.replaceState(null,'',location.pathname+location.hash);
-      run(mode);
+      run(mode,params);
     }
   }
   function init(){
     mountSheet();
+    paper.mount(()=>clearTimeout(queueTimer));
     const font=byId('size-toggle');
     function resize(large){
       byId('quiz').classList.toggle('large-type',large);
@@ -487,7 +526,7 @@ const practice = (() => {
     document.addEventListener('keydown',e=>{
       if(!session?.isExam||session.submitted||e.isComposing||e.ctrlKey||e.metaKey||e.altKey||
         byId('quiz').classList.contains('hide')||document.querySelector('dialog[open]'))return;
-      if(e.key==='Enter'&&e.target.matches('button')&&!e.target.closest('#opt-area'))return;
+      if(e.target.closest?.('#paper,.subnet-lab')||e.key==='Enter'&&e.target.matches('button:not(.opt)'))return;
       if(e.key==='Enter'||(!e.target.matches('input')&&['ArrowLeft','ArrowRight'].includes(e.key))){
         e.preventDefault();
         if(!e.repeat)e.key==='ArrowLeft'?previous():advance();
@@ -496,6 +535,8 @@ const practice = (() => {
     window.addEventListener('beforeunload',e=>{
       if(session?.isExam&&!session.submitted){e.preventDefault();e.returnValue=true}
     });
+    byId('exp').addEventListener('pointerdown',()=>clearTimeout(queueTimer));
+    byId('exp').addEventListener('focusin',()=>clearTimeout(queueTimer));
     const auto=byId('auto');
     try { auto.checked=localStorage.getItem('ncre3-auto')==='1'; } catch {}
     auto.onchange=()=>{
@@ -512,4 +553,129 @@ const practice = (() => {
     document.addEventListener('visibilitychange',()=>{if(document.hidden) clearTimeout(queueTimer)});
   }
   return {ready,init,clear,graded,finish,showQuestion,distinct,progress,start,examPick,previous,advance,submit,scoreExam};
+})();
+
+// Per-question scratch work lives only for the current round. No storage or network.
+const paper=(()=>{
+  let current,desk,toggle,svg,notes,undo,clear,stroke;
+  function mount(cancelAdvance){
+    toggle=document.createElement('button');
+    toggle.id='paper-toggle';
+    toggle.setAttribute('aria-controls','paper');
+    toggle.innerHTML='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 16 12-12a3 3 0 0 1 4 4L8 20l-5 1zM14 6l4 4M13 20h8"/></svg>草稿纸';
+    document.getElementById('size-toggle').after(toggle);
+    desk=document.createElement('section');
+    desk.id='paper';
+    desk.setAttribute('aria-label','本题演算区');
+    desk.innerHTML='<div><small>本题草稿 · 仅本轮保留</small><button data-undo>撤销</button><button data-clear>清空</button><button data-fold>收起</button></div>'+
+      '<svg viewBox="0 0 640 245" preserveAspectRatio="none" aria-label="可用触控笔、手指或鼠标书写"></svg>'+
+      '<textarea rows="2" placeholder="在上方手写，或在这里输入演算过程…" aria-label="本题文字草稿" maxlength="4000"></textarea>';
+    svg=desk.querySelector('svg');
+    notes=desk.querySelector('textarea');
+    undo=desk.querySelector('[data-undo]');
+    clear=desk.querySelector('[data-clear]');
+    desk.onpointerdown=cancelAdvance;
+    desk.onfocusin=cancelAdvance;
+    function fold(open){
+      cancelAdvance();
+      desk.hidden=!open;
+      current.open=open;
+      toggle.setAttribute('aria-expanded',String(open));
+    }
+    toggle.onclick=()=>fold(desk.hidden);
+    desk.querySelector('[data-fold]').onclick=()=>{fold(false);toggle.focus()};
+    notes.oninput=()=>{current.note=notes.value;sync()};
+    undo.onclick=()=>{
+      const last=current.paths.pop();
+      if(last?.all){current.paths=last.all;current.note=last.note}
+      draw();
+    };
+    clear.onclick=()=>{
+      const visible=current.paths.filter(x=>typeof x==='string');
+      current.paths=[{all:visible,note:current.note}];
+      current.note='';
+      draw();
+    };
+    function point(e){
+      const r=svg.getBoundingClientRect();
+      return Math.round((e.clientX-r.left)*640/r.width)+' '+Math.round((e.clientY-r.top)*245/r.height);
+    }
+    svg.onpointerdown=e=>{
+      if(!e.isPrimary||e.button!==0||stroke)return;
+      svg.setPointerCapture(e.pointerId);
+      stroke=addPath('M'+point(e)+'l.1 .1');
+    };
+    svg.onpointermove=e=>{
+      if(!stroke||!svg.hasPointerCapture(e.pointerId))return;
+      stroke.setAttribute('d',stroke.getAttribute('d')+' L'+point(e));
+    };
+    svg.onlostpointercapture=()=>{
+      if(!stroke)return;
+      current.paths.push(stroke.getAttribute('d'));
+      stroke=null;
+      sync();
+    };
+  }
+  function addPath(d){
+    const path=document.createElementNS('http://www.w3.org/2000/svg','path');
+    path.setAttribute('d',d);
+    svg.append(path);
+    return path;
+  }
+  function sync(){
+    const used=!!(current.note||svg.childElementCount);
+    toggle.classList.toggle('written',used);
+    clear.disabled=!used;
+    undo.disabled=!current.paths.length;
+  }
+  function draw(){
+    stroke=null;
+    svg.replaceChildren();
+    for(const d of current.paths)if(typeof d==='string')addPath(d);
+    notes.value=current.note;
+    sync();
+  }
+  function show(){
+    const area=document.getElementById('opt-area');
+    const index=session.i;
+    session.scratch??=[];
+    current=session.scratch[index]??={paths:[],note:'',excluded:new Set(),open:false};
+    const blank=document.getElementById('blank-in');
+    (blank||area).before(desk);
+    desk.hidden=!current.open;
+    toggle.setAttribute('aria-expanded',String(current.open));
+    draw();
+    area.querySelectorAll('button.opt').forEach((option,i)=>{
+      const row=document.createElement('div');
+      row.className='option-line';
+      option.before(row);
+      const strike=document.createElement('button');
+      strike.className='strike';
+      strike.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="m6 18 12-12"/></svg>';
+      row.append(option,strike);
+      function paint(){
+        const excluded=current.excluded.has(i);
+        row.classList.toggle('excluded',excluded);
+        strike.setAttribute('aria-pressed',String(excluded));
+        strike.title=(excluded?'恢复':'排除')+'选项 '+String.fromCharCode(65+i);
+        strike.setAttribute('aria-label',strike.title);
+      }
+      strike.onclick=()=>{
+        if(!current.excluded.delete(i))current.excluded.add(i);
+        paint();
+      };
+      paint();
+    });
+  }
+  // Re-activating a crossed option only restores it. It never submits an answer.
+  function restore(i){
+    if(!current?.excluded.has(i))return false;
+    document.querySelectorAll('#opt-area .strike')[i].click();
+    return true;
+  }
+  function graded(){
+    document.querySelectorAll('#opt-area .strike').forEach(button=>button.hidden=true);
+    document.querySelectorAll('#opt-area .excluded').forEach(el=>el.classList.remove('excluded'));
+  }
+  return {mount,show,restore,graded};
 })();

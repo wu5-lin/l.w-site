@@ -1,0 +1,137 @@
+<div class="day-dock" data-pagefind-ignore>
+  <time aria-label="当地时间">--:--</time>
+  <button id="show-plan" type="button" aria-haspopup="dialog" aria-controls="plan-dialog">
+    <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 2 2 4-5M13 6h8M3 16l2 2 4-5m4 3h8"/></svg>
+    <span>今日计划</span><b>＋</b>
+  </button>
+  <a href="/tools/focus/#immersive" title="打开沉浸番茄钟" aria-label="打开沉浸番茄钟">
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 4V3m6 5 2-2m-8 8 3-4"/></svg>
+  </a>
+</div>
+<dialog id="plan-dialog" aria-labelledby="plan-title" data-pagefind-ignore>
+  <header><h2 id="plan-title">今日计划</h2><span></span><button type="button" aria-label="关闭计划">×</button></header>
+  <progress max="1" value="0" aria-label="今日完成进度"></progress>
+  <form>
+    <input type="text" required maxlength="90" aria-label="新任务" autocomplete="off" placeholder="今天想完成什么？" autofocus />
+    <button type="submit">添加</button>
+  </form>
+  <ul></ul>
+  <div class="plan-empty">写下第一件事，点「专注」就能带着它进入番茄钟。</div>
+  <footer><small role="status"></small><button type="button" hidden>撤销删除</button></footer>
+</dialog>
+<script>
+  import {readPlan,storePlan,today,observePlan,type Item} from '../lib/plan';
+  const open=document.querySelector<HTMLButtonElement>('#show-plan')!;
+  const dialog=document.querySelector<HTMLDialogElement>('#plan-dialog')!;
+  const input=dialog.querySelector('input')!;
+  const list=dialog.querySelector('ul')!;
+  const undo=dialog.querySelector<HTMLButtonElement>('footer button')!;
+  const clock=document.querySelector<HTMLTimeElement>('.day-dock time')!;
+  const message=dialog.querySelector('small')!;
+  const progress=dialog.querySelector('progress')!;
+  let removed:{task:Item;index:number}|undefined;
+  const note='仅存本机，未完成的任务会保留到明天。';
+  function updateClock(){
+    const now=new Date();
+    clock.textContent=now.toTimeString().slice(0,5);
+    clock.dateTime=now.toISOString();
+    window.setTimeout(updateClock,60000-Date.now()%60000);
+  }
+  function render(){
+    const {items,active}=readPlan();
+    const done=items.filter(x=>x.done).length;
+    open.querySelector('b')!.textContent=items.length?done+' / '+items.length:'＋';
+    dialog.querySelector('header span')!.textContent=done+' / '+items.length+' 已完成';
+    progress.max=items.length||1;
+    progress.value=done;
+    list.replaceChildren();
+    for(const item of items){
+      const row=document.createElement('li');
+      row.innerHTML='<label><input type="checkbox"><span></span></label><button type="button" data-start></button><button type="button" data-delete>×</button>';
+      row.dataset.id=item.id;
+      row.querySelector('span')!.textContent=item.title;
+      row.querySelector('input')!.checked=!!item.done;
+      const focus=row.querySelector<HTMLButtonElement>('[data-start]')!;
+      focus.textContent=item.id===active?'继续专注':'专注';
+      focus.hidden=!!item.done;
+      row.querySelector('[data-delete]')!.setAttribute('aria-label','删除 '+item.title);
+      list.append(row);
+    }
+    if(removed?.task.done&&removed.task.done!==today())removed=undefined;
+    undo.hidden=!removed;
+    message.textContent=note;
+  }
+  function change(edit:(plan:ReturnType<typeof readPlan>)=>void){
+    const plan=readPlan();
+    edit(plan);
+    if(!storePlan(plan)){message.textContent='无法保存，请检查浏览器的本地存储权限。';return false}
+    render();
+    return true;
+  }
+  open.onclick=()=>{render();dialog.showModal()};
+  dialog.querySelector('header button')!.addEventListener('click',()=>dialog.close());
+  dialog.querySelector('form')!.onsubmit=e=>{
+    e.preventDefault();
+    const title=input.value.trim();
+    if(title&&change(plan=>plan.items.push({id:crypto.randomUUID(),title,done:''})))input.value='';
+    input.focus();
+  };
+  list.onclick=e=>{
+    const el=e.target as HTMLElement;
+    if(!el.matches('button,input'))return;
+    const id=el.closest('li')!.dataset.id!;
+    let go=false;
+    const saved=change(plan=>{
+      const index=plan.items.findIndex(x=>x.id===id);
+      const task=plan.items[index];
+      if(!task)return;
+      if(el.matches('[data-start]')){plan.active=id;go=true;return}
+      if(el.matches('[data-delete]')){removed={task,index};plan.items.splice(index,1)}
+      else task.done=(el as HTMLInputElement).checked?today():'';
+      if(id===plan.active)plan.active='';
+    });
+    if(go&&saved)location.assign('/tools/focus/#immersive');
+    if(saved&&el.matches('input'))Array.from(list.children).find(x=>(x as HTMLElement).dataset.id===id)?.querySelector('input')?.focus();
+  };
+  undo.onclick=()=>{
+    const last=removed;
+    if(last&&change(plan=>plan.items.splice(last.index,0,last.task))){
+      removed=undefined;undo.hidden=true;
+    }
+  };
+  observePlan(render);
+  updateClock();
+</script>
+<style>
+.day-dock{position:absolute;right:26px;bottom:22px;display:flex;gap:5px;align-items:center;padding:5px 6px 5px 16px;background:#06183085;backdrop-filter:blur(16px);border-radius:18px;border:1px solid #ffffff45;box-shadow:0 8px 20px #060d2314}
+.day-dock time{font:500 23px/1 var(--font);letter-spacing:-.04em;font-variant-numeric:tabular-nums;padding-right:11px;border-right:1px solid #ffffff44}
+.day-dock :is(button,a){display:flex;justify-content:center;align-items:center;gap:7px;color:inherit;font:500 14px var(--font);border:0;cursor:pointer;background:transparent;padding:8px;border-radius:12px}
+.day-dock button:hover,.day-dock a{background:#ffffff20}
+.day-dock a:hover{background:#ffffff40}
+.day-dock b{font-size:13px;color:#b2ffee;font-weight:600}
+:global(html:has(#plan-dialog[open])){overflow:hidden}
+#plan-dialog{width:min(450px,94vw);margin:auto;border:1px solid var(--line);background:var(--glass-solid);box-shadow:var(--shadow);color:var(--ink);padding:24px;border-radius:24px;max-height:85dvh}
+#plan-dialog::backdrop{background:#07132488;backdrop-filter:blur(9px)}
+#plan-dialog :is(header,form,footer),#plan-dialog :global(li),#plan-dialog :global(label){display:flex;align-items:center;gap:9px}
+#plan-dialog header span,small{font-size:13px;color:var(--muted)}
+#plan-dialog h2{margin:0 auto 0 0;font-size:22px}
+#plan-dialog progress{width:100%;height:6px;display:block;margin:14px 0 19px;accent-color:var(--accent)}
+#plan-dialog :global(button){font:500 14px var(--font);color:var(--accent);background:var(--note);line-height:1;border-radius:11px;cursor:pointer;border:0;padding:11px;white-space:nowrap}
+#plan-dialog :global(button:hover){background:var(--pill-hover)}
+#plan-dialog header button,#plan-dialog :global([data-delete]){font-size:21px;padding:7px 10px;background:none;color:var(--muted)}
+#plan-dialog form input{min-width:0;flex:1;border:1px solid var(--line);background:var(--code);padding:11px 13px;font:16px var(--font);border-radius:12px;color:var(--ink)}
+#plan-dialog form button{background:var(--accent);color:var(--bg);padding:15px 18px}
+#plan-dialog ul{padding:0;margin:12px 0 0;list-style:none}
+#plan-dialog :global(li){border-bottom:1px solid var(--line);padding:10px 0}
+#plan-dialog :global(label){cursor:pointer;min-width:0;flex:1;font-size:15px;overflow-wrap:anywhere}
+#plan-dialog :global(input[type=checkbox]){accent-color:var(--accent);width:18px;height:18px;flex-shrink:0}
+#plan-dialog :global(input:checked+span){text-decoration:line-through;color:var(--muted)}
+#plan-dialog :focus-visible,#plan-dialog :global(button:focus-visible){outline-color:var(--accent)}
+#plan-dialog footer{justify-content:space-between;min-height:36px;margin-top:14px}
+.plan-empty{padding:20px 0;font-size:15px}
+ul:not(:empty)+.plan-empty{display:none}
+@media(max-width:760px){
+  .day-dock{position:static;align-self:end;justify-content:space-between;margin:0 15px 14px;padding:3px 5px 3px 13px;border-radius:15px}
+  .day-dock time{font-size:20px}.day-dock button{flex:1}
+}
+</style>

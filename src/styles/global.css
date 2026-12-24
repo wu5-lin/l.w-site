@@ -28,6 +28,7 @@
 
 :root[data-art="0"] { --accent-light: #5754ae; --accent-dark: #c0b7ff; }
 :root[data-art="1"] { --accent-light: #ac4717; --accent-dark: #ffb282; }
+:root[data-art="4"] { --accent-light: #904163; --accent-dark: #ffbfd4; }
 :root[data-art="2"] { --accent-light: #216e50; --accent-dark: #92dfae; }
 
 @media (prefers-color-scheme: dark) {

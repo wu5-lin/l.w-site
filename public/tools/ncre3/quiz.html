@@ -6,8 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>主库练习</title>
 <link rel="stylesheet" href="common.css?v=4">
+<link rel="stylesheet" href="study-kit.css?v=1">
+<script defer src="subnet-lab.js?v=1"></script>
 <script src="common.js?v=4"></script>
-<script src="practice.js?v=4"></script>
+<script src="practice.js?v=5"></script>
 <style>
   :root {
     --blue: #185FA5; --blue-bg: #E6F1FB; --blue-deep: #0C447C;
@@ -1349,7 +1351,7 @@ function renderQ() {
     html += '<input class="blank-input" id="blank-in" placeholder="在此输入答案，回车提交" autocomplete="off">';
     html += '<button class="submit-btn" id="blank-submit" onclick="submitBlank()">提交答案</button>';
     $("opt-area").innerHTML = html;
-    setTimeout(function () { var el = $("blank-in"); if (el) el.focus(); }, 50);
+    setTimeout(function () { var el = $("blank-in"); if (el && !document.activeElement.closest("#paper,dialog")) el.focus(); }, 50);
   } else {
     $("q-text").textContent = q.q;
     var letters = ["A", "B", "C", "D"], html2 = "";
@@ -1386,12 +1388,13 @@ function grade(ok,q) {
 }
 
 function pick(i) {
+  if (paper.restore(i)) return;
   if (session.isExam) return practice.examPick(i);
   if (session.answered) return;
   var q = session.list[session.i];
   if (q.type === "f") return;
   session.answered = true;
-  var opts = $("opt-area").children;
+  var opts = $("opt-area").querySelectorAll(".opt");
   for (var j = 0; j < opts.length; j++) opts[j].disabled = true;
   var ord = (session.orderQid === q.id && session.order) ? session.order : null;
   var picked = ord ? ord[i] : i;
@@ -1614,6 +1617,7 @@ function resetCardsProgress() {
 
 /* ===== 键盘快捷键 ===== */
 document.addEventListener("keydown", function (e) {
+  if (e.target.closest?.('#paper,.subnet-lab') || (e.key==='Enter' && e.target.matches?.('button:not(.opt),summary'))) return;
   if (e.defaultPrevented || document.querySelector("dialog[open]") || e.isComposing || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
   if (!$("quiz").classList.contains("hide")) {
     var q = session && session.list[session.i];

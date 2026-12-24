@@ -7,8 +7,10 @@
 <title>三级网络技术 · 扩展真题库（1666 题）</title>
 <link rel="preload" href="ext-choice.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="common.css?v=4">
+<link rel="stylesheet" href="study-kit.css?v=1">
+<script defer src="subnet-lab.js?v=1"></script>
 <script src="common.js?v=4"></script>
-<script src="practice.js?v=4"></script>
+<script src="practice.js?v=5"></script>
 <style>
 :root{--blue:#185FA5;--blue-bg:#E6F1FB;--blue-deep:#0C447C;--teal:#0F6E56;--teal-bg:#E1F5EE;--green:#3B6D11;--green-bg:#EAF3DE;--amber:#854F0B;--amber-bg:#FAEEDA;--red:#A32D2D;--red-bg:#FCEBEB;--ink:#26262A;--muted:#5F5E5A;--line:#E4E2DC;--card:#FFF;--page:#F7F6F2}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -549,8 +551,8 @@ function renderQ(){var q=session.list[session.i];session.answered=false;
   var L=["A","B","C","D"],h="";
   q.o.forEach(function(o,i){h+='<button class="opt" onclick="pick('+i+')"><b>'+L[i]+'</b> '+esc(o)+'</button>';});
   $("opt-area").innerHTML=h;updateFav(q.id);practice.showQuestion();}
-function pick(i){if(session.isExam)return practice.examPick(i);if(session.answered)return;session.answered=true;
-  var q=session.list[session.i],opts=$("opt-area").children;
+function pick(i){if(paper.restore(i))return;if(session.isExam)return practice.examPick(i);if(session.answered)return;session.answered=true;
+  var q=session.list[session.i],opts=$("opt-area").querySelectorAll(".opt");
   for(var j=0;j<opts.length;j++)opts[j].disabled=true;
   var ok=(i===q.a);opts[q.a].classList.add("right");if(!ok)opts[i].classList.add("wrong");
   grade(ok);practice.graded(ok, i);
@@ -638,6 +640,7 @@ function searchChoice(){
   out.innerHTML=h;
 }
 document.addEventListener("keydown",function(e){
+  if (e.target.closest?.('#paper,.subnet-lab') || (e.key==='Enter' && e.target.matches?.('button:not(.opt),summary'))) return;
   if(e.defaultPrevented||document.querySelector("dialog[open]")||e.isComposing||e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;
   if($("quiz").classList.contains("hide")||!session)return;
   var q=session.list[session.i];

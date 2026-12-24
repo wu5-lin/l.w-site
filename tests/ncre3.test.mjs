@@ -50,3 +50,30 @@ test('final picks are recorded once and unanswered questions retain their exam w
   assert.deepEqual(Object.keys(state.done),[BANK[0].id,BLANK[0].id]);
   assert.equal(examScore().score,60);
 });
+
+const calculate = vm.runInNewContext(read('subnet-lab.js')+';subnetLab.calculate');
+
+test('the calculator agrees with the worked /26 question and the adjacent subnet', () => {
+  const q=round().BLANK.find(q=>q.id==='F01');
+  const example=calculate('192.168.1.130',26);
+  assert.equal(example.network,q.ans);
+  assert.equal(example.mask,'255.255.255.192');
+  assert.equal(example.end,'192.168.1.191');
+  assert.equal(example.hosts,62);
+  assert.equal(calculate('192.168.1.192',26).network,'192.168.1.192');
+});
+
+test('the bit view handles every prefix, including unsigned bounds, /31 and /32', () => {
+  for(let p=0;p<=32;p++){
+    const net=calculate('255.255.255.255',p);
+    assert.equal(net.end,'255.255.255.255');
+    assert.equal(net.last-net.first+1,2**(32-p));
+    assert.equal(net.hosts,net.size-(p<31?2:0));
+    assert.equal(net.mask,net.network);
+  }
+  assert.equal(calculate('0.0.0.0',0).high,'255.255.255.254');
+  assert.equal(calculate('192.168.1.130',31).high,'192.168.1.131');
+  assert.equal(calculate('192.168.1.130',32).low,'192.168.1.130');
+  for(const bad of ['1.2.3','255.256.255.255','-1.2.3.4','1..3.4','1.2.3.4.5'])assert.equal(calculate(bad,24),undefined);
+  for(const bad of [-1,33,1.5])assert.equal(calculate('0.0.0.0',bad),undefined);
+});

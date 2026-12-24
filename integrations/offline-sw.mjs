@@ -13,7 +13,9 @@ const OFFLINE_URL = '/offline/';
 const STATIC_EXTRAS = [
   '/tools/ncre3/common.css',
   '/tools/ncre3/common.js',
-  '/tools/ncre3/practice.js?v=4',
+  '/tools/ncre3/practice.js?v=5',
+  '/tools/ncre3/subnet-lab.js?v=1',
+  '/tools/ncre3/study-kit.css?v=1',
   '/tools/ncre3/common.js?v=4',
   '/tools/ncre3/common.css?v=4',
   '/tools/ncre3/ext-choice.json',

@@ -27,6 +27,7 @@ function valid(item:unknown):item is Story{
 function render(){
   const saved=mode==='saved';
   const read=new Set(words('read'));
+  const bookmarks=new Set(local('saved').filter(valid).map(item=>item.url));
   const mute=words('mute');
   const follow=words('follow');
   const urls=new Set<string>();
@@ -47,7 +48,7 @@ function render(){
   if(offset>=news.length)offset=0;
   let message='';
   if(!news.length){
-    if(saved)message='还没有收藏。在简报中收藏报道后，可从这里继续阅读。';
+    if(saved)message='还没有收藏。点报道右侧的书签，即可留到稍后阅读。';
     else if(failed)message='暂时连不上简报，仍可查看本机收藏。';
     else if(!items)message='正在读取简报…';
     else if(mode==='unread')message='这一期没有未读报道了。';
@@ -82,7 +83,45 @@ function render(){
     };
     link.onclick=markRead;
     link.onauxclick=e=>{if(e.button===1)markRead()};
-    list.append(link);
+    const story=document.createElement('article');
+    const save=document.createElement('button');
+    save.className='save-news';
+    save.type='button';
+    save.innerHTML='<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4Z"/></svg>';
+    function indicate(on:boolean){
+      save.title=on?'取消收藏':'收藏报道';
+      save.setAttribute('aria-label',save.title+' · '+item.title);
+      save.setAttribute('aria-pressed',String(on));
+    }
+    indicate(bookmarks.has(item.url));
+    save.onclick=()=>{
+      try{
+        const before=JSON.parse(localStorage.getItem('lw.saved')||'[]');
+        if(!Array.isArray(before))throw Error();
+        const kept=before.filter(entry=>entry?.url!==item.url);
+        const add=kept.length===before.length;
+        if(add)kept.unshift(item);
+        localStorage.setItem('lw.saved',JSON.stringify(kept));
+        if(saved)render();
+        else indicate(add);
+      }catch{
+        status.hidden=false;
+        status.textContent='无法更新收藏，请检查浏览器存储空间。';
+      }
+    };
+    story.append(link,save);
+    if(typeof item.summary==='string'&&item.summary.trim()&&item.summary.trim()!==item.title){
+      const preview=document.createElement('details');
+      preview.innerHTML='<summary>速览</summary><p></p>';
+      preview.querySelector('p')!.textContent=item.summary.trim();
+      preview.ontoggle=()=>{
+        if(preview.open)for(const other of list.querySelectorAll('details[open]')){
+          if(other!==preview)other.removeAttribute('open');
+        }
+      };
+      story.append(preview);
+    }
+    list.append(story);
   }
 }
 

@@ -8,10 +8,13 @@ const palettes = [
     mountains:['#87b3a2','#589890','#236575','#164450'], water:'#0e4652', ink:'#0b2938' },
   { name:'极光雪夜', sky:['#080e2d','#173869','#29768c','#a2dcce'], sun:'#f8fcff',
     mountains:['#5e82a2','#385677','#1b3356','#0c213d'], water:'#092043', ink:'#07152c' },
+  { name:'晨风漫游', sky:['#435792','#a69ac8','#ffb390','#ffe9b6'], sun:'#fff5c4',
+    mountains:['#db91a0','#ad729a','#67568c','#323962'], water:'#252a58', ink:'#161d42' },
 ];
 export const sceneNames=palettes.map(p=>p.name);
 // Without a manual choice the painting follows the visitor's season and time of day.
 export function autoScene(month:number,hour:number){
+  if(hour>=6&&hour<10) return 4;
   if(hour>=16&&hour<19) return 1; // dusk
   if(hour>=19||hour<6) return month===12||month<=2 ? 3 : 0;
   return month>=9&&month<=11 ? 1 : 2;
@@ -79,7 +82,7 @@ export function paint(canvas:HTMLCanvasElement, index:number, sky?:string) {
   c.fillRect(0,0,w,h);
   const covered=sky==='rain'||sky==='snow'||sky==='fog'||sky==='cloud';
   const sx=w*(portrait ? .63 : w<h*1.55 ? .84 : .793);
-  const sy=portrait ? sea-u*.39 : h*(w<h*1.55 ? .50 : forest ? .42 : aurora ? .325 : .278);
+  const sy=portrait ? sea-u*.39 : h*(w<h*1.55 ? .50 : forest ? .42 : .355);
   if(aurora){
     // A folded curtain of light. The color and length of each ray depend on its position.
     const rays=960;
@@ -290,14 +293,47 @@ export function paint(canvas:HTMLCanvasElement, index:number, sky?:string) {
     for(let i=0;i<9;i++) tree(x+i*u*.009,y+u*.024,u*(.08+random()*.14),p.ink);
   }else{
     c.save();
-    c.translate(w*.739,sea+u*.05);
+    c.translate(w*(w>h*1.9 ? .673 : .739),sea+u*.033);
     c.scale(.07*u,.07*u);
     shape(p.ink,-.5,-.09,.46,-.09,.31,.014,-.38,.014);
     shape('#fff3cd',-.39,-.13,-.066,-.91,-.066,-.13);
     shape('#ffbb73',-.03,-.14,-.03,-1,.364,-.14);
     c.restore();
   }
-  if(!night&&!covered) for(const [dx,dy,size] of [[-.114,-.039,.014],[-.076,-.065,.009],[-.14,-.078,.008],[-.17,-.057,.006]]){
+  // Tapered fabric panels follow the envelope, then converge above the basket.
+  if(index===4&&!covered){
+    const balloon=(x:number,y:number,r:number,colors:string[])=>{
+      c.save();
+      c.translate(x,y);
+      c.scale(r,r);
+      c.lineWidth=.018;
+      c.strokeStyle='#62354d';
+      for(const sign of [-1,1]){
+        c.beginPath();c.moveTo(sign*.23,1.17);c.lineTo(sign*.12,1.53);c.stroke();
+      }
+      shape('#432443',-.154,1.47,.154,1.47,.12,1.68,-.12,1.68);
+      c.fillStyle='#f09a5e';c.fillRect(.025,1.49,.095,.13);
+      for(let i=0;i<9;i++){
+        const a=Math.cos(Math.PI*i/9),b=Math.cos(Math.PI*(i+1)/9);
+        c.beginPath();c.moveTo(0,-1);
+        c.bezierCurveTo(1.25*a,-1,1.29*a,.31,.23*a,1.18);
+        c.lineTo(.23*b,1.18);
+        c.bezierCurveTo(1.29*b,.31,1.25*b,-1,0,-1);
+        c.fillStyle=colors[i%colors.length];c.fill();
+        c.strokeStyle='#7c334332';c.lineWidth=.012;c.stroke();
+      }
+      const shade=c.createLinearGradient(-1,0,1,0);
+      shade.addColorStop(0,'#28183ca6');shade.addColorStop(.6,'#7b315010');shade.addColorStop(1,'#fff7b466');
+      c.beginPath();c.moveTo(0,-1);c.bezierCurveTo(1.25,-1,1.29,.31,.23,1.18);
+      c.lineTo(-.23,1.18);c.bezierCurveTo(-1.29,.31,-1.25,-1,0,-1);c.fillStyle=shade;c.fill();
+      c.fillStyle='#6c354b';c.fillRect(-.23,1.13,.46,.07);
+      c.restore();
+    };
+    const narrow=w<h*1.55;
+    balloon(w*(narrow ? .79 : .65),h*(portrait ? .46 : narrow ? .245 : .30),u*.055,['#d74342','#ffbf5f','#fff1c5','#e85640']);
+    if(!narrow)balloon(w*.905,h*.46,u*.024,['#3c4488','#ffe4ad','#db6560']);
+  }
+  if(!night&&!covered&&index!==4) for(const [dx,dy,size] of [[-.114,-.039,.014],[-.076,-.065,.009],[-.14,-.078,.008],[-.17,-.057,.006]]){
     const x=sx+u*dx,y=sy+u*dy,s=u*size;
     shape(p.ink,x-s,y-s*.38,x-s*.37,y-s*.38,x,y,x+s*.56,y-s*.47,x+s,y-s*.39,x,y+s*.24);
   }

@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { autoScene } from './landscape';
+import { autoScene, sceneNames } from './landscape';
 
 /** Browser chrome and page background. Kept in one place so the meta tags and the boot script match. */
 export const THEME_COLOR = {
@@ -26,7 +26,7 @@ export const themeBootSource = `(function () {
   var autoScene = ${autoScene.toString()};
   var now = new Date(), art;
   try { art = localStorage.getItem('lw.landscape'); } catch (e) {}
-  document.documentElement.dataset.art = /^[0-3]$/.test(art || '') ? art : autoScene(now.getMonth() + 1, now.getHours());
+  document.documentElement.dataset.art = /^[0-${sceneNames.length-1}]$/.test(art || '') ? art : autoScene(now.getMonth() + 1, now.getHours());
   try {
     var saved = localStorage.getItem('lw-theme');
     if (saved === 'light' || saved === 'dark') {

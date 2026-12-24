@@ -6,6 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>三级网络技术 · 备考总入口</title>
 <link rel="stylesheet" href="common.css?v=4">
+<link rel="stylesheet" href="study-kit.css?v=1">
+<script defer src="subnet-lab.js?v=1"></script>
 <script src="common.js?v=4"></script>
 <style>
   :root {
@@ -118,17 +120,48 @@
       </g>
       <path d="M58 157 177 116 238 54 344 98 423 72 487 30M177 116 233 174 344 98 371 177 423 72 488 141M233 174 371 177 488 141" fill="none" stroke="#7cf8e4" stroke-width="1.3" opacity=".81"/>
       <g><use href="#point" x="177" y="116"/><use href="#point" x="238" y="54"/><use href="#point" x="344" y="98"/><use href="#point" x="423" y="72"/><use href="#point" x="233" y="174"/><use href="#point" x="371" y="177"/><use href="#point" x="488" y="141"/></g>
+      <g class="traffic" stroke="#affff1" stroke-width="2.6" stroke-linecap="round" fill="none">
+        <path d="M58 157 177 116 238 54 344 98 423 72 487 30"/>
+        <path d="M488 141 371 177 233 174 177 116"/>
+      </g>
       <g fill="#ffdc95"><circle cx="487" cy="30" r="4"/><circle cx="58" cy="157" r="4"/></g>
     </svg>
     <div class="eyebrow">NCRE　/　科目 35</div>
     <h1>三级网络技术</h1>
-    <p id="daily-plan">优先复习到期题和错题，再练新题。</p>
+    <p id="daily-plan">先复习到期题，再练新题。</p>
     <div class="launch">
       <a id="primary" href="quiz.html?run=smart">开始今日练习</a>
       <a href="quiz.html#exam">限时模考</a>
+      <a class="lab-link" href="#address-lab">子网实验台 ↓</a>
     </div>
     <div id="resume-links"></div>
   </section>
+  <form id="pick-round" method="get" action="quiz.html">
+    <div class="builder-head">
+      <h2>快速组卷</h2>
+      <div class="switch-bank" role="group" aria-label="选择题库">
+        <label><input name="bank" type="radio" value="quiz" checked>主库</label>
+        <label><input name="bank" type="radio" value="ext">扩展库</label>
+      </div>
+    </div>
+    <input type="hidden" name="run" value="custom">
+    <select name="scope" aria-label="出题范围">
+      <option value="smart">优先复习 · 到期、错题、新题</option>
+      <option value="fresh">只练未做过的题</option>
+      <option value="wrong">只练错题</option>
+      <option value="choice" data-main>单项选择</option>
+      <option value="real" data-main>历年真题</option>
+      <option value="blank" data-main>综合填空</option>
+      <option value="apply" data-main>应用题</option>
+    </select>
+    <div class="question-count" role="group" aria-label="最多出几题">
+      <label><input type="radio" name="count" value="5">5 题</label>
+      <label><input type="radio" name="count" value="10" checked>10 题</label>
+      <label><input type="radio" name="count" value="20">20 题</label>
+      <label><input type="radio" name="count" value="30">30 题</label>
+    </div>
+    <button type="submit">开始练习　→</button>
+  </form>
 </header>
 
 <div class="panel dash" id="study-dash">
@@ -137,6 +170,10 @@
     <div class="dash-cell" id="dash-due-cell"><b id="dash-due">–</b><span>到期复习</span></div>
     <div class="dash-cell"><b id="dash-done">–</b><span>累计已练</span></div>
     <div class="dash-cell"><b id="dash-exam">–</b><span>最近模考</span></div>
+    <div class="week-summary" hidden>
+      <div><b id="week-count"></b><span>近七天 · 主库</span></div>
+      <div id="week-strip" aria-label="主库近七天答题记录"></div>
+    </div>
   </div>
   <div class="dash-tip">
     <span id="dash-streak"></span><span id="dash-sub"></span>
@@ -156,6 +193,17 @@
     <a href="ext.html?run=mask">子网掩码</a><a href="quiz.html?run=topic&amp;q=VLAN">VLAN</a><a href="quiz.html?run=topic&amp;q=IPv6">IPv6</a><a href="quiz.html?run=topic&amp;q=路由">路由</a><a id="more" href="ext.html?run=smart">扩展速练 →</a>
   </div>
 </section>
+
+<div id="address-lab">
+  <div class="section-title"><h2>子网实验台<small>拖动前缀，观察地址范围 · 主库 F01</small></h2><a href="quiz.html?run=topic&amp;q=子网">练子网题 →</a></div>
+  <div id="network-demo"></div>
+</div>
+<script>
+  document.addEventListener('DOMContentLoaded',function(){
+    if(typeof subnetLab==='undefined')document.getElementById('network-demo').textContent='实验台暂时无法加载，请刷新重试。';
+    else subnetLab.mount(document.getElementById('network-demo'),'192.168.1.130',26);
+  });
+</script>
 
 <div class="section-title"><h2>备考资料</h2><a href="/tools/focus/" target="_blank" rel="noopener">打开番茄钟 ↗</a></div>
 <div class="grid">
@@ -282,6 +330,49 @@
   var dLog = (qState.daily && qState.daily.log) || {};
   var dGoal = (qState.daily && qState.daily.goal) || 20;
   var dToday = dLog[today] || 0;
+  var counts = Array.from({length:7},function(_,i){
+    var date=new Date();
+    date.setDate(date.getDate()-6+i);
+    var day=dayKey(date);
+    return {day:day,n:dLog[day]||0};
+  });
+  var weekly=counts.reduce(function(sum,item){return sum+item.n},0);
+  if(weekly){
+    $("week-count").textContent=weekly+" 题";
+    $("week-strip").parentElement.hidden=false;
+    var max=Math.max.apply(null,counts.map(function(item){return item.n}));
+    counts.forEach(function(item){
+      var col=document.createElement("i");
+      col.title=item.day+" · "+item.n+" 题";
+      col.setAttribute("role","img");
+      col.setAttribute("aria-label",col.title);
+      col.style.height=Math.max(6,item.n/max*100)+"%";
+      if(item.n)col.className="active";
+      $("week-strip").append(col);
+    });
+  }
+  var builder=$("pick-round"), controls=builder.elements;
+  function syncBuilder(){
+    var bank=controls.bank.value;
+    builder.action=bank+".html";
+    builder.querySelectorAll("[data-main]").forEach(function(option){
+      option.disabled=option.hidden=bank==="ext";
+    });
+    if(controls.scope.selectedOptions[0]?.disabled)controls.scope.value="smart";
+    var errors=bank==="ext"?eState.wrong:qState.wrong;
+    var button=builder.querySelector("button");
+    button.disabled=controls.scope.value==="wrong"&&!errors?.length;
+    button.textContent=button.disabled?"本库暂无错题":"开始练习　→";
+  }
+  builder.addEventListener("change",syncBuilder);
+  window.addEventListener("pageshow",syncBuilder);
+  syncBuilder();
+  builder.addEventListener("submit",function(event){
+    try{
+      var checkpoint=JSON.parse(localStorage.getItem("ncre3-round-"+controls.bank.value));
+      if(checkpoint?.ids?.length>checkpoint?.i&&!confirm("本库有未完成的练习。开始新一轮会替换断点，累计记录保留。继续吗？"))event.preventDefault();
+    }catch{}
+  });
   var streak = 0, sd = new Date(), first = true;
   for (var i = 0; i < 400; i++) {
     var kk = dayKey(sd);
@@ -316,6 +407,11 @@
     try {
       var progress=JSON.parse(localStorage.getItem("ncre3-round-"+pair[0]));
       if(progress && progress.ids.length>progress.i){
+        if(pair[0]==="quiz"){
+          $("primary").textContent="继续主库 · "+(progress.i+1)+"/"+progress.ids.length;
+          $("primary").href="quiz.html?run=resume";
+          return;
+        }
         var link=document.createElement("a");
         link.textContent="继续"+pair[1]+" · 第 "+(progress.i+1)+" / "+progress.ids.length+" 题 →";
         link.href=pair[0]+".html?run=resume";
