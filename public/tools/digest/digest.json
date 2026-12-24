@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-24 17:01 UTC",
+  "updated": "2026-12-24 17:21 UTC",
   "categories": {
     "投资": [
+      {
+        "date": "2026-12-24",
+        "tag": "Seeking Alpha",
+        "title": "抵押贷款利率维持在 7% 以上约三个月",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4686665-mortgage-rates-stay-above-7-for-about-three-months?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-24",
+        "tag": "Seeking Alpha",
+        "title": "Ondas 上涨 8%；从最近的下滑中恢复过来",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4686668-ondas-climbs-8-recovers-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-24",
+        "tag": "Seeking Alpha",
+        "title": "随着更广泛的市场 ETF 上涨，Red Cat Holdings 上涨 7%",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4686667-red-cat-holdings-climbs-7-percent-as-broader-market-etfs-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
       {
         "date": "2026-12-24",
         "tag": "The Block",
@@ -9,6 +39,16 @@
         "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
         "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
         "source": "The Block",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-24",
+        "tag": "Investing.com",
+        "title": "据英国《金融时报》报道，阿波罗正在洽谈向 Pimco 出售 3 亿美元的足球转会债务",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/apollo-in-talks-to-sell-300m-in-football-transfer-debt-to-pimco-ft-reports-5103973",
+        "source": "Investing.com",
         "region": "en",
         "category": "投资"
       },
@@ -29,36 +69,6 @@
         "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
         "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-24",
-        "tag": "Seeking Alpha",
-        "title": "Gyre Therapeutics 股价上涨 12%，从两天的下滑中恢复过来",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4686651-gyre-therapeutics-gains-12-recovering-from-two-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-24",
-        "tag": "Seeking Alpha",
-        "title": "X-Energy 上涨 9%，延续强劲的月度涨幅",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4686649-x-energy-advances-9-extending-strong-monthly-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-24",
-        "tag": "Seeking Alpha",
-        "title": "Axon Enterprise 股价从近期跌势中反弹，股价上涨 6%",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4686662-axon-enterprise-climbs-6-as-shares-rebound-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
@@ -104,6 +114,16 @@
       },
       {
         "date": "2026-12-24",
+        "tag": "Financial Times",
+        "title": "民主党人表示他们将反对美国在古巴采取任何军事行动",
+        "summary": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
+        "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-24",
         "tag": "Investing.com",
         "title": "由于 AI 代理相互协作，Anthropic 的股价飙升至 2 万亿美元以上",
         "summary": "",
@@ -124,16 +144,6 @@
       },
       {
         "date": "2026-12-24",
-        "tag": "Investing.com",
-        "title": "贵金属上涨和贸易休战延长提振假期情绪，多伦多证券交易所上涨",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/canada-stock-futures-edge-higher-on-christmas-eve-on-bullion-rally-trade-truce-5103799",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-24",
         "tag": "BBC Business",
         "title": "烟草巨头帝国品牌公司 (Imperial Brands) 将以 300 亿英镑的收购退出英国股市",
         "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
@@ -148,16 +158,6 @@
         "title": "俄罗斯和乌克兰基本上遵守假期停火",
         "summary": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
         "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-24",
-        "tag": "Financial Times",
-        "title": "陷入困境的资产管理公司创下了创纪录的交易记录",
-        "summary": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
-        "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
@@ -368,6 +368,16 @@
     "web3": [
       {
         "date": "2026-12-24",
+        "tag": "CryptoSlate",
+        "title": "Evernode 计划在黑客攻击后关闭并警告不要购买 EVR",
+        "summary": "Evernode says changing its contracts takes more than five days, and fewer voters could help an attacker divert remaining EVR. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Cata…",
+        "url": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/",
+        "source": "CryptoSlate",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-24",
         "tag": "Cointelegraph",
         "title": "随着全球紧张局势缓解，比特币逼近 5 万美元，但圣诞节涨势面临风险",
         "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
@@ -458,16 +468,6 @@
       },
       {
         "date": "2026-12-24",
-        "tag": "CryptoSlate",
-        "title": "制裁生效后，2026 年列入黑名单的实体收到了近 260 亿美元的加密货币",
-        "summary": "CryptoSlate’s estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-        "url": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
-        "source": "CryptoSlate",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-24",
         "tag": "Cointelegraph",
         "title": "这是今天加密货币领域发生的事情",
         "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -529,6 +529,46 @@
     ],
     "科技": [
       {
+        "date": "2026-12-25",
+        "tag": "虎嗅",
+        "title": "7.47亿AI 相关投入落地，绑定Kimi、DeepSeek 的汤臣倍健能否改写增长逻辑？",
+        "summary": "本文来自微信公众号： 大公产经晚间消息 ，作者：大公科技 卖蛋白粉的把钱砸给Kimi和DeepSeek，账算得过来吗？ 放在两年前，这像一句财经圈的段子；放到2026年末，这成了“保健品一哥”汤臣倍健（300146.SZ）最真实的资金去向。 12月21日晚间，汤臣倍健发布进展公告：正式签署F轮《增资协议》，再掏7000万元认购北京月之暗面科技股份有限公司（Kimi开发商）新增股份。 截图自汤臣倍健公告 值得注意的是，这是它年内第三次押注月之暗面——三笔砸下去累计约1.75亿…",
+        "url": "https://www.huxiu.com/article/4916765.html?f=rss",
+        "source": "虎嗅",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-24",
+        "tag": "IT之家",
+        "title": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
+        "summary": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗口缩放、腾讯视频切换码流分辨率等问题。 系统层面，该版本驱动修复了 Windows 10 息屏后低概率无法唤醒、屏幕夜间模式强度调整、特定显示模式下 HDR 无法打开，以及特定…",
+        "url": "https://www.ithome.com/1/047/240.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-25",
+        "tag": "虎嗅",
+        "title": "假如我有个给马斯克做零件的朋友",
+        "summary": "本文来自微信公众号： 奋进的肚腩 ，作者：肚腩哥 假如我有个给SpaceX做火箭零件的朋友，12月23日早上，我一定约他出来吃碗面。 面还没上来，先把手机往他面前一推。 “老马又把火箭接住了。这回上下两截全接住了。” “唉。” “你叹什么气啊？他现在一年往天上打一百多回，你们家生意好得不得了吧？” “跟你说句心里话，有时候我还真盼着他那火箭炸了。” “为啥？” “去年卖给他的东西，他今年还在用。你让我今年卖他什么？” 这位朋友是我编的。 我自己看完视频，挺震撼的，马斯克真牛…",
+        "url": "https://www.huxiu.com/article/4916762.html?f=rss",
+        "source": "虎嗅",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-25",
+        "tag": "Solidot",
+        "title": "Anthropic 新模型拒绝回答数学问题",
+        "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒…",
+        "url": "https://www.solidot.org/story?sid=86251",
+        "source": "Solidot",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
         "date": "2026-12-24",
         "tag": "IT之家",
         "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
@@ -546,16 +586,6 @@
         "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
         "source": "Engadget",
         "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-24",
-        "tag": "IT之家",
-        "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
-        "summary": "IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为 《星之海：日落版》（Sea of Stars: Sunset Edition） 。 玩家可在 12 月 26 日 00:00 前领取。这也是 Epic 圣诞假期 16 连送的第九款游戏。 该作于 2026 年 6 月发售，Steam 原价 165 元，目前处于史低 82.5 元促销中，是《星海》的最终版本。相较 2023 年原版，日落版新增电影化开场、扩展剧情和玩法调整。 游戏采用手绘像…",
-        "url": "https://www.ithome.com/1/047/238.htm",
-        "source": "IT之家",
-        "region": "cn",
         "category": "科技"
       },
       {
@@ -586,16 +616,6 @@
         "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
         "source": "Engadget",
         "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-24",
-        "tag": "Solidot",
-        "title": "超强厄尔尼诺将于 2027 年 1 月前后达到峰值",
-        "summary": "世界气象组织（WMO）最新季节预报显示，厄尔尼诺大概率将在 2027 年 1 月前后达到强度顶峰，随后逐步减弱。这场强度极高的气候事件正在改变全球多地的降雨格局、推高气温，并引发各类极端天气。厄尔尼诺对生命与生计、公共卫生、粮食与水安全、经济活动以及全球供应链造成的负面影响，很可能延续至 2027 年，陆地与海洋生态系统承受的压力也将持续。厄尔尼诺叠加气候长期变暖效应，造成 2026 年下半年全球气温异常偏高。刚刚过去的 11 月成为全球有记录以来最热的 11 月，陆地与海…",
-        "url": "https://www.solidot.org/story?sid=86249",
-        "source": "Solidot",
-        "region": "cn",
         "category": "科技"
       },
       {
@@ -670,16 +690,6 @@
       },
       {
         "date": "2026-12-24",
-        "tag": "开源中国",
-        "title": "食品厂 CIP 清洗流量计：卫生型电磁、圆齿轮、科氏怎么选",
-        "summary": "食品厂 CIP 清洗，要控制清洗液浓度、温度、流量和时间。清洗液可能是热碱、酸、热水或消毒液，管道要能排空、无死角、耐高温。流量计选型先看卫生要求，再看流量和介质。 一、卫生型电磁流量计 适合导电清洗液、大流量、无压损；接液材质 316L，衬里 PTFE/PFA，表面 Ra 抛光，连接用卫生卡箍/法兰。选型要确认清洗液电导...",
-        "url": "https://www.oschina.net/news/504536",
-        "source": "开源中国",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-24",
         "tag": "小众软件",
         "title": "微软还在认真开发这个小巧的命令行编辑器：Edit 2.1 发布",
         "summary": "距离上一次大版本更新已经过去了近 8 个月，微软终于在平安夜发布了开源命令行文本编辑器 Microsoft Edit 2.1。 青小蛙还以为这个项目被微软忘记了。 结果，开发者将这次更新称为「史上最重",
@@ -695,16 +705,6 @@
         "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting…",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
         "source": "The Verge AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-24",
-        "tag": "Ars Technica",
-        "title": "2026 年最好的技术并不是公司希望我购买的东西",
-        "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-        "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-        "source": "Ars Technica",
         "region": "en",
         "category": "科技"
       },
