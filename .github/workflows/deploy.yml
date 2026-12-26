@@ -14,8 +14,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -27,16 +25,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout your repository using git
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
+          persist-credentials: false
           # 普通推送和手动发布：用触发这次运行的提交。
           # 简报跑完再发布时，head_sha 仍是简报开始前的旧提交，刚写入的 digest.json 不在里面。
           # 这时按分支名取出最新的 main。
           ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_branch || github.sha }}
       - name: Install, build, and upload your site output
-        uses: withastro/action@v6
+        uses: withastro/action@a8b97df764791eb61fbf3338ef713b0e61ae05c5 # v6
 
   deploy:
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
     needs: build
     runs-on: ubuntu-latest
     environment:
@@ -46,7 +49,7 @@ jobs:
       - name: Deploy to GitHub Pages (Attempt 1)
         id: try1
         continue-on-error: true
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
 
       - name: Backoff before Attempt 2
         if: steps.try1.outcome == 'failure'
@@ -58,7 +61,7 @@ jobs:
         id: try2
         if: steps.try1.outcome == 'failure'
         continue-on-error: true
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
 
       - name: Backoff before Attempt 3
         if: steps.try1.outcome == 'failure' && steps.try2.outcome == 'failure'
@@ -69,4 +72,4 @@ jobs:
       - name: Deploy to GitHub Pages (Attempt 3)
         id: try3
         if: steps.try1.outcome == 'failure' && steps.try2.outcome == 'failure'
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5

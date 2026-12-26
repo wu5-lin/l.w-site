@@ -6,7 +6,7 @@ on:
   workflow_dispatch:        # 也支持在 GitHub 网页手动点一下立即运行
 
 permissions:
-  contents: write           # 允许工作流提交 digest.json / feed.xml 等生成文件
+  contents: read
 
 concurrency:
   group: digest-refresh
@@ -14,14 +14,19 @@ concurrency:
 
 jobs:
   refresh:
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact-id }}
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.11"
 
@@ -30,10 +35,37 @@ jobs:
           XQ_TOKEN: ${{ secrets.XQ_TOKEN }}
         run: python fetch_digest.py
 
+      - id: upload
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: digest-${{ github.run_attempt }}
+          path: public/tools/digest/digest.json
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          artifact-ids: ${{ needs.refresh.outputs.artifact }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/digest
       - name: Commit & push if changed
         # 这里的推送用默认令牌，不会触发 “Deploy to GitHub Pages” 的 push。
         # 发布靠 deploy.yml 监听本工作流；那边的名字必须和本文件第一行完全一致。
         run: |
+          set -eu
+          file="$RUNNER_TEMP/digest/digest.json"
+          python -m json.tool "$file" >/dev/null
+          cp "$file" public/tools/digest/digest.json
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add public/tools/digest/digest.json
@@ -41,5 +73,5 @@ jobs:
             echo "No digest changes."
           else
             git commit -m "auto: refresh digest"
-            git push
+            git push origin HEAD:main
           fi
