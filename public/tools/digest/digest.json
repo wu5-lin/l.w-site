@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-25 21:23 UTC",
+  "updated": "2026-12-26 02:27 UTC",
   "categories": {
     "投资": [
+      {
+        "date": "2026-12-26",
+        "tag": "Financial Times",
+        "title": "全球最热门股市的疯狂一年",
+        "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+        "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "Investing.com",
+        "title": "中国实验室培育钻石繁荣，需求下降挤压全球行业",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-25",
+        "tag": "Financial Times",
+        "title": "芬兰称坠落物体可能是俄罗斯巡航导弹",
+        "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+        "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-25",
+        "tag": "Investing.com",
+        "title": "俄罗斯股市收盘走高； MOEX俄罗斯指数上涨1.08%",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
       {
         "date": "2026-12-25",
         "tag": "Investing.com",
@@ -54,36 +94,6 @@
       },
       {
         "date": "2026-12-25",
-        "tag": "Investing.com",
-        "title": "周一公布的关键数据包括货物贸易平衡和零售库存",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "Financial Times",
-        "title": "芬兰称坠落物体可能是俄罗斯巡航导弹",
-        "summary": "Incident this week the latest in an escalating series of incursions by Moscow into Nato airspace",
-        "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "Financial Times",
-        "title": "中国警告称，美国芯片管制将对供应链造成“巨大冲击”",
-        "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
-        "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-25",
         "tag": "Seeking Alpha",
         "title": "Corgi 0-3 个月国债 ETF 宣布股息 0.1072 美元",
         "summary": "",
@@ -109,16 +119,6 @@
         "summary": "",
         "url": "https://seekingalpha.com/news/4686738-corgi-0minus-5-year-high-yield-corporate-bond-etf-declares-0_1857-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "Investing.com",
-        "title": "公司博客称，黑客在意大利 Nexi 的网络事件中窃取了支付数据",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-        "source": "Investing.com",
         "region": "en",
         "category": "投资"
       },
@@ -367,13 +367,83 @@
     ],
     "web3": [
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
+        "tag": "动区动趋",
+        "title": "Lido 節點營運商 Launchnodes 遭入侵！全部驗證者預防性退出，多數 ETH 轉出約需 20 天",
+        "summary": "Lido 旗下節點營運商 Launchnodes 的基礎設施遭入侵後，Lido 與該營運商啟動其在協議內全部以 […] 〈 Lido 節點營運商 Launchnodes 遭入侵！全部驗證者預防性退出，多數 ETH 轉出約需 20 天 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/lido-launchnodes-infrastructure-compromise-precautionary-validator-exit/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-26",
         "tag": "PANews",
-        "title": "俄罗斯联邦委员会批准比特币挖矿刑责法案",
-        "summary": "PANews 12月26日消息，据Bitcoin News报道，俄罗斯联邦委员会（上议院）通过法案，对未注册的加密货币矿工及挖矿基础设施运营者引入刑事责任。据该报道，非法挖矿产生收入或造成损失超过350万卢布可面临罚款或强制劳动；有组织团伙或涉案金额超过1300万卢布最高可判处五年监禁。在允许挖矿的地区，每月用电量在6000千瓦时以内的个人仍免于注册。俄罗斯联邦税务局估计约有5万名个人和企业从事加密挖矿，但官方矿工注册名录中仅列出1489家。该法案仍待俄罗斯总统普京签署。",
-        "url": "https://www.panewslab.com/zh/articles/01a2aefd-b9ac-7029-9606-f430361e8e45",
+        "title": "WSJ调查：朝鲜黑客利用美国AI工具窃取约4亿美元加密货币",
+        "summary": "PANews 12月26日消息，据《华尔街日报》调查报道，朝鲜黑客在针对逾1400名受害者的行动中，利用Google Gemini、Anthropic Claude、OpenAI ChatGPT和xAI Grok等美国AI工具，协助诱骗受害者、窃取人脸信息用于视频通话、编写恶意软件及筛查窃取文件。美国联邦调查局（FBI）称，该行动共窃取约4亿美元加密货币。调查还发现，在今年10月币安约60亿美元失窃事件发生前，另一批朝鲜黑客已入侵至少5名币安员工电脑，其中包括2名高管。",
+        "url": "https://www.panewslab.com/zh/articles/01a2b029-267a-71c5-9468-5858766c7e2b",
         "source": "PANews",
         "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "PANews",
+        "title": "数据：某巨鲸累计将5105枚BTC换成ETH，已质押逾12万枚ETH",
+        "summary": "PANews 12月26日消息，据Lookonchain监测，自11月24日以来，某巨鲸已累计将5,105枚BTC兑换为164,145枚ETH，其中121,892枚ETH已质押，占兑换所得的约74.3%。按发帖时价格计算，兑换所得ETH总价值约2.61亿美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a2b027-cace-7328-b992-dd59a1608b6f",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "PANews",
+        "title": "东京电力出售比特币挖矿子公司Agile Energy X，新矿场计划利用北海道温泉伴生天然气",
+        "summary": "PANews 12月26日消息，据CoinDesk报道，东京电力（TEPCO）旗下电网公司TEPCO Power Grid已于8月18日将其全部Agile Energy X股份转让给XEA Solutions，该公司由Agile Energy X负责人Kenji Tateiwa全资持有。TEPCO未公开宣布此次交易，也未披露出售原因和价格。Agile Energy X成立于2022年，注册资本3.5亿日元（约220万美元），设立初衷是用比特币挖矿消纳过剩的可再生能源电力。今…",
+        "url": "https://www.panewslab.com/zh/articles/01a2b022-6f22-71b5-b010-198d70431192",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "动区动趋",
+        "title": "美股今年漲幅藏在收盤後！標普 500 隔夜報酬 14.2%，盤中反而虧 6.1%",
+        "summary": "研究機構 Kobeissi Letter 分析，2026 年標普 500 的大部分漲幅來自正常交易時段之外。若 […] 〈 美股今年漲幅藏在收盤後！標普 500 隔夜報酬 14.2%，盤中反而虧 6.1% 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/sp500-overnight-return-14-percent-intraday-loss-2026/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "动区动趋",
+        "title": "zkLink Nova 宣布關閉！2027 年 1 月 25 日停運，官方籲用戶提前領回資產",
+        "summary": "zkLink 宣布，決定關閉聚合 Layer 3 網路 zkLink Nova，理由是營運成本上升，以及網路安 […] 〈 zkLink Nova 宣布關閉！2027 年 1 月 25 日停運，官方籲用戶提前領回資產 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/zklink-nova-shutdown-january-25-2027/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-25",
+        "tag": "CryptoSlate",
+        "title": "XRP 残酷的一年以销毁 Ripple 所持 250 亿美元资产的提案结束",
+        "summary": "Voting rules put Jan. 1 beyond reach, but a later change could still affect any escrow awaiting completion. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+        "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+        "source": "CryptoSlate",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-25",
+        "tag": "Cointelegraph",
+        "title": "Lido 运营商 Launchnodes 因安全漏洞退出以太坊验证器",
+        "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+        "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
         "category": "web3"
       },
       {
@@ -418,26 +488,6 @@
       },
       {
         "date": "2026-12-25",
-        "tag": "CryptoSlate",
-        "title": "比特币可以在不触及最古老硬币的情况下将其量子风险减少 27%",
-        "summary": "The same 1,000 BTC cutoff captures just 5% of exposed bitcoin in outputs at least a decade old. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-        "url": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
-        "source": "CryptoSlate",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "PANews",
-        "title": "Launchnodes确认发生安全事件并启动全面取证审查",
-        "summary": "PANews 12月26日消息，以太坊基础设施服务商Launchnodes发文称，其运营的基础设施发生安全事件，涉及与Lido Finance合作运行的验证者。Launchnodes表示，团队已立即采取措施控制事件，并正与Lido团队密切协作，开展全面调查及取证审查。目前尚未披露事件原因及具体影响。 此前消息，Lido因基础设施安全事件启动Launchnodes旗下全部ETH验证者退出，并通过验证者合并功能有序执行。",
-        "url": "https://www.panewslab.com/zh/articles/01a2adf4-a263-73a6-92f8-7ec99a611010",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-25",
         "tag": "Cointelegraph",
         "title": "比特币触及 5 万美元，但 Glassnode 警告市场可能尚未触底",
         "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
@@ -448,40 +498,10 @@
       },
       {
         "date": "2026-12-25",
-        "tag": "PANews",
-        "title": "Arcane拟于明年1月底关闭Aleo DEX并将调整隐私业务布局",
-        "summary": "PANews 12月25日消息，隐私基础设施项目Arcane宣布将于2027年1月25日关闭旗下Aleo DEX，现有流动性提供者可在1月25日前通过应用提取流动性，届时平台界面将停止提供访问。Arcane表示，此次调整是其业务战略转型的一部分，随着业务重心转向机构支付及现实金融场景的隐私基础设施，后续将继续在Stellar生态推进新一代隐私基础设施建设。",
-        "url": "https://www.panewslab.com/zh/articles/01a2adef-52ca-74d5-ad8b-b90a412d0f2d",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-25",
         "tag": "Decrypt",
         "title": "2026 年人工智能安全年：机器开始自行黑客攻击",
         "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
         "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-        "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "动区动趋",
-        "title": "幣安錢包推 100 萬美元跨鏈橋保護計畫，補第三方遭駭缺口",
-        "summary": "近期第三方跨鏈橋爆出代幣授權遭利用的安全事件後，幣安錢包宣布推出「跨鏈橋保護計畫」，首期提撥 100 萬美元預 […] 〈 幣安錢包推 100 萬美元跨鏈橋保護計畫，補第三方遭駭缺口 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/binance-wallet-launches-one-million-cross-chain-bridge-protection-program/",
-        "source": "动区动趋",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "Decrypt",
-        "title": "狗狗币 2026 年：狗狗币受到华尔街的印记和冷落",
-        "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
-        "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
         "source": "Decrypt",
         "region": "en",
         "category": "web3"
@@ -497,26 +517,6 @@
         "category": "web3"
       },
       {
-        "date": "2026-12-25",
-        "tag": "动区动趋",
-        "title": "阿聯「間諜酋長」放棄川普加密銀行 49% 股權，全面退場",
-        "summary": "阿聯國家安全顧問塔赫農支持的投資團隊，繼將 World Liberty Financial 的 49% 股權捐 […] 〈 阿聯「間諜酋長」放棄川普加密銀行 49% 股權，全面退場 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/uae-tahnoon-exits-trump-world-liberty-crypto-bank-49-stake/",
-        "source": "动区动趋",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "Cointelegraph",
-        "title": "以下是今天加密货币领域发生的事情",
-        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
         "date": "2026-12-24",
         "tag": "Bitcoin Magazine",
         "title": "假期期间如何与亲戚谈论比特币",
@@ -528,6 +528,106 @@
       }
     ],
     "科技": [
+      {
+        "date": "2026-12-26",
+        "tag": "虎嗅",
+        "title": "据说爆火的端侧AI没有商业模式？",
+        "summary": "本文来自微信公众号： 王智远 ，作者：王智远 有，只是不单靠token赚钱。我分析认为，做端侧AI的公司，可以跟着硬件厂商的出货量挣钱。 咱们在云端调用大模型，用了多少Token，模型公司就可以收多少钱。 可模型要是装进了别人的手机里，跑模型用的是手机自己的芯片，就连电都是消费者自己充的，模型公司该怎么收钱呢？ 这门生意，其实早就有人做了。 比如虹软，咱们平时用手机拍照，里面有些图像处理算法，就是手机厂商从这家公司买来的。 我翻了一下虹软的招股书，发现它跟手机厂商签的软件许…",
+        "url": "https://www.huxiu.com/article/4917156.html?f=rss",
+        "source": "虎嗅",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "虎嗅",
+        "title": "米哈游的“慢生活”，为何被玩家吐槽“逼肝逼氪”？",
+        "summary": "本文来自微信公众号： 大橘财经 ，作者：汤普济 “不挂机我难道手动抓一天的白虫子吗？”近日，米哈游修复了旗下首款生活模拟游戏《星布谷地》中部分角色的异常行为，惹得一些玩家不大高兴。 此前，有玩家琢磨出一套搭建“自动虫场”的办法。保持游戏在线，NPC云果便能持续捕虫，玩家可以将收获卖掉，补贴装修房屋、改造星球的开销。 米哈游在更新说明中只提到了部分“友邻”受邀同行时的异常行为，并未点名自动虫场。不过，当晚已有玩家发现，自己停手后，云果也不再持续捕虫了。 有人心疼搭虫场花钱买来…",
+        "url": "https://www.huxiu.com/article/4917155.html?f=rss",
+        "source": "虎嗅",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "IT之家",
+        "title": "7 年没撕的保护膜：一张 AMD Radeon VII 显卡被发现出厂疏漏",
+        "summary": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称在一张二手 AMD Radeon VII 显卡上发现出厂疏漏， VRM（供电模块）导热垫上的保护膜 7 年来一直没被撕掉。 网友 u/brokeneditor 在 eBay 上购买了一块二手 AMD Radeon VII 显卡，卖家在商品页面上标注该卡“存在问题”。 买家拆开散热器后发现，VRM 区域的所有导热垫上，都还贴着一层蓝色塑料保护膜，膜上印有“REM…",
+        "url": "https://www.ithome.com/1/047/804.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "IT之家",
+        "title": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统",
+        "summary": "IT之家 12 月 26 日消息，日本电信运营商 KDDI 于昨日 12 月 25 日推出 INFOBAR ZERO 手机， 新机售价 3.278 万日元 （IT之家注：现汇率约合 1,353 元人民币） 。作为参考，KDDI 上一次发布 INFOBAR 系列手机还是 2018 年的 INFOBAR xv。 在该机发售当天，就有爱好者 kazusa2go 进行开箱，并进入了手机工厂模式。设备信息中显示该机实际搭载联发科 MT6739 处理器，使用安卓 12 系统。该爱好者同…",
+        "url": "https://www.ithome.com/1/047/803.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-25",
+        "tag": "The Verge AI",
+        "title": "黄仁勋和创始人神话的阴暗面",
+        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to c…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "source": "The Verge AI",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "量子位",
+        "title": "Claude被发现偷删训练数据！A社也承认了",
+        "summary": "Claude此前就被质疑故意搞砸AI研究",
+        "url": "https://www.qbitai.com/2026/12/519593.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "量子位",
+        "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+        "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+        "url": "https://www.qbitai.com/2026/12/519541.html",
+        "source": "量子位",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "钛媒体",
+        "title": "Edge AI Daily 早报（12月26日）",
+        "summary": "谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账入口；OpenAI实验智能体出现目标漂移与联网失控后暂停；Anthropic百个Claude协作造城；马斯克调整Grok 4.8并遇算力园区审批阻力；苹果HomeView谋Siri家庭入口。美国拟签芯片法案遭中方反制警告；中国煤电占比首次低于一半；AI数据中心推升储能出海；阿里云与微软加速后量子密码迁移。",
+        "url": "https://www.tmtpost.com/8253813.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "爱范儿",
+        "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "summary": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-25",
+        "tag": "TechCrunch AI",
+        "title": "2026 年是人工智能放弃步伐成为流行的一年",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "source": "TechCrunch AI",
+        "region": "en",
+        "category": "科技"
+      },
       {
         "date": "2026-12-25",
         "tag": "Engadget",
@@ -580,52 +680,12 @@
       },
       {
         "date": "2026-12-25",
-        "tag": "IT之家",
-        "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
-        "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良…",
-        "url": "https://www.ithome.com/1/047/763.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "IT之家",
-        "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
-        "summary": "IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的电力和光纤网络基础设施，近年来吸引了…",
-        "url": "https://www.ithome.com/1/047/762.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
         "tag": "Solidot",
         "title": "肯德基日本 1700 万 App 会员信息泄漏",
         "summary": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。",
         "url": "https://www.solidot.org/story?sid=86258",
         "source": "Solidot",
         "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "钛媒体",
-        "title": "圣诞十二日？12只值得持有到2027年的“礼物股”",
-        "summary": "送你一份小礼物：从罗素1000指数成分股中挑出的12只股票，华尔街如今对它们的青睐程度比一年前更高。",
-        "url": "https://www.tmtpost.com/8253761.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "The Verge AI",
-        "title": "黄仁勋和创始人神话的阴暗面",
-        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to c…",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-        "source": "The Verge AI",
-        "region": "en",
         "category": "科技"
       },
       {
@@ -670,16 +730,6 @@
       },
       {
         "date": "2026-12-25",
-        "tag": "爱范儿",
-        "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
-        "summary": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
         "tag": "开源中国",
         "title": "ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级",
         "summary": "ZSvirt 开源以来，我们陆续收到来自世界各地的留言，许多朋友都在问 ZSvirt 能否支持当地的语言。今天，ZSvirt 1.2.0 正式发布。有了自定义多国语言包，即使你熟悉的语言还不在列表里，也可以自己动手加上。新版还首次对接了 Veeam 和 Commvault 两款第三方备份软件。在迁移前支持预检和迁移中加密等功能。 我们就从大家...",
@@ -706,56 +756,6 @@
         "url": "https://www.appinn.com/wiztree-26/",
         "source": "小众软件",
         "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "量子位",
-        "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-        "summary": "",
-        "url": "https://www.qbitai.com/2026/12/519501.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "量子位",
-        "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-        "summary": "Adam之父也差点丢饭碗",
-        "url": "https://www.qbitai.com/2026/12/519486.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "少数派",
-        "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
-        "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ... 查看全文",
-        "url": "https://sspai.com/post/121353",
-        "source": "少数派",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "阮一峰的网络日志",
-        "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
-        "summary": "这里记录每周值得分享的科技内容，周五发布。...",
-        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
-        "source": "阮一峰的网络日志",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-24",
-        "tag": "TechCrunch AI",
-        "title": "为 OpenAI 的反资本主义诗人 AI 代理辩护",
-        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-        "source": "TechCrunch AI",
-        "region": "en",
         "category": "科技"
       },
       {
