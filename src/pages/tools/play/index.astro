@@ -168,7 +168,28 @@ import '../../../styles/utility.css';
   }
   lights.onclick=e=>release(e.offsetX/lights.clientWidth,e.offsetY/lights.clientHeight);
   $<HTMLFormElement>('#lantern form').onsubmit=e=>{e.preventDefault();release()};
-  $<HTMLButtonElement>('#forget').onclick=()=>{write(KEY,[]);showKept()};
+  function clearLanterns(){
+    cancelAnimationFrame(frame);
+    frame=0;
+    lanterns=[];
+    lights.width=lights.width;
+    showKept();
+    $('#river-status').textContent=kept.hidden?'已清除河灯记录。':'清除失败，请检查浏览器存储权限。';
+  }
+  $<HTMLButtonElement>('#forget').onclick=()=>{
+    try{localStorage.removeItem(KEY)}
+    catch{$('#river-status').textContent='清除失败，请检查浏览器存储权限。';return}
+    clearLanterns();
+  };
+  window.addEventListener('storage',e=>{
+    if(e.key===null||e.key===KEY&&!e.newValue)clearLanterns();
+    else if(e.key===KEY)showKept();
+  });
+  window.addEventListener('pageshow',event=>{
+    if(!event.persisted)return;
+    if(history().length)showKept();
+    else clearLanterns();
+  });
   showKept();
 
   // Sliding puzzle cut from the same paintings.

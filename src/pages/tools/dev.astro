@@ -62,7 +62,21 @@ const groups:[string,[string,string][]][]=[
   const output=document.querySelector<HTMLTextAreaElement>('#out')!;
   const status=document.querySelector('#status')!;
   const qr=document.querySelector<HTMLElement>('#qr')!;
-  async function showQr(text:string){
+  const copy=document.querySelector<HTMLButtonElement>('#copy')!;
+  const swap=document.querySelector<HTMLButtonElement>('#swap')!;
+  let revision=0;
+  function clearQr(){
+    revision++;
+    status.textContent='';
+    qr.hidden=true;
+    qr.querySelector('img')!.removeAttribute('src');
+    qr.querySelector('a')!.removeAttribute('href');
+    copy.disabled=swap.disabled=!output.value;
+  }
+  input.addEventListener('input',clearQr);
+  clearQr();
+  async function buildQr(text:string){
+    if(text.length>2331) throw Error('内容太长，二维码放不下');
     if(!text) throw Error('请先输入文字或网址');
     const {default:qrcode}=await import('qrcode-generator');
     qrcode.stringToBytes=s=>Array.from(new TextEncoder().encode(s));
@@ -77,10 +91,7 @@ const groups:[string,[string,string][]][]=[
     ctx.fillRect(0,0,canvas.width,canvas.height);
     ctx.fillStyle='#000';
     for(let r=0;r<count;r++) for(let c=0;c<count;c++) if(code.isDark(r,c)) ctx.fillRect((c+4)*cell,(r+4)*cell,cell,cell);
-    const url=canvas.toDataURL('image/png');
-    qr.querySelector('img')!.src=url;
-    qr.querySelector('a')!.href=url;
-    qr.hidden=false;
+    return canvas.toDataURL('image/png');
   }
   async function hash(text:string){
     const data=new TextEncoder().encode(text);
@@ -109,18 +120,30 @@ const groups:[string,[string,string][]][]=[
   const reasons:Record<string,string>={json:'不是合法的 JSON',min:'不是合法的 JSON',unb64:'不是合法的 Base64 文本',unurl:'不是合法的 URL 编码'};
   for(const button of document.querySelectorAll<HTMLButtonElement>('[data-op]')){
     button.onclick=async()=>{
-      status.textContent='';
-      qr.hidden=true;
+      output.value='';
+      clearQr();
+      const current=revision;
       try{
-        if(button.dataset.op==='qr'){await showQr(input.value);output.value=''}
-        else output.value=await ops[button.dataset.op!](input.value);
+        if(button.dataset.op==='qr'){
+          const url=await buildQr(input.value);
+          if(revision!==current)return;
+          qr.querySelector('img')!.src=url;
+          qr.querySelector('a')!.href=url;
+          qr.hidden=false;
+        }else{
+          const value=await ops[button.dataset.op!](input.value);
+          if(revision!==current)return;
+          output.value=value;
+          copy.disabled=swap.disabled=!value;
+        }
+      }catch(e){
+        if(current===revision)status.textContent='无法处理：'+(reasons[button.dataset.op!]||(e as Error).message);
       }
-      catch(e){output.value='';status.textContent='无法处理：'+(reasons[button.dataset.op!]||(e as Error).message)}
     };
   }
-  document.querySelector<HTMLButtonElement>('#copy')!.onclick=async()=>{
+  copy.onclick=async()=>{
     try{await navigator.clipboard.writeText(output.value);status.textContent='已复制'}
     catch{output.select();status.textContent='请按 Ctrl / ⌘ C 复制'}
   };
-  document.querySelector<HTMLButtonElement>('#swap')!.onclick=()=>{input.value=output.value;output.value=''};
+  swap.onclick=()=>{input.value=output.value;output.value='';clearQr()};
 </script>
