@@ -5,7 +5,7 @@ const { lang } = Astro.props;
 const zh = lang === 'zh';
 const t = (cn:string, en:string) => zh ? cn : en;
 const repo = 'https://github.com/wu5-lin/liji';
-const version = 'v0.7.0';
+const version = 'v0.7.1';
 const base = '/liji/';
 const page = zh ? base : base+'en/';
 const absolute = (path:string) => new URL(path, Astro.site).href;
