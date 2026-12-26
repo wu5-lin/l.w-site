@@ -7,12 +7,12 @@ const groups:[string,[string,string][]][]=[
   ['JSON',[['json','格式化'],['min','压缩']]],
   ['Base64',[['b64','编码'],['unb64','解码']]],
   ['URL',[['url','编码'],['unurl','解码']]],
-  ['其他',[['time','时间戳互转'],['hash','SHA 哈希'],['count','字数统计'],['pass','随机密码']]],
+  ['其他',[['time','时间戳互转'],['hash','SHA 哈希'],['count','字数统计'],['pass','随机密码'],['qr','生成二维码']]],
 ];
 ---
-<Base title="开发小工具" description="JSON 格式化、Base64、URL 编解码、时间戳、哈希和随机密码，全部在本机完成。">
+<Base title="开发小工具" description="JSON 格式化、Base64、URL 编解码、时间戳、哈希、随机密码和二维码，全部在本机完成。">
   <section class="tool-page utility dev">
-    <PageHead tool="dev" title="开发小工具" desc="JSON、编解码、时间戳、哈希和随机密码。" local />
+    <PageHead tool="dev" title="开发小工具" desc="JSON、编解码、时间戳、哈希、随机密码和二维码。" local />
     <div class="panel ops">
       {groups.map(([name,ops])=>(
         <div class="row" role="group" aria-label={name}>
@@ -29,6 +29,7 @@ const groups:[string,[string,string][]][]=[
       <div class="panel">
         <label for="out">结果</label>
         <textarea id="out" rows="16" readonly spellcheck="false" placeholder="结果会出现在这里"></textarea>
+        <div id="qr" hidden><img alt="生成的二维码" /><a class="download" download="qrcode.png">下载 PNG</a></div>
         <div class="row">
           <button type="button" id="copy" class="primary">复制结果</button>
           <button type="button" id="swap">结果填回输入</button>
@@ -45,6 +46,10 @@ const groups:[string,[string,string][]][]=[
   .panes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
   label{display:block;margin-bottom:8px;font-weight:600}
   .utility .panel textarea{display:block;width:100%;resize:vertical;font:13.5px/1.65 ui-monospace,Consolas,monospace}
+  #qr{display:grid;justify-items:center;gap:12px;margin-top:12px}
+  #qr[hidden]{display:none}
+  #qr img{width:min(260px,100%);height:auto;border-radius:12px;image-rendering:pixelated}
+  #qr~.row{margin-top:12px}
   textarea+.row{margin-top:12px}
   @media(max-width:760px){
     .panes{grid-template-columns:minmax(0,1fr)}
@@ -56,6 +61,27 @@ const groups:[string,[string,string][]][]=[
   const input=document.querySelector<HTMLTextAreaElement>('#in')!;
   const output=document.querySelector<HTMLTextAreaElement>('#out')!;
   const status=document.querySelector('#status')!;
+  const qr=document.querySelector<HTMLElement>('#qr')!;
+  async function showQr(text:string){
+    if(!text) throw Error('请先输入文字或网址');
+    const {default:qrcode}=await import('qrcode-generator');
+    qrcode.stringToBytes=s=>Array.from(new TextEncoder().encode(s));
+    const code=qrcode(0,'M');
+    code.addData(text);
+    try{code.make()}catch{throw Error('内容太长，二维码放不下')}
+    // Four-module quiet zone, black on white, so scanners work in dark theme too.
+    const count=code.getModuleCount(),cell=8,canvas=document.createElement('canvas');
+    canvas.width=canvas.height=(count+8)*cell;
+    const ctx=canvas.getContext('2d')!;
+    ctx.fillStyle='#fff';
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle='#000';
+    for(let r=0;r<count;r++) for(let c=0;c<count;c++) if(code.isDark(r,c)) ctx.fillRect((c+4)*cell,(r+4)*cell,cell,cell);
+    const url=canvas.toDataURL('image/png');
+    qr.querySelector('img')!.src=url;
+    qr.querySelector('a')!.href=url;
+    qr.hidden=false;
+  }
   async function hash(text:string){
     const data=new TextEncoder().encode(text);
     const lines=await Promise.all(['SHA-1','SHA-256','SHA-512'].map(async name=>
@@ -84,7 +110,11 @@ const groups:[string,[string,string][]][]=[
   for(const button of document.querySelectorAll<HTMLButtonElement>('[data-op]')){
     button.onclick=async()=>{
       status.textContent='';
-      try{output.value=await ops[button.dataset.op!](input.value)}
+      qr.hidden=true;
+      try{
+        if(button.dataset.op==='qr'){await showQr(input.value);output.value=''}
+        else output.value=await ops[button.dataset.op!](input.value);
+      }
       catch(e){output.value='';status.textContent='无法处理：'+(reasons[button.dataset.op!]||(e as Error).message)}
     };
   }

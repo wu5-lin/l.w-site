@@ -7,6 +7,7 @@
           <input id="pictures" type="file" accept="image/jpeg,image/png,image/webp" multiple />
         </label>
         <p id="selection">支持多选，动图仅保留静态画面。</p>
+        <ol id="queue" aria-label="图片顺序" hidden></ol>
         <p role="status" id="image-result"></p>
         <div id="previews"></div>
       </div>
@@ -25,6 +26,8 @@
           <label>质量 <output id="quality-label">82%</output><input id="quality" aria-label="质量" type="range" min="1" max="100" value="82"/></label>
         </div>
         <button class="primary" id="convert" disabled>开始处理</button>
+        <button id="stitch" type="button" disabled title="按选择顺序从上到下拼接，适合聊天和网页截图">拼成一张长图</button>
+        <label><input id="trim" type="checkbox" checked /> 拼接时裁掉相邻截图的重叠部分</label>
         <div class="row">
           <button id="pack" disabled>打包下载</button>
           <button id="clear-pics">清空</button>
@@ -40,6 +43,12 @@
 #previews img{width:76px;height:70px;object-fit:contain;background:var(--code);border-radius:12px}
 #previews div{flex:1;min-width:min(132px,100%);overflow-wrap:anywhere}
 #previews small{display:block}
+#queue{list-style:none;margin:12px 0 0;padding:0;max-height:300px;overflow:auto}
+.pictures #queue[hidden]{display:none}
+#queue li{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line);font-size:13px}
+#queue img{width:40px;height:40px;object-fit:cover;border-radius:8px;background:var(--code)}
+#queue span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pictures #queue button{padding:4px 10px}
 .pictures .image-presets{gap:6px}
 .pictures .image-presets button{padding:8px 11px}
 .pictures .image-presets span{width:100%;font-size:14px;color:var(--muted)}

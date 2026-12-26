@@ -21,7 +21,8 @@
     "fflate": "^0.8.4",
     "katex": "0.19.1",
     "pdf-lib": "^1.17.1",
-    "pdfjs-dist": "^6.5.438"
+    "pdfjs-dist": "^6.5.438",
+    "qrcode-generator": "^2.0.4"
   },
   "devDependencies": {
     "pagefind": "^1.6.0"

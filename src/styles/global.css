@@ -79,6 +79,8 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   background:
     radial-gradient(56rem 30rem at 12% -6rem, var(--pill), transparent),
     radial-gradient(48rem 28rem at 96% 2rem, #7d80ee17, transparent),
@@ -92,6 +94,14 @@ body {
 }
 
 img { max-width: 100%; display: block; }
+
+/* Short pages keep the footer at the bottom of the window. */
+main { flex: 1 0 auto; }
+
+/* Cross-fade between pages where the browser supports it. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
 
 a { color: inherit; }
 
@@ -521,7 +531,8 @@ a.pill:hover { background: var(--pill-hover); }
   text-wrap: balance;
 }
 
-.page-head p { margin: 4px 0 0; color: #e3eaf5; font-size: 14.5px; line-height: 1.6; }
+/* Two classes so tool pages' muted paragraph colour cannot win on the dark banner. */
+.page-head .page-title p { margin: 4px 0 0; color: #e3eaf5; font-size: 14.5px; line-height: 1.6; }
 
 .head-note,
 .page-head :is(button, .head-link) {
@@ -750,22 +761,6 @@ a.pill:hover { background: var(--pill-hover); }
 }
 
 .empty-note { color: var(--muted); }
-
-.missing {
-  padding-top: 72px;
-  text-align: center;
-}
-
-.missing h1 {
-  margin: 0;
-  font-size: 72px;
-  letter-spacing: -0.06em;
-  font-weight: 600;
-}
-
-.missing p { color: var(--muted); }
-
-.missing a { color: var(--accent); }
 
 .footer {
   width: min(1088px, calc(100% - 32px));

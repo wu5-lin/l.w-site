@@ -1,11 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
 ---
 
 <Base title="找不到这一页" description="这个地址没有对应的页面。" noindex searchable={false}>
-  <section class="page missing">
-    <h1>404</h1>
-    <p>这个地址没有页面。</p>
-    <p><a href="/">回首页</a> · <a href="/tools/">看看工具</a></p>
+  <section class="page">
+    <PageHead title="走丢了 · 404" desc="这个地址没有页面，看一会儿风景再回去。">
+      <a class="head-link" href="/tools/">看看工具 →</a>
+    </PageHead>
   </section>
 </Base>

@@ -13,9 +13,9 @@ export const tools = [
     icon:'M6 3h12a2 2 0 0 1 2 2v12H8a2 2 0 1 0 0 4h12 M6 3v14 M10 7h6 M10 11h4 M18 17v4',tone:'coral',home:true,
   },
   {
-    id:'images', name:'图片工具箱', group:'文件', brief:'压缩 · 裁剪 · 转换',
-    desc:'批量限制大小、裁剪和转格式，打包下载。', url:'/tools/images/',
-    keywords:'照片 图像 图片压缩 jpg png webp KB 200 缩放 预设',
+    id:'images', name:'图片工具箱', group:'文件', brief:'压缩 · 裁剪 · 拼长图',
+    desc:'批量限制大小、裁剪和转格式，或拼成长图。', url:'/tools/images/',
+    keywords:'长图 拼接 拼图 截图拼接 照片 图像 图片压缩 jpg png webp KB 200 缩放 预设',
     extra:[['压到 200 KB','/tools/images/#kb=200']],
     icon:'M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2 M3 17l6-6 5 5 3-3 4 4 M16 8a1 1 0 1 1-2 0 1 1 0 1 1 2 0',tone:'sky',home:true,
   },
@@ -41,8 +41,8 @@ export const tools = [
   },
   {
     id:'dev',name:'开发小工具',group:'文件',brief:'JSON · 编解码',
-    desc:'JSON 格式化、Base64、时间戳、哈希和随机密码。',url:'/tools/dev/',
-    keywords:'JSON 格式化 Base64 URL 编码 解码 时间戳 timestamp SHA 哈希 密码 生成 字数统计',
+    desc:'JSON 格式化、Base64、时间戳、哈希、密码和二维码。',url:'/tools/dev/',
+    keywords:'JSON 格式化 Base64 URL 编码 解码 时间戳 timestamp SHA 哈希 密码 生成 字数统计 二维码 QR',
     icon:'M8 6 2 12l6 6 M16 6l6 6-6 6 M14 4l-4 16',tone:'indigo',home:false,
   },
   {
