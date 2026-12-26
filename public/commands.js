@@ -62,6 +62,8 @@
       ['图片转 PDF','/tools/pdf/'],
       ['番茄钟 · 专注 / 休息 / 白噪音','/tools/focus/'],
       ['沉浸专注 · 风景番茄钟','/tools/focus/#immersive'],
+      ['小憩 · 放河灯','/tools/play/#lantern'],
+      ['小憩 · 风景华容道','/tools/play/#puzzle'],
       ['收藏导航 · 网站与开源项目','/links/'],
       ['资讯简报','/tools/digest/'],['碎碎念 · 个人动态','/moments/'],
       ['三级网络技术备考','/tools/ncre3/'],['全部工具','/tools/'],
@@ -118,6 +120,8 @@
         return ['批量转 '+format.toUpperCase()+(kb?' · 每张 ≤ '+kb+' KB':' · 自选质量'),
           '/tools/images/#format='+format+(kb?'&kb='+kb:'')];
       }
+      if(/河灯|许愿/.test(q))return ['放一盏河灯','/tools/play/#lantern'];
+      if(/华容道|拼图|游戏/.test(q))return ['风景华容道','/tools/play/#puzzle'];
       if(/简报|资讯|热点/.test(q))return ['查看最新简报','/tools/digest/'];
     }
     function render(){

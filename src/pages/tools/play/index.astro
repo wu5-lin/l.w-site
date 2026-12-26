@@ -1,0 +1,246 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PageHead from '../../../components/PageHead.astro';
+import {sceneNames} from '../../../lib/landscape';
+import '../../../styles/utility.css';
+---
+<Base title="小憩" description="在风景里放一盏河灯，或把打乱的风景画拼回去。">
+  <section class="tool-page utility play">
+    <PageHead tool="play" title="小憩" desc="歇一会儿：放一盏河灯，或把风景拼回去。">
+      <a class="head-link" href="#puzzle">风景华容道 ↓</a>
+    </PageHead>
+
+    <div class="panel" id="lantern">
+      <h2>放河灯</h2>
+      <div class="river">
+        <canvas class="scene" aria-hidden="true"></canvas>
+        <canvas class="lights" role="img" aria-label="河面，点击放一盏灯"></canvas>
+      </div>
+      <form class="row">
+        <input id="wish" maxlength="24" placeholder="写一句话（可不写）" aria-label="河灯上的话" autocomplete="off" />
+        <button class="primary">放一盏灯</button>
+      </form>
+      <p id="river-status" role="status">也可以直接点水面。写下的话只存在这台设备上。</p>
+      <details id="kept" hidden>
+        <summary>放过的灯</summary>
+        <ul></ul>
+        <button type="button" id="forget">清除记录</button>
+      </details>
+    </div>
+
+    <div class="panel" id="puzzle">
+      <h2>风景华容道</h2>
+      <div class="row">
+        <label>风景 <select id="scene">{sceneNames.map((name,i)=><option value={i}>{name}</option>)}</select></label>
+        <label>难度 <select id="size"><option value="3">3 × 3</option><option value="4">4 × 4</option></select></label>
+        <label><input type="checkbox" id="numbers" checked /> 显示编号</label>
+        <button type="button" id="again">重新打乱</button>
+      </div>
+      <div class="table">
+        <div id="board" role="group" aria-label="拼图，点击与空格同行或同列的方块移动，也可以用方向键"></div>
+        <figure><img id="goal" alt="完成后的样子" /><figcaption>原图</figcaption></figure>
+      </div>
+      <p id="score" role="status"></p>
+    </div>
+  </section>
+</Base>
+<style is:global>
+  .play .panel{margin-bottom:16px;scroll-margin-top:90px}
+  .play h2{margin:0 0 12px;font-size:19px}
+  .river{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#141f48}
+  .river canvas{position:absolute;inset:0;width:100%;height:100%}
+  .river .lights{cursor:pointer;touch-action:manipulation}
+  .play form{margin-top:12px}
+  .utility.play .panel form input{flex:1;min-width:180px}
+  #kept{margin-top:10px;font-size:14px}
+  #kept summary{cursor:pointer;color:var(--muted)}
+  .play .table{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap;margin-top:14px}
+  #board{position:relative;width:min(440px,100%);aspect-ratio:1}
+  .utility.play .panel #board button{position:absolute;padding:0;border:1px solid #ffffff55;border-radius:8px;background-color:var(--code);color:#fff;font:600 14px var(--font);text-shadow:0 1px 3px #000;display:flex;align-items:flex-start;justify-content:flex-start;opacity:1;transition:left .14s,top .14s;cursor:pointer}
+  .utility.play .panel #board button[hidden]{display:none}
+  #board button span{margin:3px 7px}
+  #board.plain span{visibility:hidden}
+  .play figure{margin:0;width:140px;color:var(--muted);font-size:13px}
+  .play figure img{width:100%;border-radius:10px}
+  @media(max-width:600px){.river{aspect-ratio:3/4}}
+  @media(prefers-reduced-motion:reduce){.utility.play .panel #board button{transition:none}}
+</style>
+<script>
+  import {backdrop,paint,sceneIndex,water} from '../../../lib/landscape';
+  import {shuffle,slide,isSolved,solved} from '../../../lib/puzzle';
+
+  const $=<T extends Element=HTMLElement>(s:string)=>document.querySelector<T>(s)!;
+  const read=(key:string)=>{try{return JSON.parse(localStorage.getItem(key)||'null')}catch{return null}};
+  const write=(key:string,value:unknown)=>{try{localStorage.setItem(key,JSON.stringify(value))}catch{ /* optional */ }};
+
+  // River lanterns, drawn on their own layer over the site's painting.
+  backdrop($<HTMLCanvasElement>('.river .scene'));
+  const lights=$<HTMLCanvasElement>('.river .lights');
+  const ctx=lights.getContext('2d')!;
+  const calm=matchMedia('(prefers-reduced-motion: reduce)');
+  const LIFE=45000;
+  let lanterns:{x:number,y:number,born:number,wish:string,phase:number}[]=[];
+  let frame=0;
+  function draw(now:number){
+    const scale=Math.min(2,devicePixelRatio),w=lights.clientWidth,h=lights.clientHeight;
+    if(lights.width!==Math.round(w*scale)||lights.height!==Math.round(h*scale)){lights.width=Math.round(w*scale);lights.height=Math.round(h*scale)}
+    ctx.setTransform(scale,0,0,scale,0,0);
+    ctx.clearRect(0,0,w,h);
+    lanterns=lanterns.filter(l=>now-l.born<LIFE);
+    // Far lanterns first so near ones overlap them.
+    const placed=lanterns.map(l=>{
+      const age=Math.max(0,now-l.born)/LIFE,far=calm.matches?0:age;
+      const {top}=water(l.x,w,h);
+      const y=l.y*h+(top+h*.012-l.y*h)*far;
+      return {l,age,y,x:(l.x+far*.12+(calm.matches?0:Math.sin(now/1700+l.phase)*.008))*w,r:(4+(y-top)*.12)*(w<600?1.6:1)};
+    }).sort((a,b)=>a.y-b.y);
+    const labels:{x:number,y:number,half:number}[]=[];
+    for(const {l,age,x,y,r} of placed){
+      ctx.globalAlpha=Math.min(1,age*60+.15,(1-age)*5);
+      const glow=ctx.createRadialGradient(x,y-r*.5,0,x,y-r*.5,r*4);
+      glow.addColorStop(0,'#ffcf6e99');
+      glow.addColorStop(1,'#ffcf6e00');
+      ctx.fillStyle=glow;
+      ctx.fillRect(x-r*4,y-r*4.5,r*8,r*8);
+      ctx.fillStyle='#ffd98a55';
+      for(let i=1;i<=4;i++) ctx.fillRect(x-r*(1-i*.17)+Math.sin(now/400+i)*r*.15,y+r*(.3+i*.42),r*(2-i*.34),Math.max(1,r*.13));
+      ctx.fillStyle='#e8663d';
+      ctx.beginPath();
+      ctx.moveTo(x-r,y-r*.1);
+      ctx.quadraticCurveTo(x,y+r*.75,x+r,y-r*.1);
+      ctx.fill();
+      ctx.fillStyle='#ffe3a1';
+      ctx.fillRect(x-r*.55,y-r*.95,r*1.1,r*.95);
+      ctx.fillStyle='#fffbe8';
+      ctx.beginPath();
+      ctx.ellipse(x,y-r*.5,r*.18,r*.3,0,0,Math.PI*2);
+      ctx.fill();
+      if(l.wish&&r>5){
+        ctx.font=Math.min(16,Math.max(12,r))+'px system-ui';
+        ctx.textAlign='center';
+        const half=ctx.measureText(l.wish).width/2;
+        const tx=Math.min(w-half-6,Math.max(half+6,x));
+        ctx.shadowColor='#000';
+        ctx.shadowBlur=5;
+        ctx.fillStyle='#fff';
+        // Stack wishes upwards instead of letting them print over each other.
+        let ty=y-r*1.5;
+        while(labels.some(o=>Math.abs(o.x-tx)<o.half+half+6&&Math.abs(o.y-ty)<18)) ty-=18;
+        labels.push({x:tx,y:ty,half});
+        ctx.fillText(l.wish,tx,ty);
+        ctx.shadowBlur=0;
+      }
+    }
+    ctx.globalAlpha=1;
+    frame=lanterns.length?requestAnimationFrame(draw):0;
+  }
+  const wish=$<HTMLInputElement>('#wish');
+  const kept=$<HTMLDetailsElement>('#kept');
+  const KEY='lw.lanterns.v1';
+  function history():[string,string][]{
+    const list=read(KEY);
+    return Array.isArray(list)?list.filter(e=>Array.isArray(e)&&e.every(v=>typeof v==='string')) as [string,string][]:[];
+  }
+  function showKept(){
+    const list=history();
+    kept.hidden=!list.length;
+    kept.querySelector('ul')!.replaceChildren(...list.map(([date,text])=>{
+      const item=document.createElement('li');
+      item.textContent=date+' · '+text;
+      return item;
+    }));
+  }
+  // x and y are fractions of the canvas; lanterns are kept on open water, off the dark shore.
+  function release(x=.18+Math.random()*.45,y?:number){
+    const text=wish.value.trim();
+    x=Math.min(.68,Math.max(.16,x));
+    const {top,bottom}=water(x,lights.clientWidth,lights.clientHeight),h=lights.clientHeight;
+    const at=y===undefined?top+(bottom-top)*(.55+Math.random()*.4):Math.min(bottom,Math.max(top+h*.02,y*h));
+    lanterns.push({x,y:at/h,born:performance.now(),wish:text,phase:Math.random()*7});
+    if(lanterns.length>30) lanterns.shift();
+    if(text){
+      write(KEY,[[new Date().toLocaleDateString('zh-CN'),text],...history()].slice(0,30));
+      wish.value='';
+      showKept();
+    }
+    $('#river-status').textContent=text?'「'+text+'」顺水漂远了。':'一盏灯漂远了。';
+    frame||=requestAnimationFrame(draw);
+  }
+  lights.onclick=e=>release(e.offsetX/lights.clientWidth,e.offsetY/lights.clientHeight);
+  $<HTMLFormElement>('#lantern form').onsubmit=e=>{e.preventDefault();release()};
+  $<HTMLButtonElement>('#forget').onclick=()=>{write(KEY,[]);showKept()};
+  showKept();
+
+  // Sliding puzzle cut from the same paintings.
+  const board=$('#board');
+  const scene=$<HTMLSelectElement>('#scene');
+  const size=$<HTMLSelectElement>('#size');
+  const score=$('#score');
+  let n=3,state=solved(3),moves=0,picture='',done=false;
+  const tiles:HTMLButtonElement[]=[];
+  function best(){return Number(read('lw.puzzle.'+n))||0}
+  function place(){
+    state.forEach((tile,position)=>{
+      const button=tiles[tile];
+      button.style.left=(position%n)*100/n+'%';
+      button.style.top=Math.floor(position/n)*100/n+'%';
+      // The gap tile returns once the picture is complete.
+      button.hidden=tile===n*n-1&&!done;
+      button.disabled=done;
+    });
+    score.textContent=(done?'拼好了！用了 '+moves+' 步':'已走 '+moves+' 步')+(best()?' · 最少 '+best()+' 步':'');
+  }
+  function move(position:number){
+    if(done||!slide(state,n,position)) return;
+    moves++;
+    done=isSolved(state);
+    if(done&&(!best()||moves<best())) write('lw.puzzle.'+n,moves);
+    place();
+  }
+  function start(){
+    n=Number(size.value);
+    state=shuffle(n);
+    moves=0;
+    done=false;
+    tiles.length=0;
+    for(let tile=0;tile<n*n;tile++){
+      const button=document.createElement('button');
+      button.type='button';
+      button.setAttribute('aria-label','第 '+(tile+1)+' 块');
+      button.style.width=button.style.height=100/n+'%';
+      button.style.backgroundImage='url('+picture+')';
+      button.style.backgroundSize=n*100+'%';
+      button.style.backgroundPosition=(tile%n)*100/(n-1)+'% '+Math.floor(tile/n)*100/(n-1)+'%';
+      const label=document.createElement('span');
+      label.textContent=String(tile+1);
+      button.append(label);
+      button.onclick=()=>move(state.indexOf(tile));
+      tiles.push(button);
+    }
+    board.replaceChildren(...tiles);
+    place();
+  }
+  function render(){
+    const canvas=document.createElement('canvas');
+    canvas.width=canvas.height=880;
+    paint(canvas,Number(scene.value));
+    picture=canvas.toDataURL('image/jpeg',.88);
+    $<HTMLImageElement>('#goal').src=picture;
+    start();
+  }
+  // Arrow keys push the neighbouring tile into the gap, only while the puzzle has focus.
+  $('#puzzle .table').addEventListener('keydown',event=>{
+    const key=(event as KeyboardEvent).key,gap=state.indexOf(n*n-1);
+    const from=key==='ArrowUp'&&gap+n<n*n?gap+n:key==='ArrowDown'&&gap>=n?gap-n:
+      key==='ArrowLeft'&&gap%n<n-1?gap+1:key==='ArrowRight'&&gap%n?gap-1:-1;
+    if(!key.startsWith('Arrow')) return;
+    event.preventDefault();
+    if(from>=0) move(from);
+  });
+  scene.value=String(sceneIndex());
+  scene.onchange=render;
+  size.onchange=start;
+  $<HTMLButtonElement>('#again').onclick=start;
+  $<HTMLInputElement>('#numbers').onchange=e=>board.classList.toggle('plain',!(e.target as HTMLInputElement).checked);
+  render();
+</script>

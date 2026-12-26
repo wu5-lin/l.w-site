@@ -82,7 +82,7 @@ export async function writeServiceWorker(root) {
   }
   pack('study', ['/tools/ncre3/'], STATIC_EXTRAS);
   pack('files', ['/tools/ai/', '/tools/images/', '/tools/pdf/', '/tools/dev/'], generated.filter(url => /\/pdf\.worker\..*\.js$/.test(url)));
-  pack('focus', ['/tools/focus/', '/links/']);
+  pack('focus', ['/tools/focus/', '/tools/play/', '/links/']);
   pack('read', ['/now/', '/moments/', '/archive/', '/tools/digest/', ...postUrls],
     generated.filter(url => /\/quotes\..*\.json$/.test(url)));
   pack('lab', ['/tools/particle/'], [vendor + 'opencv.js']);

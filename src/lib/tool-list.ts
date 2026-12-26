@@ -34,6 +34,13 @@ export const tools = [
     icon:'M12 5a8 8 0 1 0 .01 0 M12 9v4l3 2 M9 2h6 M18 7l2-2',tone:'rose',home:true,
   },
   {
+    id:'play',name:'小憩',group:'学习',brief:'河灯 · 华容道',
+    desc:'在风景里放一盏河灯，或把打乱的风景画拼回去。',url:'/tools/play/',
+    keywords:'小游戏 游戏 放河灯 许愿 华容道 拼图 休息 放松',
+    extra:[['放河灯','/tools/play/#lantern'],['华容道','/tools/play/#puzzle']],
+    icon:'M12 3q4 4 0 8-4-4 0-8 M4 13h16l-3 4H7z M3 21q3-2 6 0t6 0 6 0',tone:'gold',home:false,
+  },
+  {
     id:'links',name:'收藏导航',group:'阅读',brief:'网站 · 开源项目',
     desc:'按用途查找实用网站、AI 服务和开源项目。',url:'/links/',
     keywords:'网址 书签 github 推荐 导航',

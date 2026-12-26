@@ -11,6 +11,15 @@ const palettes = [
   { name:'晨风漫游', sky:['#435792','#a69ac8','#ffb390','#ffe9b6'], sun:'#fff5c4',
     mountains:['#db91a0','#ad729a','#67568c','#323962'], water:'#252a58', ink:'#161d42' },
 ];
+// Foreground shoreline heights above the water line, left to right, in units of `u`.
+const COAST=[.02,-.01,-.05,-.07,-.14,-.14,-.15,-.08,-.055,-.046,-.02,.032,.048,.035,.096];
+// Open water on a non-portrait canvas: from the horizon down to the near shore at fraction `x`.
+export function water(x:number,w:number,h:number){
+  const t=Math.min(1,Math.max(0,x))*(COAST.length-1),i=Math.min(COAST.length-2,Math.floor(t));
+  const depth=-(COAST[i]+(COAST[i+1]-COAST[i])*(t-i))-.025;
+  const top=h*.742;
+  return {top,bottom:Math.min(h,top+Math.max(0,depth)*Math.min(w,h*1.95))};
+}
 export const sceneNames=palettes.map(p=>p.name);
 // Without a manual choice the painting follows the visitor's season and time of day.
 export function autoScene(month:number,hour:number){
@@ -232,7 +241,7 @@ export function paint(canvas:HTMLCanvasElement, index:number, sky?:string) {
       c.fillRect(x,sea+depth*u*.064,u*(.002+.023*random()),u*.0015);
     }
   }
-  const coast=ridge([.02,-.01,-.05,-.07,-.14,-.14,-.15,-.08,-.055,-.046,-.02,.032,.048,.035,.096].map(v=>sea-u*v),.021*u);
+  const coast=ridge(COAST.map(v=>sea-u*v),.021*u);
   land(coast,p.ink,h);
   coast.forEach((y,i)=>{
     const x=i/(coast.length-1);
