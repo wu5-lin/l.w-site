@@ -16,7 +16,7 @@
     "@citation-js/plugin-csl": "0.9.0",
     "@citation-js/plugin-ris": "0.9.0",
     "@techstark/opencv-js": "4.11.0-release.1",
-    "@yusufceng1z/ding": "^0.0.9",
+    "@yusufceng1z/ding": "^0.0.10",
     "astro": "^7.4.10",
     "fflate": "^0.8.4",
     "katex": "0.19.1",
