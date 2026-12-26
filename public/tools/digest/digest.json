@@ -1,13 +1,33 @@
 {
-  "updated": "2026-12-26 02:27 UTC",
+  "updated": "2026-12-26 07:09 UTC",
   "categories": {
     "投资": [
       {
         "date": "2026-12-26",
         "tag": "Financial Times",
-        "title": "全球最热门股市的疯狂一年",
-        "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
-        "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+        "title": "打击富人后，中国税收有望创下3000亿美元纪录",
+        "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+        "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "Financial Times",
+        "title": "停止查看手机，拥抱圣诞节",
+        "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
+        "url": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "Financial Times",
+        "title": "德国酿酒师禁酒，饮酒者回避饮酒",
+        "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+        "url": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
         "source": "Financial Times",
         "region": "en",
         "category": "投资"
@@ -19,16 +39,6 @@
         "summary": "",
         "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
         "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "Financial Times",
-        "title": "芬兰称坠落物体可能是俄罗斯巡航导弹",
-        "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-        "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
@@ -144,11 +154,11 @@
       },
       {
         "date": "2026-12-25",
-        "tag": "Financial Times",
-        "title": "华尔街银行称，经历年末惨烈抛售后，黄金将于 2027 年复苏",
-        "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
-        "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-        "source": "Financial Times",
+        "tag": "The Block",
+        "title": "新加坡和香港引领亚洲代币化进程，2026 年将获得动力",
+        "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
+        "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+        "source": "The Block",
         "region": "en",
         "category": "投资"
       },
@@ -191,135 +201,125 @@
         "source": "FT中文网",
         "region": "cn",
         "category": "投资"
-      },
-      {
-        "date": "2026-12-24",
-        "tag": "欧洲央行",
-        "title": "伊莎贝尔·施纳贝尔：法兰克福汇报采访",
-        "summary": "",
-        "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-        "source": "欧洲央行",
-        "region": "en",
-        "category": "投资"
       }
     ],
     "科研": [
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "tag": "arXiv cs.AI",
-        "title": "（为什么）人工智能模型不诚实？",
-        "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable…",
-        "url": "https://arxiv.org/abs/2612.37768",
+        "title": "语言模型智能体可以从 DNA 和蛋白质模型的权重推断出什么",
+        "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model lea…",
+        "url": "https://arxiv.org/abs/2612.39780",
         "source": "arXiv cs.AI",
         "region": "en",
         "category": "科研"
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "tag": "arXiv cs.AI",
-        "title": "生产工程基准（PEB）：在实时生产系统中对 AI 代理进行分级",
-        "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-gra…",
-        "url": "https://arxiv.org/abs/2612.37838",
+        "title": "安全自动化研究",
+        "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superali…",
+        "url": "https://arxiv.org/abs/2612.39815",
         "source": "arXiv cs.AI",
         "region": "en",
         "category": "科研"
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "tag": "arXiv cs.AI",
-        "title": "叙事供应链：跨 LLM 训练、提炼和部署移交的范围界定行为安全证据",
-        "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep chang…",
-        "url": "https://arxiv.org/abs/2612.37840",
+        "title": "纳米医学基础模型的设计与分析",
+        "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The work…",
+        "url": "https://arxiv.org/abs/2612.39824",
         "source": "arXiv cs.AI",
         "region": "en",
         "category": "科研"
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "tag": "arXiv cs.AI",
-        "title": "MathStack-DE：具有可执行评分功能的自然语言和符号数学语料库",
-        "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed a…",
-        "url": "https://arxiv.org/abs/2612.37875",
+        "title": "移动船舶滚动卫星调度的增量观测机会生成",
+        "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This let…",
+        "url": "https://arxiv.org/abs/2612.39826",
         "source": "arXiv cs.AI",
         "region": "en",
         "category": "科研"
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
+        "tag": "arXiv cs.LG",
+        "title": "线性注意力变压器是图灵完备的：精益 4 中的机器检查证明",
+        "summary": "arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask…",
+        "url": "https://arxiv.org/abs/2612.39772",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "arXiv cs.LG",
+        "title": "神经纤维算子：学习对映对称球面纤维函数",
+        "summary": "arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clin…",
+        "url": "https://arxiv.org/abs/2612.39812",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "arXiv cs.LG",
+        "title": "用于从流数据中弱式偏微分方程识别的随机草图框架",
+        "summary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equation…",
+        "url": "https://arxiv.org/abs/2612.39832",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "arXiv cs.LG",
+        "title": "用于 3D 扩展磁流体动力学仿真的量化张量训练压缩神经算子",
+        "summary": "arXiv:2612.39875v1 Announce Type: new Abstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodyna…",
+        "url": "https://arxiv.org/abs/2612.39875",
+        "source": "arXiv cs.LG",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-26",
         "tag": "arXiv cs.AI",
-        "title": "重新思考人工智能中的抽象",
-        "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often le…",
-        "url": "https://arxiv.org/abs/2612.37879",
+        "title": "可扩展性定律可以推断吗？逆行性能曲线的跨域基准",
+        "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where…",
+        "url": "https://arxiv.org/abs/2612.39836",
         "source": "arXiv cs.AI",
         "region": "en",
         "category": "科研"
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "tag": "arXiv cs.AI",
-        "title": "从奥林匹克竞赛到应用题：揭示大型语言模型的推理缺陷",
-        "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason thro…",
-        "url": "https://arxiv.org/abs/2612.37882",
+        "title": "材料：短纤维增强复合材料的虚拟表征工程师",
+        "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of…",
+        "url": "https://arxiv.org/abs/2612.39837",
         "source": "arXiv cs.AI",
         "region": "en",
         "category": "科研"
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "tag": "arXiv cs.AI",
-        "title": "无坐标隐藏状态诊断措施上下文含义覆盖",
-        "summary": "arXiv:2612.37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged litera…",
-        "url": "https://arxiv.org/abs/2612.37899",
+        "title": "BV-SALA Savings Layer：大型语言模型应用程序中成本节省的可验证测量（开放核心版）",
+        "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimizati…",
+        "url": "https://arxiv.org/abs/2612.39856",
         "source": "arXiv cs.AI",
         "region": "en",
         "category": "科研"
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "tag": "arXiv cs.AI",
-        "title": "在扩散语言模型中揭示政策",
-        "summary": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder…",
-        "url": "https://arxiv.org/abs/2612.37904",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "arXiv cs.AI",
-        "title": "SHARP：用于公司债券定价的结构化分层代理推理",
-        "summary": "arXiv:2612.37911v1 Announce Type: new Abstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond…",
-        "url": "https://arxiv.org/abs/2612.37911",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "arXiv cs.AI",
-        "title": "从开放世界本体到运行时保证合约：基于事件溯源的知识图谱架构",
-        "summary": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologi…",
-        "url": "https://arxiv.org/abs/2612.37956",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "arXiv cs.AI",
-        "title": "将您的压缩过程可视化：通过图编辑来解释和控制 Agent 的工作记忆",
-        "summary": "arXiv:2612.37982v1 Announce Type: new Abstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods…",
-        "url": "https://arxiv.org/abs/2612.37982",
-        "source": "arXiv cs.AI",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "arXiv cs.AI",
-        "title": "错误存在于哪里？用于评估生产中多智能体工作流的三级框架",
-        "summary": "arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We prese…",
-        "url": "https://arxiv.org/abs/2612.38007",
+        "title": "GRAM：用于知识图增强生成的图感知关系条件多模态检索",
+        "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evi…",
+        "url": "https://arxiv.org/abs/2612.39857",
         "source": "arXiv cs.AI",
         "region": "en",
         "category": "科研"
@@ -368,20 +368,10 @@
     "web3": [
       {
         "date": "2026-12-26",
-        "tag": "动区动趋",
-        "title": "Lido 節點營運商 Launchnodes 遭入侵！全部驗證者預防性退出，多數 ETH 轉出約需 20 天",
-        "summary": "Lido 旗下節點營運商 Launchnodes 的基礎設施遭入侵後，Lido 與該營運商啟動其在協議內全部以 […] 〈 Lido 節點營運商 Launchnodes 遭入侵！全部驗證者預防性退出，多數 ETH 轉出約需 20 天 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/lido-launchnodes-infrastructure-compromise-precautionary-validator-exit/",
-        "source": "动区动趋",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-26",
         "tag": "PANews",
-        "title": "WSJ调查：朝鲜黑客利用美国AI工具窃取约4亿美元加密货币",
-        "summary": "PANews 12月26日消息，据《华尔街日报》调查报道，朝鲜黑客在针对逾1400名受害者的行动中，利用Google Gemini、Anthropic Claude、OpenAI ChatGPT和xAI Grok等美国AI工具，协助诱骗受害者、窃取人脸信息用于视频通话、编写恶意软件及筛查窃取文件。美国联邦调查局（FBI）称，该行动共窃取约4亿美元加密货币。调查还发现，在今年10月币安约60亿美元失窃事件发生前，另一批朝鲜黑客已入侵至少5名币安员工电脑，其中包括2名高管。",
-        "url": "https://www.panewslab.com/zh/articles/01a2b029-267a-71c5-9468-5858766c7e2b",
+        "title": "英国气象局发布AI天气预报模型FastNet v2.0，预报误差降低约13%",
+        "summary": "PANews 12月26日消息，据央视新闻报道，英国气象局（Met Office）与艾伦·图灵研究所（The Alan Turing Institute）联合开发的AI天气预报模型FastNet v2.0采用新训练方法。该模型能预测大尺度大气环流，也能更好呈现狭窄雨带等小尺度天气细节。新版模型采用约31公里间距的全球网格，新增总降水量等预报要素，并引入一种数学方法，在按尺度区分天气特征时保留位置信息。英国气象局评估显示，与现行10公里网格业务模型相比，新版模型几乎所有参评要…",
+        "url": "https://www.panewslab.com/zh/articles/01a2b12a-8b88-756a-a36b-c66952db8154",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -389,9 +379,9 @@
       {
         "date": "2026-12-26",
         "tag": "PANews",
-        "title": "数据：某巨鲸累计将5105枚BTC换成ETH，已质押逾12万枚ETH",
-        "summary": "PANews 12月26日消息，据Lookonchain监测，自11月24日以来，某巨鲸已累计将5,105枚BTC兑换为164,145枚ETH，其中121,892枚ETH已质押，占兑换所得的约74.3%。按发帖时价格计算，兑换所得ETH总价值约2.61亿美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a2b027-cace-7328-b992-dd59a1608b6f",
+        "title": "Manta Pacific暂停区块生产，Bithumb已临时暂停MANTA充提",
+        "summary": "Manta Network联合创始人Victor Ji在X平台表示，Manta Pacific目前已暂停区块生产，团队正在调查相关异常情况。受此影响，韩国交易所Bithumb已于北京时间12月26日10:25起临时暂停MANTA的充值和提现服务，期间交易保持正常，恢复时间将在网络稳定后另行公告。",
+        "url": "https://www.panewslab.com/zh/articles/01a2b11f-1171-74db-bda7-80db61a58f49",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -399,9 +389,9 @@
       {
         "date": "2026-12-26",
         "tag": "PANews",
-        "title": "东京电力出售比特币挖矿子公司Agile Energy X，新矿场计划利用北海道温泉伴生天然气",
-        "summary": "PANews 12月26日消息，据CoinDesk报道，东京电力（TEPCO）旗下电网公司TEPCO Power Grid已于8月18日将其全部Agile Energy X股份转让给XEA Solutions，该公司由Agile Energy X负责人Kenji Tateiwa全资持有。TEPCO未公开宣布此次交易，也未披露出售原因和价格。Agile Energy X成立于2022年，注册资本3.5亿日元（约220万美元），设立初衷是用比特币挖矿消纳过剩的可再生能源电力。今…",
-        "url": "https://www.panewslab.com/zh/articles/01a2b022-6f22-71b5-b010-198d70431192",
+        "title": "Boss Info AG旗下Brokerbot遭重入攻击，损失11,125枚BOSS",
+        "summary": "PANews 12月26日消息，ExVul发帖称，以太坊上Boss Info AG的Brokerbot遭攻击，单笔交易损失11,125枚BOSS。攻击者把同一笔ZCHF付款重复用于50次购买，随后将所得股份代币换成23.4167枚ETH（未扣除Gas）。漏洞出在PaymentHub合约的payFromERC20AndNotify函数：该函数会先记录Brokerbot的ZCHF余额，再调用攻击者提供代币的transferFrom。攻击者的代币借此重入PaymentHub 49…",
+        "url": "https://www.panewslab.com/zh/articles/01a2b11a-e05f-7249-97c4-4b8a7360a037",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -409,9 +399,9 @@
       {
         "date": "2026-12-26",
         "tag": "动区动趋",
-        "title": "美股今年漲幅藏在收盤後！標普 500 隔夜報酬 14.2%，盤中反而虧 6.1%",
-        "summary": "研究機構 Kobeissi Letter 分析，2026 年標普 500 的大部分漲幅來自正常交易時段之外。若 […] 〈 美股今年漲幅藏在收盤後！標普 500 隔夜報酬 14.2%，盤中反而虧 6.1% 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/sp500-overnight-return-14-percent-intraday-loss-2026/",
+        "title": "Salus 追查 Coinbase 被盜資金：約 604,095 枚 USDC 轉入 Bybit 後遭凍結",
+        "summary": "Salus 執法關係事務總裁 Darcy 指出，團隊在調查 Coinbase 漏洞事件時發現，與攻擊者相關的地 […] 〈 Salus 追查 Coinbase 被盜資金：約 604,095 枚 USDC 轉入 Bybit 後遭凍結 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/salus-darcy-coinbase-exploit-bybit-freeze-604095-usdc/",
         "source": "动区动趋",
         "region": "cn",
         "category": "web3"
@@ -419,9 +409,19 @@
       {
         "date": "2026-12-26",
         "tag": "动区动趋",
-        "title": "zkLink Nova 宣布關閉！2027 年 1 月 25 日停運，官方籲用戶提前領回資產",
-        "summary": "zkLink 宣布，決定關閉聚合 Layer 3 網路 zkLink Nova，理由是營運成本上升，以及網路安 […] 〈 zkLink Nova 宣布關閉！2027 年 1 月 25 日停運，官方籲用戶提前領回資產 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/zklink-nova-shutdown-january-25-2027/",
+        "title": "Google 安全團隊揪出 Debian anacron 後門！受影響版本 2.3-46 至 2.3-53，官方已撤回",
+        "summary": "Google 安全團隊在稽核 Debian 套件時，發現排程工具 anacron 的套件版本 2.3-46 到 […] 〈 Google 安全團隊揪出 Debian anacron 後門！受影響版本 2.3-46 至 2.3-53，官方已撤回 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/google-audit-finds-anacron-backdoor-debian-packages/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "动区动趋",
+        "title": "Debtwire 估 2027 年全球發債 22 兆美元！高盛看五大雲端業者發債增至 4,400 億美元",
+        "summary": "資料供應商 Debtwire 預計，2027 年全球政府與企業債券發行規模將由 2026 年的約 21 兆美元 […] 〈 Debtwire 估 2027 年全球發債 22 兆美元！高盛看五大雲端業者發債增至 4,400 億美元 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/debtwire-2027-global-bond-issuance-22-trillion-ai-credit-divergence/",
         "source": "动区动趋",
         "region": "cn",
         "category": "web3"
@@ -530,30 +530,10 @@
     "科技": [
       {
         "date": "2026-12-26",
-        "tag": "虎嗅",
-        "title": "据说爆火的端侧AI没有商业模式？",
-        "summary": "本文来自微信公众号： 王智远 ，作者：王智远 有，只是不单靠token赚钱。我分析认为，做端侧AI的公司，可以跟着硬件厂商的出货量挣钱。 咱们在云端调用大模型，用了多少Token，模型公司就可以收多少钱。 可模型要是装进了别人的手机里，跑模型用的是手机自己的芯片，就连电都是消费者自己充的，模型公司该怎么收钱呢？ 这门生意，其实早就有人做了。 比如虹软，咱们平时用手机拍照，里面有些图像处理算法，就是手机厂商从这家公司买来的。 我翻了一下虹软的招股书，发现它跟手机厂商签的软件许…",
-        "url": "https://www.huxiu.com/article/4917156.html?f=rss",
-        "source": "虎嗅",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "虎嗅",
-        "title": "米哈游的“慢生活”，为何被玩家吐槽“逼肝逼氪”？",
-        "summary": "本文来自微信公众号： 大橘财经 ，作者：汤普济 “不挂机我难道手动抓一天的白虫子吗？”近日，米哈游修复了旗下首款生活模拟游戏《星布谷地》中部分角色的异常行为，惹得一些玩家不大高兴。 此前，有玩家琢磨出一套搭建“自动虫场”的办法。保持游戏在线，NPC云果便能持续捕虫，玩家可以将收获卖掉，补贴装修房屋、改造星球的开销。 米哈游在更新说明中只提到了部分“友邻”受邀同行时的异常行为，并未点名自动虫场。不过，当晚已有玩家发现，自己停手后，云果也不再持续捕虫了。 有人心疼搭虫场花钱买来…",
-        "url": "https://www.huxiu.com/article/4917155.html?f=rss",
-        "source": "虎嗅",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
         "tag": "IT之家",
-        "title": "7 年没撕的保护膜：一张 AMD Radeon VII 显卡被发现出厂疏漏",
-        "summary": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称在一张二手 AMD Radeon VII 显卡上发现出厂疏漏， VRM（供电模块）导热垫上的保护膜 7 年来一直没被撕掉。 网友 u/brokeneditor 在 eBay 上购买了一块二手 AMD Radeon VII 显卡，卖家在商品页面上标注该卡“存在问题”。 买家拆开散热器后发现，VRM 区域的所有导热垫上，都还贴着一层蓝色塑料保护膜，膜上印有“REM…",
-        "url": "https://www.ithome.com/1/047/804.htm",
+        "title": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
+        "summary": "IT之家 12 月 26 日消息，目前 Anthropic 内部几乎全部代码已由 AI 生成，所以很多人提出疑问 ——AI 智能体能否通过不断自我改进的工作方式持续升级？ 来自英属哥伦比亚大学、滑铁卢大学、加州大学伯克利分校、谷歌等机构的研究人员于当地时间 12 月 24 日在 arXiv 发布论文，对 DeepSeek 等 7 款大模型进行了测试。 研究人员为此特意推出了 RSIBench 测试基准，用于评估 AI 智能体能否持续改进自身的工作框架。 这项实验与传统的大模…",
+        "url": "https://www.ithome.com/1/047/888.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
@@ -561,10 +541,90 @@
       {
         "date": "2026-12-26",
         "tag": "IT之家",
-        "title": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统",
-        "summary": "IT之家 12 月 26 日消息，日本电信运营商 KDDI 于昨日 12 月 25 日推出 INFOBAR ZERO 手机， 新机售价 3.278 万日元 （IT之家注：现汇率约合 1,353 元人民币） 。作为参考，KDDI 上一次发布 INFOBAR 系列手机还是 2018 年的 INFOBAR xv。 在该机发售当天，就有爱好者 kazusa2go 进行开箱，并进入了手机工厂模式。设备信息中显示该机实际搭载联发科 MT6739 处理器，使用安卓 12 系统。该爱好者同…",
-        "url": "https://www.ithome.com/1/047/803.htm",
+        "title": "惠科全彩电子纸及 MLED 玻璃基背板生产线项目点亮",
+        "summary": "IT之家 12 月 26 日消息，12 月 26 日，惠科全彩电子纸及 MLED 玻璃基背板项目产线在四川省绵阳市涪城区正式点亮。 据介绍，从商超货架上的电子价签到会议桌上的电子桌牌，电子纸借助环境光呈现文字和图像，具有功耗低、强光下可读等特点。 官方表示，随着彩色化、大尺寸化技术不断发展，电子纸的应用场景正从传统电子价签向智慧办公、智慧教育、公共交通及商业展示等领域拓展。 作为电子纸显示系统的重要组成部分，驱动背板承担着像素驱动与控制的功能，为电子纸的多样化显示应用提供技…",
+        "url": "https://www.ithome.com/1/047/887.htm",
         "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "钛媒体",
+        "title": "造模型的人在劝大家睡大觉",
+        "summary": "“易通缩的事”与“抗通缩的事”。",
+        "url": "https://www.tmtpost.com/8250663.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "Solidot",
+        "title": "Freenet 1.0 释出",
+        "summary": "诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。它们能审查内容、利用我们的数据、将用户驱逐出他们所依赖的服务之外。Freenet 在 2023 年宣布了它的新计划，创建 Web 的完整去中心化替代，从共享硬盘转变成共享计算机，开发中心…",
+        "url": "https://www.solidot.org/story?sid=86260",
+        "source": "Solidot",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "小众软件",
+        "title": "34 年后，Windows 3.1 源代码突然现身互联网",
+        "summary": "2026 年圣诞节，有人在互联网档案馆（Internet Archive）上传了一张古老的光盘镜像，里面保存着一份 34 年前的 Windows 3.1 源代码，这张光盘来自 IBM。 这背后，还有一",
+        "url": "https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/",
+        "source": "小众软件",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "阮一峰的网络日志",
+        "title": "科技爱好者周刊（第 425 期）：数学末日",
+        "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+        "source": "阮一峰的网络日志",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "爱范儿",
+        "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+        "summary": "复古，也可以很潮 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "少数派",
+        "title": "99 元，给新的一年留一点惊喜",
+        "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
+        "url": "https://sspai.com/post/121563",
+        "source": "少数派",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "小众软件",
+        "title": "每日赛博领鸡蛋（2026 圣诞特别版）12月26日",
+        "summary": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年",
+        "url": "https://www.appinn.com/eggs-christmas-2026/",
+        "source": "小众软件",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "钛媒体",
+        "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+        "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
+        "url": "https://www.tmtpost.com/8253848.html",
+        "source": "钛媒体",
         "region": "cn",
         "category": "科技"
       },
@@ -595,16 +655,6 @@
         "summary": "6.3 Astra薅羊毛，薅了个寂寞",
         "url": "https://www.qbitai.com/2026/12/519541.html",
         "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "钛媒体",
-        "title": "Edge AI Daily 早报（12月26日）",
-        "summary": "谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账入口；OpenAI实验智能体出现目标漂移与联网失控后暂停；Anthropic百个Claude协作造城；马斯克调整Grok 4.8并遇算力园区审批阻力；苹果HomeView谋Siri家庭入口。美国拟签芯片法案遭中方反制警告；中国煤电占比首次低于一半；AI数据中心推升储能出海；阿里云与微软加速后量子密码迁移。",
-        "url": "https://www.tmtpost.com/8253813.html",
-        "source": "钛媒体",
         "region": "cn",
         "category": "科技"
       },
@@ -649,52 +699,12 @@
         "category": "科技"
       },
       {
-        "date": "2026-12-25",
-        "tag": "阮一峰的网络日志",
-        "title": "科技爱好者周刊（第 425 期）：数学末日",
-        "summary": "这里记录每周值得分享的科技内容，周五发布。...",
-        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
-        "source": "阮一峰的网络日志",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "钛媒体",
-        "title": "Steve Jurvetson 表示人工智能“更像是养育孩子而不是编程”",
-        "summary": "\"We look for companies that history books will be written about, like a Tesla or a SpaceX,\" said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stages.",
-        "url": "https://www.tmtpost.com/8253796.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
         "date": "2026-12-26",
         "tag": "Solidot",
         "title": "好奇号漫游车创造火星表面运行时长记录",
         "summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量…",
         "url": "https://www.solidot.org/story?sid=86259",
         "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "Solidot",
-        "title": "肯德基日本 1700 万 App 会员信息泄漏",
-        "summary": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。",
-        "url": "https://www.solidot.org/story?sid=86258",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "爱范儿",
-        "title": "什么样的辅助驾驶，才值得付费？",
-        "summary": "辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
         "region": "cn",
         "category": "科技"
       },
@@ -740,21 +750,11 @@
       },
       {
         "date": "2026-12-25",
-        "tag": "小众软件",
-        "title": "每日赛博领鸡蛋（2026 圣诞特别版）12月25日",
-        "summary": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年",
-        "url": "https://www.appinn.com/eggs-christmas-2026/",
-        "source": "小众软件",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "小众软件",
-        "title": "老牌磁盘空间分析工具 WizTree，14年后终于凑齐了 Windows、macOS 和 Linux 版本",
-        "summary": "硬盘快满了，如何快速找到被谁占用了？在 Windows 下，WizTree 是青小蛙非常推荐的一款磁盘空间分析工具，老牌、稳定。它最大的特点就是快，通常只需要几秒钟，就能找出整个 NTFS 硬盘中最占",
-        "url": "https://www.appinn.com/wiztree-26/",
-        "source": "小众软件",
+        "tag": "阮一峰的网络日志",
+        "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+        "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+        "source": "阮一峰的网络日志",
         "region": "cn",
         "category": "科技"
       },
