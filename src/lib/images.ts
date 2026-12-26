@@ -17,23 +17,30 @@ function sameRow(a:Uint8Array,i:number,b:Uint8Array,j:number){
   for(let x=0;x<ROW;x++) diff+=Math.abs(a[i*ROW+x]-b[j*ROW+x]);
   return diff<=ROW*8;
 }
-// Where scrolled screenshot `a` should end and `b` should start, skipping a fixed header/footer.
-// shortcut: needs pixel-aligned scrolls and an identical header; use feature matching if that is not enough.
+// Where scrolled screenshot `a` should end and `b` should start: try every scroll distance and keep
+// the one with the longest matching textured run. Headers, clocks, footers and floating buttons
+// need not match, because `a` is cut where the run ends and `b` resumes from the same content.
+// shortcut: needs pixel-aligned scrolls over a plain background; fixed wallpapers need feature matching.
 export function overlapCut(a:Uint8Array,b:Uint8Array){
-  const ah=a.length/ROW,bh=b.length/ROW,cap=Math.floor(Math.min(ah,bh)*.4);
-  let head=0,foot=0;
-  while(head<cap&&sameRow(a,head,b,head)) head++;
-  while(foot<cap&&sameRow(a,ah-1-foot,b,bh-1-foot)) foot++;
-  const end=ah-foot;
-  for(let size=Math.min(end-head,bh-head);size>=24;size--){
-    let i=0,changes=0;
-    while(i<size&&sameRow(a,end-size+i,b,head+i)){
-      if(i&&!sameRow(b,head+i,b,head+i-1)) changes++;
-      i++;
+  const ah=a.length/ROW,bh=b.length/ROW;
+  // Rows that carry detail and are not simply identical in place (fixed bars, blank margins).
+  const textured=new Uint8Array(ah);
+  for(let y=1;y<ah;y++) textured[y]=Number(!sameRow(a,y,a,y-1)&&!(y<bh&&sameRow(a,y,b,y)));
+  let best=7,cut:{end:number,start:number}|undefined;
+  for(let shift=1;shift<=ah-24;shift++){
+    let length=0,score=0,gap=0;
+    const stop=Math.min(ah,bh+shift);
+    for(let y=shift;y<stop;y++){
+      if(sameRow(a,y,b,y-shift)){
+        gap=0;
+        length++;
+        score+=textured[y];
+        // At least 24 rows with 8 textured ones; more texture wins.
+        if(length>=24&&score>best){best=score;cut={end:y+1,start:y+1-shift}}
+      }else if(++gap>2) length=score=0;
     }
-    // Blank bands match anywhere, so require some texture.
-    if(i===size&&changes>=8) return {end,start:head+size};
   }
+  return cut;
 }
 
 function signature(source:ImageBitmap,width:number,height:number){
