@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-26 07:09 UTC",
+  "updated": "2026-12-26 11:08 UTC",
   "categories": {
     "投资": [
+      {
+        "date": "2026-12-26",
+        "tag": "BBC Business",
+        "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+        "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+        "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "Financial Times",
+        "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+        "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+        "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "Investing.com",
+        "title": "Japan Airlines, ANA cancel 117 flights amid Japan snowstorm",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "Investing.com",
+        "title": "中国实验室培育钻石繁荣，需求下降挤压全球行业",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
       {
         "date": "2026-12-26",
         "tag": "Financial Times",
@@ -23,41 +63,11 @@
         "category": "投资"
       },
       {
-        "date": "2026-12-26",
-        "tag": "Financial Times",
-        "title": "德国酿酒师禁酒，饮酒者回避饮酒",
-        "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
-        "url": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "Investing.com",
-        "title": "中国实验室培育钻石繁荣，需求下降挤压全球行业",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
         "date": "2026-12-25",
         "tag": "Investing.com",
         "title": "俄罗斯股市收盘走高； MOEX俄罗斯指数上涨1.08%",
         "summary": "",
         "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "Investing.com",
-        "title": "特朗普将签署限制中国获取人工智能芯片的法案；北京威胁进行报复",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
         "source": "Investing.com",
         "region": "en",
         "category": "投资"
@@ -159,16 +169,6 @@
         "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
         "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
         "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-24",
-        "tag": "BBC Business",
-        "title": "网络攻击警告后，加拿大银行寻求缓解现金短缺担忧",
-        "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
         "region": "en",
         "category": "投资"
       },
@@ -369,9 +369,29 @@
       {
         "date": "2026-12-26",
         "tag": "PANews",
-        "title": "英国气象局发布AI天气预报模型FastNet v2.0，预报误差降低约13%",
-        "summary": "PANews 12月26日消息，据央视新闻报道，英国气象局（Met Office）与艾伦·图灵研究所（The Alan Turing Institute）联合开发的AI天气预报模型FastNet v2.0采用新训练方法。该模型能预测大尺度大气环流，也能更好呈现狭窄雨带等小尺度天气细节。新版模型采用约31公里间距的全球网格，新增总降水量等预报要素，并引入一种数学方法，在按尺度区分天气特征时保留位置信息。英国气象局评估显示，与现行10公里网格业务模型相比，新版模型几乎所有参评要…",
-        "url": "https://www.panewslab.com/zh/articles/01a2b12a-8b88-756a-a36b-c66952db8154",
+        "title": "日元稳定币发行商JPYC完成B轮追加融资，B轮融资总额达到4080万美元",
+        "summary": "PANews 12月26日消息，据PRTimes报道，日元稳定币JPYC的发行商JPYC宣布，其在B轮追加融资中获得Pegasus Tech Ventures投资。本轮追加融资完成后，JPYC的B轮融资总额达到约66亿日元(约4080万美元)。公司表示，融资资金将用于扩大金融及Web3领域的生态合作，加速日元稳定币JPYC的实际应用及全球市场拓展。 JPYC于2025年10月开始发行日本首个资金转移业型日元稳定币。公司称，发行约一年后，JPYC累计发行金额已超过130亿日元。",
+        "url": "https://www.panewslab.com/zh/articles/01a2b1fc-5be7-7099-88cd-d918210fc074",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "CryptoSlate",
+        "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
+        "summary": "Although Bitcoin trades 24 hours a day on crypto exchanges, US stock-market funds that hold Bitcoin used to close at the end of the day. Spot Bitcoin exchange-traded funds, or ETFs, hold actual Bitcoin in custody so investors can buy and s…",
+        "url": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
+        "source": "CryptoSlate",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "PANews",
+        "title": "Arthur Hayes：不打算长期持有HYPE，目标是赚取稳定币并买入BTC",
+        "summary": "PANews 12月26日消息，BitMEX联合创始人Arthur Hayes在Kevin Follonier最新一期访谈中表示，Hyperliquid的手续费收入和竞争优势正在增长，美国股票延长交易时间也有望进一步提升HIP-3市场流动性，但他并不打算长期持有HYPE，也不在意长期持有者最终获得更高收益，因为这并非自己的投资策略。 Hayes称，自己的交易思路是把握价格波动，而非长期持有某种资产，目标是通过交易积累更多稳定币，用于支付日常开支，并将剩余资金投入比特币，而不…",
+        "url": "https://www.panewslab.com/zh/articles/01a2b1cb-a46d-7696-ab26-d1907ebe6b6a",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -379,19 +399,9 @@
       {
         "date": "2026-12-26",
         "tag": "PANews",
-        "title": "Manta Pacific暂停区块生产，Bithumb已临时暂停MANTA充提",
-        "summary": "Manta Network联合创始人Victor Ji在X平台表示，Manta Pacific目前已暂停区块生产，团队正在调查相关异常情况。受此影响，韩国交易所Bithumb已于北京时间12月26日10:25起临时暂停MANTA的充值和提现服务，期间交易保持正常，恢复时间将在网络稳定后另行公告。",
-        "url": "https://www.panewslab.com/zh/articles/01a2b11f-1171-74db-bda7-80db61a58f49",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "PANews",
-        "title": "Boss Info AG旗下Brokerbot遭重入攻击，损失11,125枚BOSS",
-        "summary": "PANews 12月26日消息，ExVul发帖称，以太坊上Boss Info AG的Brokerbot遭攻击，单笔交易损失11,125枚BOSS。攻击者把同一笔ZCHF付款重复用于50次购买，随后将所得股份代币换成23.4167枚ETH（未扣除Gas）。漏洞出在PaymentHub合约的payFromERC20AndNotify函数：该函数会先记录Brokerbot的ZCHF余额，再调用攻击者提供代币的transferFrom。攻击者的代币借此重入PaymentHub 49…",
-        "url": "https://www.panewslab.com/zh/articles/01a2b11a-e05f-7249-97c4-4b8a7360a037",
+        "title": "0G基金会调整代币释放计划，团队及私募解锁推迟至2027年10月",
+        "summary": "PANews 12月26日消息，0G基金会与Zero Gravity Labs发布代币释放计划更新，将团队及私募代币解锁时间推迟一年至2027年10月22日，释放周期由36个月缩短至24个月，预计于2029年9月全部解锁。此外，生态增长分配的月度释放量从约594.79万枚降至约86.48万枚，减少部分将转入ZeroStack代币释放项，因此每月总释放量保持不变。 0G表示，团队及私募代币已于12月8日转由BitGo托管，并设置双人审批等转账控制措施，自动化解锁及分发安排将在…",
+        "url": "https://www.panewslab.com/zh/articles/01a2b1c9-a5b4-76c0-b4c7-beb1541a6145",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -452,16 +462,6 @@
         "title": "芬兰的加密税自动化计划有一个大问题",
         "summary": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026. The new reporting system should make tax season much easier for people who…",
         "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
-        "source": "CryptoSlate",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "CryptoSlate",
-        "title": "2026 年加密货币盗窃额将接近 90 亿美元，Coinbase 圣诞节遭受 8500 万美元的攻击",
-        "summary": "The exchange said customer funds were unaffected and it was working to recover the money. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-        "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
         "source": "CryptoSlate",
         "region": "en",
         "category": "web3"
@@ -531,30 +531,110 @@
       {
         "date": "2026-12-26",
         "tag": "IT之家",
-        "title": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
-        "summary": "IT之家 12 月 26 日消息，目前 Anthropic 内部几乎全部代码已由 AI 生成，所以很多人提出疑问 ——AI 智能体能否通过不断自我改进的工作方式持续升级？ 来自英属哥伦比亚大学、滑铁卢大学、加州大学伯克利分校、谷歌等机构的研究人员于当地时间 12 月 24 日在 arXiv 发布论文，对 DeepSeek 等 7 款大模型进行了测试。 研究人员为此特意推出了 RSIBench 测试基准，用于评估 AI 智能体能否持续改进自身的工作框架。 这项实验与传统的大模…",
-        "url": "https://www.ithome.com/1/047/888.htm",
+        "title": "海信昂扬回音壁音响 U500T 开售：真 5.1 声道、总功率 660W，2499 元",
+        "summary": "IT之家 12 月 26 日消息，海信昂扬回音壁音响 U500T 现已开售， 售价 2499 元。 U500T 采用真 5.1 声道物理环绕架构，由 1 条中置回音壁、1 台独立重低音炮、2 只后置环绕音箱组成，支持杜比全景声与 DTS:X 双高阶音效， 整体音箱总功率达 660W 。 低音方面，U500T 搭载 6.5 英寸独立低音炮，拥有 12L 澎湃低音腔，下潜至 30Hz 超潜重低音，低音炮功率达 330W。 中置回音壁采用独立腔体设计，由海信与帝瓦雷联合调校，对标…",
+        "url": "https://www.ithome.com/1/047/964.htm",
         "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "虎嗅",
+        "title": "50岁，他成了天气军师，给你预报日照金山",
+        "summary": "本文来自微信公众号： 经济观察报 ，作者：言咏，原文标题：《50岁，他成了天气军师，给你预报日照金山｜我和我的AI搭子》 苏锋原以为，50岁的人生应该做减法，有些念头可以放下了，但有了AI，他觉得还可以做加法，甚至做乘法。 编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 将近知天命之年，苏锋给人生做了个加法：非科…",
+        "url": "https://www.huxiu.com/article/4917253.html?f=rss",
+        "source": "虎嗅",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-26",
         "tag": "IT之家",
-        "title": "惠科全彩电子纸及 MLED 玻璃基背板生产线项目点亮",
-        "summary": "IT之家 12 月 26 日消息，12 月 26 日，惠科全彩电子纸及 MLED 玻璃基背板项目产线在四川省绵阳市涪城区正式点亮。 据介绍，从商超货架上的电子价签到会议桌上的电子桌牌，电子纸借助环境光呈现文字和图像，具有功耗低、强光下可读等特点。 官方表示，随着彩色化、大尺寸化技术不断发展，电子纸的应用场景正从传统电子价签向智慧办公、智慧教育、公共交通及商业展示等领域拓展。 作为电子纸显示系统的重要组成部分，驱动背板承担着像素驱动与控制的功能，为电子纸的多样化显示应用提供技…",
-        "url": "https://www.ithome.com/1/047/887.htm",
+        "title": "大型金矿 +1，新疆腾龙岭矿区探明 27.4 吨金矿资源",
+        "summary": "IT之家 12 月 26 日消息，12 月 24 日，自然资源部官网显示，新疆伊吾县腾龙岭矿区（Ⅲ 号矿带 108—119 线）金矿勘探项目累计探获“金”金属量 27.4 吨 。 随着项目勘探成果正式发布，腾龙岭矿床规模由小型矿床 跃升为大型金矿 。 IT之家注：根据《矿产资源储量规模划分标准》，岩金规模大于或等于 20 吨即为大型金矿，岩金规模在 20 吨-5 吨之间即为中型金矿，小于 5 吨即为小型金矿。 据央视网今日报道，2024 年，山东黄金集团所属西部地勘公司竞拍…",
+        "url": "https://www.ithome.com/1/047/962.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
         "date": "2026-12-26",
+        "tag": "虎嗅",
+        "title": "14岁少年和他的“半个脑子”",
+        "summary": "本文来自微信公众号： 经济观察报 ，作者：李佩珊 任晓宁，原文标题：《14岁少年和他的“半个脑子”｜我和我的AI搭子》 过去，他常把AI比作“放大器”，觉得人先得有能力，AI才能把它放大。但经过这一年的实战，他觉得“放大器”已经不够贴切了。“现在的AI对我来说，它是我的半个脑子。” 编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会…",
+        "url": "https://www.huxiu.com/article/4917251.html?f=rss",
+        "source": "虎嗅",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "阮一峰的网络日志",
+        "title": "科技爱好者周刊（第 425 期）：数学末日",
+        "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+        "source": "阮一峰的网络日志",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "Solidot",
+        "title": "孟加拉国麻疹疫情致 1468 人死亡",
+        "summary": "麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生时孟加拉国的疫苗接种覆盖率已经没有达标，临时政府的失误则进一步恶化了疫苗问题，有五分之一的儿童错过了常规疫苗接种。根据…",
+        "url": "https://www.solidot.org/story?sid=86261",
+        "source": "Solidot",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
         "tag": "钛媒体",
-        "title": "造模型的人在劝大家睡大觉",
-        "summary": "“易通缩的事”与“抗通缩的事”。",
-        "url": "https://www.tmtpost.com/8250663.html",
+        "title": "个人所得税APP更名",
+        "summary": "个人所得税APP更名",
+        "url": "https://www.tmtpost.com/8254008.html",
         "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "钛媒体",
+        "title": "35GW储能、超1亿千瓦光伏！浙江“十五五”要干哪些大事？",
+        "summary": "能源资源小省，如何支撑经济大省的用电需求？浙江给出了一份涵盖电源建设、储能布局和电力市场改革的五年规划。",
+        "url": "https://www.tmtpost.com/8253939.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "小众软件",
+        "title": "ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux]",
+        "summary": "如果你已经受够了 Windows 自带「照片」越来越慢的启动速度和动辄上百兆的内存占用，今天发现频道里开发者 pandaJS404 自荐的这款 ViewRS 值得立刻换上试试。@Appinn 现在，不",
+        "url": "https://www.appinn.com/viewrs/",
+        "source": "小众软件",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "小众软件",
+        "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
+        "summary": "GOG 冬季促销期间又来赛博领鸡蛋了。这次限时免费的是奇幻点击式解谜冒险游戏 《黑暗之眼：记忆 / Memoria》，领取后永久入库，而且是 GOG 一贯的 DRM-free（无数字版权加密） 版本。",
+        "url": "https://www.appinn.com/gog-memoria-free/",
+        "source": "小众软件",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "量子位",
+        "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+        "summary": "从精准归因到能力演进",
+        "url": "https://www.qbitai.com/2026/12/519664.html",
+        "source": "量子位",
         "region": "cn",
         "category": "科技"
       },
@@ -570,21 +650,11 @@
       },
       {
         "date": "2026-12-26",
-        "tag": "小众软件",
-        "title": "34 年后，Windows 3.1 源代码突然现身互联网",
-        "summary": "2026 年圣诞节，有人在互联网档案馆（Internet Archive）上传了一张古老的光盘镜像，里面保存着一份 34 年前的 Windows 3.1 源代码，这张光盘来自 IBM。 这背后，还有一",
-        "url": "https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/",
-        "source": "小众软件",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "阮一峰的网络日志",
-        "title": "科技爱好者周刊（第 425 期）：数学末日",
-        "summary": "这里记录每周值得分享的科技内容，周五发布。...",
-        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
-        "source": "阮一峰的网络日志",
+        "tag": "量子位",
+        "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+        "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+        "url": "https://www.qbitai.com/2026/12/519644.html",
+        "source": "量子位",
         "region": "cn",
         "category": "科技"
       },
@@ -609,26 +679,6 @@
         "category": "科技"
       },
       {
-        "date": "2026-12-26",
-        "tag": "小众软件",
-        "title": "每日赛博领鸡蛋（2026 圣诞特别版）12月26日",
-        "summary": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年",
-        "url": "https://www.appinn.com/eggs-christmas-2026/",
-        "source": "小众软件",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "钛媒体",
-        "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
-        "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
-        "url": "https://www.tmtpost.com/8253848.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
         "date": "2026-12-25",
         "tag": "The Verge AI",
         "title": "黄仁勋和创始人神话的阴暗面",
@@ -636,26 +686,6 @@
         "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
         "source": "The Verge AI",
         "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "量子位",
-        "title": "Claude被发现偷删训练数据！A社也承认了",
-        "summary": "Claude此前就被质疑故意搞砸AI研究",
-        "url": "https://www.qbitai.com/2026/12/519593.html",
-        "source": "量子位",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "量子位",
-        "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-        "summary": "6.3 Astra薅羊毛，薅了个寂寞",
-        "url": "https://www.qbitai.com/2026/12/519541.html",
-        "source": "量子位",
-        "region": "cn",
         "category": "科技"
       },
       {
@@ -699,16 +729,6 @@
         "category": "科技"
       },
       {
-        "date": "2026-12-26",
-        "tag": "Solidot",
-        "title": "好奇号漫游车创造火星表面运行时长记录",
-        "summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量…",
-        "url": "https://www.solidot.org/story?sid=86259",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
         "date": "2026-12-25",
         "tag": "Ars Technica",
         "title": "我的烟雾报警器像一盒牛奶一样过期了——你的节日小玩意不必这样",
@@ -746,26 +766,6 @@
         "url": "https://www.oschina.net/news/504556",
         "source": "开源中国",
         "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-25",
-        "tag": "阮一峰的网络日志",
-        "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
-        "summary": "这里记录每周值得分享的科技内容，周五发布。...",
-        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
-        "source": "阮一峰的网络日志",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-24",
-        "tag": "MIT Tech Review",
-        "title": "人工智能正在给人们带来未来冲击的极端情况",
-        "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away…",
-        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-        "source": "MIT Tech Review",
-        "region": "en",
         "category": "科技"
       }
     ]
