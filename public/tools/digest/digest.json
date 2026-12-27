@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-26 22:07 UTC",
+  "updated": "2026-12-27 01:42 UTC",
   "categories": {
     "投资": [
+      {
+        "date": "2026-12-27",
+        "tag": "Investing.com",
+        "title": "随着三星竞争加剧，SK 海力士开始生产 HBM4E 芯片",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-27",
+        "tag": "Investing.com",
+        "title": "SK海力士开始量产下一代HBM4E芯片",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "Investing.com",
+        "title": "Coinbase 称黑客利用漏洞窃取公司现金",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
       {
         "date": "2026-12-26",
         "tag": "The Block",
@@ -18,16 +48,6 @@
         "title": "俄罗斯股市收盘走低； MOEX 俄罗斯指数不变",
         "summary": "",
         "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "Investing.com",
-        "title": "中国实验室培育钻石繁荣，需求下降挤压全球行业",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
         "source": "Investing.com",
         "region": "en",
         "category": "投资"
@@ -84,16 +104,6 @@
       },
       {
         "date": "2026-12-26",
-        "tag": "Investing.com",
-        "title": "加拿大罗杰斯通讯公司表示，网络事件影响了一些互联网、电视客户",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-26",
         "tag": "MarketWatch",
         "title": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？",
         "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
@@ -139,16 +149,6 @@
         "summary": "",
         "url": "https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "Investing.com",
-        "title": "雷诺警告 Alpine A390 车主停止驾驶后电机逆变器故障",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
-        "source": "Investing.com",
         "region": "en",
         "category": "投资"
       },
@@ -367,23 +367,43 @@
     ],
     "web3": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "tag": "PANews",
-        "title": "Tezos两项抗量子升级提案进入投票，目标2月底上线",
-        "summary": "PANews 12月27日消息，据Cointelegraph报道，Tezos希望量子保护功能在2月底前上线，目前已有两项升级提案进入投票。用户可更换保护账户的密码学方案，同时保留同一账户。本轮投票将于12月31日截止。",
-        "url": "https://www.panewslab.com/zh/articles/01a2b445-ca59-7658-8db4-47aec3b1de9d",
+        "title": "西班牙银行BBVA拟修订合同，禁止客户向AI智能体共享银行密码",
+        "summary": "PANews 12月27日消息，据The Next Web援引Europa Press报道，西班牙银行巨头BBVA正通知客户修订零售银行合同，明确禁止客户向AI智能体或机器人共享银行密码，新规将于2027年2月24日生效。条款规定，若客户仍向外部AI代理提供密码，须对后续交易承担责任，且银行有权出于安全与反欺诈原因暂停交易。此前汇丰、摩根大通与富国银行均已出台针对AI代理访问账户的限制或免责条款。",
+        "url": "https://www.panewslab.com/zh/articles/01a2b51b-fcb9-7418-8e0b-aee8e6b046d7",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-27",
+        "tag": "PANews",
+        "title": "英伟达开源4B循环语言模型Dory 2.0，4轮推理循环下AIME25得分达94.6%",
+        "summary": "PANews 12月27日消息，据Hugging Face页面显示，英伟达旗下Nemotron Labs已开源4B参数循环语言模型Dory 2.0。该模型采用24层共享模块循环架构，允许调用者在单套权重下自由设定1至4次推理循环，以在速度与精度间动态权衡。官方数据显示，在4轮循环下，Dory 2.0在AIME25测试中得分从1轮的74.8%提升至94.6%，在SWE-bench Verified中达65.5%。",
+        "url": "https://www.panewslab.com/zh/articles/01a2b51a-b286-7460-bb0b-deb0db40d35e",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-27",
+        "tag": "PANews",
+        "title": "某巨鲸过去一天再将803.3枚BTC换为24,991枚ETH，10月至今累计换仓3.98亿美元",
+        "summary": "PANews 12月27日消息，据链上分析师余烬监测，过去一天内，此前从HTX提出BTC的巨鲸再次通过THORChain将803.3枚BTC跨链兑换为24,991枚ETH（约合3,964万美元）。自10月至今，该巨鲸已累计将6,783.3枚BTC换为220,782枚ETH（约3.98亿美元），ETH买入均价为1,802美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a2b51e-b624-740a-973a-2f252c68ffb5",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-12-26",
-        "tag": "PANews",
-        "title": "数据：Deribit比特币圣诞期权交割价49697美元，5万美元以上看涨期权归零",
-        "summary": "PANews 12月27日消息，据Bitcoin News报道，Deribit比特币圣诞期权交割价定为49697美元，50000美元及以上的看涨期权全部作废。约19.5万枚BTC的合约于08:00 UTC到期，名义价值约97亿美元，结算价较交易员关注的60000美元最大痛点低约1.03万美元。Deribit首席商务官Jean-David Péquignot此前表示，60000美元至120000美元的看涨押注“几乎完全将到期归零”。交割价较50000美元行权价低303美元，看…",
-        "url": "https://www.panewslab.com/zh/articles/01a2b3b8-dbf9-730b-82f3-88d672adfb55",
-        "source": "PANews",
-        "region": "cn",
+        "tag": "CryptoSlate",
+        "title": "美国工人创造了更多财富，但他们的工资购买的东西却减少了",
+        "summary": "American workers received the smallest share of what US businesses produce since the government began keeping records in 1947. Compensation accounted for 52.7% of nonfarm business output in the third quarter of 2026, even as companies were…",
+        "url": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/",
+        "source": "CryptoSlate",
+        "region": "en",
         "category": "web3"
       },
       {
@@ -394,16 +414,6 @@
         "url": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
         "source": "CryptoSlate",
         "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "PANews",
-        "title": "Coinbase经济损失约8600万美元，超上季度营业利润",
-        "summary": "PANews 12月27日消息，据The Block报道，Coinbase在圣诞节日期间遭黑客攻击，估计损失8600万美元，超过其上季度营业利润。Coinbase首席安全官称，攻击者利用存款漏洞取走了“少量”公司现金，客户资金未受影响。 Coinbase官方此前确认平台漏洞导致少量公司资金被转移，用户账户及资金未受影响，估算此次资金转移规模约为8000万美元，但该金额仍待确认。",
-        "url": "https://www.panewslab.com/zh/articles/01a2b392-925a-72ff-98ac-8498f5c58dc7",
-        "source": "PANews",
-        "region": "cn",
         "category": "web3"
       },
       {
@@ -433,16 +443,6 @@
         "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
         "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
         "source": "Decrypt",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "CryptoSlate",
-        "title": "Circle 的 USDC 从控制 Solana 稳定币市场的 70% 降至不到一半",
-        "summary": "SoFiUSD and USDGO together gained $686.7 million in 30 days, masking losses across the rest of the market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-        "url": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
-        "source": "CryptoSlate",
         "region": "en",
         "category": "web3"
       },
@@ -529,13 +529,73 @@
     ],
     "科技": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "tag": "Engadget",
-        "title": "苹果将​​允许你定制其产品——具体操作方法如下",
-        "summary": "Which Apple items can you get engraved?",
-        "url": "https://www.engadget.com/2352898/apple-product-customization-guide/",
+        "title": "不要因错误的 PC 升级而浪费金钱",
+        "summary": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.",
+        "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
         "source": "Engadget",
         "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-27",
+        "tag": "IT之家",
+        "title": "任天堂 PlayStation 原型机失传文件被找到，含完整 SDK、BIOS 镜像等",
+        "summary": "IT之家 12 月 27 日消息，Limited Run Games 创始人乔什 · 费尔赫斯特（Josh Fairhurst）本周二在 X 平台透露，游戏工作室 Screaming Villains 创始人泰勒 · 霍格尔（Tyler Hogle）发现了一批与“任天堂 PlayStation”原型机有关的失传文件。 据介绍，霍格尔在一块存有开发商 Digital Pictures 备份数据的硬盘中， 发现了任天堂 PlayStation 原型机的完整软件开发工具包（SDK…",
+        "url": "https://www.ithome.com/1/048/022.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-27",
+        "tag": "IT之家",
+        "title": "全新 Linux 桌面环境 Sinty Desktop 开放测试：基于 Wayland 构建、提供 52 款自带应用",
+        "summary": "IT之家 12 月 27 日消息，据外媒 Linuxiac 报道，由 Vanilla OS 和 Bottles 项目创作者 Mirko Brombin 开发的新款 Linux 桌面环境 Sinty Desktop 现已开放测试，相应项目基于 Wayland 构建，使用 Foundation 编程语言编写，支持 Arch Linux、Fedora 等 9 个 Linux 发行版，IT之家附项目地址（ https://sinty.dev/get-started/ ）。 从界面设…",
+        "url": "https://www.ithome.com/1/048/021.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-27",
+        "tag": "钛媒体",
+        "title": "未来会不会出现“天网灭世”，2027年可能是关键奇点",
+        "summary": "人类应该利用这个时间窗口做什么？",
+        "url": "https://www.tmtpost.com/8254224.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-27",
+        "tag": "钛媒体",
+        "title": "孙正义，危如累卵",
+        "summary": "如今的AI融资市场，让他想起了26年前的互联网泡沫。",
+        "url": "https://www.tmtpost.com/8253999.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-27",
+        "tag": "Engadget",
+        "title": "如何阻止应用程序使用 Android 手机上的移动数据",
+        "summary": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
+        "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+        "source": "Engadget",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-26",
+        "tag": "阮一峰的网络日志",
+        "title": "科技爱好者周刊（第 425 期）：数学末日",
+        "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+        "source": "阮一峰的网络日志",
+        "region": "cn",
         "category": "科技"
       },
       {
@@ -545,16 +605,6 @@
         "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
         "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
         "source": "TechCrunch AI",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "Engadget",
-        "title": "您的 PlayStation 5 有如此多固件更新的原因",
-        "summary": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.",
-        "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
-        "source": "Engadget",
         "region": "en",
         "category": "科技"
       },
@@ -570,26 +620,6 @@
       },
       {
         "date": "2026-12-26",
-        "tag": "IT之家",
-        "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
-        "summary": "IT之家 12 月 27 日消息，Epic 今日送出的游戏是《UNBEATABLE》，原价 98 元，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 28 日公布。 领取链接： 《UNBEATABLE》 IT之家附《UNBEATABLE》游戏简介： 《UNBEATABLE》是一款充满日式动画气息的节奏冒险游戏。在这里，你将在舞台上大杀四方，同时真的把舞台砸个稀烂。在节奏玩法中，你只需要两个按键，一个管上，一个管下 – 超级好懂！而复杂的地方就在于真正做到。…",
-        "url": "https://www.ithome.com/1/047/992.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "IT之家",
-        "title": "科学家发现幽门螺杆菌天然抗体，在小鼠实验中成功预防胃癌",
-        "summary": "IT之家 12 月 26 日消息，科学家发现人体免疫系统能够天然产生阻断幽门螺杆菌的抗体，并以此为基础开发出一种实验性疫苗，在小鼠实验中成功预防了胃癌。 这两项研究由瑞典于默奥大学、哥德堡大学、卡罗琳斯卡医学院等机构的研究人员参与完成，研究团队来自 15 个国家，共有 70 多名论文合著者。 研究揭示了人体免疫系统抵御幽门螺杆菌的一种天然机制，并探索了通过疫苗或抗体治疗预防相关胃部疾病的可能性。相关研究于当地时间 12 月 23 日发表于《Science Translati…",
-        "url": "https://www.ithome.com/1/047/991.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
         "tag": "Solidot",
         "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
         "summary": "中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文编程语言、中文套装软件”之中文电脑—天龙中文电脑，因中文电脑太昂贵而开发了廉价的汉卡。他还宣布放弃仓颉输入法专利权，让各界都能免费使用，一生致力于汉字与电脑科…",
@@ -600,41 +630,11 @@
       },
       {
         "date": "2026-12-26",
-        "tag": "钛媒体",
-        "title": "火箭运力？撑不起商业航天的万亿资本故事",
-        "summary": "OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高",
-        "url": "https://www.tmtpost.com/8253391.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
         "tag": "Solidot",
         "title": "科学家发现幽门螺杆菌天然抗体",
         "summary": "胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学转化医学》（Science Translational Medicine）杂志上的两项研究揭示了人体免疫系统天然抵御幽门螺杆菌的一种新机制：血清中自然产生的特…",
         "url": "https://www.solidot.org/story?sid=86263",
         "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "钛媒体",
-        "title": "从矿山到反应釜，高纯石英砂的第二条路线值得重看吗？",
-        "summary": "入场者在热的时候立产线，立起来的往往是估值；冷的时候立产线，立起来的更多是产能。",
-        "url": "https://www.tmtpost.com/8253947.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-26",
-        "tag": "阮一峰的网络日志",
-        "title": "科技爱好者周刊（第 425 期）：数学末日",
-        "summary": "这里记录每周值得分享的科技内容，周五发布。...",
-        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
-        "source": "阮一峰的网络日志",
         "region": "cn",
         "category": "科技"
       },
