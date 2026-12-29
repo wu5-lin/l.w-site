@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 02:45 UTC",
+  "updated": "2026-12-29 03:04 UTC",
   "categories": {
     "投资": [
       {
@@ -9,6 +9,16 @@
         "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
         "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
         "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-29",
+        "tag": "Investing.com",
+        "title": "万科计划重组19亿美元国内债券；股价下跌",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/china-vanke-plans-restructuring-of-19-bln-domestic-bonds-shares-drop-5105713",
+        "source": "Investing.com",
         "region": "en",
         "category": "投资"
       },
@@ -38,16 +48,6 @@
         "title": "通知显示，美国将长鑫存储从五角大楼中国军工企业名单中删除",
         "summary": "",
         "url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-29",
-        "tag": "Investing.com",
-        "title": "渣打银行本月在亚洲遭遇第二次网上银行服务中断",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/standard-chartered-hit-by-second-online-banking-outage-in-asia-this-month-5105692",
         "source": "Investing.com",
         "region": "en",
         "category": "投资"
@@ -369,19 +369,49 @@
       {
         "date": "2026-12-29",
         "tag": "动区动趋",
-        "title": "下架了！粉絲砸六萬生成《鬼滅之刃》AI版大結局吸千萬觀看，兩天後 Sony 出手",
-        "summary": "一部由粉絲用 AI 獨力做出的 103 分鐘《鬼滅之刃》同人電影，在 X 上發布兩天後被權利方下架。創作者 E […] 〈 下架了！粉絲砸六萬生成《鬼滅之刃》AI版大結局吸千萬觀看，兩天後 Sony 出手 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/demon-slayer-ai-fan-film-removed-by-sony-music-japan/",
+        "title": "韓國全民 AI 上線被罵笨：叫人走路去洗車、判斷 9.11 > 9.9",
+        "summary": "去離家 50 公尺的洗車場洗車，該開車還是走路？韓國政府推出的全民 AI 服務「모두의 AI」給出的答案竟是走 […] 〈 韓國全民 AI 上線被罵笨：叫人走路去洗車、判斷 9.11 > 9.9 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/korea-everyone-ai-car-wash-walk-answers-decimal-error-fixed/",
         "source": "动区动趋",
         "region": "cn",
         "category": "web3"
       },
       {
         "date": "2026-12-29",
+        "tag": "PANews",
+        "title": "疑似同一持有人16天内赎回103枚Casascius实体比特币，涉及1012枚BTC",
+        "summary": "PANews 12月29日消息，Galaxy Digital研究主管Alex Thorn发文称，疑似同一持有人在过去16天内累计赎回103枚Casascius实体比特币，涉及1012枚BTC，价值约4980万美元。最新一轮发生于周一上午，共有14枚面值5 BTC的金币被赎回，距离周日晚间的30枚赎回约10小时。周日晚间赎回的30枚金币包括29枚面值5 BTC的金币和1枚面值25 BTC的金币，合计170 BTC。 Thorn指出，周日晚间赎回的29枚5 BTC金币均来自20…",
+        "url": "https://www.panewslab.com/zh/articles/01a2bfb7-b53c-76af-8398-eaa228e31522",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-29",
         "tag": "动区动趋",
-        "title": "86 檔山寨幣過半腰斬，全靠 HYPE 才勉強跑贏比特幣",
-        "summary": "年初將 1 萬美元等權投入 86 個山寨幣，年底只剩 5,813 美元，僅以 186 美元微幅領先比特幣，關鍵 […] 〈 86 檔山寨幣過半腰斬，全靠 HYPE 才勉強跑贏比特幣 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/2026-altcoin-survival-report-86-coins-half-halved-beat-bitcoin-hype/",
+        "title": "主打 AI 安全的 Anthropic 遭爆在 Claude 暗藏檢查使用者電腦的加密模組",
+        "summary": "Anthropic 在說明中心發布官方說明，證實先前在 Claude Desktop 進行的防詐裝置檢查測試已 […] 〈 主打 AI 安全的 Anthropic 遭爆在 Claude 暗藏檢查使用者電腦的加密模組 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/anthropic-admits-claude-desktop-anti-fraud-test-code-too-broad/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-29",
+        "tag": "PANews",
+        "title": "8个新钱包近3日共从Coinbase Prim提取价值2733万美元的VVV",
+        "summary": "PANews 12月29日消息，据Lookonchain监测，VVV正在上涨。过去3天内，8个新建钱包从Coinbase Prime合计提取826,110枚VVV（2733万美元）。",
+        "url": "https://www.panewslab.com/zh/articles/01a2bfb2-f320-7473-a83f-04f4ff0a019f",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2026-12-29",
+        "tag": "动区动趋",
+        "title": "下架了！粉絲砸六萬生成《鬼滅之刃》AI版大結局吸千萬觀看，兩天後 Sony 出手",
+        "summary": "一部由粉絲用 AI 獨力做出的 103 分鐘《鬼滅之刃》同人電影，在 X 上發布兩天後被權利方下架。創作者 E […] 〈 下架了！粉絲砸六萬生成《鬼滅之刃》AI版大結局吸千萬觀看，兩天後 Sony 出手 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/demon-slayer-ai-fan-film-removed-by-sony-music-japan/",
         "source": "动区动趋",
         "region": "cn",
         "category": "web3"
@@ -393,36 +423,6 @@
         "summary": "汇丰RedCoin流通量约5.96亿港元，碇点金融HKDAP约9551万港元，合计约6.92亿港元，仅及业界估算20亿港元回本线约三分之一。",
         "url": "https://www.panewslab.com/zh/articles/01a2bfa2-3a99-77b9-898a-25710f4efe9b",
         "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-29",
-        "tag": "PANews",
-        "title": "美国 ZEC 现货 ETF 单日总净流入 795.48 万美元",
-        "summary": "PANews 12月29日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 28 日）ZEC 现货 ETF 单日总净流入 795.48 万美元。 昨日仅 Zcash ETF(ZCSH) 净流入，单日净流入 795.48 万美元，目前历史总净流入达 2.27 亿美元。 截至发稿前，ZEC 现货 ETF 总资产净值为 4.91 亿美元，ZEC 净资产比率 3.53%，历史累计净流入已达 2.27 亿美元。",
-        "url": "https://www.panewslab.com/zh/articles/01a2bf9a-58a2-7054-8396-08e65f34a133",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-29",
-        "tag": "PANews",
-        "title": "Swerve Finance因Curve旧版合约漏洞被攻击，损失约30.12万美元",
-        "summary": "PANews 12月29日消息，据GoPlus警报，以太坊生态协议Swerve Finance的DAI/USDC/USDT/TUSD（swUSD）流动性池因复用的Curve旧版StableSwap合约存在极值计算漏洞而遭攻击，损失约30.12万美元。 攻击者利用闪电贷将池内USDC储备压至1个最小单位，使不变量D及LP定价失真，随后存入700万USDC铸造约6402万枚swUSD，并通过不平衡退出提取资产，首笔攻击净获利近38 ETH。此后多个MEV地址复制攻击，目前复核1…",
-        "url": "https://www.panewslab.com/zh/articles/01a2bf93-6497-73e1-8234-24c70b7237d5",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-29",
-        "tag": "动区动趋",
-        "title": "比特幣礦企 TeraWulf 發債 52.5 億美元蓋算力中心，Anthropic 也要分擔 10.25% 利息",
-        "summary": "比特幣礦企 TeraWulf 今天（12/29）凌晨揭露，旗下子公司已完成面額 52.5 億美元的債券發行，約 […] 〈 比特幣礦企 TeraWulf 發債 52.5 億美元蓋算力中心，Anthropic 也要分擔 10.25% 利息 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/terawulf-closes-discounted-bond-financing-kentucky-anthropic-data-center-campus/",
-        "source": "动区动趋",
         "region": "cn",
         "category": "web3"
       },
@@ -531,10 +531,60 @@
       {
         "date": "2026-12-29",
         "tag": "虎嗅",
-        "title": "AI巨头们盯上了占卜",
-        "summary": "本文来自微信公众号： 东四十条资本 ，作者：韦香惠 难道真的是科学无法解释的就要交给神学？ 1936年，牛顿的一批私人手稿在伦敦拍卖。经济学家凯恩斯辗转买下其中相当一部分，后来在《牛顿其人》中，称这位经典力学的奠基人为“最后一位魔法师”。 牛顿一生花了大量时间研究神学、炼金术和《圣经》中的预言。在《自然哲学的数学原理》末尾的《总释》中，他也谈到了上帝。引力可以解释行星如何沿轨道运行，可当时已知的六颗行星，何以从一开始就朝着同一个方向，几乎在同一平面上绕太阳运转？牛顿从中看到…",
-        "url": "https://www.huxiu.com/article/4917916.html?f=rss",
+        "title": "Claude 被曝安装间谍程序，你的电脑被扒光了",
+        "summary": "本文来自微信公众号： 夕小瑶科技说 ，作者：阿雅 为了抓倒卖账号的人，Anthropic到底有多拼？ 竟然在大家使用的Claude桌面端里，偷偷塞了一个加密程序，专门用来监控我们的电脑。 监控的内容也是事无巨细啊，包括电脑上装了什么杀毒软件、有没有使用代理、硬盘有没有加密，甚至连在Claude窗口里5秒钟敲了几次键盘、动了几次鼠标，它都能统计。 事情曝光后，Anthropic的工程师赶紧出来解释，说这是为了打击批量养号和倒卖账号的行为，没有读取用户的聊天内容，目前已经停止了…",
+        "url": "https://www.huxiu.com/article/4917932.html?f=rss",
         "source": "虎嗅",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-29",
+        "tag": "虎嗅",
+        "title": "美国南瓜咋搞那么大的？",
+        "summary": "南瓜原产美洲，又苦又毒靠葫芦素防小动物，靠乳齿象等大客户粪便传播，巨兽灭绝后因人类要容器才没断根。 南瓜藤大叶大、吸肥如八车道抽水泵，体型容易夸张：加拿大马车匠种出360斤巨瓜，记录稳了70多年。化肥、定制施肥、摘光多余果实、注射真菌、滴灌恒温全上，巨型南瓜一路破千磅甚至数千磅。",
+        "url": "https://www.huxiu.com/article/4917389.html?f=rss",
+        "source": "虎嗅",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-29",
+        "tag": "Engadget",
+        "title": "五角大楼将中国内存制造商长鑫存储从黑名单中删除",
+        "summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
+        "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+        "source": "Engadget",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-29",
+        "tag": "IT之家",
+        "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
+        "summary": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布 驱动 AI 基础设施核心算力的旗舰级 GPU ——MTT S6000。 IT之家从发布会现场获悉，MTT S6000 具备 全精度、高算力、大带宽、超互联 的特性。 大显存高带宽，面向万亿级大模型训练与高并发推理负载，减少模型切分、跨卡通信和数据搬运开销 支持 MXFP4 等低精度计算，提供高密度稠密算力，在保障模型效果的同时提升推理吞…",
+        "url": "https://www.ithome.com/1/048/908.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-29",
+        "tag": "IT之家",
+        "title": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX”",
+        "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。该产品基于摩尔线程新一代旗舰级 GPU S6000 打造， 单台性能号称强于某“国际旗舰 BXXX” 。 IT之家从发布会现场获悉，MTT SGX6000H 主打高密度、大空间、全互联。该产品采用单机 16 芯设计，打造超大本地 GPU 资源池，满足高密度训练、推理负载。拥有双 FCB 全互联架构，配备 2 个 8 芯全互联域，多任务互不干扰。 同时，该产品内置高速网卡…",
+        "url": "https://www.ithome.com/1/048/902.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-29",
+        "tag": "开源中国",
+        "title": "DevForge 0.2.0 正式发布：12 种语言、插件市场、Jupyter 与远程开发全面升级",
+        "summary": "DevForge 0.2.0 正式发布：新增 12 种语言支持、插件市场、Jupyter 笔记本和远程开发，并大幅扩充 AI Agent、Git、数据库与中间件能力。Ultimate 许可证可免费申请 1 年。 大家好，DevForge 0.2.0 正式发布。 这次更新不仅新增了 12 种语言支持、插件市场、Jupyter 笔记本和远程开发，还大幅扩充了 AI Agent、Git、数据库...",
+        "url": "https://www.oschina.net/news/504604",
+        "source": "开源中国",
         "region": "cn",
         "category": "科技"
       },
@@ -550,41 +600,11 @@
       },
       {
         "date": "2026-12-29",
-        "tag": "虎嗅",
-        "title": "相同提示词，AI大模型的迭代差别有多大？",
-        "summary": "相同提示词，不同AI大模型对比测试。",
-        "url": "https://www.huxiu.com/article/4916714.html?f=rss",
-        "source": "虎嗅",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-29",
         "tag": "开源中国",
         "title": "开源跨平台 Markdown 编辑器 FinchMark 发布：主打低门槛编辑与 .mdz 图片打包",
         "summary": "跨平台 Markdown 编辑器 FinchMark 近日发布，支持 Windows、macOS 与 Linux，采用 MIT 开源协议，定位介于记事本与 Word 之间，致力于让 Markdown 更容易编辑。 在 Typora、MarkText、Obsidian、Notion 等工具与办公套件已相当成熟的背景下，FinchMark 不追求“大而全”的替代，而是围绕两个核心问题展开： 降低 Markdo...",
         "url": "https://www.oschina.net/news/504603",
         "source": "开源中国",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-29",
-        "tag": "IT之家",
-        "title": "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关",
-        "summary": "IT之家 12 月 29 日消息，上海市人民政府办公厅近日印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》，其中提到加快具身智能产品实景推广。 IT之家注意到， 该《方案》提及加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关 ，加快具身智能产品研发，推进具身智能全链条协同突破。 同时，该《方案》提到组织高价值实景数据采集，推广动作捕捉、仿真合成、第一人称视角（Ego-Centric）、通用操作接口（UMI）、真机遥操等多种采集方…",
-        "url": "https://www.ithome.com/1/048/880.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-29",
-        "tag": "IT之家",
-        "title": "马斯克反驳“赢家通吃”论，称光速限制将催生海量 AI 超级智能",
-        "summary": "IT之家 12 月 29 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 28 日）在 X 平台发布推文 ，反驳投资人纳瓦尔 · 拉维坎特（Naval Ravikant）关于 AI 的“赢家通吃”理论。 他写道，第一个达到 ASI（人工超级智能）的一方，会借助它保持自己的唯一性： 若是国家，是为了不让对手得到； 若是安全实验室，是为了不让不安全的力量得到； 即便是独立的 ASI，也会把未对齐的同类拒之门外。 在他看来，ASI 是一个“单例”，如同魔戒，…",
-        "url": "https://www.ithome.com/1/048/873.htm",
-        "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
@@ -610,16 +630,6 @@
       },
       {
         "date": "2026-12-29",
-        "tag": "开源中国",
-        "title": "JeeSite V5.20.1 发布，大量的体验优化，性能提升，让操作更丝滑",
-        "summary": "AI 智能 新增 AI IDE AGENTS.md 前端和后端辅助开发规则 新增 AI 对话列表 和 消息列表 分页显示，滚动到底部 和 滚动到顶部 自动加载 优化 AI 智能体 切换模型时仅更新模型字段，不牵动工具、MCP、向量库等关联表 优化 AI 智能体 去掉一些重复的权限校验，都在服务层统一校验 优化 AI 智能体 对话消息，避免空消息闪现，...",
-        "url": "https://www.oschina.net/news/504601",
-        "source": "开源中国",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-29",
         "tag": "Engadget",
         "title": "以下是 2016 年与 2026 年手机套餐的费用对比",
         "summary": "While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years.",
@@ -636,16 +646,6 @@
         "url": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
         "source": "爱范儿",
         "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-29",
-        "tag": "Engadget",
-        "title": "当您驾驶时电动汽车电池电量耗尽时，实际上会发生什么？",
-        "summary": "Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent.",
-        "url": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
-        "source": "Engadget",
-        "region": "en",
         "category": "科技"
       },
       {
