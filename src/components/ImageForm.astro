@@ -30,6 +30,8 @@
           <label>最长边上限（像素）<input id="edge" type="number" min="1" max="16384" placeholder="原尺寸" /></label>
           <label>质量 <output id="quality-label">82%</output><input id="quality" aria-label="质量" type="range" min="1" max="100" value="82"/></label>
         </div>
+        <button id="to-pdf" type="button" hidden>原图合并 → PDF</button>
+        <button id="output-pdf" type="button" hidden>处理结果 → PDF</button>
         <button class="primary" id="convert" disabled>开始处理</button>
         <button id="stitch" type="button" disabled title="按选择顺序从上到下拼接，适合聊天和网页截图">拼成一张长图</button>
         <label><input id="trim" type="checkbox" checked /> 拼接时裁掉相邻截图的重叠部分</label>

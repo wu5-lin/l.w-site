@@ -2,11 +2,13 @@ import { runImage, type ImageJob, type Output } from './image-core.ts';
 import { taskLane } from './task-lane.ts';
 export { ROW, overlapCut, stitchLayout } from './image-core.ts';
 
-export function mount(root:Document | HTMLElement, initial:File[]=[]){
+export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(files:File[])=>void,standalone=root===document){
   const panel = root.querySelector<HTMLFieldSetElement>('.pictures fieldset')!;
   const input = (id:string) => panel.querySelector<HTMLInputElement>('#'+id)!;
   const files = input('pictures');
-  let selected=[...initial];
+  // The native picker can finish before the lazy tool module arrives.
+  let selected=initial.length?[...initial]:Array.from(files.files||[]);
+  files.value='';
   const queue=panel.querySelector<HTMLOListElement>('#queue')!;
   const thumbs:string[]=[];
   function clearThumbs(){thumbs.splice(0).forEach(url=>URL.revokeObjectURL(url))}
@@ -51,6 +53,11 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   const result = panel.querySelector('#image-result')!;
   const previews = panel.querySelector('#previews')!;
   const outputs: {name:string,blob:Blob,url:string}[] = [];
+
+  const original=panel.querySelector<HTMLButtonElement>('#to-pdf')!;
+  const processed=panel.querySelector<HTMLButtonElement>('#output-pdf')!;
+  original.onclick=()=>send?.(selected.slice());
+  processed.onclick=()=>send?.(outputs.map(({blob,name})=>new File([blob],name,{type:blob.type})));
 
   const limit=input('limit');
   const buttons=panel.querySelectorAll<HTMLButtonElement>('button[data-kb]');
@@ -101,6 +108,8 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   function resetResults(){
     for(const item of outputs) URL.revokeObjectURL(item.url);
     outputs.length=0;
+    original.hidden=!send||!selected.length;
+    processed.hidden=true;
     previews.replaceChildren();
     pack.disabled=true;
     result.textContent='';
@@ -176,6 +185,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
     meter.hidden=true;
     panel.disabled=false;
     pack.disabled=!outputs.length;
+    processed.hidden=!send||!outputs.length;
   }
   meter.querySelector('button')!.onclick=()=>{
     if(!active)return;
@@ -248,7 +258,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
     finally{finish(task)}
   };
   usePreset();
-  if(root===document){
+  if(standalone){
     applyTask();
     window.addEventListener('hashchange',applyTask);
   }

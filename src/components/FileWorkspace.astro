@@ -1,0 +1,33 @@
+---
+import PdfForm from './PdfForm.astro';
+import ImageForm from './ImageForm.astro';
+import '../styles/utility.css';
+const {start='pdf'}=Astro.props;
+---
+<div class="file-workspace" data-start={start}>
+  <div class="desk-nav" role="group" aria-label="文件工作台">
+    <button type="button" data-switch="pdf" aria-pressed={String(start==='pdf')}>PDF 整理</button>
+    <button type="button" data-switch="images" aria-pressed={String(start==='images')}>图片处理</button>
+    <small>仅在本机 · 切换保留文件</small>
+    <button type="button" data-empty>清空工作台</button>
+  </div>
+  <p role="status" class="desk-status"></p>
+  <section class="utility pdf" data-tool="pdf" hidden={start!=='pdf'}><PdfForm /></section>
+  <section class="utility pictures" data-tool="images" hidden={start!=='images'}><ImageForm /></section>
+</div>
+<style is:global>
+.file-workspace [data-tool][hidden],.file-workspace .desk-status:empty{display:none}
+.file-workspace .desk-nav{display:flex;align-items:center;gap:5px;flex-wrap:wrap;background:var(--glass-solid);border:1px solid var(--line);padding:6px;border-radius:17px;margin-bottom:16px;scroll-margin-top:90px}
+.file-workspace .desk-nav small{margin-left:auto;padding:0 6px;color:var(--muted);font-size:12px}
+.file-workspace .desk-nav button{border:none;background:transparent;color:var(--muted);font:500 14px/1.5 var(--font);cursor:pointer;padding:9px 12px;border-radius:12px}
+.file-workspace .desk-nav button[aria-pressed=true]{background:var(--pill);color:var(--accent);font-weight:650}
+.file-workspace .desk-nav button:hover{color:var(--accent)}
+.file-workspace .desk-nav button[data-empty]{font-size:12px}
+.file-workspace:has(fieldset:disabled) .desk-nav button{cursor:wait;opacity:.55}
+.file-workspace .desk-status{font-size:14px;color:var(--accent)}
+@media(max-width:600px){
+.file-workspace .desk-nav small{order:4;width:100%;padding:4px 12px}
+.file-workspace .desk-nav button{padding:9px 8px}
+.file-workspace .desk-nav button[data-empty]{margin-left:auto}
+}
+</style>

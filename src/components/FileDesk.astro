@@ -1,7 +1,5 @@
 ---
-import ImageForm from './ImageForm.astro';
-import PdfForm from './PdfForm.astro';
-import '../styles/utility.css';
+import FileWorkspace from './FileWorkspace.astro';
 ---
 <input type="file" id="quick-input" multiple hidden accept="image/png,image/jpeg,image/webp,application/pdf,.pdf" />
 <div id="drop-hint" hidden>松开即可在本机处理</div>
@@ -10,9 +8,9 @@ import '../styles/utility.css';
   <p role="status">文件只在当前页面处理，关闭面板后清空。</p>
   <div id="workspace"></div>
 </dialog>
-<template id="image-form"><section class="pictures utility"><ImageForm /></section></template>
-<template id="pdf-form"><section class="pdf utility"><PdfForm /></section></template>
+<template id="desk-template"><FileWorkspace /></template>
 <script>
+  import {workspace} from '../lib/file-workspace';
   const picker=document.querySelector<HTMLInputElement>('#quick-input')!;
   const hint=document.getElementById('drop-hint')!;
   const dialog=document.querySelector<HTMLDialogElement>('.file-desk')!;
@@ -21,38 +19,30 @@ import '../styles/utility.css';
   const notice=dialog.querySelector('p')!;
   const area=document.getElementById('workspace')!;
   let dispose:(()=>void)|undefined;
-  let version=0;
+
   function busy(){return area.querySelector('fieldset:disabled')}
   dialog.oncancel=e=>{if(busy()) e.preventDefault()};
   close.onclick=()=>{if(!busy()) dialog.close()};
   dialog.onclose=()=>{
-    ++version;
     dispose?.();
     dispose=undefined;
     area.replaceChildren();
   };
-  async function openFiles(files:File[]){
+  function openFiles(files:File[]){
     if(!files.length||document.querySelector('dialog[open]')) return;
-    const current=++version;
-    const images=files.every(f=>['image/jpeg','image/webp','image/png'].includes(f.type));
-    const pdf=files.every(f=>f.type==='application/pdf'||(!f.type&&/\.pdf$/i.test(f.name)));
-    title.textContent=images?'图片工具箱':pdf?'PDF 工具':'无法处理这组文件';
+    const image=(f:File)=>['image/jpeg','image/webp','image/png'].includes(f.type);
+    const images=files.every(image);
+    const supported=files.every(f=>image(f)||f.type==='application/pdf'||(!f.type&&/\.pdf$/i.test(f.name)));
+    title.textContent='文件工作台';
     dialog.showModal();
-    if(!images&&!pdf){
-      notice.textContent='请单独选择一批图片（JPG、PNG、WebP）或一批 PDF。';
+    if(!supported){
+      notice.textContent='请选择 JPG、PNG、WebP 或 PDF，可混合选择。';
       return;
     }
-    notice.textContent='正在加载工具…';
-    try{
-      const tool=images?await import('../lib/images'):await import('../lib/pdf');
-      if(!dialog.open||current!==version) return;
-      const form=document.querySelector<HTMLTemplateElement>(images?'#image-form':'#pdf-form')!;
-      area.replaceChildren(form.content.cloneNode(true));
-      dispose=tool.mount(area,files)||undefined;
-      notice.textContent='文件只在当前页面处理，关闭面板后清空。';
-    }catch{
-      if(current===version) notice.textContent='无法加载工具，请重新联网后再试。';
-    }
+    notice.textContent='关闭工作台后清空所有文件。';
+    const form=document.querySelector<HTMLTemplateElement>('#desk-template')!;
+    area.replaceChildren(form.content.cloneNode(true));
+    dispose=workspace(area.querySelector<HTMLElement>('.file-workspace')!,files,images?'images':'pdf',false);
   }
   document.getElementById('pick-files')!.onclick=()=>picker.click();
   picker.onchange=()=>{

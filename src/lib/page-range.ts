@@ -26,3 +26,14 @@ export function pageRange(raw:string,count:number){
   }
   return pages;
 }
+
+export function compact(pages:number[]){
+  const parts:string[]=[];
+  for(let i=0;i<pages.length;i++){
+    const first=pages[i];
+    const step=pages[i+1]-first;
+    if(Math.abs(step)===1)while(pages[i+1]-pages[i]===step)i++;
+    parts.push(String(first+1)+(pages[i]===first?'':'-'+(pages[i]+1)));
+  }
+  return parts.join(',');
+}

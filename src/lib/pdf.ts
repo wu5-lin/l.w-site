@@ -1,10 +1,15 @@
+import {pageBoard} from './page-board';
 import {pngPool,PngWorkerError} from './png-pool';
 import {taskLane} from './task-lane';
 import type {Request,Job,Source,createSession} from './pdf-core';
 import { pageRange, pageCount } from './page-range';
 import worker from 'pdfjs-dist/build/pdf.worker.min.mjs?worker&url';
 
-export function mount(root:Document | HTMLElement, initial:File[]=[]){
+export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(files:File[])=>void,standalone=root===document){
+  const board=pageBoard();
+  const disk=root.querySelector<HTMLButtonElement>('#stream-save')!;
+  const transfer=root.querySelector<HTMLButtonElement>('#to-images')!;
+  const picker=(window as Window & {showSaveFilePicker?:(options:{suggestedName:string,types:unknown[]})=>Promise<FileSystemFileHandle>}).showSaveFilePicker;
   const files=root.querySelector<HTMLInputElement>('#files')!;
   const area=root.querySelector<HTMLFieldSetElement>('.pdf fieldset')!;
   const list=root.querySelector('#docs')!;
@@ -59,6 +64,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
       },signal,progress);
   }
   function begin(text:string,total:number){
+    board.close();
     area.disabled=true;
     status.textContent='';
     bar.hidden=false;
@@ -95,6 +101,11 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
       }
     });
     submit.disabled=!total||!!error;
+    disk.hidden=!picker||mode.value==='pdf';
+    disk.disabled=submit.disabled;
+    transfer.hidden=!send||!docs.length;
+    transfer.disabled=submit.disabled;
+    root.querySelector<HTMLElement>('#image-note')!.hidden=!docs.some(d=>d.file.type.startsWith('image/'));
     summary.textContent=error||(total?docs.length+' 份文件 · '+total+' 页 · '+
       (mode.value==='pdf'?'1 个 PDF':total+(mode.value==='png'?' 张 PNG':' 个 PDF')):'');
   }
@@ -116,13 +127,28 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
     }
   }
 
+  const thumbnails:string[]=[];
+  function clearThumbnails(){
+    for(const url of thumbnails.splice(0))URL.revokeObjectURL(url);
+  }
   function display(){
+    clearThumbnails();
     submit.disabled=!docs.length;
+    board.close();
     list.replaceChildren();
     docs.forEach((entry,i)=>{
       const row=document.createElement('article');
       const title=document.createElement('strong');
       title.textContent=entry.file.name+' · '+entry.count+' 页';
+      if(entry.file.type.startsWith('image/')){
+        const preview=new Image();
+        preview.loading='lazy';
+        preview.decoding='async';
+        preview.alt='';
+        preview.src=URL.createObjectURL(entry.file);
+        thumbnails.push(preview.src);
+        title.prepend(preview);
+      }
       const input=document.createElement('input');
       input.placeholder='全部页';
       input.setAttribute('aria-label',entry.file.name+' 的页码');
@@ -148,11 +174,12 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
         };
         row.append(button);
       });
+      board.attach(row,entry,input,()=>{status.textContent='';validate()});
       list.append(row);
     });
     validate();
   }
-  if(root===document){
+  if(standalone){
     applyTask();
     window.addEventListener('hashchange',applyTask);
   }
@@ -172,9 +199,9 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
           const count=await dispatch({action:'inspect',source}) as number;
           if(signal.aborted)return;
           docs.push({...source,count,range:defaultRange});
-        }catch{
+        }catch(error){
           if(signal.aborted)return;
-          errors.push(file.name+' 无法读取，可能已加密、损坏或没有页面。');
+          errors.push(file.name+(file.type.startsWith('image/')?' · '+(error as Error).message:' 无法读取，可能已加密、损坏或没有页面。'));
         }
         meter.value=i+1;
       }
@@ -184,7 +211,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   }
 
   async function pngPages(job:Job,offset:number,signal:AbortSignal,
-    pdfjs:typeof import('pdfjs-dist'), renderer:import('pdfjs-dist').PDFWorker,pool:ReturnType<typeof pngPool>){
+    pdfjs:typeof import('pdfjs-dist'), renderer:import('pdfjs-dist').PDFWorker,pool:ReturnType<typeof pngPool>,write:(page:number,blob:Blob)=>Promise<void>){
     signal.throwIfAborted();
     const file=job.file.type.startsWith('image/')?await dispatch({action:'image',source:job}) as Blob:job.file;
     const data=await file.arrayBuffer();
@@ -207,7 +234,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
         await writing;
         signal.throwIfAborted();
         const page=++offset;
-        writing=dispatch({action:'png',page,blob}).then(()=>{
+        writing=write(page,blob).then(()=>{
           if(!signal.aborted)update(page);
         });
         // Observe a failed write even if a subsequent render fails before the next flush.
@@ -245,18 +272,52 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
     }
   }
 
-  submit.onclick=async()=>{
+  submit.onclick=()=>generate('download');
+  disk.onclick=()=>generate('disk');
+  transfer.onclick=()=>generate('images');
+  async function generate(destination:'download'|'disk'|'images'){
     if(area.disabled||submit.disabled)return;
     const jobs=docs.map(({id,file,range,count})=>({id,file,pages:pageRange(range,count)}));
     const total=jobs.reduce((sum,j)=>sum+j.pages.length,0);
-    const format=mode.value;
+    const images=destination==='images';
+    const stream=destination==='disk';
+    const format=images?'png':mode.value;
+    const name=format==='pdf'?'整理文档.pdf':format==='png'?'页面图片.zip':'拆分文档.zip';
+    const outputs:File[]=[];
+    let writer:FileSystemWritableFileStream|undefined;
+    let bytes=0;
     const signal=begin('正在处理 '+total+' 页…',total);
+    const abort=()=>{void writer?.abort().catch(()=>{})};
+    signal.addEventListener('abort',abort,{once:true});
+    async function append(part:Blob|number){
+      signal.throwIfAborted();
+      if(!writer)return;
+      if(!(part instanceof Blob))throw Error('写入数据不完整');
+      await writer.write(part);
+      signal.throwIfAborted();
+    }
+    async function write(page:number,blob:Blob){
+      signal.throwIfAborted();
+      if(images){
+        bytes+=blob.size;
+        if(bytes>128*1024*1024)throw Error('转入图片超过 128 MB，请分批选择页码。');
+        outputs.push(new File([blob],String(page).padStart(4,'0')+'.png',{type:'image/png'}));
+      }else await append(await dispatch({action:'png',page,blob,stream}));
+    }
+    const cancelButton=bar.querySelector('button')!;
     let reused=false;
     try{
+      if(stream){
+        label.textContent='请选择 ZIP 保存位置…';
+        const handle=await picker!.call(window,{suggestedName:name,types:[{description:'ZIP',accept:{'application/zip':['.zip']}}]});
+        signal.throwIfAborted();
+        writer=await handle.createWritable();
+        signal.throwIfAborted();
+      }
       let data:Blob;
       if(format==='png'){
         const key=JSON.stringify([window.devicePixelRatio,jobs.map(j=>[j.id,j.pages])]);
-        if(previous?.key===key){
+        if(!images&&previous?.key===key){
           data=previous.data;
           reused=true;
         }else{
@@ -270,7 +331,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
           async function draw(){
             let offset=0;
             for(const job of jobs){
-              await pngPages(job,offset,signal,pdfjs,renderer,pool);
+              await pngPages(job,offset,signal,pdfjs,renderer,pool,write);
               offset+=job.pages.length;
             }
           }
@@ -282,6 +343,9 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
             pool.dispose();
             await dispatch({action:'discard'});
             signal.throwIfAborted();
+            outputs.length=bytes=0;
+            if(writer){await writer.truncate(0);await writer.seek(0)}
+            signal.throwIfAborted();
             update(0);
             await draw();
           }finally{
@@ -289,28 +353,60 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
             renderer.destroy();
           }
           signal.throwIfAborted();
+          if(images){
+            send!(outputs);
+            status.textContent='已生成 '+total+' 张 PNG。';
+            return;
+          }
           label.textContent='正在打包图片…';
           data=await dispatch({action:'finish',pages:total}) as Blob;
-          if(!signal.aborted&&data.size<=64*1024*1024)previous={key,data};
+          if(!stream&&!signal.aborted&&data.size<=64*1024*1024)previous={key,data};
         }
+      }else if(format==='split'){
+        let page=0;
+        for(const {id,file,pages} of jobs){
+          for(const index of pages){
+            signal.throwIfAborted();
+            await append(await dispatch({action:'split',source:{id,file},index,page:++page,stream}));
+            signal.throwIfAborted();
+            update(page);
+          }
+        }
+        data=await dispatch({action:'finish',pages:total}) as Blob;
       }else{
-        data=await dispatch({action:'export',jobs,split:format==='split'}) as Blob;
+        data=await dispatch({action:'export',jobs}) as Blob;
       }
-      if(signal.aborted)return;
+      signal.throwIfAborted();
+      if(writer){
+        await append(data);
+        cancelButton.disabled=true;
+        label.textContent='正在完成磁盘写入…';
+        await writer.close();
+        writer=undefined;
+        status.textContent='已保存 ZIP，共 '+total+' 页。';
+        return;
+      }
       const link=document.createElement('a');
       link.href=URL.createObjectURL(data);
-      link.download=format==='pdf'?'整理文档.pdf':format==='png'?'页面图片.zip':'拆分文档.zip';
+      link.download=name;
       link.click();
       setTimeout(()=>URL.revokeObjectURL(link.href),60000);
       status.textContent=(reused?'已复用上次导出，共 ':'已生成 ')+total+' 页，已请求下载。';
     }catch(e){
-      if(!signal.aborted&&format==='png')await dispatch({action:'discard'}).catch(()=>{});
-      if(!signal.aborted)status.textContent='未能导出 · '+(e as Error).message;
+      if(writer)await writer.abort().catch(()=>{});
+      if(!signal.aborted&&format!=='pdf'&&!images)await dispatch({action:'discard'}).catch(()=>{});
+      if(!signal.aborted)status.textContent=(e as Error).name==='AbortError'?'已取消保存。':'未能导出 · '+(e as Error).message;
     }
-    finally{if(!signal.aborted)finish()}
-  };
-  if(initial.length)void read(initial);
+    finally{
+      signal.removeEventListener('abort',abort);
+      if(!signal.aborted){cancelButton.disabled=false;finish()}
+    }
+  }
+  const incoming=initial.length?initial:Array.from(files.files||[]);
+  if(incoming.length)void read(incoming);
   return ()=>{
+    board.close();
+    clearThumbnails();
     controller.abort();
     previous=undefined;
     releaseWarm();

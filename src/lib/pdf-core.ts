@@ -1,35 +1,66 @@
 import {PDFDocument} from 'pdf-lib';
-import {zipSync,Zip,ZipPassThrough} from 'fflate';
+import {Zip,ZipPassThrough} from 'fflate';
 
 export type Source={id:number,file:File};
 export type Job=Source & {pages:number[]};
 export type Request=
   | {action:'inspect'|'image',source:Source}
-  | {action:'export',jobs:Job[],split:boolean}
-  | {action:'png',page:number,blob:Blob}
+  | {action:'export',jobs:Job[]}
+  | {action:'png',page:number,blob:Blob,stream?:boolean}
+  | {action:'split',source:Source,index:number,page:number,stream?:boolean}
   | {action:'finish',pages:number}
   | {action:'discard'};
 
-async function imagePage(file:File){
+// JPEG pixels are stored as-is. Respect camera orientation when the PDF
+// viewer would otherwise ignore EXIF. Only inspect bounded APP1 segments.
+function oriented(bytes:Uint8Array){
+  const view=new DataView(bytes.buffer,bytes.byteOffset,bytes.length);
+  for(let i=2;i+4<=bytes.length&&bytes[i]===255;){
+    const type=bytes[i+1];
+    if(type===218||type===217)break;
+    const next=i+2+view.getUint16(i+2);
+    if(next<=i+3||next>bytes.length)break;
+    const base=i+10;
+    if(type===225&&base+8<=next&&view.getUint32(i+4)===0x45786966){
+      const le=bytes[base]===73;
+      const dir=base+view.getUint32(base+4,le);
+      if(dir+2>next)break;
+      const count=view.getUint16(dir,le);
+      for(let j=dir+2;j+12<=next&&j<dir+2+12*count;j+=12){
+        if(view.getUint16(j,le)===274)return view.getUint16(j+8,le)>1;
+      }
+    }
+    i=next;
+  }
+  return false;
+}
+
+async function rasterPng(file:File){
   const bitmap=await createImageBitmap(file);
   const canvas=typeof document==='undefined'?new OffscreenCanvas(1,1):document.createElement('canvas');
   try{
-    const scale=Math.min(1,4096/Math.max(bitmap.width,bitmap.height));
-    canvas.width=Math.max(1,Math.round(bitmap.width*scale));
-    canvas.height=Math.max(1,Math.round(bitmap.height*scale));
-    const ctx=canvas.getContext('2d')!;
-    ctx.fillStyle='#fff';
-    ctx.fillRect(0,0,canvas.width,canvas.height);
-    ctx.drawImage(bitmap,0,0,canvas.width,canvas.height);
-    const blob='convertToBlob' in canvas?
-      await canvas.convertToBlob({type:'image/jpeg',quality:0.92}):
-      await new Promise<Blob|null>(resolve=>canvas.toBlob(resolve,'image/jpeg',0.92));
-    if(!blob||blob.type!=='image/jpeg')throw Error('无法转换图片');
-    const doc=await PDFDocument.create();
-    const image=await doc.embedJpg(await blob.arrayBuffer());
-    doc.addPage([image.width,image.height]).drawImage(image,{x:0,y:0,width:image.width,height:image.height});
-    return doc;
+    canvas.width=bitmap.width;
+    canvas.height=bitmap.height;
+    canvas.getContext('2d')!.drawImage(bitmap,0,0);
+    const png='convertToBlob' in canvas?await canvas.convertToBlob({type:'image/png'}):
+      await new Promise<Blob|null>(resolve=>canvas.toBlob(resolve,'image/png'));
+    if(!png)throw Error('无法按原尺寸转换图片');
+    return await png.arrayBuffer();
   }finally{bitmap.close();canvas.width=canvas.height=0}
+}
+
+async function imagePage(file:File){
+  const doc=await PDFDocument.create();
+  const bytes=file.type==='image/webp'?undefined:new Uint8Array(await file.arrayBuffer());
+  if(file.type==='image/png'&&bytes?.[24]===16)throw Error('不支持 16 位 PNG，已停止以避免降低位深');
+  const image=bytes&&file.type==='image/png'?await doc.embedPng(bytes):
+    bytes&&file.type==='image/jpeg'&&!oriented(bytes)?await doc.embedJpg(bytes):
+    await doc.embedPng(await rasterPng(file));
+  const {width,height}=image;
+  const scale=Math.min(1,14400/Math.max(width,height));
+  const size={width:width*scale,height:height*scale};
+  doc.addPage([size.width,size.height]).drawImage(image,{x:0,y:0,...size});
+  return doc;
 }
 
 function blob(bytes:Uint8Array,type='application/pdf'){
@@ -38,7 +69,7 @@ function blob(bytes:Uint8Array,type='application/pdf'){
 
 // ZIP_STORED avoids recompressing PNGs. Consume each page before the next one
 // arrives instead of allocating both a full set of byte arrays and a final ZIP.
-function pngArchive(){
+function pageArchive(stream=false){
   const chunks:Blob[]=[];
   let count=0,complete=false;
   const zip=new Zip((error,data,final)=>{
@@ -47,12 +78,13 @@ function pngArchive(){
     complete=final;
   });
   return {
-    async append(page:number,blob:Blob){
+    append(page:number,bytes:Uint8Array,ext:'png'|'pdf'){
       if(page!==count+1)throw Error('导出顺序异常，请重新生成。');
-      const file=new ZipPassThrough(String(page).padStart(4,'0')+'.png');
+      const file=new ZipPassThrough(String(page).padStart(4,'0')+'.'+ext);
       zip.add(file);
-      file.push(new Uint8Array(await blob.arrayBuffer()),true);
-      return ++count;
+      file.push(bytes,true);
+      count++;
+      return stream?new Blob(chunks.splice(0)):count;
     },
     finish(pages:number){
       if(count!==pages)throw Error('导出页数不完整，请重新生成。');
@@ -65,7 +97,7 @@ function pngArchive(){
 
 // One session per open workspace. Files travel by structured clone, parsed documents stay here.
 export function createSession(signal?:AbortSignal){
-  let archive:ReturnType<typeof pngArchive>|undefined;
+  let archive:ReturnType<typeof pageArchive>|undefined;
   const docs=new Map<number,PDFDocument>();
   async function load({id,file}:Source){
     const cached=docs.get(id);
@@ -79,10 +111,16 @@ export function createSession(signal?:AbortSignal){
     switch(request.action){
       case 'inspect': return (await load(request.source)).getPageCount();
       case 'image': return blob(await (await load(request.source)).save());
-      case 'png':
-        if(request.page===1)archive=pngArchive();
+      case 'split':
+      case 'png': {
+        if(request.page===1)archive=pageArchive(request.stream);
         if(!archive)throw Error('打包任务已中断，请重试。');
-        return archive.append(request.page,request.blob);
+        if(request.action==='png')return archive.append(request.page,new Uint8Array(await request.blob.arrayBuffer()),'png');
+        const doc=await load(request.source);
+        const part=await PDFDocument.create();
+        part.addPage((await part.copyPages(doc,[request.index]))[0]);
+        return archive.append(request.page,await part.save(),'pdf');
+      }
       case 'discard': archive=undefined;return 0;
       case 'finish':
         if(!archive)throw Error('打包任务已中断，请重试。');
@@ -90,25 +128,14 @@ export function createSession(signal?:AbortSignal){
         finally{archive=undefined}
       case 'export': {
         const result=await PDFDocument.create();
-        const parts:Record<string,Uint8Array>={};
         let n=0;
         for(const job of request.jobs){
           signal?.throwIfAborted();
           const doc=await load(job);
-          if(request.split){
-            for(const index of job.pages){
-              signal?.throwIfAborted();
-              const out=await PDFDocument.create();
-              out.addPage((await out.copyPages(doc,[index]))[0]);
-              parts[String(++n).padStart(4,'0')+'.pdf']=await out.save();
-              progress(n);
-            }
-          }else{
-            for(const page of await result.copyPages(doc,job.pages))result.addPage(page);
-            progress(n+=job.pages.length);
-          }
+          for(const page of await result.copyPages(doc,job.pages))result.addPage(page);
+          progress(n+=job.pages.length);
         }
-        return request.split?blob(zipSync(parts,{level:0}),'application/zip'):blob(await result.save());
+        return blob(await result.save());
       }
     }
   };

@@ -8,11 +8,12 @@
         <label class="drop">
           <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>
           <strong>选择或拖入 PDF、图片</strong>
-          <small>可多选，图片按一页处理，能和 PDF 混合合并</small>
+          <small>支持混选 · 每张图片按原尺寸嵌入一页</small>
           <input id="files" disabled type="file" multiple accept=".pdf,application/pdf,image/jpeg,image/png,image/webp" />
         </label>
         <div id="docs"></div>
-        <p>页码留空保留全部页。输入 3,1,5-7 可重排或提取页面，5-1 可倒序。</p>
+        <p id="image-note" hidden>PNG 保留透明度，普通 JPEG 直接嵌入，可能包含拍摄位置等 EXIF 信息。WebP 和需转向的照片按显示方向转成 PNG。仅处理静态画面。</p>
+        <p>点「排页」查看缩略图。页码留空保留全部页。输入 3,1,5-7 可重排或提取页面，5-1 可倒序。</p>
       </div>
       <div class="panel side">
         <label>输出方式
@@ -22,11 +23,13 @@
             <option value="png">每页一张 PNG · ZIP</option>
           </select>
         </label>
-        <small id="png-options" hidden>按原版画质导出，最长边不超过 4096 像素。相同文件与页码再次导出时，可复用本次会话的下载包。</small>
+        <small id="png-options" hidden>按原版画质导出，最长边不超过 4096 像素。普通下载可复用本次会话内 64 MB 以内的下载包。</small>
         <p id="page-summary" aria-live="polite"></p>
         <button id="export" class="primary" disabled>生成并下载</button>
+        <button id="stream-save" type="button" hidden>直接存到磁盘 · 逐页写入 ZIP</button>
+        <button id="to-images" type="button" hidden>转为 PNG → 图片工具箱</button>
         <p id="result" role="status"></p>
-        <small>适合普通文档。表单、书签和数字签名可能无法保留。大文件建议分批处理。</small>
+        <small>适合普通文档。表单、书签和数字签名可能无法保留。拆分和导出 PNG 可在支持的浏览器逐页写入 ZIP。</small>
       </div>
     </fieldset>
 <style is:global>
@@ -39,5 +42,20 @@
 .pdf #page-summary:empty{display:none}
 .pdf #docs article{padding:14px;background:var(--code);margin-top:12px;border-radius:16px;display:flex;gap:7px;flex-wrap:wrap}
 .pdf #docs strong{width:100%;overflow-wrap:anywhere;font-size:14px}
+.pdf #docs strong img{width:48px;height:48px;object-fit:contain;border-radius:8px;background:var(--glass-solid);vertical-align:middle;margin-right:10px}
 .pdf #docs input{flex:1;min-width:120px}
+.pdf .panel:has(#docs article) .drop{min-height:108px;padding:12px}
+.pdf #docs .page-board{width:100%;min-width:0;padding-top:10px;border-top:1px solid var(--line)}
+.pdf #docs .page-board .row{gap:6px;margin-bottom:8px}
+.pdf #docs .page-board button{padding:7px 9px;background:var(--glass-solid)}
+.pdf .page-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(115px,100%),1fr));gap:8px;margin-top:10px}
+.pdf .page-tile{max-width:170px;cursor:grab;text-align:center;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;align-content:start}
+.pdf .page-tile :is(.thumbnail,small){grid-column:1/-1}
+.pdf .thumbnail{background:var(--note);border:1px solid var(--line);border-radius:10px;height:146px;display:grid;place-items:center;overflow:hidden;color:var(--muted);padding:6px}
+.pdf .thumbnail canvas{max-width:100%;max-height:132px;box-shadow:0 2px 6px #0002}
+.pdf .page-tile:hover .thumbnail{border-color:var(--accent)}
+.pdf #docs .page-tile button{padding:8px 0}
+.pdf .panel [hidden]{display:none!important}
+.pdf #stream-save{color:var(--accent);border-color:var(--accent)}
+@media(max-width:480px){.pdf #docs article{padding:9px}.pdf #docs article>button{padding:9px}.pdf #docs input{flex-basis:100%}}
 </style>

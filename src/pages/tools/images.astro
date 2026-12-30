@@ -1,18 +1,18 @@
 ---
-import ImageForm from '../../components/ImageForm.astro';
+import FileWorkspace from '../../components/FileWorkspace.astro';
 import PageHead from '../../components/PageHead.astro';
 import Base from '../../layouts/Base.astro';
 import '../../styles/utility.css';
 ---
 <Base title="图片工具箱" description="浏览器本地批量压缩、裁剪、缩放和转换图片。">
-  <section class="tool-page utility pictures">
+  <section class="tool-page utility">
     <PageHead tool="images" title="图片工具箱" desc="批量压缩、裁剪、转格式，或把截图拼成长图。重新编码后不带原始 EXIF。" local>
       <a class="head-link" href="/tools/ai/#mask">检查图片或打码 →</a>
     </PageHead>
-    <ImageForm />
+    <FileWorkspace start="images" />
   </section>
 </Base>
 <script>
-  import { mount } from '../../lib/images';
-  mount(document);
+  import { workspace } from '../../lib/file-workspace';
+  workspace(document.querySelector<HTMLElement>('.file-workspace')!);
 </script>
