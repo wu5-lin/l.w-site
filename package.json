@@ -18,6 +18,7 @@
     "@techstark/opencv-js": "4.11.0-release.1",
     "@yusufceng1z/ding": "^0.0.9",
     "astro": "^7.4.10",
+    "fast-png": "^8.0.0",
     "fflate": "^0.8.4",
     "katex": "0.19.1",
     "pdf-lib": "^1.17.1",

@@ -15,7 +15,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
   const list=root.querySelector('#docs')!;
   const submit=root.querySelector<HTMLButtonElement>('#export')!;
   const status=root.querySelector('#result')!;
-  const docs:(Source & {count:number,range:string})[]=[];
+  const docs:(Source & {count:number,range:string,deep:boolean})[]=[];
   const bar=root.querySelector<HTMLElement>('.pdf-task')!;
   const meter=bar.querySelector('progress')!;
   const label=bar.querySelector('span')!;
@@ -101,7 +101,8 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
       }
     });
     submit.disabled=!total||!!error;
-    disk.hidden=!picker||mode.value==='pdf';
+    disk.hidden=!picker;
+    disk.textContent=mode.value==='pdf'?'直接存到磁盘 · 分块写入 PDF':'直接存到磁盘 · 逐页写入 ZIP';
     disk.disabled=submit.disabled;
     transfer.hidden=!send||!docs.length;
     transfer.disabled=submit.disabled;
@@ -140,6 +141,12 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
       const row=document.createElement('article');
       const title=document.createElement('strong');
       title.textContent=entry.file.name+' · '+entry.count+' 页';
+      if(entry.deep){
+        const badge=document.createElement('span');
+        badge.className='png-depth';
+        badge.textContent='16 位 PNG';
+        title.append(badge);
+      }
       if(entry.file.type.startsWith('image/')){
         const preview=new Image();
         preview.loading='lazy';
@@ -196,9 +203,12 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
         const source={file,id:++serial};
         label.textContent='正在读取 '+(i+1)+' / '+selected.length+' 份文件';
         try{
-          const count=await dispatch({action:'inspect',source}) as number;
+          const [count,depth]=await Promise.all([
+            dispatch({action:'inspect',source}) as Promise<number>,
+            file.type==='image/png'?file.slice(24,25).arrayBuffer().then(b=>new Uint8Array(b)[0]).catch(()=>0):0
+          ]);
           if(signal.aborted)return;
-          docs.push({...source,count,range:defaultRange});
+          docs.push({...source,count,range:defaultRange,deep:depth===16});
         }catch(error){
           if(signal.aborted)return;
           errors.push(file.name+(file.type.startsWith('image/')?' · '+(error as Error).message:' 无法读取，可能已加密、损坏或没有页面。'));
@@ -295,6 +305,10 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
       if(!(part instanceof Blob))throw Error('写入数据不完整');
       await writer.write(part);
       signal.throwIfAborted();
+      if(format==='pdf'){
+        bytes+=part.size;
+        label.textContent='已写入 '+bytes.toLocaleString()+' 字节 · '+meter.value+' / '+total+' 页';
+      }
     }
     async function write(page:number,blob:Blob){
       signal.throwIfAborted();
@@ -308,13 +322,15 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
     let reused=false;
     try{
       if(stream){
-        label.textContent='请选择 ZIP 保存位置…';
-        const handle=await picker!.call(window,{suggestedName:name,types:[{description:'ZIP',accept:{'application/zip':['.zip']}}]});
+        label.textContent='请选择保存位置…';
+        const type=format==='pdf'?{description:'PDF',accept:{'application/pdf':['.pdf']}}:
+          {description:'ZIP',accept:{'application/zip':['.zip']}};
+        const handle=await picker!.call(window,{suggestedName:name,types:[type]});
         signal.throwIfAborted();
         writer=await handle.createWritable();
         signal.throwIfAborted();
       }
-      let data:Blob;
+      let data:Blob|undefined;
       if(format==='png'){
         const key=JSON.stringify([window.devicePixelRatio,jobs.map(j=>[j.id,j.pages])]);
         if(!images&&previous?.key===key){
@@ -373,19 +389,27 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
           }
         }
         data=await dispatch({action:'finish',pages:total}) as Blob;
+      }else if(writer){
+        let part=await dispatch({action:'merge',jobs});
+        while(part instanceof Blob){
+          await append(part);
+          part=await dispatch({action:'next'});
+        }
+        if(part!==0)throw Error('PDF 写入不完整。');
       }else{
         data=await dispatch({action:'export',jobs}) as Blob;
       }
       signal.throwIfAborted();
       if(writer){
-        await append(data);
+        if(data)await append(data);
         cancelButton.disabled=true;
         label.textContent='正在完成磁盘写入…';
         await writer.close();
         writer=undefined;
-        status.textContent='已保存 ZIP，共 '+total+' 页。';
+        status.textContent='已保存 '+(format==='pdf'?'PDF':'ZIP')+'，共 '+total+' 页。';
         return;
       }
+      if(!data)throw Error('没有导出数据');
       const link=document.createElement('a');
       link.href=URL.createObjectURL(data);
       link.download=name;
@@ -394,7 +418,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
       status.textContent=(reused?'已复用上次导出，共 ':'已生成 ')+total+' 页，已请求下载。';
     }catch(e){
       if(writer)await writer.abort().catch(()=>{});
-      if(!signal.aborted&&format!=='pdf'&&!images)await dispatch({action:'discard'}).catch(()=>{});
+      if(!signal.aborted&&(stream||format!=='pdf')&&!images)await dispatch({action:'discard'}).catch(()=>{});
       if(!signal.aborted)status.textContent=(e as Error).name==='AbortError'?'已取消保存。':'未能导出 · '+(e as Error).message;
     }
     finally{

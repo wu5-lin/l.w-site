@@ -12,7 +12,7 @@
           <input id="files" disabled type="file" multiple accept=".pdf,application/pdf,image/jpeg,image/png,image/webp" />
         </label>
         <div id="docs"></div>
-        <p id="image-note" hidden>PNG 保留透明度，普通 JPEG 直接嵌入，可能包含拍摄位置等 EXIF 信息。WebP 和需转向的照片按显示方向转成 PNG。仅处理静态画面。</p>
+        <p id="image-note" hidden>直接合并支持 16 位 PNG，保留原始位深和透明度。转为页面 PNG 时按屏幕色深输出。普通 JPEG 直接嵌入，可能包含拍摄位置等 EXIF 信息。WebP 和需转向的照片按显示方向转成 PNG。仅处理静态画面。</p>
         <p>点「排页」查看缩略图。页码留空保留全部页。输入 3,1,5-7 可重排或提取页面，5-1 可倒序。</p>
       </div>
       <div class="panel side">
@@ -29,7 +29,7 @@
         <button id="stream-save" type="button" hidden>直接存到磁盘 · 逐页写入 ZIP</button>
         <button id="to-images" type="button" hidden>转为 PNG → 图片工具箱</button>
         <p id="result" role="status"></p>
-        <small>适合普通文档。表单、书签和数字签名可能无法保留。拆分和导出 PNG 可在支持的浏览器逐页写入 ZIP。</small>
+        <small>适合普通文档。表单、书签和数字签名可能无法保留。大文件可选直接存到磁盘，分块写入 PDF 或 ZIP。</small>
       </div>
     </fieldset>
 <style is:global>
@@ -42,6 +42,7 @@
 .pdf #page-summary:empty{display:none}
 .pdf #docs article{padding:14px;background:var(--code);margin-top:12px;border-radius:16px;display:flex;gap:7px;flex-wrap:wrap}
 .pdf #docs strong{width:100%;overflow-wrap:anywhere;font-size:14px}
+.pdf .png-depth{display:inline-block;margin-left:8px;padding:3px 8px;border-radius:8px;background:var(--pill);color:var(--accent);font-size:12px}
 .pdf #docs strong img{width:48px;height:48px;object-fit:contain;border-radius:8px;background:var(--glass-solid);vertical-align:middle;margin-right:10px}
 .pdf #docs input{flex:1;min-width:120px}
 .pdf .panel:has(#docs article) .drop{min-height:108px;padding:12px}

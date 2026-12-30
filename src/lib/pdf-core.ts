@@ -1,3 +1,5 @@
+import {mergePdf} from './pdf-stream.ts';
+import {addPng16} from './png16.ts';
 import {PDFDocument} from 'pdf-lib';
 import {Zip,ZipPassThrough} from 'fflate';
 
@@ -5,7 +7,8 @@ export type Source={id:number,file:File};
 export type Job=Source & {pages:number[]};
 export type Request=
   | {action:'inspect'|'image',source:Source}
-  | {action:'export',jobs:Job[]}
+  | {action:'export'|'merge',jobs:Job[]}
+  | {action:'next'}
   | {action:'png',page:number,blob:Blob,stream?:boolean}
   | {action:'split',source:Source,index:number,page:number,stream?:boolean}
   | {action:'finish',pages:number}
@@ -52,7 +55,7 @@ async function rasterPng(file:File){
 async function imagePage(file:File){
   const doc=await PDFDocument.create();
   const bytes=file.type==='image/webp'?undefined:new Uint8Array(await file.arrayBuffer());
-  if(file.type==='image/png'&&bytes?.[24]===16)throw Error('不支持 16 位 PNG，已停止以避免降低位深');
+  if(file.type==='image/png'&&bytes?.[24]===16)return addPng16(doc,bytes);
   const image=bytes&&file.type==='image/png'?await doc.embedPng(bytes):
     bytes&&file.type==='image/jpeg'&&!oriented(bytes)?await doc.embedJpg(bytes):
     await doc.embedPng(await rasterPng(file));
@@ -98,12 +101,25 @@ function pageArchive(stream=false){
 // One session per open workspace. Files travel by structured clone, parsed documents stay here.
 export function createSession(signal?:AbortSignal){
   let archive:ReturnType<typeof pageArchive>|undefined;
+  let merge:ReturnType<typeof mergePdf>|undefined;
   const docs=new Map<number,PDFDocument>();
+  const sizes=new Map<number,number>();
+  let used=0;
+  function forget(id:number){
+    used-=sizes.get(id)??0;
+    sizes.delete(id);
+    docs.delete(id);
+  }
   async function load({id,file}:Source){
     const cached=docs.get(id);
     if(cached)return cached;
     const doc=file.type.startsWith('image/')?await imagePage(file):await PDFDocument.load(await file.arrayBuffer());
     if(!doc.getPageCount())throw Error('文档没有页面');
+    const page=doc.getPage(0);
+    const cost=file.type.startsWith('image/')?Math.max(file.size,page.getWidth()*page.getHeight()*8):file.size;
+    while(docs.size&&(used+cost>48*1024*1024||docs.size>=12))forget(docs.keys().next().value!);
+    used+=cost;
+    sizes.set(id,cost);
     docs.set(id,doc);
     return doc;
   }
@@ -121,7 +137,22 @@ export function createSession(signal?:AbortSignal){
         part.addPage((await part.copyPages(doc,[request.index]))[0]);
         return archive.append(request.page,await part.save(),'pdf');
       }
-      case 'discard': archive=undefined;return 0;
+      case 'discard': archive=undefined;merge=undefined;return 0;
+      case 'merge':
+      case 'next': {
+        if(request.action==='merge'){
+          merge=mergePdf(request.jobs,async job=>{
+            const doc=await load(job);
+            forget(job.id);
+            return doc;
+          },progress,signal);
+        }
+        if(!merge)throw Error('PDF 写入已中断，请重试。');
+        const part=await merge.next();
+        if(!part.done)return part.value;
+        merge=undefined;
+        return 0;
+      }
       case 'finish':
         if(!archive)throw Error('打包任务已中断，请重试。');
         try{return archive.finish(request.pages)}
