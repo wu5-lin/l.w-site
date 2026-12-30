@@ -36,3 +36,24 @@ test('PDF worker preserves order, duplicate pages, split order and reload after 
   const fresh=await createSession()({action:'export',jobs,split:false},()=>{});
   assert.deepEqual(await widths(await fresh.arrayBuffer()),expected);
 });
+
+test('streamed PNG archive preserves bytes and order and rejects interrupted sessions',async()=>{
+  const run=createSession();
+  const pages=[new Blob(['first']),new Blob(['second']),new Blob(['first'])];
+  const append=(page,blob)=>run({action:'png',page,blob});
+  await assert.rejects(append(2,pages[1]));
+  await append(1,pages[0]);
+  await assert.rejects(append(3,pages[1]));
+  await run({action:'discard'});
+  await assert.rejects(run({action:'finish',pages:1}));
+  await append(1,pages[1]);
+  await assert.rejects(run({action:'finish',pages:2}));
+  for(const [i,part] of pages.entries())assert.equal(await append(i+1,part),i+1);
+  const zip=await run({action:'finish',pages:pages.length});
+  const files=unzipSync(new Uint8Array(await zip.arrayBuffer()));
+  assert.deepEqual(Object.keys(files),['0001.png','0002.png','0003.png']);
+  for(const [i,data] of Object.values(files).entries()){
+    assert.deepEqual(data,new Uint8Array(await pages[i].arrayBuffer()));
+  }
+  await assert.rejects(run({action:'finish',pages:3}));
+});

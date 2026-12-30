@@ -1,12 +1,14 @@
 import {PDFDocument} from 'pdf-lib';
-import {zipSync} from 'fflate';
+import {zipSync,Zip,ZipPassThrough} from 'fflate';
 
 export type Source={id:number,file:File};
 export type Job=Source & {pages:number[]};
 export type Request=
   | {action:'inspect'|'image',source:Source}
   | {action:'export',jobs:Job[],split:boolean}
-  | {action:'pack',parts:Blob[]};
+  | {action:'png',page:number,blob:Blob}
+  | {action:'finish',pages:number}
+  | {action:'discard'};
 
 async function imagePage(file:File){
   const bitmap=await createImageBitmap(file);
@@ -34,8 +36,36 @@ function blob(bytes:Uint8Array,type='application/pdf'){
   return new Blob([bytes as Uint8Array<ArrayBuffer>],{type});
 }
 
+// ZIP_STORED avoids recompressing PNGs. Consume each page before the next one
+// arrives instead of allocating both a full set of byte arrays and a final ZIP.
+function pngArchive(){
+  const chunks:Blob[]=[];
+  let count=0,complete=false;
+  const zip=new Zip((error,data,final)=>{
+    if(error)throw error;
+    chunks.push(new Blob([data as Uint8Array<ArrayBuffer>]));
+    complete=final;
+  });
+  return {
+    async append(page:number,blob:Blob){
+      if(page!==count+1)throw Error('导出顺序异常，请重新生成。');
+      const file=new ZipPassThrough(String(page).padStart(4,'0')+'.png');
+      zip.add(file);
+      file.push(new Uint8Array(await blob.arrayBuffer()),true);
+      return ++count;
+    },
+    finish(pages:number){
+      if(count!==pages)throw Error('导出页数不完整，请重新生成。');
+      zip.end();
+      if(!complete)throw Error('图片打包失败。');
+      return new Blob(chunks,{type:'application/zip'});
+    },
+  };
+}
+
 // One session per open workspace. Files travel by structured clone, parsed documents stay here.
 export function createSession(signal?:AbortSignal){
+  let archive:ReturnType<typeof pngArchive>|undefined;
   const docs=new Map<number,PDFDocument>();
   async function load({id,file}:Source){
     const cached=docs.get(id);
@@ -49,14 +79,15 @@ export function createSession(signal?:AbortSignal){
     switch(request.action){
       case 'inspect': return (await load(request.source)).getPageCount();
       case 'image': return blob(await (await load(request.source)).save());
-      case 'pack': {
-        const parts:Record<string,Uint8Array>={};
-        for(const [i,file] of request.parts.entries()){
-          signal?.throwIfAborted();
-          parts[String(i+1).padStart(4,'0')+'.png']=new Uint8Array(await file.arrayBuffer());
-        }
-        return blob(zipSync(parts,{level:0}),'application/zip');
-      }
+      case 'png':
+        if(request.page===1)archive=pngArchive();
+        if(!archive)throw Error('打包任务已中断，请重试。');
+        return archive.append(request.page,request.blob);
+      case 'discard': archive=undefined;return 0;
+      case 'finish':
+        if(!archive)throw Error('打包任务已中断，请重试。');
+        try{return archive.finish(request.pages)}
+        finally{archive=undefined}
       case 'export': {
         const result=await PDFDocument.create();
         const parts:Record<string,Uint8Array>={};

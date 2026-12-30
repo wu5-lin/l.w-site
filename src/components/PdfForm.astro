@@ -22,10 +22,7 @@
             <option value="png">每页一张 PNG · ZIP</option>
           </select>
         </label>
-        <label id="png-options" hidden>
-          <input id="png-classic" type="checkbox" /> 使用原版渲染
-          <small>默认后台渲染。若细线、字体或图像与旧版有差异，可勾选后重新导出。</small>
-        </label>
+        <small id="png-options" hidden>按原版画质导出，最长边不超过 4096 像素。相同文件与页码再次导出时，可复用本次会话的下载包。</small>
         <p id="page-summary" aria-live="polite"></p>
         <button id="export" class="primary" disabled>生成并下载</button>
         <p id="result" role="status"></p>
@@ -37,7 +34,6 @@
 .pdf .pdf-task progress{flex:1;min-width:56px;width:80px;height:10px;accent-color:var(--accent)}
 .pdf .pdf-task button{padding:7px 14px;margin-left:auto;color:var(--accent);background:var(--pill);border:1px solid var(--line);font:inherit;border-radius:999px;cursor:pointer}
 .pdf #png-options[hidden]{display:none}
-.pdf #png-options small{display:block;margin-top:5px}
 .pdf #page-summary{color:var(--accent);font-size:14px;font-weight:600}
 .pdf #docs input[aria-invalid=true]{border-color:var(--accent)}
 .pdf #page-summary:empty{display:none}

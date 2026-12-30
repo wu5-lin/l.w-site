@@ -1,7 +1,6 @@
 import {taskLane} from './task-lane';
 import type {Request,Job,Source,createSession} from './pdf-core';
 import { pageRange, pageCount } from './page-range';
-import rendererSrc from 'pdfjs-dist/build/pdf.renderer.min.mjs?worker&url';
 import worker from 'pdfjs-dist/build/pdf.worker.min.mjs?worker&url';
 
 export function mount(root:Document | HTMLElement, initial:File[]=[]){
@@ -16,7 +15,27 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   const label=bar.querySelector('span')!;
   const summary=root.querySelector('#page-summary')!;
   const mode=root.querySelector<HTMLSelectElement>('#mode')!;
-  const classic=root.querySelector<HTMLInputElement>('#png-classic')!;
+  // Keep one completed export in this workspace only. PDF rasterization may depend
+  // on page order, loaded fonts and display scale. Never mix pages between renders.
+  let previous:{key:string,data:Blob}|undefined;
+  const prepare=()=>import('pdfjs-dist');
+  let warm:import('pdfjs-dist').PDFWorker|undefined;
+  function releaseWarm(){
+    warm?.destroy();
+    warm=undefined;
+  }
+  function warmup(){
+    if(mode.value!=='png'||!docs.length){releaseWarm();return}
+    if(warm)return;
+    const signal=controller.signal;
+    void prepare().then(pdfjs=>{
+      if(signal.aborted||area.disabled||mode.value!=='png'||!docs.length||warm)return;
+      pdfjs.GlobalWorkerOptions.workerSrc=worker;
+      const instance=new pdfjs.PDFWorker();
+      warm=instance;
+      instance.promise.catch(()=>{if(warm===instance)releaseWarm()});
+    }).catch(()=>{ /* Normal export retries on demand. */ });
+  }
   const options=root.querySelector<HTMLElement>('#png-options')!;
   let serial=0;
   let controller=new AbortController();
@@ -53,6 +72,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   }
   bar.querySelector('button')!.onclick=()=>{
     controller.abort();
+    releaseWarm();
     controller=new AbortController();
     run=undefined;
     display();
@@ -61,6 +81,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   };
   function validate(){
     options.hidden=mode.value!=='png';
+    warmup();
     let total=0,error='';
     const inputs=list.querySelectorAll('input');
     docs.forEach(({range,count,file},i)=>{
@@ -116,6 +137,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
           docs.splice(i,1);
           if(j!==2) docs.splice(target,0,entry);
           if(j===2){
+            previous=undefined;
             controller.abort();
             controller=new AbortController();
             run=undefined;
@@ -137,6 +159,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   files.onchange=()=>read(Array.from(files.files||[]));
   async function read(selected:File[]){
     if(!selected.length||area.disabled)return;
+    previous=undefined;
     files.value='';
     const signal=begin('正在读取文件…',selected.length);
     const errors:string[]=[];
@@ -156,54 +179,67 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
       }
       display();
       status.textContent=errors.join(' ');
-    }finally{if(!signal.aborted)finish()}
+    }finally{if(!signal.aborted){finish();warmup()}}
   }
 
-  async function pngPages(job:Job,parts:Blob[],signal:AbortSignal,
-    pdfjs:typeof import('pdfjs-dist'), renderer:import('pdfjs-dist').PDFWorker,disableWorkerRendering:boolean){
+  async function pngPages(job:Job,offset:number,signal:AbortSignal,
+    pdfjs:typeof import('pdfjs-dist'), renderer:import('pdfjs-dist').PDFWorker){
     signal.throwIfAborted();
     const file=job.file.type.startsWith('image/')?await dispatch({action:'image',source:job}) as Blob:job.file;
     const data=await file.arrayBuffer();
     signal.throwIfAborted();
-    const task=pdfjs.getDocument({data,useSystemFonts:true,worker:renderer,disableWorkerRendering});
+    const task=pdfjs.getDocument({data,useSystemFonts:true,worker:renderer,disableWorkerRendering:true});
     const canvas=document.createElement('canvas');
+    let writing:Promise<void>=Promise.resolve();
     const cancel=()=>{void task.destroy().catch(()=>{})};
     signal.addEventListener('abort',cancel,{once:true});
     try{
       const pdf=await task.promise;
-      // toBlob snapshots the canvas synchronously. Overlap one encode with the next render.
-      let encoding:Promise<Blob|null>|undefined;
+      // Snapshot in draw order. Bound pending PNGs and drain the oldest first,
+      // keeping a single ZIP write in flight even if the browser encodes out of order.
+      const pending:Promise<Blob|null>[]=[];
       async function flush(){
-        if(!encoding)return;
-        const blob=await encoding;
+        const blob=await pending.shift();
         signal.throwIfAborted();
         if(!blob)throw Error('图片转换失败，请减少导出页数。');
-        parts.push(blob);
-        update(parts.length);
-        encoding=undefined;
-      }
-      for(const index of job.pages){
+        await writing;
         signal.throwIfAborted();
-        const page=await pdf.getPage(index+1);
+        const page=++offset;
+        writing=dispatch({action:'png',page,blob}).then(()=>{
+          if(!signal.aborted)update(page);
+        });
+        // Observe a failed write even if a subsequent render fails before the next flush.
+        void writing.catch(()=>{});
+      }
+      // Preload only the next page descriptor. Draw in order on the same canvas:
+      // concurrent rasterization can change the output of documents sharing fonts.
+      let next=pdf.getPage(job.pages[0]+1);
+      for(let i=0;i<job.pages.length;i++){
+        signal.throwIfAborted();
+        const page=await next;
+        if(i+1<job.pages.length){
+          next=pdf.getPage(job.pages[i+1]+1);
+          void next.catch(()=>{}); // Still awaited on the next iteration unless cancelled.
+        }
         try{
           const size=page.getViewport({scale:1});
           const viewport=page.getViewport({scale:Math.min(2,4096/Math.max(size.width,size.height))});
           canvas.width=Math.ceil(viewport.width);
           canvas.height=Math.ceil(viewport.height);
           const render=page.render({canvas,viewport});
-          label.textContent=(render.isWorkerRendering?'后台渲染':'正在渲染')+'第 '+(parts.length+(encoding?2:1))+' / '+meter.max+' 页';
+          label.textContent='正在渲染第 '+(offset+pending.length+1)+' / '+meter.max+' 页';
           await render.promise;
-          await flush();
           signal.throwIfAborted();
-          encoding=new Promise<Blob|null>(resolve=>canvas.toBlob(resolve));
-          if(canvas.width*canvas.height>8_000_000)await flush();
+          pending.push(new Promise<Blob|null>(resolve=>canvas.toBlob(resolve)));
+          const keep=canvas.width*canvas.height>4_000_000?0:2;
+          while(pending.length>keep)await flush();
         }finally{page.cleanup()}
       }
-      await flush();
+      while(pending.length)await flush();
     }finally{
       signal.removeEventListener('abort',cancel);
       canvas.width=canvas.height=0;
-      if(!signal.aborted)await task.destroy();
+      if(!signal.aborted)await Promise.all([task.destroy(),writing]);
     }
   }
 
@@ -212,48 +248,34 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
     const jobs=docs.map(({id,file,range,count})=>({id,file,pages:pageRange(range,count)}));
     const total=jobs.reduce((sum,j)=>sum+j.pages.length,0);
     const format=mode.value;
-    let usedClassic=false;
     const signal=begin('正在处理 '+total+' 页…',total);
+    let reused=false;
     try{
       let data:Blob;
       if(format==='png'){
-        const parts:Blob[]=[];
-        const pdfjs=await import('pdfjs-dist');
-        signal.throwIfAborted();
-        pdfjs.GlobalWorkerOptions.workerSrc=worker;
-        pdfjs.GlobalWorkerOptions.rendererSrc=rendererSrc;
-        const renderer=new pdfjs.PDFWorker();
-        let port:Worker|undefined;
-        try{
-          if(!classic.checked&&jobs.length>1&&typeof OffscreenCanvas!=='undefined'){
-            try{
-              port=new Worker(rendererSrc,{type:'module'});
-              pdfjs.GlobalWorkerOptions.rendererPorts=[port];
-            }catch{ /* PDF.js can also initialize its own renderer. */ }
-          }
-          for(const job of jobs){
-            const start=parts.length;
-            try{
-              await pngPages(job,parts,signal,pdfjs,renderer,classic.checked);
-            }catch(error){
-              if(signal.aborted||classic.checked)throw error;
-              // A worker failure midway must not duplicate already rendered pages.
-              usedClassic=true;
-              parts.length=start;
-              update(start);
-              await pngPages(job,parts,signal,pdfjs,renderer,true);
+        const key=JSON.stringify([window.devicePixelRatio,jobs.map(j=>[j.id,j.pages])]);
+        if(previous?.key===key){
+          data=previous.data;
+          reused=true;
+        }else{
+          previous=undefined;
+          let offset=0;
+          const pdfjs=await prepare();
+          signal.throwIfAborted();
+          pdfjs.GlobalWorkerOptions.workerSrc=worker;
+          const renderer=warm??new pdfjs.PDFWorker();
+          warm=undefined;
+          try{
+            for(const job of jobs){
+              await pngPages(job,offset,signal,pdfjs,renderer);
+              offset+=job.pages.length;
             }
-          }
-        }finally{
-          if(port){
-            pdfjs.GlobalWorkerOptions.rendererPorts=pdfjs.GlobalWorkerOptions.rendererPorts.filter(p=>p!==port);
-            port.terminate();
-          }
-          renderer.destroy();
+          }finally{renderer.destroy()}
+          signal.throwIfAborted();
+          label.textContent='正在打包图片…';
+          data=await dispatch({action:'finish',pages:total}) as Blob;
+          if(!signal.aborted&&data.size<=64*1024*1024)previous={key,data};
         }
-        signal.throwIfAborted();
-        label.textContent='正在打包图片…';
-        data=await dispatch({action:'pack',parts}) as Blob;
       }else{
         data=await dispatch({action:'export',jobs,split:format==='split'}) as Blob;
       }
@@ -263,13 +285,18 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
       link.download=format==='pdf'?'整理文档.pdf':format==='png'?'页面图片.zip':'拆分文档.zip';
       link.click();
       setTimeout(()=>URL.revokeObjectURL(link.href),60000);
-      status.textContent='已生成 '+total+' 页，已请求下载。'+(usedClassic?'部分文档已回退到原版渲染。':'');
-    }catch(e){if(!signal.aborted)status.textContent='未能导出 · '+(e as Error).message}
+      status.textContent=(reused?'已复用上次导出，共 ':'已生成 ')+total+' 页，已请求下载。';
+    }catch(e){
+      if(!signal.aborted&&format==='png')await dispatch({action:'discard'}).catch(()=>{});
+      if(!signal.aborted)status.textContent='未能导出 · '+(e as Error).message;
+    }
     finally{if(!signal.aborted)finish()}
   };
   if(initial.length)void read(initial);
   return ()=>{
     controller.abort();
+    previous=undefined;
+    releaseWarm();
     window.removeEventListener('hashchange',applyTask);
   };
 }
