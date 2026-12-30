@@ -1,5 +1,6 @@
 // Each lane accepts one job at a time and reuses its worker for the batch.
-export function taskLane<I,O>(start:()=>Worker, fallback:(input:I)=>Promise<O>, signal:AbortSignal){
+export function taskLane<I,O>(start:()=>Worker, fallback:(input:I)=>Promise<O>, signal:AbortSignal,
+  onProgress?:(value:number)=>void){
   let worker:Worker|undefined;
   try{worker=start()}catch{ /* Worker unavailable or blocked by policy. */ }
   let rejectPending:((error:unknown)=>void)|undefined;
@@ -24,6 +25,7 @@ export function taskLane<I,O>(start:()=>Worker, fallback:(input:I)=>Promise<O>, 
       worker!.onerror=e=>{e.preventDefault();retry()};
       worker!.onmessageerror=retry;
       worker!.onmessage=({data})=>{
+        if(typeof data.progress==="number"){onProgress?.(data.progress);return}
         rejectPending=undefined;
         if(data.unsupported)retry();
         else if(data.error)reject(new Error(data.error));

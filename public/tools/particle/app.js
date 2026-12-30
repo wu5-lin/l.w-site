@@ -114,12 +114,23 @@ function clearBatch(){
   $("batchBlock").hidden=true;
 }
 
-function invalidate(){
+// Retain plain pixel measurements only. OpenCV Mats are always freed after rendering.
+let previewData = null;
+let revision = 0;
+function previewKey(p, rect) {
+  return JSON.stringify([revision, imageRequest, rect, p]);
+}
+
+function invalidate(keepPreview = false){
+  if (!keepPreview) {
+    ++revision;
+    previewData = null;
+  }
   if(lastResults) $("status").textContent="参数或子图已更改，请重新分析。";
   lastResults=null;
   for(const id of ["stats","chartBlock","fitInfo","tableBlock","labLinks","previewBadge"]) $(id).hidden=true;
   $("annotated").disabled=$("compare").disabled=true;
-  if(imgLoaded) dstCanvas.getContext("2d").clearRect(0,0,dstCanvas.width,dstCanvas.height);
+  if(imgLoaded && !keepPreview) dstCanvas.getContext("2d").clearRect(0,0,dstCanvas.width,dstCanvas.height);
 }
 
 function resetWorkspace(sample){
@@ -603,12 +614,12 @@ function fillLabelZeros(mat, iters) {
   const n = rows * cols;
   // 只处理"空洞"像素(<=0), 避免每轮都全图扫描+整块拷贝。
   // 6.75MP 图上原实现要 3 次全图扫描, 这里降为只扫空洞(晶界像素约占 3~5%)。
-  let holes = [];
+  const holes = [];
   for (let i = 0; i < n; i++) if (d[i] <= 0) holes.push(i);
-  const copy = new Int32Array(n);
+  // Stage changes until the whole round is read, preserving simultaneous updates.
+  const values = new Int32Array(holes.length);
   for (let it = 0; it < iters && holes.length; it++) {
-    copy.set(d);
-    const next = [];
+    let pos = 0;
     for (const i of holes) {
       const y = (i / cols) | 0, x = i - y * cols;
       const y0 = y > 0 ? y - 1 : 0, y1 = y < rows - 1 ? y + 1 : rows - 1;
@@ -617,14 +628,19 @@ function fillLabelZeros(mat, iters) {
       for (let yy = y0; yy <= y1; yy++) {
         const r2 = yy * cols;
         for (let xx = x0; xx <= x1; xx++) {
-          const v = copy[r2 + xx];
+          const v = d[r2 + xx];
           if (v > best) best = v;
         }
       }
-      if (best > 0) d[i] = best; else next.push(i);
+      values[pos++] = best;
     }
-    if (next.length === holes.length) break;   // 一轮下来没有任何变化, 提前结束
-    holes = next;
+    let remaining = 0;
+    for (let j = 0; j < holes.length; j++) {
+      if (values[j] > 0) d[holes[j]] = values[j];
+      else holes[remaining++] = holes[j];
+    }
+    if (remaining === holes.length) break;
+    holes.length = remaining;
   }
 }
 
@@ -711,7 +727,7 @@ function measureContour(c, p, W, H) {
  * 逐个在各自 bbox 内二值化再 findContours: 分水岭后的区域彼此紧邻,
  * 若整图一次性求外轮廓, 相邻晶粒会被连成一整片。 */
 function extractByLabel(labelMat, p, W, H, out, skipLabel) {
-  const mk = labelMat.data32S;
+  let mk = labelMat.data32S;
   const n = W * H;
   let maxLab = 0;
   for (let i = 0; i < n; i++) { const v = mk[i]; if (v > maxLab) maxLab = v; }
@@ -737,6 +753,8 @@ function extractByLabel(labelMat, p, W, H, out, skipLabel) {
     if (area[v] < p.minArea || maxX[v] < 0) continue;
     const bw = maxX[v] - minX[v] + 1, bh = maxY[v] - minY[v] + 1;
     const mask = new cv.Mat(bh, bw, cv.CV_8UC1, new cv.Scalar(0));
+    // Allocating a Mat may grow the WASM heap and detach earlier views.
+    mk = labelMat.data32S;
     const md = mask.data;
     for (let y = 0; y < bh; y++) {
       const srow = (minY[v] + y) * W + minX[v];
@@ -1096,14 +1114,32 @@ function drawContoursColored(dst, contours, keptIdx, diametersPx, dMin, dMax, co
  *   CV = 变异系数 σ/mean×100%
  *   CI95 = 均值的 95% 置信区间半宽 t(0.975,n-1)·σ/√n
  * 陶瓷文献报告晶粒尺寸惯例为 "x ± y µm"，直接用这里的 σ；样本量小时用 CI95 更有说服力。 */
-const T975 = [
-  12.706, 4.303, 3.182, 2.776, 2.571, 2.447, 2.365, 2.306, 2.262, 2.228,
-  2.201, 2.179, 2.160, 2.145, 2.131, 2.120, 2.110, 2.101, 2.093, 2.086,
-  2.080, 2.074, 2.069, 2.064, 2.060, 2.056, 2.052, 2.048, 2.045, 2.042,
-];
+// Student t density with t = sqrt(df) tan(theta) is proportional to cos(theta)^(df-1).
+// Integrate by reduction and invert the central mass. Cache the last df for recalibration.
+let lastDf = 0, lastCritical = 0;
 function tCrit975(df) {
-  if (df < 1) return NaN;
-  return df <= T975.length ? T975[df - 1] : 1.96;
+  if (!Number.isSafeInteger(df) || df < 1) return NaN;
+  if (lastDf === df) return lastCritical;
+  function integral(theta) {
+    const sin = Math.sin(theta), cos = Math.cos(theta);
+    const odd = (df - 1) % 2;
+    let value = odd ? sin : theta;
+    let term = odd ? sin * cos * cos : sin * cos;
+    for (let k = odd + 2; k < df; k += 2) {
+      value = ((k - 1) * value + term) / k;
+      term *= cos * cos;
+    }
+    return value;
+  }
+  const root = Math.sqrt(df), target = integral(Math.PI / 2) * 0.95;
+  let lo = 0, hi = 13;
+  for (let i = 0; i < 48; i++) {
+    const mid = (lo + hi) / 2;
+    if (integral(Math.atan(mid / root)) < target) lo = mid;
+    else hi = mid;
+  }
+  lastDf = df;
+  return lastCritical = (lo + hi) / 2;
 }
 
 function computeStats(diameters) {
@@ -1151,7 +1187,7 @@ async function analyze() {
   if (!imgLoaded || $("run").disabled) return;
   const request=imageRequest;
   clearTimeout(previewTimer);
-  invalidate();
+  invalidate(!!previewData);
   $("run").disabled=true;
   const status = $("status");
   status.style.color = "var(--warn)";
@@ -1173,8 +1209,14 @@ async function analyze() {
   // 拼图模式: 只分析当前选中的子图, 并套用该子图的标注屏蔽
   const rect = currentPanel();
   try {
-    s = rect ? await segment(p, panelMat(rect, buildValidMask(rect, rect.bar)), null)
-             : await segment(p);
+    const reusable = previewData?.key === previewKey(p, rect);
+    if (reusable) {
+      s = previewData;
+    } else {
+      invalidate();
+      s = rect ? await segment(p, panelMat(rect, buildValidMask(rect, rect.bar)), null)
+               : await segment(p);
+    }
     const noun = p.isGrain ? "晶粒" : "颗粒";
     if (s.diametersPx.length === 0) {
       status.style.color = "var(--bad)";
@@ -1184,10 +1226,13 @@ async function analyze() {
       return;
     }
 
-    dst = s.src.clone();
-    drawContoursColored(dst, s.contours, s.keptIdx, s.diametersPx, s.dMin, s.dMax, p.colorMode, s.labels, p.fill, s.src);
-    if (currentPanel()) { dstCanvas.width = currentPanel().w; dstCanvas.height = currentPanel().h; }
-    cv.imshow(dstCanvas, dst);
+    if (!reusable) {
+      dst = s.src.clone();
+      drawContoursColored(dst, s.contours, s.keptIdx, s.diametersPx, s.dMin, s.dMax, p.colorMode, s.labels, p.fill, s.src);
+      if (currentPanel()) { dstCanvas.width = currentPanel().w; dstCanvas.height = currentPanel().h; }
+      cv.imshow(dstCanvas, dst);
+      previewData = { key: previewKey(p, rect), diametersPx: s.diametersPx, rows: s.rows };
+    }
 
     const diameters = s.diametersPx.map((d) => d * p.unitPerPx);
     const rowsUnit = s.rows.map((row) => ({
@@ -1728,22 +1773,25 @@ function schedulePreviewImmediate(onlyPanel) {
 async function runPreview() {
   if (previewRunning) { previewPending = true; return; }
   previewRunning = true;
+  const token = revision;
   $("previewBadge").textContent = "预览更新中…";
   $("previewBadge").hidden = false;
   let s = null, dst = null;
   try {
     await waitCv();
-    if(lastResults || $("run").disabled) return;
+    if(token!==revision || lastResults || $("run").disabled) return;
     preparePanels();
     const p = readParams();
     const rect = currentPanel();
     s = rect ? await segment(p, panelMat(rect, buildValidMask(rect, rect.bar)), null)
              : await segment(p);
+    if(token!==revision || lastResults || $("run").disabled) return;
     if (s.diametersPx.length > 0) {
       if (rect) { dstCanvas.width = rect.w; dstCanvas.height = rect.h; }
       dst = s.src.clone();
       drawContoursColored(dst, s.contours, s.keptIdx, s.diametersPx, s.dMin, s.dMax, p.colorMode, s.labels, p.fill, s.src);
       cv.imshow(dstCanvas, dst);
+      previewData = { key: previewKey(p, rect), diametersPx: s.diametersPx, rows: s.rows };
       $("compare").disabled=false;
       $("previewBadge").textContent = `预览 ${s.diametersPx.length} 颗`;
       $("previewBadge").hidden = false;
@@ -1758,9 +1806,10 @@ async function runPreview() {
       ctx.font = `${fs}px Arial, sans-serif`;
       ctx.textAlign = "center"; ctx.textBaseline = "middle";
       ctx.fillText("未检测到颗粒", dstCanvas.width / 2, dstCanvas.height / 2 - fs * 0.6);
-      ctx.fillStyle = o.print?"#263349":"#b0b9c6";
+      ctx.fillStyle = "#b0b9c6";
       ctx.font = `${Math.max(12, Math.floor(fs * 0.75))}px Arial, sans-serif`;
       ctx.fillText("请调低 最小颗粒面积 / 最小圆度，或切换颗粒明暗", dstCanvas.width / 2, dstCanvas.height / 2 + fs * 0.8);
+      previewData = null;
       $("previewBadge").textContent = "未检测到";
       $("previewBadge").hidden = false;
     }
