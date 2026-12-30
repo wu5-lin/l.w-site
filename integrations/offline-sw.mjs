@@ -81,11 +81,11 @@ export async function writeServiceWorker(root) {
     packs[id] = { urls, bytes, key: 'lw-pack-' + id + '-' + hash.digest('hex').slice(0,12) };
   }
   pack('study', ['/tools/ncre3/'], STATIC_EXTRAS);
-  pack('files', ['/tools/ai/', '/tools/images/', '/tools/pdf/', '/tools/dev/'], generated.filter(url => /\/(?:pdf\.worker\.|image-worker[.-]|pdf-engine[.-]).*\.js$/.test(url)));
+  pack('files', ['/tools/ai/', '/tools/images/', '/tools/pdf/', '/tools/dev/'], generated.filter(url => /\/(?:pdf\.(?:worker|renderer)\.|image-worker[.-]|pdf-engine[.-]).*\.js$/.test(url)));
   pack('focus', ['/tools/focus/', '/tools/play/', '/links/']);
   pack('read', ['/now/', '/moments/', '/archive/', '/tools/digest/', ...postUrls],
     generated.filter(url => /\/quotes\..*\.json$/.test(url)));
-  pack('lab', ['/tools/particle/'], [vendor + 'opencv.js']);
+  pack('lab', ['/tools/particle/'], [vendor + 'opencv.js', '/tools/particle/sem-worker.js?v=1']);
 
   const runtime = readFileSync(new URL('./worker.js', import.meta.url), 'utf8');
   const hash = createHash('sha256').update(runtime).update(JSON.stringify(packs));

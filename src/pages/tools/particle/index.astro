@@ -205,6 +205,7 @@ const csp = [
         </div>
         <div class="run-zone">
           <button id="run" class="primary-btn" disabled>开始分析</button>
+          <button type="button" id="cancelAnalysis" class="ghost-btn" hidden>停止计算</button>
           <p id="status" class="status" role="status"></p>
         </div>
       </aside>
@@ -348,7 +349,8 @@ const csp = [
     </p>
   </div>
   <script is:inline src="/tools/particle/enhance-inputs.js?v=2"></script>
-  <script is:inline src="/tools/particle/app.js?v=4"></script>
+  <script is:inline src="/tools/particle/sem-core.js?v=1"></script>
+  <script is:inline src="/tools/particle/app.js?v=5"></script>
   <script>
     import { mountToaster, toast } from '@yusufceng1z/ding';
 

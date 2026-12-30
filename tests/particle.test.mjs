@@ -4,11 +4,12 @@ import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
 
 const source=readFileSync(new URL('../public/tools/particle/app.js',import.meta.url),'utf8');
+const core=readFileSync(new URL('../public/tools/particle/sem-core.js',import.meta.url),'utf8');
 const section=(from,to)=>source.slice(source.indexOf(from),source.indexOf(to,source.indexOf(from)));
 const {tCrit975,computeStats,fillLabelZeros}=runInNewContext([
-  section('function percentile(', 'function colorForRank('),
+  section('function percentile(', 'function lognormalFit('),
   section('let lastDf', 'function renderStats('),
-  section('function fillLabelZeros(', 'function grainSegment('),
+  core.slice(core.indexOf('function fillLabelZeros('),core.indexOf('function grainSegment(')),
   '({tCrit975,computeStats,fillLabelZeros})',
 ].join('\n'));
 
@@ -48,4 +49,29 @@ test('watershed label filling is simultaneous, including edges and competing lab
     fillLabelZeros({cols,rows,data32S:initial},3);
     assert.deepEqual(initial,expected);
   }
+});
+
+test('SEM worker serializes replacements and recovers after a failed measurement',async()=>{
+  const worker=readFileSync(new URL('../public/tools/particle/sem-worker.js',import.meta.url),'utf8');
+  const messages=[];
+  const self={cv:{},postMessage:m=>messages.push(m)};
+  let image;
+  const context={self,importScripts(){},createSemEngine:()=>({
+    prepare(value){image=value;return null},
+    async measure(fail){
+      await Promise.resolve();
+      if(fail)throw Error('invalid measurement');
+      return image;
+    }
+  })};
+  runInNewContext(worker,context);
+  for(const [id,action,arg] of [[1,'prepare','first'],[2,'measure',false],[3,'measure',true],
+    [4,'prepare','second'],[5,'measure',false]]){
+    self.onmessage({data:{id,action,args:[arg]}});
+  }
+  await runInNewContext('queue',context);
+  assert.deepEqual(messages.map(m=>m.id),[1,2,3,4,5]);
+  assert.equal(messages[1].result,'first');
+  assert.equal(messages[2].error,'invalid measurement');
+  assert.equal(messages[4].result,'second');
 });

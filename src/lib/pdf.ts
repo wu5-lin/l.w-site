@@ -1,6 +1,7 @@
 import {taskLane} from './task-lane';
 import type {Request,Job,Source,createSession} from './pdf-core';
 import { pageRange, pageCount } from './page-range';
+import rendererSrc from 'pdfjs-dist/build/pdf.renderer.min.mjs?worker&url';
 import worker from 'pdfjs-dist/build/pdf.worker.min.mjs?worker&url';
 
 export function mount(root:Document | HTMLElement, initial:File[]=[]){
@@ -15,6 +16,8 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   const label=bar.querySelector('span')!;
   const summary=root.querySelector('#page-summary')!;
   const mode=root.querySelector<HTMLSelectElement>('#mode')!;
+  const classic=root.querySelector<HTMLInputElement>('#png-classic')!;
+  const options=root.querySelector<HTMLElement>('#png-options')!;
   let serial=0;
   let controller=new AbortController();
   let run:ReturnType<typeof makeLane>|undefined;
@@ -57,6 +60,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
     status.textContent='已取消，可调整后重新生成。';
   };
   function validate(){
+    options.hidden=mode.value!=='png';
     let total=0,error='';
     const inputs=list.querySelectorAll('input');
     docs.forEach(({range,count,file},i)=>{
@@ -156,17 +160,28 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   }
 
   async function pngPages(job:Job,parts:Blob[],signal:AbortSignal,
-    pdfjs:typeof import('pdfjs-dist'), renderer:import('pdfjs-dist').PDFWorker){
+    pdfjs:typeof import('pdfjs-dist'), renderer:import('pdfjs-dist').PDFWorker,disableWorkerRendering:boolean){
     signal.throwIfAborted();
     const file=job.file.type.startsWith('image/')?await dispatch({action:'image',source:job}) as Blob:job.file;
     const data=await file.arrayBuffer();
     signal.throwIfAborted();
-    const task=pdfjs.getDocument({data,useSystemFonts:true,worker:renderer});
+    const task=pdfjs.getDocument({data,useSystemFonts:true,worker:renderer,disableWorkerRendering});
     const canvas=document.createElement('canvas');
     const cancel=()=>{void task.destroy().catch(()=>{})};
     signal.addEventListener('abort',cancel,{once:true});
     try{
       const pdf=await task.promise;
+      // toBlob snapshots the canvas synchronously. Overlap one encode with the next render.
+      let encoding:Promise<Blob|null>|undefined;
+      async function flush(){
+        if(!encoding)return;
+        const blob=await encoding;
+        signal.throwIfAborted();
+        if(!blob)throw Error('图片转换失败，请减少导出页数。');
+        parts.push(blob);
+        update(parts.length);
+        encoding=undefined;
+      }
       for(const index of job.pages){
         signal.throwIfAborted();
         const page=await pdf.getPage(index+1);
@@ -175,14 +190,16 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
           const viewport=page.getViewport({scale:Math.min(2,4096/Math.max(size.width,size.height))});
           canvas.width=Math.ceil(viewport.width);
           canvas.height=Math.ceil(viewport.height);
-          await page.render({canvas,viewport}).promise;
-          const blob=await new Promise<Blob|null>(resolve=>canvas.toBlob(resolve));
+          const render=page.render({canvas,viewport});
+          label.textContent=(render.isWorkerRendering?'后台渲染':'正在渲染')+'第 '+(parts.length+(encoding?2:1))+' / '+meter.max+' 页';
+          await render.promise;
+          await flush();
           signal.throwIfAborted();
-          if(!blob)throw Error('图片转换失败，请减少导出页数。');
-          parts.push(blob);
-          update(parts.length);
+          encoding=new Promise<Blob|null>(resolve=>canvas.toBlob(resolve));
+          if(canvas.width*canvas.height>8_000_000)await flush();
         }finally{page.cleanup()}
       }
+      await flush();
     }finally{
       signal.removeEventListener('abort',cancel);
       canvas.width=canvas.height=0;
@@ -195,6 +212,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
     const jobs=docs.map(({id,file,range,count})=>({id,file,pages:pageRange(range,count)}));
     const total=jobs.reduce((sum,j)=>sum+j.pages.length,0);
     const format=mode.value;
+    let usedClassic=false;
     const signal=begin('正在处理 '+total+' 页…',total);
     try{
       let data:Blob;
@@ -203,10 +221,36 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
         const pdfjs=await import('pdfjs-dist');
         signal.throwIfAborted();
         pdfjs.GlobalWorkerOptions.workerSrc=worker;
+        pdfjs.GlobalWorkerOptions.rendererSrc=rendererSrc;
         const renderer=new pdfjs.PDFWorker();
+        let port:Worker|undefined;
         try{
-          for(const job of jobs)await pngPages(job,parts,signal,pdfjs,renderer);
-        }finally{renderer.destroy()}
+          if(!classic.checked&&jobs.length>1&&typeof OffscreenCanvas!=='undefined'){
+            try{
+              port=new Worker(rendererSrc,{type:'module'});
+              pdfjs.GlobalWorkerOptions.rendererPorts=[port];
+            }catch{ /* PDF.js can also initialize its own renderer. */ }
+          }
+          for(const job of jobs){
+            const start=parts.length;
+            try{
+              await pngPages(job,parts,signal,pdfjs,renderer,classic.checked);
+            }catch(error){
+              if(signal.aborted||classic.checked)throw error;
+              // A worker failure midway must not duplicate already rendered pages.
+              usedClassic=true;
+              parts.length=start;
+              update(start);
+              await pngPages(job,parts,signal,pdfjs,renderer,true);
+            }
+          }
+        }finally{
+          if(port){
+            pdfjs.GlobalWorkerOptions.rendererPorts=pdfjs.GlobalWorkerOptions.rendererPorts.filter(p=>p!==port);
+            port.terminate();
+          }
+          renderer.destroy();
+        }
         signal.throwIfAborted();
         label.textContent='正在打包图片…';
         data=await dispatch({action:'pack',parts}) as Blob;
@@ -219,7 +263,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
       link.download=format==='pdf'?'整理文档.pdf':format==='png'?'页面图片.zip':'拆分文档.zip';
       link.click();
       setTimeout(()=>URL.revokeObjectURL(link.href),60000);
-      status.textContent='已生成 '+total+' 页，已请求下载。';
+      status.textContent='已生成 '+total+' 页，已请求下载。'+(usedClassic?'部分文档已回退到原版渲染。':'');
     }catch(e){if(!signal.aborted)status.textContent='未能导出 · '+(e as Error).message}
     finally{if(!signal.aborted)finish()}
   };
