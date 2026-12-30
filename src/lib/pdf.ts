@@ -1,3 +1,4 @@
+import {pngPool,PngWorkerError} from './png-pool';
 import {taskLane} from './task-lane';
 import type {Request,Job,Source,createSession} from './pdf-core';
 import { pageRange, pageCount } from './page-range';
@@ -183,7 +184,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   }
 
   async function pngPages(job:Job,offset:number,signal:AbortSignal,
-    pdfjs:typeof import('pdfjs-dist'), renderer:import('pdfjs-dist').PDFWorker){
+    pdfjs:typeof import('pdfjs-dist'), renderer:import('pdfjs-dist').PDFWorker,pool:ReturnType<typeof pngPool>){
     signal.throwIfAborted();
     const file=job.file.type.startsWith('image/')?await dispatch({action:'image',source:job}) as Blob:job.file;
     const data=await file.arrayBuffer();
@@ -197,10 +198,11 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
       const pdf=await task.promise;
       // Snapshot in draw order. Bound pending PNGs and drain the oldest first,
       // keeping a single ZIP write in flight even if the browser encodes out of order.
-      const pending:Promise<Blob|null>[]=[];
+      const pending:Promise<Blob|null|Error>[]=[];
       async function flush(){
         const blob=await pending.shift();
         signal.throwIfAborted();
+        if(blob instanceof Error)throw blob;
         if(!blob)throw Error('图片转换失败，请减少导出页数。');
         await writing;
         signal.throwIfAborted();
@@ -230,7 +232,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
           label.textContent='正在渲染第 '+(offset+pending.length+1)+' / '+meter.max+' 页';
           await render.promise;
           signal.throwIfAborted();
-          pending.push(new Promise<Blob|null>(resolve=>canvas.toBlob(resolve)));
+          pending.push(pool.encode(canvas).catch(error=>error));
           const keep=canvas.width*canvas.height>4_000_000?0:2;
           while(pending.length>keep)await flush();
         }finally{page.cleanup()}
@@ -259,18 +261,33 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
           reused=true;
         }else{
           previous=undefined;
-          let offset=0;
           const pdfjs=await prepare();
           signal.throwIfAborted();
           pdfjs.GlobalWorkerOptions.workerSrc=worker;
           const renderer=warm??new pdfjs.PDFWorker();
           warm=undefined;
-          try{
+          const pool=pngPool(signal);
+          async function draw(){
+            let offset=0;
             for(const job of jobs){
-              await pngPages(job,offset,signal,pdfjs,renderer);
+              await pngPages(job,offset,signal,pdfjs,renderer,pool);
               offset+=job.pages.length;
             }
-          }finally{renderer.destroy()}
+          }
+          try{
+            await draw();
+          }catch(error){
+            if(signal.aborted||!(error instanceof PngWorkerError))throw error;
+            // Transferred snapshots are gone. Restart with toBlob and a clean ZIP.
+            pool.dispose();
+            await dispatch({action:'discard'});
+            signal.throwIfAborted();
+            update(0);
+            await draw();
+          }finally{
+            pool.dispose();
+            renderer.destroy();
+          }
           signal.throwIfAborted();
           label.textContent='正在打包图片…';
           data=await dispatch({action:'finish',pages:total}) as Blob;
