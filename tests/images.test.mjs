@@ -39,3 +39,36 @@ test('tolerates a changed status bar and a floating button above the footer', ()
   assert.equal(cut.end - cut.start, 30);
   assert.ok(cut.end > 33 && cut.end <= 70);
 });
+
+test('Rust SIMD and fallback agree on cuts, noise, blank rows and unequal heights', async () => {
+  const {readFile} = await import('node:fs/promises');
+  const bytes = await readFile(new URL('../src/lib/overlap.wasm', import.meta.url));
+  const {instance} = await WebAssembly.instantiate(bytes);
+  const {buffer, memory, overlap} = instance.exports;
+  const input = new Uint8Array(memory.buffer, buffer());
+  for (const offset of [1, 8, 23, 40, 63, 89, 100]) {
+    const a = rows(range(0, 112));
+    const b = rows(range(offset, 162));
+    b.fill(128, ROW*4, ROW*7);
+    for (const [first, second] of [[a,b], [b,a], [a,rows(Array(80).fill(255))]]) {
+      input.set(first);
+      input.set(second, first.length);
+      const cut = overlap(first.length/ROW, second.length/ROW);
+      assert.deepEqual(cut ? {end: cut>>>16, start: cut&65535} : undefined, overlapCut(first, second));
+    }
+  }
+  assert.equal(overlap(32768, 10), 0);
+});
+
+test('cancel stops a pending lane and blocked workers use the local implementation', async () => {
+  const {taskLane} = await import('../src/lib/task-lane.ts');
+  const controller = new AbortController();
+  let stopped = false;
+  const run = taskLane(() => ({postMessage(){},terminate(){stopped=true}}), async x=>x, controller.signal);
+  const pending = run(1);
+  controller.abort();
+  await assert.rejects(pending, {name:'AbortError'});
+  assert(stopped);
+  const local = taskLane(()=>{throw Error('blocked')}, async x=>x+1, new AbortController().signal);
+  assert.equal(await local(3),4);
+});

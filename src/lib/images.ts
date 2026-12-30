@@ -1,68 +1,6 @@
-// Every picture is scaled to the narrowest width, then stacked top to bottom.
-export function stitchLayout(sizes:{width:number,height:number}[]){
-  const width=Math.min(...sizes.map(s=>s.width));
-  let height=0;
-  const rows=sizes.map(s=>{
-    const row={y:height,height:Math.round(s.height*width/s.width)};
-    height+=row.height;
-    return row;
-  });
-  return {width,height,rows};
-}
-
-// Each screenshot row is reduced to ROW grey averages; rows match within JPEG noise.
-export const ROW=32;
-function sameRow(a:Uint8Array,i:number,b:Uint8Array,j:number){
-  let diff=0;
-  for(let x=0;x<ROW;x++) diff+=Math.abs(a[i*ROW+x]-b[j*ROW+x]);
-  return diff<=ROW*8;
-}
-// Where scrolled screenshot `a` should end and `b` should start: try every scroll distance and keep
-// the one with the longest matching textured run. Headers, clocks, footers and floating buttons
-// need not match, because `a` is cut where the run ends and `b` resumes from the same content.
-// shortcut: needs pixel-aligned scrolls over a plain background; fixed wallpapers need feature matching.
-export function overlapCut(a:Uint8Array,b:Uint8Array){
-  const ah=a.length/ROW,bh=b.length/ROW;
-  // Rows that carry detail and are not simply identical in place (fixed bars, blank margins).
-  const textured=new Uint8Array(ah);
-  for(let y=1;y<ah;y++) textured[y]=Number(!sameRow(a,y,a,y-1)&&!(y<bh&&sameRow(a,y,b,y)));
-  let best=7,cut:{end:number,start:number}|undefined;
-  for(let shift=1;shift<=ah-24;shift++){
-    let length=0,score=0,gap=0;
-    const stop=Math.min(ah,bh+shift);
-    for(let y=shift;y<stop;y++){
-      if(sameRow(a,y,b,y-shift)){
-        gap=0;
-        length++;
-        score+=textured[y];
-        // At least 24 rows with 8 textured ones; more texture wins.
-        if(length>=24&&score>best){best=score;cut={end:y+1,start:y+1-shift}}
-      }else if(++gap>2) length=score=0;
-    }
-  }
-  return cut;
-}
-
-function signature(source:ImageBitmap,width:number,height:number){
-  const canvas=document.createElement('canvas');
-  canvas.width=width;
-  canvas.height=height;
-  const ctx=canvas.getContext('2d',{willReadFrequently:true})!;
-  ctx.drawImage(source,0,0,width,height);
-  const data=ctx.getImageData(0,0,width,height).data;
-  const out=new Uint8Array(height*ROW);
-  for(let y=0;y<height;y++) for(let cell=0;cell<ROW;cell++){
-    const from=Math.floor(cell*width/ROW),to=Math.max(from+1,Math.floor((cell+1)*width/ROW));
-    let sum=0;
-    for(let x=from;x<to;x++){
-      const p=(y*width+Math.min(x,width-1))*4;
-      sum+=data[p]*.3+data[p+1]*.6+data[p+2]*.1;
-    }
-    out[y*ROW+cell]=sum/(to-from);
-  }
-  canvas.width=canvas.height=0;
-  return out;
-}
+import { runImage, type ImageJob, type Output } from './image-core.ts';
+import { taskLane } from './task-lane.ts';
+export { ROW, overlapCut, stitchLayout } from './image-core.ts';
 
 export function mount(root:Document | HTMLElement, initial:File[]=[]){
   const panel = root.querySelector<HTMLFieldSetElement>('.pictures fieldset')!;
@@ -80,6 +18,8 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
     selected.forEach((file,i)=>{
       const row=document.createElement('li');
       const img=new Image();
+      img.loading='lazy';
+      img.decoding='async';
       img.src=thumbs[thumbs.push(URL.createObjectURL(file))-1];
       img.alt='';
       const name=document.createElement('span');
@@ -190,166 +130,122 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
     changed();
   };
   panel.querySelector<HTMLButtonElement>('#clear-pics')!.onclick=()=>{files.value='';selected=[];renderQueue();changed()};
-  async function processImage(file:File, index:number, crop=input('crop').value){
-    if(!['image/png','image/jpeg','image/webp'].includes(file.type)) throw Error('格式不支持');
-    const bitmap=await createImageBitmap(file);
-    const canvas=document.createElement('canvas');
-    try{
-      const [a,b]=crop.split(':').map(Number);
-      let w=bitmap.width,h=bitmap.height;
-      if(a){
-        if(w/h>a/b) w=h*a/b;
-        else h=w*b/a;
-      }
-      const max=input('edge').valueAsNumber;
-      const scale=max?Math.min(1,max/Math.max(w,h)):1;
-      const ctx=canvas.getContext('2d')!;
-      const kind=input('kind').value;
-      const mime='image/'+kind;
-      const cap=limit.valueAsNumber*1000;
-      const encode=async(quality:number)=>{
-        const data=await new Promise<Blob|null>(resolve=>canvas.toBlob(resolve,mime,quality));
-        if(!data||data.type!==mime)throw Error('浏览器不支持该格式或尺寸');
-        return data;
-      };
-      let blob:Blob|undefined;
-      let ratio=scale;
-      // Test the encoded bytes. Shrink from the original only if lowering quality isn't enough.
-      for(let pass=0;pass<18&&!blob;pass++){
-        canvas.width=Math.max(1,Math.round(w*ratio));
-        canvas.height=Math.max(1,Math.round(h*ratio));
-        if(kind==='jpeg'){
-          ctx.fillStyle='#fff';
-          ctx.fillRect(0,0,canvas.width,canvas.height);
-        }
-        ctx.imageSmoothingQuality='high';
-        ctx.drawImage(bitmap,(bitmap.width-w)/2,(bitmap.height-h)/2,w,h,0,0,canvas.width,canvas.height);
-        if(!cap){blob=await encode(Number(input('quality').value)/100);break}
-        let lo=.46,hi=.96;
-        const high=await encode(hi);
-        if(high.size<=cap){blob=high;break}
-        const low=kind==='png'?high:await encode(lo);
-        if(low.size>cap){
-          ratio*=Math.max(.33,Math.min(.86,Math.sqrt(cap/low.size)));
-          continue;
-        }
-        blob=low;
-        for(let i=0;i<6;i++){
-          const quality=(lo+hi)/2;
-          const test=await encode(quality);
-          if(test.size<=cap){lo=quality;blob=test}
-          else hi=quality;
-        }
-      }
-      if(!blob||blob.size>cap)throw Error('请提高大小上限或更换格式');
-      const name='image-'+String(index).padStart(3,'0')+'.'+(kind==='jpeg'?'jpg':kind);
-      const url=URL.createObjectURL(blob);
-      outputs.push({name,blob,url});
-      const row=document.createElement('article');
-      const img=new Image();
-      img.src=url;
-      img.alt='结果预览';
-      const desc=document.createElement('div');
-      desc.textContent=file.name;
-      const size=document.createElement('small');
-      size.textContent=canvas.width+' × '+canvas.height+' · '+file.size.toLocaleString()+' → '+blob.size.toLocaleString()+' 字节'+(cap?' · 已达标':'');
-      desc.append(size);
-      const link=document.createElement('a');
-      link.className='download';
-      link.href=url;
-      link.download=name;
-      link.textContent='下载 '+name.split('.').pop()!.toUpperCase();
-      row.append(img,desc,link);
-      previews.append(row);
-    }finally{
-      bitmap.close();
-      canvas.width=canvas.height=0;
-    }
+  function preview(file:Pick<File,"size"|"name">,index:number,{width,height,blob}:Output){
+    const kind=input('kind').value;
+    const cap=limit.valueAsNumber;
+    const name='image-'+String(index).padStart(3,'0')+'.'+(kind==='jpeg'?'jpg':kind);
+    const url=URL.createObjectURL(blob);
+    outputs.push({name,blob,url});
+    const row=document.createElement('article');
+    const img=new Image();
+    img.loading='lazy';
+    img.decoding='async';
+    img.src=url;
+    img.alt='结果预览';
+    const desc=document.createElement('div');
+    desc.textContent=file.name;
+    const size=document.createElement('small');
+    size.textContent=width+' × '+height+' · '+file.size.toLocaleString()+' → '+blob.size.toLocaleString()+' 字节'+(cap?' · 已达标':'');
+    desc.append(size);
+    const link=document.createElement('a');
+    link.className='download';
+    link.href=url;
+    link.download=name;
+    link.textContent='下载 '+name.split('.').pop()!.toUpperCase();
+    row.append(img,desc,link);
+    previews.append(row);
   }
-  convert.onclick=async()=>{
-    if(!limit.reportValidity()||!input('edge').reportValidity()) return;
-    resetResults();
+  // Keep cancellation available while the form fieldset is disabled.
+  const meter=panel.parentElement!.querySelector<HTMLElement>('.image-progress')!;
+  const progress=meter.querySelector('progress')!;
+  const status=meter.querySelector('span')!;
+  let active:AbortController|undefined;
+  const worker=()=>new Worker(new URL('./image-worker.ts',import.meta.url),{type:'module'});
+  function begin(label:string){
+    active=new AbortController();
     panel.disabled=true;
+    progress.removeAttribute('value');
+    status.textContent=label;
+    meter.hidden=false;
+    return active;
+  }
+  function finish(task:AbortController){
+    if(active!==task)return;
+    active=undefined;
+    task.abort();
+    meter.hidden=true;
+    panel.disabled=false;
+    pack.disabled=!outputs.length;
+  }
+  meter.querySelector('button')!.onclick=()=>{
+    if(!active)return;
+    finish(active);
+    result.textContent='已取消'+(outputs.length?' · 保留 '+outputs.length+' 张已完成图片':'');
+  };
+  async function process(join:boolean){
+    if(active||!limit.reportValidity()||!input('edge').reportValidity())return;
+    resetResults();
+    const count=join?1:selected.length;
+    const task=begin(join?'正在拼接 '+selected.length+' 张图片':'正在处理 0 / '+count);
+    const settings={kind:input('kind').value,crop:join?'0':input('crop').value,
+      max:input('edge').valueAsNumber,quality:Number(input('quality').value)/100,cap:limit.valueAsNumber*1000};
     const failed:string[]=[];
-    try{
-      for(const [i,file] of selected.entries()){
-        result.textContent='正在处理 '+(i+1)+' / '+selected.length;
-        try{await processImage(file,i+1)}
-        catch(error){failed.push(file.name+'（'+(error as Error).message+'）')}
-      }
-      result.textContent='已处理 '+outputs.length+' 张'+(failed.length?' · 未能处理 '+failed.join('、')+'，请检查格式和尺寸。':'');
-      pack.disabled=!outputs.length;
-    }finally{panel.disabled=false}
-  };
-  async function join(){
-    const bitmaps:ImageBitmap[]=[];
-    const canvas=document.createElement('canvas');
-    try{
-      for(const file of selected) bitmaps.push(await createImageBitmap(file));
-      const {width,height:full,rows}=stitchLayout(bitmaps);
-      // Common canvas limits; past them browsers return a blank or null image.
-      if(width*full>100_000_000) throw Error('太长了，请分批拼接');
-      const slices=rows.map(row=>({top:0,end:row.height}));
-      let trimmed=0;
-      if(input('trim').checked){
-        let previous=signature(bitmaps[0],width,rows[0].height);
-        for(let i=1;i<bitmaps.length;i++){
-          const current=signature(bitmaps[i],width,rows[i].height);
-          const cut=overlapCut(previous,current);
-          if(cut&&cut.end>slices[i-1].top){
-            slices[i-1].end=cut.end;
-            slices[i].top=cut.start;
-            trimmed++;
+    const ready=new Map<number,Output|null>();
+    let next=0,shown=0,done=0,trimmed=0;
+    async function lane(){
+      const run=taskLane<ImageJob,Output>(worker,job=>runImage(job),task.signal);
+      while(next<count&&!task.signal.aborted){
+        const i=next++;
+        const file=selected[i];
+        try{
+          const output=await run({files:join?selected:[file],trim:join&&input('trim').checked,settings});
+          if(task.signal.aborted)return;
+          ready.set(i,output);
+          trimmed=output.trimmed;
+        }catch(error){
+          if(task.signal.aborted)return;
+          failed.push(file.name+'（'+(error as Error).message+'）');
+          ready.set(i,null);
+        }
+        progress.max=count;
+        progress.value=++done;
+        status.textContent='已处理 '+done+' / '+count;
+        while(ready.has(shown)){
+          const output=ready.get(shown);
+          if(output){
+            const source=join?{name:'长图（'+selected.length+' 张）',size:selected.reduce((sum,f)=>sum+f.size,0)}:selected[shown];
+            preview(source,shown+1,output);
           }
-          previous=current;
+          ready.delete(shown++);
         }
       }
-      const height=slices.reduce((sum,s)=>sum+s.end-s.top,0);
-      if(height>32767) throw Error('太长了，请分批拼接');
-      canvas.width=width;
-      canvas.height=height;
-      const ctx=canvas.getContext('2d')!;
-      ctx.imageSmoothingQuality='high';
-      let y=0;
-      bitmaps.forEach((bitmap,i)=>{
-        const {top,end}=slices[i],scale=width/bitmap.width;
-        ctx.drawImage(bitmap,0,top/scale,bitmap.width,(end-top)/scale,0,y,width,end-top);
-        y+=end-top;
-      });
-      const blob=await new Promise<Blob|null>(resolve=>canvas.toBlob(resolve,'image/png'));
-      if(!blob) throw Error('浏览器无法生成这么大的图片');
-      return {trimmed,file:new File([blob],'长图（'+selected.length+' 张）',{type:'image/png'})};
-    }finally{
-      bitmaps.forEach(bitmap=>bitmap.close());
-      canvas.width=canvas.height=0;
     }
+    try{
+      // Limit concurrent decodes on smaller devices and for large input files.
+      const parallel=count>1&&typeof Worker!=='undefined'&&typeof OffscreenCanvas!=='undefined'&&
+        navigator.hardwareConcurrency>=4&&!selected.some(f=>f.size>8*1024*1024);
+      await Promise.all(parallel?[lane(),lane()]:[lane()]);
+      if(task.signal.aborted)return;
+      if(join)result.textContent=failed.length?'拼接失败：'+failed[0]+'。长图请尝试 JPG 或 PNG。':
+        '已按列表顺序拼成一张长图'+(trimmed?' · 裁掉了 '+trimmed+' 处重叠':'');
+      else result.textContent='已处理 '+outputs.length+' 张'+(failed.length?' · 未能处理 '+failed.join('、')+'，请检查格式和尺寸。':'');
+    }finally{finish(task)}
   }
-  stitch.onclick=async()=>{
-    if(!limit.reportValidity()||!input('edge').reportValidity()) return;
-    resetResults();
-    panel.disabled=true;
-    result.textContent='正在拼接 '+selected.length+' 张';
-    try{
-      const {file,trimmed}=await join();
-      await processImage(file,1,'0');
-      result.textContent='已按列表顺序拼成一张长图'+(trimmed?' · 裁掉了 '+trimmed+' 处重叠':'');
-      pack.disabled=false;
-    }catch(error){result.textContent='拼接失败：'+(error as Error).message+'。WebP 最高 16383 像素，更长请选 JPG 或 PNG。'}
-    finally{panel.disabled=false}
-  };
+  convert.onclick=()=>process(false);
+  stitch.onclick=()=>process(true);
   pack.onclick=async()=>{
-    panel.disabled=true;
+    const task=begin('正在打包 '+outputs.length+' 张图片');
     try{
-      const {zipSync}=await import('fflate');
-      const parts:Record<string,Uint8Array>={};
-      for(const {name,blob} of outputs) parts[name]=new Uint8Array(await blob.arrayBuffer());
+      const run=taskLane<typeof outputs,Blob>(worker,async files=>(await import('./image-zip')).archive(files),task.signal);
+      const zip=await run(outputs.slice());
+      if(task.signal.aborted)return;
       const link=document.createElement('a');
-      link.href=URL.createObjectURL(new Blob([new Uint8Array(zipSync(parts,{level:0}))],{type:'application/zip'}));
+      link.href=URL.createObjectURL(zip);
       link.download='images.zip';
       link.click();
       setTimeout(()=>URL.revokeObjectURL(link.href),60000);
-    }catch{result.textContent='打包失败，请分批处理或单独下载。'}
-    finally{panel.disabled=false}
+    }catch{if(!task.signal.aborted)result.textContent='打包失败，请分批处理或单独下载。'}
+    finally{finish(task)}
   };
   usePreset();
   if(root===document){
@@ -358,5 +254,10 @@ export function mount(root:Document | HTMLElement, initial:File[]=[]){
   }
   renderQueue();
   changed();
-  return ()=>{clearThumbs();resetResults()};
+  return ()=>{
+    active?.abort();
+    window.removeEventListener('hashchange',applyTask);
+    clearThumbs();
+    resetResults();
+  };
 }
