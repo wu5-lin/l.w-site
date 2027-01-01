@@ -1,7 +1,117 @@
 {
-  "updated": "2026-12-31 23:45 UTC",
+  "updated": "2027-01-01 07:18 UTC",
   "categories": {
     "投资": [
+      {
+        "date": "2027-01-01",
+        "tag": "Seeking Alpha",
+        "title": "AMTD Digital 2026年上半年GAAP每股收益为0.18美元，收入为6714万美元",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4687889-amtd-digital-1h-2026-gaap-eps-of-0_18-revenue-of-67_14m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "Seeking Alpha",
+        "title": "Taylor Devices GAAP 每股收益为 0.20 美元，营收为 944 万美元",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4687888-taylor-devices-gaap-eps-of-0_20-revenue-of-9_44m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "Investing.com",
+        "title": "中国誓言对美国禁止中国汽车的法律采取反制措施",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "Financial Times",
+        "title": "今年是颂扬我们人性光辉的一年",
+        "summary": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency",
+        "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "Financial Times",
+        "title": "我们是否误读了青少年心理健康危机？",
+        "summary": "Shifts in norms around discussing and interpreting mental health make trends in prevalence hard to unpick",
+        "url": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "Financial Times",
+        "title": "专家表示，开云集团总裁的言论可能违反了道德准则",
+        "summary": "Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall",
+        "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "Investing.com",
+        "title": "蔚来表示，12月电动汽车交付量下降26%",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/nio-says-dec-ev-deliveries-fall-26-93CH-5109637",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "Investing.com",
+        "title": "理想汽车12月交付量下降6%",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/li-auto-december-deliveries-fall-6-93CH-5109636",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "BBC Business",
+        "title": "特朗普在贸易战升级之际提高美国对加拿大的汽车关税",
+        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-31",
+        "tag": "Seeking Alpha",
+        "title": "小鹏汽车12月交付量同比增长61%至60,252辆，全年总交付量创历史新高",
+        "summary": "",
+        "url": "https://seekingalpha.com/news/4687887-xpeng-december-deliveries-rise-61-yy-to-60252-full-year-total-hits-record?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "source": "Seeking Alpha",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2026-12-31",
+        "tag": "MarketWatch",
+        "title": "退休人员担心他们的401(k)退休金计划会耗尽。那么，为什么我们其他人却把自己的工资当作取之不尽的财富呢？",
+        "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+        "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
       {
         "date": "2026-12-31",
         "tag": "MarketWatch",
@@ -14,111 +124,11 @@
       },
       {
         "date": "2026-12-31",
-        "tag": "MarketWatch",
-        "title": "我的财务顾问的目标是在我 60 多岁时实现两位数的回报。我应该怀疑吗？",
-        "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-        "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "MarketWatch",
-        "title": "与同行相比，您的财务状况如何？我们最常阅读的金钱故事回答了这个问题，并在 2027 年回答了另外九个值得问的问题。",
-        "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-        "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "Financial Times",
-        "title": "贸易战升级 特朗普将对加拿大汽车征收35%关税",
-        "summary": "President’s decision to increase import taxes on autos and parts will heap fresh pressure on supply chains",
-        "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "Financial Times",
-        "title": "特朗普考虑对伊朗实施新的打击，石油和国债收益率大幅上涨",
-        "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
-        "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "Investing.com",
-        "title": "由于公司支持首席执行官，一些忠实的古驰客户回避品牌",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "Investing.com",
-        "title": "纽约因儿童在线安全法被起诉",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/new-york-sued-over-childrens-online-safety-law-5109445",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-31",
         "tag": "The Block",
         "title": "2026 年加密货币风险投资资金下降 40%，交易数量减少但规模更大",
         "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
         "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
         "source": "The Block",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "Investing.com",
-        "title": "网络安全公司 Datadog 表示，在员工凭证泄露后，合作伙伴网络问题已得到解决",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "Seeking Alpha",
-        "title": "A2Z Cust2Mate 将 2000 万美元的股票回购计划延长至 2027 年 6 月",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4687883-a2z-cust2mate-extends-20m-share-repurchase-program-through-june-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "Seeking Alpha",
-        "title": "Lundin Mining 将于 2026 年以约 3.5 亿美元回购 1620 万股股票",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4687882-lundin-mining-repurchased-16_2m-shares-for-approximately-350m-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "Seeking Alpha",
-        "title": "MindWalk Holdings 收到纳斯达克关于最低投标价不足的通知",
-        "summary": "",
-        "url": "https://seekingalpha.com/news/4687881-mindwalk-holdings-receives-nasdaq-notice-over-minimum-bid-price-deficiency?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "source": "Seeking Alpha",
         "region": "en",
         "category": "投资"
       },
@@ -138,16 +148,6 @@
         "title": "美国为何禁止中国汽车？",
         "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
         "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "BBC Business",
-        "title": "从 Gucci 到 Lululemon：老板的错误如何损害企业",
-        "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-        "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "region": "en",
         "category": "投资"
@@ -367,6 +367,86 @@
     ],
     "web3": [
       {
+        "date": "2027-01-01",
+        "tag": "PANews",
+        "title": "分析师：比特币2026年从历史高点回撤67.6%，全年空头爆仓金额超200亿美元",
+        "summary": "PANews 1月1日消息，链上分析师Darkfost发文回顾比特币2026年表现称，全年比特币挖矿量达到2000万枚这一里程碑，同时出现供应量中处于亏损状态的比例创历史新高、挖矿难度历史性下降等情况，比特币价格较历史高点最大回撤达67.6%。 Darkfost随后补充称，尽管比特币全年大幅回撤，但做空交易者也遭受重创，全年空头仓位清算金额达200.1亿美元，接近多头仓位的233.1亿美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a2d019-d73c-70bd-9705-4eb20efaa76c",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "动区动趋",
+        "title": "Hyperliquid 擴張至原油與標普，用戶達 370 萬",
+        "summary": "Hyperliquid 在 2027 年 1 月 1 日公布 2026 年度回顧，稱用戶數高點從 2025 年 […] 〈 Hyperliquid 擴張至原油與標普，用戶達 370 萬 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/hyperliquid-recounts-annual-growth-record-users-real-world-asset-trading/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "PANews",
+        "title": "Kalshi因违反华盛顿州赌博法禁令被判藐视法庭",
+        "summary": "PANews 1月1日消息，据路透社报道，美国西雅图金县高等法院法官John McHale裁定，预测市场平台Kalshi在收到禁令后仍通过经纪中介在华盛顿州提供事件合约，构成藐视法庭。法院对Kalshi处以12.5万美元罚款，并自11月5日起按每日12万美元追加罚款。若Kalshi遵守禁令，每日罚款可能减半，并须在2027年1月19日前合规。 Kalshi总法律顾问Yaakov Roth表示，公司计划上诉，并已在收到裁决后指示中介停止转送华盛顿州订单；他称公司始终遵守法院命…",
+        "url": "https://www.panewslab.com/zh/articles/01a2d010-f38a-741a-a438-ca6aee554d63",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "PANews",
+        "title": "ETH突破1600美元，日内下跌 0.60%",
+        "summary": "PANews 1月1日消息，欧易OKX行情显示，ETH刚刚突破1600美元，现报1600.07美元/枚，日内下跌 0.60%。",
+        "url": "https://www.panewslab.com/zh/articles/01a2cfeb-0c82-754b-86d4-9555b3b72bc0",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "动区动趋",
+        "title": "River 開放 2.66 兆參數 AI，四人團隊完成",
+        "summary": "美國新創 River 在 2026 年 12 月 31 日推出開放權重基礎模型 River-1-Base，總參 […] 〈 River 開放 2.66 兆參數 AI，四人團隊完成 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/river-releases-open-weight-base-model-trained-four-person-team/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "动区动趋",
+        "title": "川普調高加拿大汽車關稅：稅率升至 35%，零件也適用",
+        "summary": "美國總統川普在 2026 年 12 月 31 日簽署公告，將加拿大製乘用車的進口關稅從 25% 提高到 35% […] 〈 川普調高加拿大汽車關稅：稅率升至 35%，零件也適用 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/trump-signs-tariff-increase-on-canadian-automobiles-and-core-parts/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "CryptoSlate",
+        "title": "纽约放宽自2023年以来实施的稳定币上市限制",
+        "summary": "Exchanges with approved policies must review each qualifying coin and give regulators at least 10 business days’ written notice before listing it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to wat…",
+        "url": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
+        "source": "CryptoSlate",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "CryptoSlate",
+        "title": "比特币的走势几乎完全与交易员用来预测上涨的流动性信号相反",
+        "summary": "My weekly chart hit −0.93 in December. A separate study found that M2 growth had a similarly weak link to Bitcoin returns two and three months later. Read the full story on CryptoSlate Understand the crypto stories that matter and what to…",
+        "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+        "source": "CryptoSlate",
+        "region": "en",
+        "category": "web3"
+      },
+      {
         "date": "2026-12-31",
         "tag": "CryptoSlate",
         "title": "尽管用户禁用了分析，OpenAI 的 Codex 仍将私人代码更改发送到其服务器",
@@ -374,46 +454,6 @@
         "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
         "source": "CryptoSlate",
         "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "CryptoSlate",
-        "title": "Adam Back 希望比特币能够保护少量资产，就好像它们可以成为财富一样",
-        "summary": "Back says extra protection could buy holders time to switch if an algorithm weakens while their keys are out of reach. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
-        "url": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
-        "source": "CryptoSlate",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "PANews",
-        "title": "美股收盘光模块/高速互联、Neocloud普跌，Bit Digital跌超6%",
-        "summary": "PANews 1月1日消息，据币安行情，美股收盘，三大指数集体收跌，道指跌约0.98%，标普500跌约0.97%，纳指跌约1.11%。 美股七巨头中：英伟达（NVDA）跌1.33%；微软（MSFT）跌1.05%；苹果（AAPL）跌0.78%。 加密概念股中：Strategy（MSTR）涨2.63%；PayPal（PYPL）跌2.52%；SharpLink Gaming（SBET）涨1.53%。 半导体与存储中：美光（MU）跌2.61%；科磊（KLAC）跌2.28%；闪迪（S…",
-        "url": "https://www.panewslab.com/zh/articles/01a2cde7-f682-7340-bd71-d391b6fdfc37",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "CryptoSlate",
-        "title": "Coinbase 可以将比特币购买成本记入您的税表，而无需向 IRS 报告",
-        "summary": "Coinbase says US customers can add missing costs by December 31 for their own copy. The exchange still reports proceeds from the sale. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get…",
-        "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
-        "source": "CryptoSlate",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "PANews",
-        "title": "Coinbase Derivatives为58只股票及ETF永续合约设2036年到期日",
-        "summary": "PANews 12月31日消息，据Eleanor Terrett报道，Coinbase Derivatives已决定自1月1日起为58只现有股票及ETF永续合约设定2036年12月的固定到期日。这一决定出台前两天，一名联邦法官裁定单股永续合约很可能属于美国证券交易委员会管辖范围内的基于证券的互换。",
-        "url": "https://www.panewslab.com/zh/articles/01a2cddc-6be5-739c-9f2b-d7ea657b715b",
-        "source": "PANews",
-        "region": "cn",
         "category": "web3"
       },
       {
@@ -448,52 +488,12 @@
       },
       {
         "date": "2026-12-31",
-        "tag": "Cointelegraph",
-        "title": "以太坊研究人员敦促撤回隐私协议，警告 5 亿美元面临风险",
-        "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
-        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "PANews",
-        "title": "BTC跌破49000美元，日内下跌 1.35%",
-        "summary": "PANews 1月1日消息，欧易OKX行情显示，BTC刚刚跌破49000美元，现报48982.60美元/枚，日内下跌 1.35%。",
-        "url": "https://www.panewslab.com/zh/articles/01a2cd03-8099-776c-8675-51404e696d03",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-31",
         "tag": "Decrypt",
         "title": "人工智能和量子恐惧如何在 2026 年摧毁比特币",
         "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
         "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
         "source": "Decrypt",
         "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "动区动趋",
-        "title": "路易莎設計部調整掀議，AI 讓台灣美編大裁員？",
-        "summary": "連鎖咖啡路易莎 12 月 30 日起調漲多數商品 5 元，隔天又因餐點宣傳圖疑似 AI 生成在 Threads […] 〈 路易莎設計部調整掀議，AI 讓台灣美編大裁員？ 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/louisa-design-team-adjustment-ai-taiwan-graphic-designers-layoffs-threads/",
-        "source": "动区动趋",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "动区动趋",
-        "title": "Coinbase 警示發出後，仍付給駭客 5,722 萬美元",
-        "summary": "Coinbase 聖誕節遭竊案有後續。台灣的奧果區塊顧問逐筆核對付款時間，發現失竊的 8,755 萬美元中，約 […] 〈 Coinbase 警示發出後，仍付給駭客 5,722 萬美元 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
-        "url": "https://www.blocktempo.com/coinbase-paid-57-million-after-alert-argoblocks-solana-fake-deposits/",
-        "source": "动区动趋",
-        "region": "cn",
         "category": "web3"
       },
       {
@@ -531,30 +531,130 @@
       {
         "date": "2027-01-01",
         "tag": "虎嗅",
-        "title": "《汽车商业评论》2027年新年献词",
-        "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：|黄大路，作者：推动新汽车向前进，原文标题：《我们都是汽车人｜《汽车商业评论》2027 年新年献词》 ——做着做着—— 我们也成了机器人 我们都是汽车人 我们都是汽车人 昨天我们还在问 明年会不会好起来 今天 已经是明年了 我们造了那么多汽车 却不知道自己要去哪里 我们研究了那么多条技术路线 却找不到自己的出路 倒是我们自己造的汽车 比我们更清楚 新年的第一天 刚刚坐进车里 导航就告诉我们 去公司 一路畅通 我们都是汽车人 我们都…",
-        "url": "https://www.huxiu.com/article/4919003.html?f=rss",
+        "title": "电商困局的真问题：所有人都在做宽度，没人敢赌参照系",
+        "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2027年1月1日消费者第一视角一致性营销 电商越来越难做，流行解释有一箩筐：流量贵了，同质化了，价格战打不动了，退货率吃利润了。这些都对，但它们都是结果，不是原因。下面我们就从管理组织角度理解电商困境。 更往下一层，一个被反复回避的事实是：平台和商家都在做同一件事——横向铺宽度。平台从交易切内容，从内容切本地，从本地切即时零售；商家从单品铺到全品类，从单平台铺到全平台。所有人都在别人的地盘上插一…",
+        "url": "https://www.huxiu.com/article/4919090.html?f=rss",
         "source": "虎嗅",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
+        "tag": "虎嗅",
+        "title": "Optimus Gen3发布，特斯拉开始让机器人训练机器人",
+        "summary": "本文来自微信公众号： 42号电波 ，作者：小波，编辑：大吉，原文标题：《Optimus Gen 3 发布，特斯拉开始让机器人训练机器人》 北京时间1月1日凌晨00:36，特斯拉发布了第三代人形机器人Optimus Gen 3的首支官方演示视频。按照公司此前在财报中给出的时间表，这款面向大规模生产设计的机器人原本应该在2026年第一季度亮相。它迟到了约九个月。 在这段159秒的视频里，Optimus跑过草地、踢足球、和另一台机器人一起搬沙发，在训练设施里反复抓取物体，还展示了…",
+        "url": "https://www.huxiu.com/article/4919092.html?f=rss",
+        "source": "虎嗅",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-01",
         "tag": "IT之家",
-        "title": "黑客加紧开发漏洞利用工具，研究人员警告全球 3.5 亿部 iPhone 恐面临安全威胁",
-        "summary": "IT之家 1 月 1 日消息，据路透社报道，当地时间 12 月 31 日，移动安全公司 iVerify 和浏览器安全公司 Report URI 的研究人员警告，黑客正加紧开发一套漏洞利用工具，全球数亿部 iPhone 的安全或将受到威胁。 两家公司向路透社提供的调查结果显示，一伙身份不明的黑客尝试 将近期发现的两个漏洞串联起来， 反复测试、改进恶意代码。 IT之家从报道中获悉，研究人员将这套漏洞利用工具包命名为“d0wnp0ur”。一旦得手，黑客就有可能通过窃取网络流量数据…",
-        "url": "https://www.ithome.com/1/050/674.htm",
+        "title": "回归 2007 年原点：丰田 GR 高性能品牌在华更名为 GAZOO Racing",
+        "summary": "IT之家 1 月 1 日消息，丰田中国今日宣布，2027 年起 GR 在华业务正式更名为 GAZOO Racing。品牌 LOGO 由“TOYOTA GAZOO Racing”改为“GAZOO Racing”， 去除“TOYOTA”字样 ，GR 徽标保留。 官方新闻稿以“回归初心，再起征程”为题，称此次更名是为了回归创立之初的理念，进一步强化“以汽车运动为起点，制造更好的汽车”以及人才培养事业。据官方公布信息，丰田汽车公司已于 2026 年初宣布，将旗下高性能车型品牌 TO…",
+        "url": "https://www.ithome.com/1/050/769.htm",
         "source": "IT之家",
         "region": "cn",
         "category": "科技"
       },
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "tag": "IT之家",
-        "title": "44/48/64 CU 三箭齐发：AMD RDNA 5 样卡被曝披“马甲”测试，故意锁死 1GHz 隐藏实力",
-        "summary": "IT之家 1 月 1 日消息，科技媒体 Wccftech 昨日（2026 年 12 月 31 日）发布博文， 报道称 AMD 正在秘密研发代号为 AlphaTrion2（简称 AT2）的新一代 GPU。 为避免外界提前窥探进度，部分早期工程样品似乎被伪装成现款 Radeon RX 9070 以及 ATLite 系列产品。 “工程样品”是芯片正式量产前用于验证设计与稳定性的早期版本，通常不会对外销售。AMD 把它们标注成已上市的型号，可以让外界难以从驱动或跑分数据库中辨认出真…",
-        "url": "https://www.ithome.com/1/050/673.htm",
+        "title": "鸿蒙智行：2026 年问界 M9 累计交付超 80000 台",
+        "summary": "IT之家 1 月 1 日消息，鸿蒙智行问界汽车今天（1 日）下午宣布，2026 年问界 M9 累计交付超 80000 台，全新一代 M9 系列成交均价超 60 万元，问界 M9 Ultimate 领世加长版成交均价超 70 万元。 今天早些时候，鸿蒙智行公布了 2026 年 12 月的交付情况：当月 38,930 辆，全系成交均价近 42 万元，创年内新高；全年交付 47.6 万辆，累计交付达 167 万辆。 2026 年 12 月，鸿蒙智行各品牌迎来交付新进展： 问界新…",
+        "url": "https://www.ithome.com/1/050/768.htm",
         "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "小众软件",
+        "title": "Unsloth 推出本地 AI 创作工作台：生成图片、视频、音乐，还能克隆声音",
+        "summary": "如果你经常在自己的电脑上运行大模型，那么大概率见过 Unsloth 这个名字。 Unsloth 是一个知名的开源 AI 项目，以大模型量化、低显存微调和推理优化著称。我们经常见到的 UD-Q4_K_X",
+        "url": "https://www.appinn.com/unsloth-creative-studio/",
+        "source": "小众软件",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "钛媒体",
+        "title": "2027 年的 12 大预测：大重估——NextFin.AI 创始人兼首席执行官赵燕娟的新年致辞",
+        "summary": "The world begins to reprice everything. Humanity is entering an era in which intelligence is getting cheaper while capital is getting more expensive. As AI takes on a larger share of the work of creating wealth, who gets to keep it? 12 cal…",
+        "url": "https://www.tmtpost.com/8259994.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "Engadget",
+        "title": "FCC第二次批准轨道人工智能数据中心",
+        "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
+        "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+        "source": "Engadget",
+        "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "钛媒体",
+        "title": "6.48亿加码光通信，英集芯拟贷款4.5亿推进并购，标的公司仍亏损",
+        "summary": "经营现金流已承压。",
+        "url": "https://www.tmtpost.com/8259921.html",
+        "source": "钛媒体",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "阮一峰的网络日志",
+        "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+        "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+        "source": "阮一峰的网络日志",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "极客公园",
+        "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+        "summary": "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。 已订阅 Ultra 的用户可直接使用。其他用户可访问 Grok 测试版页面，点击「Request beta」，并用 Grok 账号登录提交申请。在 iPhone 上订阅 Ultra 的用户，通过网页注册可以每月节省近 60 美…",
+        "url": "http://www.geekpark.net/news/376244",
+        "source": "极客公园",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "爱范儿",
+        "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+        "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-01",
+        "tag": "小众软件",
+        "title": "每日赛博领鸡蛋（2026 圣诞特别版）1月1日",
+        "summary": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，多数仅送 24 小时，最后一款现已揭晓，可以领整整一周。免费领取后可保留在游戏库中。青小蛙会每天更新这",
+        "url": "https://www.appinn.com/eggs-christmas-2026/",
+        "source": "小众软件",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2026-12-31",
+        "tag": "爱范儿",
+        "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+        "summary": "依旧力大飞砖 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
         "region": "cn",
         "category": "科技"
       },
@@ -566,16 +666,6 @@
         "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
         "source": "The Verge AI",
         "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2027-01-01",
-        "tag": "虎嗅",
-        "title": "全球第二大智能戒指公司，如何把三星挤下去？",
-        "summary": "出品 | 虎嗅科技组 作者 | 梁卡尔 编辑 | 苗正卿 头图 | 玖治科技官网 两年内，它的全球市场份额从2%涨到14%，扩大了七倍。 这家公司叫玖治科技，产品叫RingConn。Omdia数据显示，2026年上半年全球智能戒指出货量中，它占到14%，排名第二，仅次于做了十三年戒指的芬兰公司Oura的77%。在国内，它是出货量最大的智能戒指品牌。知道这件事的人并不多。 在与这家公司多位业务负责人见面前一周，我在机场的数码店见过一个展示台。一圈戒指插在上面，路过的时候，伸手…",
-        "url": "https://www.huxiu.com/article/4918969.html?f=rss",
-        "source": "虎嗅",
-        "region": "cn",
         "category": "科技"
       },
       {
@@ -610,26 +700,6 @@
       },
       {
         "date": "2026-12-31",
-        "tag": "Engadget",
-        "title": "任何 PC 用户都可以使用的 5 个免费诊断应用程序",
-        "summary": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
-        "url": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
-        "source": "Engadget",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2027-01-01",
-        "tag": "钛媒体",
-        "title": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
-        "summary": "2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。",
-        "url": "https://www.tmtpost.com/8259736.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-31",
         "tag": "Solidot",
         "title": "4chan 全站限制色情内容",
         "summary": "美国匿名图像讨论版 4chan 修改了其 Global Rule 5 规则，全站限制色情内容。新规则禁止用户在任何板块发布以下图片或视频：其中包含可识别身份的真人，且该人物处于裸体状态或正在进行性行为，且内容具有露骨的色情性质。这项规则同样适用于通过计算机生成的、能识别出具体人物身份的内容（如 Deepfake）。很多人认为这代表着一个时代的结束。",
@@ -650,62 +720,12 @@
       },
       {
         "date": "2026-12-31",
-        "tag": "钛媒体",
-        "title": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
-        "summary": "算力大单是否能转化为业绩，还要看后面几个交付节点。",
-        "url": "https://www.tmtpost.com/8259607.html",
-        "source": "钛媒体",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-31",
         "tag": "Ars Technica",
         "title": "亚马逊的“本土面包”被认为是一种真菌，实际上是面包",
         "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
         "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
         "source": "Ars Technica",
         "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "Ars Technica",
-        "title": "2026 年 Ars Technica 驾驶的最佳汽车",
-        "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
-        "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-        "source": "Ars Technica",
-        "region": "en",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "极客公园",
-        "title": "当辅助驾驶越来越普及，我们该如何衡量它的进步？",
-        "summary": "一脚紧急刹车，或许能让人记住一项技术。但一次提前减速，让一切平安如常，又该如何衡量它的价值？ 2026 年，当辅助驾驶逐渐成为新车的基础配置，衡量技术进步的标准也在发生变化。 从世界模型的演进，到主动安全能力的升级，再到数百万辆汽车的真实道路表现，极客公园梳理了华为乾崑智驾 ADS 这一年的技术进展，试图理解，那些发生在技术研发端的「大事」，如何让更多人的日常出行，平安顺利，无事发生。",
-        "url": "http://www.geekpark.net/news/376242",
-        "source": "极客公园",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "爱范儿",
-        "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
-        "summary": "逃离数字，买回「麻烦」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "爱范儿",
-        "title": "荷兰拒绝 AI 眼镜",
-        "summary": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "region": "cn",
         "category": "科技"
       },
       {
@@ -730,30 +750,10 @@
       },
       {
         "date": "2026-12-31",
-        "tag": "小众软件",
-        "title": "Ladybird（瓢虫）- 不用 Chromium，独立内核的开源浏览器：只开发网页浏览器，别的什么都不做。",
-        "summary": "2026 年 12 月 31 日更新：Ladybird 的 Windows 版来了！ 12 月 30 日，Ladybird 提前发布了 Windows Alpha 测试版（2026.53.0），目前仅",
-        "url": "https://www.appinn.com/ladybird-browser/",
-        "source": "小众软件",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-31",
-        "tag": "阮一峰的网络日志",
-        "title": "科技爱好者周刊（第 425 期）：数学末日",
-        "summary": "这里记录每周值得分享的科技内容，周五发布。...",
-        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
-        "source": "阮一峰的网络日志",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2026-12-31",
         "tag": "量子位",
-        "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-        "summary": "",
-        "url": "https://www.qbitai.com/2026/12/520277.html",
+        "title": "这年头具身大模型的就业面，属实有点广了啊…",
+        "summary": "模型能力用于新的行业作业任务",
+        "url": "https://www.qbitai.com/2026/12/520408.html",
         "source": "量子位",
         "region": "cn",
         "category": "科技"
