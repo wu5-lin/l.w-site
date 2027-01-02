@@ -1,14 +1,44 @@
 {
-  "updated": "2027-01-02 14:46 UTC",
+  "updated": "2027-01-02 15:33 UTC",
   "categories": {
     "投资": [
       {
         "date": "2027-01-02",
         "tag": "MarketWatch",
-        "title": "社会保障的未来、多莉·帕顿的遗产以及搬入退休社区的大学生：这些是2026年最热门的退休话题。",
-        "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-        "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+        "title": "互联网接入是“生活必需工具”，但高昂的费用正使老年人远离网络，并使他们面临风险",
+        "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
+        "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
         "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "MarketWatch",
+        "title": "2026 年，股票价格走低，但并未下跌。但还不要太兴奋。",
+        "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+        "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "Investing.com",
+        "title": "美伊敌对状态再度升级，中东航空出行混乱加剧",
+        "summary": "",
+        "url": "https://www.investing.com/news/stock-market-news/air-travel-chaos-deepens-in-middle-east-after-renewed-usiran-hostilities-5109754",
+        "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "Financial Times",
+        "title": "美国和以色列对伊朗发动空袭，中东冲突再起",
+        "summary": "Tehran has retaliated with strikes against Israel and Gulf after supreme leader targeted",
+        "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
@@ -19,6 +49,26 @@
         "summary": "",
         "url": "https://www.investing.com/news/stock-market-news/tesla-beats-quarterly-delivery-estimates-5109759",
         "source": "Investing.com",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "Financial Times",
+        "title": "特斯拉创下销售纪录，但未能从比亚迪手中夺回电动汽车桂冠",
+        "summary": "US carmaker delivered 1.84mn fully electric cars in 2026, with sales boosted by rising fuel prices",
+        "url": "https://www.ft.com/content/1aff7b05-fdfb-4e57-bd17-b3e7ee918444?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "region": "en",
+        "category": "投资"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "MarketWatch",
+        "title": "社会保障的未来、多莉·帕顿的遗产以及搬入退休社区的大学生：这些是2026年最热门的退休话题。",
+        "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+        "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+        "source": "MarketWatch",
         "region": "en",
         "category": "投资"
       },
@@ -64,61 +114,11 @@
       },
       {
         "date": "2027-01-02",
-        "tag": "Investing.com",
-        "title": "美伊敌对状态再度升级，中东航空出行混乱加剧",
-        "summary": "",
-        "url": "https://www.investing.com/news/stock-market-news/air-travel-chaos-deepens-in-middle-east-after-renewed-usiran-hostilities-5109754",
-        "source": "Investing.com",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2027-01-02",
         "tag": "Seeking Alpha",
         "title": "在伊朗考虑对油轮发动袭击之际，加密货币交易所的油价上涨，此前美国和以色列发动了新一轮空袭。",
         "summary": "",
         "url": "https://seekingalpha.com/news/4687976-oil-climbs-fresh-us-israeli-strikes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
         "source": "Seeking Alpha",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2027-01-02",
-        "tag": "MarketWatch",
-        "title": "我丈夫今年62岁，他想退休并去日本旅行。让他等一等是不是不对？",
-        "summary": "“I don’t like the idea of him being retired while I’m still working.”",
-        "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2027-01-02",
-        "tag": "MarketWatch",
-        "title": "2026年，由人工智能引发的裁员人数激增160%——但2027年求职者面临的担忧更大",
-        "summary": "AI is giving companies reason to hire fewer workers, with Anthropic saying half of all entry-level white-collar jobs could be displaced by 2030.",
-        "url": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2027-01-02",
-        "tag": "Financial Times",
-        "title": "特朗普对伊朗的打击加深了与西方盟国的裂痕",
-        "summary": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
-        "url": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
-        "source": "Financial Times",
-        "region": "en",
-        "category": "投资"
-      },
-      {
-        "date": "2027-01-02",
-        "tag": "Financial Times",
-        "title": "美国和以色列对伊朗发动空袭，中东冲突再起",
-        "summary": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
-        "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
-        "source": "Financial Times",
         "region": "en",
         "category": "投资"
       },
@@ -295,6 +295,46 @@
         "category": "科研"
       },
       {
+        "date": "2026-12-30",
+        "tag": "Nature 材料",
+        "title": "溶液法制备的块状单层MoS2薄膜在室温下的连续波激光样发射",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-79012-8",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-30",
+        "tag": "Nature 材料",
+        "title": "多层莫尔超晶格中的Kondo绝缘体特征",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-78687-3",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-30",
+        "tag": "Nature 材料",
+        "title": "作为反铁电性替代方案的一阶极化过程",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-79545-y",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
+        "date": "2026-12-30",
+        "tag": "Nature 材料",
+        "title": "通过薄聚两性电解质水凝胶层实现干旱气候下高效且可扩展的大气水收集",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41467-026-79345-4",
+        "source": "Nature 材料",
+        "region": "en",
+        "category": "科研"
+      },
+      {
         "date": "2026-12-29",
         "tag": "ScienceDaily 材料",
         "title": "“不可能”的 LED 突破可能会改变一切",
@@ -315,46 +355,6 @@
         "category": "科研"
       },
       {
-        "date": "2026-12-29",
-        "tag": "Nature 材料",
-        "title": "通过利用流动不稳定性来稳定金属玻璃的应变硬化和拉伸延展性",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41563-026-02850-w",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-29",
-        "tag": "Nature 材料",
-        "title": "拓扑光子拖动的长程范德华声子极化激元",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41563-026-02855-5",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-29",
-        "tag": "Nature 材料",
-        "title": "通过自旋动量锁定电流的子循环控制的弹道光波自旋电子学",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41566-026-02054-3",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
-        "date": "2026-12-29",
-        "tag": "Nature 材料",
-        "title": "质量调制狄拉克超晶格中的可重构锁谷波导模式",
-        "summary": "",
-        "url": "https://www.nature.com/articles/s41467-026-80646-x",
-        "source": "Nature 材料",
-        "region": "en",
-        "category": "科研"
-      },
-      {
         "date": "2026-12-28",
         "tag": "ScienceDaily 材料",
         "title": "宇宙光的奇怪扭曲可能会揭露暗物质",
@@ -368,12 +368,32 @@
     "web3": [
       {
         "date": "2027-01-02",
-        "tag": "CryptoSlate",
-        "title": "以太坊的稳定币领先优势增加了60亿美元，而Tron的USDT市值则减少了30亿美元",
-        "summary": "USDC supplied 53% of Ethereum’s growth, while a drop in USDT accounted for almost all of Tron’s decline. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-        "url": "https://cryptoslate.com/ethereums-stablecoin-lead-grew-by-6-billion-as-tron-lost-3-billion-in-usdt/",
-        "source": "CryptoSlate",
-        "region": "en",
+        "tag": "PANews",
+        "title": "特朗普关于伊朗问题最新表态汇总：实施打击是为“保护美国”，批评奥巴马退缩",
+        "summary": "PANews 1月2日消息，特朗普关于伊朗问题最新表态汇总如下： 1. 昨晚对伊打击规模远超“史诗狂怒”行动的打击，已对伊朗造成严重且不可逆的破坏，使后续行动更易展开。 2. 打击旨在摧毁伊朗政权的威胁，动用了飞机、导弹、无人机及太空和海军资产，严重破坏伊朗武器库存和军工基础。 3. 伊朗目前战斗能力远低于一年前，将会投降。 4. 已对伊朗实施历史上最强有力的海陆封锁，经济压力将持续很长时间。 5. 伊朗比任何人都更执着于追求核武器，此前同意不发展核武器是撒谎，一直欺骗美国…",
+        "url": "https://www.panewslab.com/zh/articles/01a2d6e7-af38-76e3-9b87-d8adb470976d",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "PANews",
+        "title": "特朗普：美国军方将继续行动，直到摧毁伊朗的战争机器",
+        "summary": "PANews 1月2日消息，美国总统特朗普就伊朗行动举行新闻发布会，他表示美国军方将继续行动，直到我们摧毁伊朗的战争机器。将持续推进，直至实现所有军事目标。胜利就是伊朗永远不会拥有核武器。",
+        "url": "https://www.panewslab.com/zh/articles/01a2d6e0-dead-745d-89ac-e63a4756206c",
+        "source": "PANews",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "PANews",
+        "title": "某Hyperliquid巨鲸4小时内建立2680万美元原油多单，成为最大多头持仓者",
+        "summary": "PANews 1月2日消息，据Hypurrscan链上数据，巨鲸0x9cc1在过去4小时内建立29.551万枚原油CL多单，平均入场价格为91.28美元，仓位价值约2680万美元，成为目前最大的多头持仓者，该仓位的预估清算价格为76.93美元。",
+        "url": "https://www.panewslab.com/zh/articles/01a2d6dd-b104-7601-8f63-1b003e0c1d3b",
+        "source": "PANews",
+        "region": "cn",
         "category": "web3"
       },
       {
@@ -382,26 +402,6 @@
         "title": "特朗普：伊朗将刺杀美国总统视为主要目标，差点儿抓到我两次",
         "summary": "PANews 1月2日消息，美国总统特朗普就伊朗行动举行新闻发布会，他表示伊朗政权“积极寻求暗杀”美国官员，将刺杀美国总统视为该政权的主要目标，并称“他们抓到我一次，差点儿抓到我两次。“",
         "url": "https://www.panewslab.com/zh/articles/01a2d6da-2dec-736b-a232-b3630177c13a",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2027-01-02",
-        "tag": "PANews",
-        "title": "海事机构警告中东地区涉海基础设施或遭打击",
-        "summary": "PANews 1月2日消息，据新华社报道，英国海上贸易行动办公室2日更新航行安全通告说，当前中东局势升级已使地区海上安全形势发生重大变化，霍尔木兹海峡及其进出航道可能出现进一步军事行动，中东地区涉海基础设施也可能遭到打击。该机构提醒海员警惕电子干扰加剧，全球导航卫星系统、船舶自动识别系统以及其他导航和通信系统均可能受到影响。正在霍尔木兹海峡航行或计划通过该海峡的船舶应提高警惕，密切关注海上安全信息和航行警告。该机构还建议，在海湾、阿曼湾、霍尔木兹海峡及阿拉伯海北部海域航行的…",
-        "url": "https://www.panewslab.com/zh/articles/01a2d6d7-2a4b-762e-b721-e98a5d5d20f3",
-        "source": "PANews",
-        "region": "cn",
-        "category": "web3"
-      },
-      {
-        "date": "2027-01-02",
-        "tag": "PANews",
-        "title": "特朗普：对伊朗的经济制裁将持续很长时间",
-        "summary": "PANews 1月2日消息，美国总统特朗普就伊朗行动举行新闻发布会，他表示对伊朗的经济制裁将持续很长时间，伊朗目前的战斗能力远低于一年前，伊朗的报复力度“不到一年前的一半”，特朗普声称伊朗“没有经济、没有海军、没有空军”。其他总统都害怕伊朗。我不明白为什么。但他们对我们撒了谎。他们一直在撒谎。",
-        "url": "https://www.panewslab.com/zh/articles/01a2d6d4-7baf-7232-bee3-e29e77101333",
         "source": "PANews",
         "region": "cn",
         "category": "web3"
@@ -428,31 +428,11 @@
       },
       {
         "date": "2027-01-02",
-        "tag": "CryptoSlate",
-        "title": "中继已在大多数链上恢复，但用户仍需要新的存款地址",
-        "summary": "Relay said it had restored service on some chains. Its Jan. 1 update did not confirm whether users could get new addresses yet. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Ca…",
-        "url": "https://cryptoslate.com/relay-is-back-on-most-chains-but-users-still-need-new-deposit-addresses/",
-        "source": "CryptoSlate",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2027-01-02",
         "tag": "Cointelegraph",
         "title": "华盛顿法官裁定Kalshi藐视法庭，并因违反投注禁令而处以罚款",
         "summary": "Washington’s attorney general said the ruling shows that Kalshi must take Washington’s laws seriously.",
         "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
-        "region": "en",
-        "category": "web3"
-      },
-      {
-        "date": "2027-01-02",
-        "tag": "CryptoSlate",
-        "title": "比特币矿场可以削减用电量，同时每年仍能多运行41天",
-        "summary": "When Luxor's hardware desk told CryptoSlate it had sold 10,000 used Bitcoin mining machines in the US for about $38 apiece, we wanted to know how cheap electricity had to be for the buyer to make money on them. Once we'd worked that out, w…",
-        "url": "https://cryptoslate.com/bitcoin-mining-efficiency-electricity-consumption/",
-        "source": "CryptoSlate",
         "region": "en",
         "category": "web3"
       },
@@ -498,6 +478,26 @@
       },
       {
         "date": "2027-01-02",
+        "tag": "动区动趋",
+        "title": "中本聰最早就是用顯示卡挖礦！研究員推論是 5 張輝達 9600 GT，還買了 3 張實測重現",
+        "summary": "瑞士密碼學研究員 Timo Hanke 發表論文，從早期比特幣區塊留下的痕跡推論，中本聰從一開始就用 5 張輝 […] 〈 中本聰最早就是用顯示卡挖礦！研究員推論是 5 張輝達 9600 GT，還買了 3 張實測重現 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+        "url": "https://www.blocktempo.com/timo-hanke-satoshi-gpu-miner-five-nvidia-9600-gt/",
+        "source": "动区动趋",
+        "region": "cn",
+        "category": "web3"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "Cointelegraph",
+        "title": "中国拟定人工智能法律，要求企业对系统保持控制",
+        "summary": "The proposed framework combines safety duties with support for AI development.",
+        "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "region": "en",
+        "category": "web3"
+      },
+      {
+        "date": "2027-01-02",
         "tag": "Bitcoin Magazine",
         "title": "美国和以色列袭击伊朗后，比特币价格跌至47,000美元",
         "summary": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This p…",
@@ -531,9 +531,9 @@
       {
         "date": "2027-01-02",
         "tag": "Engadget",
-        "title": "只需更改几项设置，即可提升YouTube TV的音质",
-        "summary": "Muffled dialogue, out-of-sync voices and silent channels can ruin a whole night of YouTube TV. Here's what to look at before you blame the streaming service.",
-        "url": "https://www.engadget.com/2348063/boost-youtube-tv-audio-quality-settings/",
+        "title": "2027年值得关注的5款酷炫智能家居小家电",
+        "summary": "There are many more smart devices than the usual categories that come to mind, and some of them are more helpful than you might think.",
+        "url": "https://www.engadget.com/2358776/cool-smart-home-gadgets-worth-looking-into-2027/",
         "source": "Engadget",
         "region": "en",
         "category": "科技"
@@ -541,11 +541,51 @@
       {
         "date": "2027-01-02",
         "tag": "Engadget",
-        "title": "如何在Apple Watch上关闭Siri",
-        "summary": "Siri is helpful on the Apple Watch, but if it chimes in when you don't need it, you can make it less invasive.",
-        "url": "https://www.engadget.com/2357670/how-to-turn-off-siri-on-apple-watch/",
+        "title": "麻省理工学院的一项开创性研究表明，ChatGPT可能会对您的大脑产生负面影响",
+        "summary": "Is ChatGPT changing how your brain works? A preliminary MIT study offers some clues, plus a few simple ways to keep your thinking skills sharp.",
+        "url": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain/",
         "source": "Engadget",
         "region": "en",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "虎嗅",
+        "title": "北交所打新，重大调整，最新解读来了",
+        "summary": "本文来自微信公众号： 中国证券报 ，作者：杨梓岩，原文标题：《北交所打新，重大调整！最新解读来了》 北京证券交易所新股发行制度迎来重要改革。 2026年12月31日，北交所就修订证券发行与承销管理细则等两项业务规则公开征求意见，拟引入新股市值配售机制，对投资者申购条件、配售方式、缴款安排等作出调整。 根据征求意见稿，北交所拟将网上新股申购市值门槛设为1万元，每持有2500元市值可申购500股新股，采取摇号方式配售，投资者中签后再缴款。 这意味着，运行五年多的北交所IPO全额…",
+        "url": "https://www.huxiu.com/article/4919293.html?f=rss",
+        "source": "虎嗅",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "IT之家",
+        "title": "从聊天信息到手机定位，Anthropic 因 Claude 数据外传再遭集体诉讼",
+        "summary": "IT之家 1 月 2 日消息，当地时间 1 月 1 日，两名用户向美国加州北区联邦地区法院提起拟议集体诉讼，指控 Anthropic 长期未经用户知情同意，向第三方服务商 Sift 传输敏感数据，涉嫌违反《加州侵犯隐私法》（CIPA）、美国联邦《窃听法》等法律，原告寻求包括每人 1 万美元在内的多项法定赔偿。 据法院公开的 31 页起诉书，该案案号为 3:27-cv-00002，由加州居民戴维 · 拉米雷斯（David Ramirez）和威斯康星州居民丹妮尔 · 斯塔德韦尔…",
+        "url": "https://www.ithome.com/1/051/006.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "IT之家",
+        "title": "小鹏 MONA 旅行车清晰谍照曝光：头灯造型首次露出",
+        "summary": "IT之家 1 月 2 日消息，小红书网友 @ 湾区 今日分享了一组新车清晰谍照，预计为小鹏 MONA 旅行车，测试车的头灯造型首次露出。 从谍照看，测试车仍覆盖严密伪装贴纸，车身为五门旅行车比例，B 柱之后车顶线条平直延伸，尾窗上方配大尺寸扰流板， 尾灯采用贯穿式布局 。 车身细节上，测试车配备半隐藏式门把手与大尺寸多辐轮毂，车尾下方可见扩散器造型。内饰方面，预计新车将延续 MONA L 系列的座舱布局，配悬浮式中控屏。 据IT之家此前报道，小鹏 MONA 系列规划的旅行车…",
+        "url": "https://www.ithome.com/1/051/005.htm",
+        "source": "IT之家",
+        "region": "cn",
+        "category": "科技"
+      },
+      {
+        "date": "2027-01-02",
+        "tag": "Solidot",
+        "title": "AI 泡沫会在 2027 年破裂吗？",
+        "summary": "美国 SEC 前主席 Gary Gensler 与诺贝尔经济学奖得主 Paul Krugman 讨论了 AI 泡沫以及其何时破裂。Gensler 认为到 2027 年底 AI 资本支出热潮将达到顶峰，随后开始回落。他说 AI 是我们这个时代最具变革性的技术，但人类历史上经历过多次类似的变革技术，从 1830 年代的运河到铁路、电气化、计算机时代、互联网等等。所有这些案例中都发生了类似的情况：预期营收实现的时间点往往滞后于投资热潮所设定的回报周期。1990 年代末铺设了大量光…",
+        "url": "https://www.solidot.org/story?sid=86323",
+        "source": "Solidot",
+        "region": "cn",
         "category": "科技"
       },
       {
@@ -560,50 +600,10 @@
       },
       {
         "date": "2027-01-02",
-        "tag": "虎嗅",
-        "title": "148元蹦场土迪，当年被群嘲的葬爱家族开始全国巡演了",
-        "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 谁能想到，时隔十几年，葬爱家族居然也开上了全国巡演。 在售票平台上，一场名叫“忘了爱”的葬爱非主流杀马特派对，甚至专门设置了一个票种，叫“杀马特票”。以广州场为例，普通全价票118元，多花30块钱，就能额外获得一顶随机颜色的爆炸头假发。 派对现场，全场五颜六色的爆炸头跟着DJ打碟摇摆，几百号人举着塑料扇子和棒棒糖，在《玫瑰花的葬礼》和《爱情买卖》的混音里大合唱，中间还穿插着复刻当年QQ空间名场面的土味斗舞。 好土啊！可是…",
-        "url": "https://www.huxiu.com/article/4919290.html?f=rss",
-        "source": "虎嗅",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2027-01-02",
-        "tag": "IT之家",
-        "title": "结束两年下滑并创历史新高：特斯拉 2026 年 Q4 全球交付 51.1 万辆汽车同比增长 22.2% 首次突破 50 万大关，全年 183.6 万辆同比增长约 12.2%",
-        "summary": "IT之家 1 月 2 日消息，特斯拉刚刚公布了 2026 年第四季度及全年产销数据，第四季度全球交付汽车 511037 辆，同比增长约 22.2%，环比增长约 5%，首次突破 50 万辆大关，创历史新高。 Q4 数据 产量（辆） 交付量（辆） 采用经营租赁会计处理的交付量占比 Model 3/Y 495,976 503,307 1% 其他车型 10,479 7,730 2% 合计 506,455 511,037 1% 全年数据 产量（辆） 交付量（辆） Model 3/Y…",
-        "url": "https://www.ithome.com/1/051/002.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2027-01-02",
-        "tag": "IT之家",
-        "title": "我国第二款国产大飞机 C929 迎来国家评审转段，航程达 12000 公里",
-        "summary": "IT之家 1 月 2 日消息，据央视财经 1 月 2 日报道，中国商飞披露 C929 宽体客机正稳步推进详细设计，并迎来国家评审转段。 报道显示，我国第二款国产大飞机 C929 为 290 座级，航程可达 12000 公里 ，基本型客机为 282—440 座，可广泛满足全球国际间、区域间航空客运市场需求。报道未说明此次评审的具体环节与结论，C929 目前仍处于设计阶段。 IT之家查询获悉，飞机型号是按阶段推进的，顺序大致是概念设计、初步设计、详细设计、零部件试制与总装、地面…",
-        "url": "https://www.ithome.com/1/051/001.htm",
-        "source": "IT之家",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2027-01-02",
         "tag": "Solidot",
         "title": "科学家识别两类与抑郁症关联的脑细胞",
         "summary": "全世界有逾 2.64 亿人受抑郁症影响。根据发表在《Nature Genetics》期刊上的一项研究，科学家首次识别出两种在抑郁症患者大脑有显著变化的特定脑细胞类型。科学家对 59 名抑郁症患者和 41 名非抑郁症患者死后的脑组织进行了研究，他们利用基因组学技术分析了数千个独立脑细胞中的 DNA 和 RNA，确定哪些细胞的基因活性发生了改变，哪些 DNA 序列可能解释这些改变。分析显示，两种脑细胞的基因活性存在显著差异。其一是一组参与调节情绪和应对压力的兴奋性神经元。兴奋性…",
         "url": "https://www.solidot.org/story?sid=86322",
-        "source": "Solidot",
-        "region": "cn",
-        "category": "科技"
-      },
-      {
-        "date": "2027-01-02",
-        "tag": "Solidot",
-        "title": "希腊禁止 15 岁以下儿童使用社媒的法律生效",
-        "summary": "2027 年 1 月 1 日，希腊禁止 15 岁以下儿童使用社媒的法律正式生效。希腊成为欧盟第一个在全国范围对儿童实施社媒禁令的国家。根据希腊议会去年 10 月通过的法律，社媒平台有责任核实账户持有者是否已经年满 15 周岁，或是否将在该日历年内年满 15 周岁。希腊数字治理部长 Dimitris Papastergiou 表示，对于不到 15 岁的儿童，如果无法区分现实世界与数字世界，会开始成为一大问题。全球有很多国家都在寻求限制儿童和青少年使用社媒。专家和家长日益担忧社…",
-        "url": "https://www.solidot.org/story?sid=86321",
         "source": "Solidot",
         "region": "cn",
         "category": "科技"
