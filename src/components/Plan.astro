@@ -23,6 +23,8 @@
   import {readPlan,storePlan,today,observePlan,type Item} from '../lib/plan';
   const open=document.querySelector<HTMLButtonElement>('#show-plan')!;
   const dialog=document.querySelector<HTMLDialogElement>('#plan-dialog')!;
+  // Both the panorama and the compact workbench can open this dialog.
+  document.body.append(dialog);
   const input=dialog.querySelector('input')!;
   const list=dialog.querySelector('ul')!;
   const undo=dialog.querySelector<HTMLButtonElement>('footer button')!;
@@ -40,6 +42,12 @@
   function render(){
     const {items,active}=readPlan();
     const done=items.filter(x=>x.done).length;
+    const tile=document.querySelector<HTMLButtonElement>('#desk-plan');
+    if(tile){
+      tile.querySelector('b')!.textContent=items.length?done+' / '+items.length:'＋';
+      tile.style.setProperty('--share',items.length?(100*done/items.length)+'%':'0%');
+      tile.onclick=()=>open.click();
+    }
     open.querySelector('b')!.textContent=items.length?done+' / '+items.length:'＋';
     dialog.querySelector('header span')!.textContent=done+' / '+items.length+' 已完成';
     progress.max=items.length||1;

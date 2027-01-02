@@ -7,9 +7,10 @@ export const tools = [
     icon:'M5 3h10l4 4v14H5z M14 3v5h5 M8 12h8 M8 16h5',tone:'violet',home:true,
   },
   {
-    id:'pdf', name:'PDF 工具', group:'文件', brief:'合并 · 拆分 · 转图',
+    id:'pdf', name:'PDF 工具', group:'文件', brief:'合并 · 排页 · 原图',
     desc:'合并 PDF 和图片，按页码提取、重排或转 PNG。', url:'/tools/pdf/',
-    keywords:'PDF 拆分 拆页 图片 图片转PDF 导出 转换 zip',
+    extra:[['提取原图','/tools/pdf/#mode=extract']],
+    keywords:'PDF 原图 提取 拆分 拆页 图片 图片转PDF 导出 转换 zip',
     icon:'M6 3h12a2 2 0 0 1 2 2v12H8a2 2 0 1 0 0 4h12 M6 3v14 M10 7h6 M10 11h4 M18 17v4',tone:'coral',home:true,
   },
   {
@@ -45,6 +46,12 @@ export const tools = [
     desc:'按用途查找实用网站、AI 服务和开源项目。',url:'/links/',
     keywords:'网址 书签 github 推荐 导航',
     icon:'M6 4q0-2 2-2h8q2 0 2 2v17l-6-4-6 4z M10 8h4',tone:'gold',home:true,
+  },
+  {
+    id:'data',name:'数据中心',group:'文件',brief:'加密备份 · 恢复',
+    desc:'迁移本机的学习记录、计划、资讯和偏好。',url:'/tools/data/',
+    keywords:'数据中心 备份 恢复 迁移 进度 本地 存储 加密',
+    icon:'M4 6C4 1 20 1 20 6S4 11 4 6V18C4 23 20 23 20 18V6M4 12C4 17 20 17 20 12',tone:'teal',home:false,
   },
   {
     id:'dev',name:'开发小工具',group:'文件',brief:'JSON · 编解码',

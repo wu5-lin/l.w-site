@@ -100,15 +100,18 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
         error ||= file.name+' · '+(e as Error).message;
       }
     });
+    const extracting=mode.value==='extract';
+    root.querySelector<HTMLElement>('#extract-options')!.hidden=!extracting;
+    if(extracting&&docs.some(d=>d.file.type.startsWith('image/')))error='提取原图只接受 PDF，请移除图片或改为合并。';
     submit.disabled=!total||!!error;
     disk.hidden=!picker;
     disk.textContent=mode.value==='pdf'?'直接存到磁盘 · 分块写入 PDF':'直接存到磁盘 · 逐页写入 ZIP';
     disk.disabled=submit.disabled;
-    transfer.hidden=!send||!docs.length;
+    transfer.hidden=extracting||!send||!docs.length;
     transfer.disabled=submit.disabled;
     root.querySelector<HTMLElement>('#image-note')!.hidden=!docs.some(d=>d.file.type.startsWith('image/'));
     summary.textContent=error||(total?docs.length+' 份文件 · '+total+' 页 · '+
-      (mode.value==='pdf'?'1 个 PDF':total+(mode.value==='png'?' 张 PNG':' 个 PDF')):'');
+      (extracting?'提取原图':mode.value==='pdf'?'1 个 PDF':total+(mode.value==='png'?' 张 PNG':' 个 PDF')):'');
   }
   mode.onchange=()=>{status.textContent='';validate()};
 
@@ -117,9 +120,9 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
     if(area.disabled)return;
     const params=new URLSearchParams(location.hash.slice(1));
     const range=params.get('pages')||'';
-    defaultRange=/^[1-9]\d{0,4}(-[1-9]\d{0,4})?$/.test(range)?range:'';
+    defaultRange=/^[1-9]\d{0,4}(-[1-9]\d{0,4})?(,[1-9]\d{0,4}(-[1-9]\d{0,4})?){0,19}$/.test(range)?range:'';
     const mode=params.get('mode');
-    if(mode&&['pdf','split','png'].includes(mode))root.querySelector<HTMLSelectElement>('#mode')!.value=mode;
+    if(mode&&['pdf','split','png','extract'].includes(mode))root.querySelector<HTMLSelectElement>('#mode')!.value=mode;
     validate();
     if(defaultRange){
       for(const doc of docs)doc.range=defaultRange;
@@ -292,7 +295,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
     const images=destination==='images';
     const stream=destination==='disk';
     const format=images?'png':mode.value;
-    const name=format==='pdf'?'整理文档.pdf':format==='png'?'页面图片.zip':'拆分文档.zip';
+    const name=format==='extract'?'PDF原图.zip':format==='pdf'?'整理文档.pdf':format==='png'?'页面图片.zip':'拆分文档.zip';
     const outputs:File[]=[];
     let writer:FileSystemWritableFileStream|undefined;
     let bytes=0;
@@ -319,6 +322,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
       }else await append(await dispatch({action:'png',page,blob,stream}));
     }
     const cancelButton=bar.querySelector('button')!;
+    let extracted=0;
     let reused=false;
     try{
       if(stream){
@@ -378,6 +382,17 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
           data=await dispatch({action:'finish',pages:total}) as Blob;
           if(!stream&&!signal.aborted&&data.size<=64*1024*1024)previous={key,data};
         }
+      }else if(format==='extract'){
+        const chunks:Blob[]=[];
+        let part=await dispatch({action:'extract',jobs,stream:true});
+        while(part instanceof Blob){
+          signal.throwIfAborted();
+          if(writer)await append(part);
+          else chunks.push(part);
+          part=await dispatch({action:'next'});
+        }
+        extracted=part;
+        if(!writer)data=new Blob(chunks,{type:'application/zip'});
       }else if(format==='split'){
         let page=0;
         for(const {id,file,pages} of jobs){
@@ -400,13 +415,15 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
         data=await dispatch({action:'export',jobs}) as Blob;
       }
       signal.throwIfAborted();
+      const receipt=extracted?'已提取 '+Math.abs(extracted)+' 张原图。'+
+        (extracted<0?'部分对象无法无损还原，详见 ZIP 内的 skipped.txt。':''):'';
       if(writer){
         if(data)await append(data);
         cancelButton.disabled=true;
         label.textContent='正在完成磁盘写入…';
         await writer.close();
         writer=undefined;
-        status.textContent='已保存 '+(format==='pdf'?'PDF':'ZIP')+'，共 '+total+' 页。';
+        status.textContent=receipt||'已保存 '+(format==='pdf'?'PDF':'ZIP')+'，共 '+total+' 页。';
         return;
       }
       if(!data)throw Error('没有导出数据');
@@ -415,7 +432,7 @@ export function mount(root:Document | HTMLElement, initial:File[]=[],send?:(file
       link.download=name;
       link.click();
       setTimeout(()=>URL.revokeObjectURL(link.href),60000);
-      status.textContent=(reused?'已复用上次导出，共 ':'已生成 ')+total+' 页，已请求下载。';
+      status.textContent=receipt||(reused?'已复用上次导出，共 ':'已生成 ')+total+' 页，已请求下载。';
     }catch(e){
       if(writer)await writer.abort().catch(()=>{});
       if(!signal.aborted&&(stream||format!=='pdf')&&!images)await dispatch({action:'discard'}).catch(()=>{});

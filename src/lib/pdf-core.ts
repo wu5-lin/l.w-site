@@ -1,3 +1,4 @@
+import {extractImages} from './pdf-images.ts';
 import {mergePdf} from './pdf-stream.ts';
 import {addPng16} from './png16.ts';
 import {PDFDocument} from 'pdf-lib';
@@ -8,6 +9,7 @@ export type Job=Source & {pages:number[]};
 export type Request=
   | {action:'inspect'|'image',source:Source}
   | {action:'export'|'merge',jobs:Job[]}
+  | {action:'extract',jobs:Job[],stream?:boolean}
   | {action:'next'}
   | {action:'png',page:number,blob:Blob,stream?:boolean}
   | {action:'split',source:Source,index:number,page:number,stream?:boolean}
@@ -101,7 +103,7 @@ function pageArchive(stream=false){
 // One session per open workspace. Files travel by structured clone, parsed documents stay here.
 export function createSession(signal?:AbortSignal){
   let archive:ReturnType<typeof pageArchive>|undefined;
-  let merge:ReturnType<typeof mergePdf>|undefined;
+  let merge:ReturnType<typeof mergePdf>|ReturnType<typeof extractImages>|undefined;
   const docs=new Map<number,PDFDocument>();
   const sizes=new Map<number,number>();
   let used=0;
@@ -138,21 +140,23 @@ export function createSession(signal?:AbortSignal){
         return archive.append(request.page,await part.save(),'pdf');
       }
       case 'discard': archive=undefined;merge=undefined;return 0;
-      case 'merge':
-      case 'next': {
-        if(request.action==='merge'){
-          merge=mergePdf(request.jobs,async job=>{
-            const doc=await load(job);
-            forget(job.id);
-            return doc;
-          },progress,signal);
+      case 'extract':
+        merge=extractImages(request.jobs,load,progress,signal);
+        if(!request.stream){
+          const parts:Blob[]=[];
+          try{for await(const part of merge)parts.push(part)}
+          finally{merge=undefined}
+          return new Blob(parts,{type:'application/zip'});
         }
-        if(!merge)throw Error('PDF 写入已中断，请重试。');
-        const part=await merge.next();
-        if(!part.done)return part.value;
-        merge=undefined;
-        return 0;
-      }
+        break;
+      case 'merge':
+        merge=mergePdf(request.jobs,async job=>{
+          const doc=await load(job);
+          forget(job.id);
+          return doc;
+        },progress,signal);
+        break;
+      case 'next': break;
       case 'finish':
         if(!archive)throw Error('打包任务已中断，请重试。');
         try{return archive.finish(request.pages)}
@@ -169,5 +173,10 @@ export function createSession(signal?:AbortSignal){
         return blob(await result.save());
       }
     }
+    if(!merge)throw Error('PDF 写入已中断，请重试。');
+    const part=await merge.next();
+    if(!part.done)return part.value;
+    merge=undefined;
+    return part.value??0;
   };
 }

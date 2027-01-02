@@ -191,6 +191,18 @@ document.addEventListener('visibilitychange',tick);
 window.addEventListener('pageshow',e=>{if(e.persisted) restore()});
 restore();
 function openView(){
+  const minutes=Number(new URLSearchParams(location.hash.slice(1)).get('minutes'));
+  if(Number.isInteger(minutes)&&minutes>=1&&minutes<=120){
+    if(state.end||state.left!==duration()){
+      message.textContent='保留当前计时。结束或重置后，可手动设置 '+minutes+' 分钟。';
+    }else{
+      fields[0].value=String(minutes);
+      state.durations[0]=minutes;
+      select(0);
+      message.textContent='已设为 '+minutes+' 分钟，点开始计时。';
+    }
+    history.replaceState(null,'',location.pathname+location.search);
+  }
   if(location.hash==='#immersive'&&!view.open) get('focus-view').click();
 }
 window.addEventListener('hashchange',openView);

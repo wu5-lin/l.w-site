@@ -22,8 +22,8 @@
       <input type="search" aria-label="搜索指令或文章" placeholder="输入任务，或搜索工具与文章" maxlength="160" autocomplete="off" autofocus>
       <section class="command-examples" aria-label="试填指令">
         <button type="button">图片压到 200 KB</button>
-        <button type="button">PDF 取第 3 到 8 页</button>
-        <button type="button">检查表格空值</button>
+        <button type="button">提取 PDF 第 3 到 8 页的原图</button>
+        <button type="button">专注 45 分钟</button>
       </section>
       <div></div>
       <footer aria-live="polite">↑ ↓ 选择　Enter 打开　Esc 关闭</footer>`;
@@ -43,6 +43,8 @@
       render();
     };
     const commands=[
+      ['PDF · 提取内嵌原图','/tools/pdf/#mode=extract'],
+      ['数据中心 · 备份与恢复','/tools/data/'],
       ['AI 输出整理 · 表格检查 / Excel','/tools/ai/#table'],
       ['LaTeX 公式转换 · MathML','/tools/ai/#math'],
       ['参考文献 · BibTeX / RIS 转 APA','/tools/ai/#refs'],
@@ -90,6 +92,17 @@
       const q=text.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
       if(!q)return;
       const ai='/tools/ai/#';
+      if(/数据中心|备份|恢复数据|迁移数据|导入进度/.test(q))return ['数据中心 · 备份与恢复','/tools/data/'];
+      if(/专注|番茄钟|倒计时/.test(q)){
+        const minutes=Number(q.match(/(?<![.\d-])(\d{1,3})(?:分钟|分|min)/)?.[1]);
+        return minutes>=1&&minutes<=120?['专注 '+minutes+' 分钟 · 确认后开始','/tools/focus/#minutes='+minutes]:['设置番茄钟','/tools/focus/'];
+      }
+      const count=q.match(/(?<!\d)(5|10|20|30)道?(?:错题|新题|选择题|真题|填空题|应用题|题)/)?.[1];
+      if(count&&!/子网|掩码/.test(q)){
+        const topic=[['错题','wrong'],['新题','fresh'],['选择','choice'],['真题','real'],['填空','blank'],['应用','apply']].find(([k])=>q.includes(k));
+        const bank=/扩展/.test(q)&&(!topic||['wrong','fresh'].includes(topic[1]))?'ext':'quiz';
+        return [(bank==='ext'?'扩展库':'主库')+' · '+(topic?.[0]||'智能练习')+' · '+count+' 题','/tools/ncre3/'+bank+'.html?run=custom&count='+count+'&scope='+(topic?.[1]||'smart')];
+      }
       if(/打码|遮盖|exif|去定位|抹掉|遮挡/.test(q))return ['截图打码 · 导出重新编码的 PNG',ai+'mask'];
       if(/隐私|脱敏|匿名|敏感|手机号|身份证|去除邮箱/.test(q))return ['检查敏感内容 · 预览替换',ai+'privacy'];
       if(/公式|latex|mathml/.test(q))return ['LaTeX 公式转换 · 预览 MathML',ai+'math'];
@@ -99,11 +112,13 @@
       if(/word|docx|markdown|去格式|纯文本|清理文本|整理.*回答/.test(q))return ['整理文字 · 导出 Word 或打印 PDF',ai+'text'];
       if(/(图片|照片|jpg|png).*(转|合并|做成|拼成).*pdf/.test(q))return ['图片转 PDF · 合并为一个文件','/tools/pdf/'];
       if(/json|base64|时间戳|哈希|二维码|qrcode|sha-?\d|随机密码|urldecode|url编码|url解码|字数/.test(q))return ['开发小工具 · 格式化与编解码','/tools/dev/'];
-      if(/pdf|提取.*页|拆.*页/.test(q)){
-        const span=q.match(/(?:第|提取|pdf|截取|抽取)(\d{1,5})(?:页?(?:到|至|[-—~])第?(\d{1,5}))?页/);
-        const range=span&&Number(span[1])>0&&Number(span[2]||1)>0 ? span[1]+(span[2]?'-'+span[2]:'') : '';
-        const mode=/图片|png/.test(q)?'png':/拆|分开/.test(q)?'split':'pdf';
-        return ['PDF · '+(range?'第 '+range+' 页 · ':'')+({pdf:'提取或合并',png:'转 PNG',split:'逐页拆分'})[mode],
+      if(/pdf|提取.*页|拆.*页|提取原图/.test(q)){
+        const span=q.match(/(?:第|提取|pdf|截取|抽取|拆分)([\d、,页至到第~—-]+)页/);
+        const pages=span?.[1].replace(/[页第]/g,'').replace(/[~—至到]/g,'-').replace(/、/g,',')||'';
+        const range=/^[1-9]\d{0,4}(-[1-9]\d{0,4})?(,[1-9]\d{0,4}(-[1-9]\d{0,4})?){0,19}$/.test(pages)?pages:'';
+        const original=/原图|内嵌|嵌入|抽图|原始图/.test(q)||(/提取.*(图片|图像)/.test(q)&&!/转/.test(q));
+        const mode=original?'extract':/图片|png|转图/.test(q)?'png':/拆|分开/.test(q)?'split':'pdf';
+        return ['PDF · '+(range?'第 '+range+' 页 · ':'')+({extract:'提取内嵌原图',pdf:'提取或合并',png:'整页转 PNG',split:'逐页拆分'})[mode],
           '/tools/pdf/#mode='+mode+(range?'&pages='+range:'')];
       }
       if(/子网掩码|练.*子网|掩码题/.test(q))return ['子网掩码专项 · 逐题核对网络位','/tools/ncre3/ext.html?run=mask'];

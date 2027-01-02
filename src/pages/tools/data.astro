@@ -1,0 +1,152 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import {categories} from '../../lib/vault';
+import '../../styles/utility.css';
+---
+<Base title="数据中心" description="按需加密备份与迁移本机的学习、专注、简报和工作台记录。">
+  <section class="tool-page utility vault">
+    <PageHead tool="data" title="数据中心" desc="把学习进度、计划和收藏带到另一台设备，或在主站与直连版之间迁移。" local />
+    <div class="split">
+      <section class="panel">
+        <header><h2 id="source">本机记录</h2><button id="all" type="button">全选</button></header>
+        <p id="origin"></p>
+        <div id="records">
+          {categories.map(({name,hint},i)=><label>
+            <input type="checkbox" value={i} />
+            <span><strong>{name}</strong><small>{hint}</small></span>
+            <b></b>
+          </label>)}
+        </div>
+        <p id="volume" aria-live="polite"></p>
+        <small>按记录内容的 UTF-8 字节数统计。不含原始文件、天气定位、简报缓存和其他网站数据。</small>
+      </section>
+      <fieldset class="panel side">
+        <h2>加密迁移</h2>
+        <label>备份密码<input id="pass" type="password" minlength="10" maxlength="256" autocomplete="new-password" placeholder="至少 10 个字符" /></label>
+        <label id="again">确认密码<input id="repeat" type="password" maxlength="256" autocomplete="new-password" /></label>
+        <button class="primary" id="backup">下载加密备份</button>
+        <small>密码只在此处使用，忘记后无法找回。请单独保管。</small>
+        <hr/>
+        <label>已有备份？输入密码后选择文件<input type="file" id="import" accept=".lwbackup,.json" /></label>
+        <button id="preview">解密并预览</button>
+        <button class="primary" id="apply" hidden>恢复所选记录</button>
+        <button id="back" hidden>取消预览</button>
+        <p id="feedback" role="status"></p>
+      </fieldset>
+    </div>
+  </section>
+</Base>
+<script>
+  import {categories,seal,snapshot,openBackup,restore,type Records} from '../../lib/vault';
+  const get=(id:string)=>document.getElementById(id)!;
+  const boxes=Array.from(document.querySelectorAll<HTMLInputElement>('#records input'));
+  const feedback=get('feedback');
+  const password=get('pass') as HTMLInputElement,repeat=get('repeat') as HTMLInputElement;
+  const input=get('import') as HTMLInputElement;
+  const field=document.querySelector<HTMLFieldSetElement>('.vault fieldset')!;
+  let local:Records={},incoming:Records|undefined;
+  const pick=()=>Object.fromEntries(boxes.flatMap((box,i)=>box.checked?categories[i].keys.flatMap(k=>
+    k in (incoming??local)?[[k,(incoming??local)[k]]]:[]):[])) as Records;
+  function stats(){
+    const data=pick(),keys=Object.keys(data);
+    const size=new Blob(Object.values(data)).size;
+    const conflicts=keys.filter(k=>k in local&&local[k]!==data[k]).length;
+    get('volume').textContent='已选 '+keys.length+' 项 · '+size.toLocaleString()+' 字节'+(incoming?' · 将替换 '+conflicts+' 项不同的本机记录':'');
+    for(const id of ['apply','backup'])(get(id) as HTMLButtonElement).disabled=!keys.length;
+    get('all').textContent=boxes.some(b=>!b.checked&&!b.disabled)?'全选':'取消全选';
+  }
+  function display(date?:string){
+    const records=incoming??local;
+    get('origin').textContent=incoming?'备份时间 · '+new Date(date!).toLocaleString():location.hostname+' · 当前浏览器';
+    get('source').textContent=incoming?'恢复预览':'本机记录';
+    boxes.forEach((box,i)=>{
+      const values=categories[i].keys.filter(k=>k in records);
+      box.parentElement!.querySelector('b')!.textContent=values.length?values.length+' 项':'暂无';
+      box.disabled=!values.length;
+      box.checked=!!values.length;
+      box.onchange=stats;
+    });
+    for(const id of ['again','backup','preview'])get(id).hidden=!!incoming;
+    for(const id of ['apply','back'])get(id).hidden=!incoming;
+    input.disabled=password.disabled=!!incoming;
+    stats();
+  }
+  function refresh(){
+    try{local=snapshot(localStorage)}catch{feedback.textContent='浏览器限制了本机存储访问。'}
+    incoming=undefined;
+    password.value=repeat.value=input.value='';
+    display();
+  }
+  get('all').onclick=()=>{
+    const select=boxes.some(b=>!b.disabled&&!b.checked);
+    boxes.forEach(b=>b.checked=!b.disabled&&select);
+    stats();
+  };
+  function action(id:string,fn:()=>Promise<void>){
+    get(id).onclick=async()=>{
+      field.disabled=true;
+      feedback.textContent='正在本机处理…';
+      try{await fn()}catch(error){feedback.textContent=error instanceof SyntaxError?'无法识别文件或记录格式。':(error as Error).message}
+      finally{field.disabled=false}
+    };
+  }
+  action('backup',async()=>{
+    if(password.value!==repeat.value)throw Error('两次密码不一致。');
+    const text=await seal(pick(),password.value);
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(new Blob([text],{type:'application/octet-stream'}));
+    a.download='lw-'+new Date().toISOString().slice(0,10)+'.lwbackup';
+    a.click();
+    setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+    repeat.value=password.value='';
+    feedback.textContent='已请求下载。迁移前建议用预览验证备份。';
+  });
+  action('preview',async()=>{
+    const file=input.files?.[0];
+    if(!file||file.size>32*1024*1024)throw Error('请选择 32 MB 以内的备份。');
+    const backup=await openBackup(await file.text(),password.value);
+    local=snapshot(localStorage);
+    incoming=backup.data;
+    password.value=repeat.value='';
+    display(backup.date);
+    feedback.textContent='尚未写入。恢复会替换同名记录，不合并内容。建议先备份当前数据并关闭其他工具标签页。';
+  });
+  action('apply',async()=>{
+    if(!incoming)return;
+    const data=pick(),now=snapshot(localStorage);
+    if(Object.keys(data).some(k=>now[k]!==local[k]))throw Error('本机记录有变化，请重新预览。');
+    if(!confirm('确认恢复 '+Object.keys(data).length+' 项？同名记录将被替换，其他记录保留。')){
+      feedback.textContent='已取消，未更改本机数据。';return;
+    }
+    restore(localStorage,data);
+    refresh();
+    feedback.textContent='恢复完成。请刷新已打开的工具页。';
+  });
+  get('back').onclick=()=>{refresh();feedback.textContent=''};
+  window.addEventListener('storage',()=>{
+    if(!incoming&&!field.disabled){
+      const chosen=boxes.map(b=>b.checked);
+      local=snapshot(localStorage);
+      display();
+      boxes.forEach((b,i)=>b.checked=!b.disabled&&chosen[i]);
+      stats();
+    }
+  });
+  refresh();
+</script>
+<style>
+.vault h2{font-size:19px;margin:0}
+.vault header{display:flex;align-items:center;justify-content:space-between}
+.vault #records{margin:18px 0;display:grid;gap:10px}
+.vault #records label{display:flex;gap:12px;align-items:center;cursor:pointer;padding:16px;border:1px solid var(--line);border-radius:16px}
+.vault #records label:has(:checked){border-color:color-mix(in srgb,var(--accent) 50%,transparent);background:var(--note)}
+.vault strong{color:var(--ink);font-size:15px}
+.vault small{display:block;margin-top:4px}
+.vault b{margin-left:auto;white-space:nowrap;font-size:12px}
+.vault #volume,.vault b{color:var(--accent)}
+.vault input[type=checkbox]{width:18px;height:18px;flex:none}
+.vault input:not([type=checkbox]){display:block;width:100%;margin-top:6px}
+.vault hr{width:100%;border:0;border-top:1px solid var(--line)}
+.vault [hidden]{display:none!important}
+</style>

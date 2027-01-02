@@ -20,9 +20,11 @@
           <select id="mode">
             <option value="pdf">合并 / 提取为一个 PDF</option>
             <option value="split">每页一个 PDF · ZIP</option>
+            <option value="extract">提取内嵌原图 · ZIP</option>
             <option value="png">每页一张 PNG · ZIP</option>
           </select>
         </label>
+        <small id="extract-options" hidden>提取所选页资源中的独立图片，共享对象只保留一次。JPEG / JPEG 2000 保留原始字节，独立透明蒙版另存。灰度和 RGB 位图无损存为 PNG。资源可能含未显示的图、拍摄信息或遮盖前的内容，分享前请检查。内联图、矢量图及部分特殊编码不支持。</small>
         <small id="png-options" hidden>按原版画质导出，最长边不超过 4096 像素。普通下载可复用本次会话内 64 MB 以内的下载包。</small>
         <p id="page-summary" aria-live="polite"></p>
         <button id="export" class="primary" disabled>生成并下载</button>

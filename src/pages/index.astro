@@ -43,21 +43,45 @@ const posts = (await getPosts()).slice(0,3);
       <Plan />
     </div>
 
-    <div class="deck">
-      <section class="box quick">
-        <header>
-          <h2>快捷任务</h2>
-          <div class="quick-head-right">
-            <button id="pick-files" type="button" title="文件工作台 · 拖入或粘贴">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 14v6h18v-6"/></svg>
-              <span>文件工作台 · 拖入或粘贴</span>
-              <b>工作台</b>
-            </button>
-            <a href="/tools/" title="查看所有工具，设置首页常用项">全部工具 →</a>
-          </div>
+    <section class="station" aria-label="我的工作台">
+      <div class="launch-area">
+        <header><h2>工作台</h2><span class="local-label">本机处理</span>
+          <button id="desk-mode" type="button" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/><circle cx="12" cy="12" r="3"/></svg>
+            <span>精简布局</span>
+          </button>
         </header>
         <TaskBar compact />
         <nav id="resume-tools" aria-label="接着上次" hidden></nav>
+      </div>
+      <div class="day-summary">
+        <header><h2>我的今天</h2><a href="/tools/data/">数据中心 ↗</a></header>
+        <div class="meters">
+          <button id="desk-plan" type="button"><b>＋</b><span>今日计划</span></button>
+          <a href="/tools/focus/"><b id="desk-minutes">—</b><span>专注分钟</span></a>
+          <a href="/tools/ncre3/"><b id="desk-questions">—</b><span>主库练习</span></a>
+        </div>
+      </div>
+    </section>
+    <div class="deck">
+      <section class="box quick">
+        <header>
+          <h2>常用工具</h2>
+          <a href="/tools/" title="设置首页常用项">全部工具 →</a>
+        </header>
+        <div class="file-strip">
+          <button id="pick-files" type="button">
+            <svg width="88" height="66" viewBox="0 0 100 76" fill="none" aria-hidden="true">
+              <path d="M9 19Q9 13 15 13H38L49 23H84Q90 23 90 29V62H9Z" fill="#57b8a8"/>
+              <g transform="rotate(-11 48 45)"><rect x="23" y="10" width="46" height="53" rx="5" fill="#fbcb87"/><path d="M30 19H60M30 25H50" stroke="#af7048" stroke-width="2"/></g>
+              <g transform="rotate(9 53 44)"><rect x="40" y="7" width="42" height="53" rx="5" fill="#fffcf1"/><path d="M47 16H72M47 22H65M47 28H73" stroke="#74a99e" stroke-width="2.5"/></g>
+              <path d="M8 32H40L47 38H94L87 65Q86 69 81 69H21Q16 69 15 64Z" fill="#94e1cc" stroke="#cfffee"/>
+              <path d="M51 60V44M44 51L51 44L58 51" stroke="#14675e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span><strong>文件工作台</strong><small>选取、拖入 PDF 或粘贴截图</small></span>
+          </button>
+          <a href="/tools/pdf/#mode=extract">提取原图 ↗</a>
+        </div>
         <ToolGrid home />
       </section>
       <section class="box headlines">
